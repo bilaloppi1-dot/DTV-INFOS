@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bilaloppi1-dot.github.io/DTV-INFOS/sitemap.xml

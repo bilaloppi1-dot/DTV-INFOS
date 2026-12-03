@@ -1,0 +1,23 @@
+{
+ "name": "DTV INFOS",
+ "short_name": "DTV INFOS",
+ "description": "DTV INFOS, l'information en continu : actualité mondiale, Afrique de l'Ouest, économie, sport avec résultats et classements, reportages vidéo. Mis à jour chaque jour.",
+ "lang": "fr",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#0b0b0c",
+ "theme_color": "#d6001c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
