@@ -1,1120 +1,1126 @@
 {
-"edition": "2026-12-03",
-"maj": "Jeudi 3 décembre 2026, 12 h (UTC)",
-"marches": [
-{
-"n": "S&P 500",
-"v": "7 404,20",
-"c": "+0,81 %",
-"up": true
-},
-{
-"n": "Nasdaq",
-"v": "24 800,05",
-"c": "+1,31 %",
-"up": true
-},
-{
-"n": "Dow Jones",
-"v": "50 935,33",
-"c": "+0,22 %",
-"up": true
-},
-{
-"n": "Pétrole WTI",
-"v": "≈ 86,15 $",
-"c": "−0,97 %",
-"up": false
-},
-{
-"n": "Dollar / Yen",
-"v": "≈ 160,95",
-"c": "pic à 161,48",
-"up": true
-},
-{
-"n": "Bitcoin",
-"v": "",
-"c": "−12 %",
-"up": false
-}
-],
-"marchesNote": "Indices : clôture du 1er décembre. Pétrole, yen et bitcoin : séance du 2 au 3 décembre.",
-"articles": [
-{
-"id": "kyiv",
-"cat": "Monde",
-"une": true,
-"lieu": "Kyiv, Ukraine",
-"lat": 50.45,
-"lon": 30.52,
-"img": "ville-nuit",
-"titre": "Nuit de frappes russes sur l'Ukraine : au moins 21 morts, l'ambassade d'Allemagne touchée",
-"chapo": "Kyiv a été la cible principale. Berlin a convoqué l'ambassadeur de Russie après une frappe de drone près de sa représentation.",
-"texte": [
-"Les attaques russes de mercredi ont fait au moins 21 morts à travers l'Ukraine, dont 9 dans la capitale, où une soixantaine de personnes ont été blessées. Une frappe sur un centre commercial de Kyiv a tué quatre autres personnes. Les bilans varient selon les sources, certaines évoquant au moins 24 morts.",
-"Le ministère allemand des Affaires étrangères a convoqué l'ambassadeur de Russie et assuré que l'attaque ne remettrait pas en cause le soutien de Berlin à Kyiv. Le secrétaire d'État américain Marco Rubio a averti que la guerre risquait de plus en plus de s'étendre à d'autres pays, alors que l'OTAN reste divisée sur la Russie."
-],
-"src": "Just Security",
-"url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"
-},
-{
-"id": "mauritanie",
-"cat": "Afrique de l'Ouest",
-"lieu": "Nouadhibou, Mauritanie",
-"lat": 20.9,
-"lon": -17.0,
-"img": "pirogue",
-"titre": "Naufrage au large de la Mauritanie : au moins 224 migrants morts",
-"chapo": "L'embarcation, partie du Sénégal vers les Canaries, transportait 395 personnes.",
-"texte": [
-"Un bateau qui reliait le Sénégal aux îles Canaries espagnoles a chaviré près de Nouadhibou. Au moins 224 personnes ont péri sur les 395 passagers, l'un des naufrages les plus meurtriers de la route atlantique.",
-"Au Sénégal, la quasi-totalité des quotidiens titrent sur « l'hécatombe de Bargny », du nom de la commune d'où serait partie la pirogue, et décrivent une population en colère."
-],
-"src": "OkayAfrica",
-"url": "https://www.okayafrica.com/today-in-africa-december-1-2026-african-nations-turn-to-domestic-budgets-to-counter-us-hiv-aid-cuts-at-least-224-killed-in-atlantic-migrant-boat-tragedy-off-mauritania/1442449"
-},
-{
-"id": "ormuz",
-"cat": "Monde",
-"lieu": "Détroit d'Ormuz",
-"lat": 26.6,
-"lon": 56.3,
-"img": "petrolier",
-"titre": "Un pétrolier explose sur une mine près du détroit d'Ormuz",
-"chapo": "Donald Trump estime désormais qu'un accord avec l'Iran n'est « plus nécessaire ».",
-"texte": [
-"Selon la marine des Gardiens de la révolution, un pétrolier a explosé et pris feu après avoir heurté une mine près du détroit d'Ormuz. Téhéran promet de briser le blocus américain alors que sa crise économique s'aggrave.",
-"Le président américain a déclaré que les États-Unis ne jugeaient plus un accord nécessaire, un changement de cap dans les efforts pour mettre fin au conflit."
-],
-"src": "Just Security",
-"url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"
-},
-{
-"id": "fed",
-"cat": "Économie",
-"lieu": "New York, États-Unis",
-"lat": 40.7,
-"lon": -74.0,
-"img": "bourse",
-"titre": "Marchés : la Fed attendue en hausse le 9 décembre, le bitcoin chute de 12 %",
-"chapo": "Le Nasdaq sort de son pire mois de novembre depuis 2008, plombé par les doutes sur l'IA.",
-"texte": [
-"Les opérateurs considèrent une hausse des taux de la Réserve fédérale le 9 décembre comme acquise ; TD Securities en prévoit trois d'affilée. Le témoignage du patron de Nvidia, Jensen Huang, devant le Congrès a pesé sur la tech mercredi.",
-"Le bitcoin a perdu 12 % sur des craintes liées à l'impact de l'intelligence artificielle sur la sécurité des cryptoactifs. Vendredi : emploi américain de novembre."
-],
-"src": "Bloomberg",
-"url": "https://bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates"
-},
-{
-"id": "thiaroye",
-"cat": "Afrique de l'Ouest",
-"lieu": "Thiaroye, Sénégal",
-"lat": 14.75,
-"lon": -17.38,
-"img": "memoire",
-"titre": "Thiaroye, 82 ans après : Dakar demande à la France d'ouvrir ses archives",
-"chapo": "Le président Bassirou Diomaye Faye a présidé la commémoration du massacre des tirailleurs.",
-"texte": [
-"Le Sénégal a marqué le 82e anniversaire du massacre de Thiaroye, où des tirailleurs africains furent tués par l'armée coloniale française en 1944.",
-"Le chef de l'État a demandé à la France d'ouvrir ses archives sur cet épisode."
-],
-"src": "Afrik.com",
-"url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
-},
-{
-"id": "xikim",
-"cat": "Monde",
-"lieu": "Pékin, Chine",
-"lat": 39.9,
-"lon": 116.4,
-"img": "diplomatie",
-"titre": "Xi Jinping reçoit Kim Jong-un à Pékin pour une visite d'État",
-"chapo": "Les deux dirigeants veulent renforcer leur coopération, sur fond de tensions entre la Chine et le Japon.",
-"texte": [
-"Le dirigeant nord-coréen est accueilli à Pékin. Parallèlement, la Chine mène des patrouilles aériennes alors que les tensions montent avec Tokyo."
-],
-"src": "Euronews",
-"url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee"
-},
-{
-"id": "ue-taxes",
-"cat": "Économie",
-"lieu": "Bruxelles, Belgique",
-"lat": 50.85,
-"lon": 4.35,
-"img": "conteneurs",
-"titre": "Les États-Unis envisagent une surtaxe de 15 % sur les produits européens",
-"chapo": "L'acier européen est déjà taxé jusqu'à 50 %. Le chômage de la zone euro atteint son plus haut niveau depuis trois ans.",
-"texte": [
-"Washington voudrait surtaxer de 15 % les produits de l'Union européenne. Côté européen, le taux de chômage de la zone euro grimpe à son plus haut depuis trois ans, et un membre de la BCE, Yannis Stournaras, juge une hausse des taux en décembre « hautement probable »."
-],
-"src": "Euronews",
-"url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-matin"
-},
-{
-"id": "gaz-abidjan",
-"cat": "Afrique de l'Ouest",
-"lieu": "Abidjan, Côte d'Ivoire",
-"lat": 5.36,
-"lon": -4.01,
-"img": "gaz",
-"titre": "Côte d'Ivoire, Bénin et Togo signent un accord gazier à Abidjan",
-"chapo": "Sous l'égide de la Banque mondiale, les trois pays vont étudier un approvisionnement commun en gaz naturel liquéfié.",
-"texte": [
-"Le protocole d'accord, signé dans le cadre du programme Clean Gas de la Banque mondiale, prévoit l'étude d'un approvisionnement commun en GNL et d'échanges de gaz entre les trois voisins."
-],
-"src": "Mediacongo",
-"url": "https://www.mediacongo.net/article-actualite-170167_le_benin_la_cote_d_ivoire_et_le_togo_passent_a_du_tres_concret_autour_du_gaz.html"
-},
-{
-"id": "riyad",
-"cat": "Monde",
-"lieu": "Riyad, Arabie saoudite",
-"lat": 24.7,
-"lon": 46.7,
-"img": "missile",
-"titre": "Des débris d'un missile houthi intercepté tombent sur une tour de bureaux à Riyad",
-"chapo": "La coalition dirigée par l'Arabie saoudite n'a pas donné de bilan.",
-"texte": [
-"Un missile de croisière tiré par les Houthis du Yémen a été intercepté ; ses débris sont tombés sur un immeuble de bureaux de la capitale saoudienne. Aucune information sur d'éventuelles victimes ou dégâts n'a été communiquée."
-],
-"src": "Anadolu",
-"url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
-},
-{
-"id": "syrie",
-"cat": "Monde",
-"lieu": "Damas, Syrie",
-"lat": 33.5,
-"lon": 36.3,
-"img": "diplomatie",
-"titre": "Washington rend la Syrie éligible à l'aide militaire américaine",
-"chapo": "L'ambassade de Syrie à Ankara rouvre, après 14 ans de fermeture.",
-"texte": [
-"Donald Trump a formellement déclaré la Syrie éligible à l'aide militaire des États-Unis. Le même jour, l'ambassade syrienne en Turquie a repris ses activités."
-],
-"src": "Anadolu",
-"url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
-},
-{
-"id": "refugies",
-"cat": "Afrique de l'Ouest",
-"lieu": "Niamey, Niger",
-"lat": 13.51,
-"lon": 2.11,
-"img": "refugies",
-"titre": "Mali, Niger et HCR relancent les discussions sur le retour des réfugiés",
-"chapo": "La commission tripartite s'est réunie à Niamey après sept ans d'interruption.",
-"texte": [
-"Le Mali, le Niger et le Haut-Commissariat des Nations unies pour les réfugiés ont repris à Niamey les travaux de leur commission tripartite consacrée au retour des réfugiés, interrompus depuis sept ans."
-],
-"src": "APA News",
-"url": "https://fr.apanews.net/community/mali-niger-reprise-des-concertations-sur-le-retour-des-refugies-apres-sept-ans-dinterruption/"
-},
-{
-"id": "epstein",
-"cat": "Monde",
-"lieu": "Washington, États-Unis",
-"lat": 38.9,
-"lon": -77.0,
-"img": "capitole",
-"titre": "Le Sénat américain adopte à l'unanimité l'Epstein Files Transparency Act II",
-"chapo": "La Cour suprême a par ailleurs examiné des restrictions sur les armes à feu.",
-"texte": [
-"Les sénateurs ont voté à l'unanimité un second texte sur la transparence des dossiers Epstein. Le même jour, la Cour suprême entendait des plaidoiries sur des restrictions en matière d'armes."
-],
-"src": "WNG",
-"url": "https://wng.org/podcasts/thursday-morning-news-december-3-2026-1796237806"
-},
-{
-"id": "senegal-fmi",
-"cat": "Économie",
-"zone": "Afrique de l'Ouest",
-"lieu": "Dakar, Sénégal",
-"lat": 14.69,
-"lon": -17.44,
-"img": "finance",
-"titre": "Sénégal : les créanciers officiels s'organisent, étape vers un nouveau programme du FMI",
-"chapo": "La formation d'un comité de créanciers est une condition clé pour un nouveau prêt.",
-"texte": [
-"Les créanciers officiels du Sénégal ont formé un comité la semaine dernière, selon Reuters, cité par la presse sénégalaise. C'est une étape clé vers l'obtention d'un nouveau programme de prêt du Fonds monétaire international."
-],
-"src": "Afrik.com",
-"url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
-},
-{
-"id": "haiti",
-"cat": "Monde",
-"lieu": "Port-au-Prince, Haïti",
-"lat": 18.5,
-"lon": -72.3,
-"img": "helico",
-"titre": "Haïti : des soldats salvadoriens rejoignent l'offensive contre les gangs",
-"chapo": "L'opération vise à reprendre les zones contrôlées par les gangs autour de Port-au-Prince.",
-"texte": [
-"Des forces du Salvador participent désormais à l'opération de sécurité haïtienne dans les quartiers tenus par les gangs près de la capitale."
-],
-"src": "Anadolu",
-"url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
-},
-{
-"id": "venezuela",
-"cat": "Économie",
-"lieu": "Caracas, Venezuela",
-"lat": 10.5,
-"lon": -66.9,
-"img": "petrole",
-"titre": "Le Venezuela signe 85 accords pétroliers et gaziers avec 16 pays",
-"chapo": "Caracas multiplie les partenariats énergétiques.",
-"texte": [
-"Le gouvernement vénézuélien a annoncé la signature de 85 accords dans les hydrocarbures avec seize pays partenaires."
-],
-"src": "Newscura",
-"url": "https://newscura.com/global/timeline/2026-12-03"
-},
-{
-"id": "togo",
-"cat": "Afrique de l'Ouest",
-"lieu": "Lomé, Togo",
-"lat": 6.13,
-"lon": 1.22,
-"img": "route",
-"titre": "168 Togolais expulsés de Guinée rapatriés depuis le Burkina Faso",
-"chapo": "Ils avaient quitté la Guinée dans le cadre de la lutte contre l'orpaillage clandestin.",
-"texte": [
-"Le gouvernement togolais a annoncé le retour de 168 ressortissants arrivés du Burkina Faso, où ils s'étaient réfugiés après avoir quitté la Guinée. Avec un premier convoi venu du Mali, 344 personnes ont été rapatriées au total.",
-"Ouagadougou a de son côté annoncé la fin du rapatriement des orpailleurs expulsés de Guinée."
-],
-"src": "leFaso.net",
-"url": "https://lefaso.net/spip.php?article151228="
-},
-{
-"id": "kenya",
-"cat": "Afrique",
-"lieu": "Turkana, Kenya",
-"lat": 3.1,
-"lon": 35.6,
-"img": "petrole",
-"titre": "Le Kenya lance ses premières opérations pétrolières dans le Turkana",
-"chapo": "William Ruto veut que la richesse pétrolière serve le développement à long terme.",
-"texte": [
-"Le président kényan a inauguré les premières opérations de brut avec Gulf Energy dans le comté de Turkana, dans le nord-ouest du pays."
-],
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/africa/"
-},
-{
-"id": "vih",
-"cat": "Afrique",
-"lieu": "Afrique",
-"lat": -1,
-"lon": 22,
-"img": "sante",
-"titre": "VIH : les pays africains puisent dans leurs budgets face aux coupes américaines",
-"chapo": "À l'occasion de la Journée mondiale du sida, plusieurs gouvernements augmentent leurs dépenses de santé.",
-"texte": [
-"Après d'importantes réductions des financements américains, des États africains relèvent leurs propres budgets de lutte contre le VIH. Dans plusieurs pays, les infections repartent à la hausse à mesure que les fonds pour la prévention diminuent."
-],
-"src": "OkayAfrica",
-"url": "https://www.okayafrica.com/today-in-africa-december-1-2026-african-nations-turn-to-domestic-budgets-to-counter-us-hiv-aid-cuts-at-least-224-killed-in-atlantic-migrant-boat-tragedy-off-mauritania/1442449"
-},
-{
-"id": "haute-mer",
-"cat": "Afrique de l'Ouest",
-"lieu": "Lomé, Togo",
-"lat": 6.17,
-"lon": 1.25,
-"img": "haute-mer",
-"titre": "Haute mer : treize pays ouest-africains préparent une position commune à Lomé",
-"chapo": "Objectif : peser à la première COP de l'accord sur la biodiversité en haute mer (BBNJ).",
-"texte": [
-"Le Bénin et douze autres pays côtiers participent à Lomé à un atelier régional pour préparer leur position avant la COP1 de l'accord BBNJ. Selon l'ONU, les instruments de ratification doivent être déposés au plus tard le 12 décembre 2026."
-],
-"src": "Bénin Web TV",
-"url": "https://beninwebtv.com/haute-mer-13-pays-ouest-africains-cop1-lome-bbnj/"
-},
-{
-"id": "premier-league",
-"cat": "Sport",
-"lieu": "Londres, Angleterre",
-"lat": 51.5,
-"lon": -0.12,
-"img": "but",
-"titre": "Premier League : Arsenal accroché à Brentford mais toujours leader",
-"chapo": "Les Gunners comptent 30 points après 13 journées, devant Manchester City (26) et Liverpool (25).",
-"texte": [
-"Arsenal a concédé le nul 1-1 sur la pelouse de Brentford mercredi. Manchester City a battu Leeds 2-0 et Liverpool s'est imposé 2-1 face à Sunderland à Anfield.",
-"Chelsea a dominé Crystal Palace 2-1, Aston Villa a battu Everton sur le même score, tandis que Bournemouth et Brighton se sont quittés sur un 0-0."
-],
-"src": "Sky Sports",
-"url": "https://www.skysports.com/premier-league-table"
-},
-{
-"id": "liga",
-"cat": "Sport",
-"lieu": "Madrid, Espagne",
-"lat": 40.4,
-"lon": -3.7,
-"img": "but",
-"titre": "Liga : le Real Madrid écrase la Real Sociedad, le Barça bat l'Atlético",
-"chapo": "Victoire 4-0 des Madrilènes à Saint-Sébastien, succès 2-1 des Catalans dans le choc de la soirée.",
-"texte": [
-"Le Real Madrid s'est imposé 4-0 sur la pelouse de la Real Sociedad grâce à Camavinga, Rüdiger, Güler et Vinícius Júnior.",
-"Le FC Barcelone a battu l'Atlético de Madrid 2-1, avec des buts de Raphinha et Lamine Yamal."
-],
-"src": "Foot Mercato",
-"url": "https://www.footmercato.net/live/2026-12-02"
-},
-{
-"id": "wembanyama",
-"cat": "Sport",
-"lieu": "San Antonio, États-Unis",
-"lat": 29.4,
-"lon": -98.5,
-"img": "basket",
-"titre": "NBA : Wembanyama (34 points) porte San Antonio face à Toronto",
-"chapo": "Les Spurs se sont imposés 120-109, avec aussi 31 points de Dylan Harper.",
-"texte": [
-"Le Français Victor Wembanyama a inscrit 34 points et Dylan Harper 31 pour mener la remontée de San Antonio contre les Raptors.",
-"Dans les autres matchs de la nuit, Philadelphie a battu Denver 119-103, Boston a dominé Charlotte 105-99 et Orlando, mené de 17 points, s'est imposé 104-96 à Dallas."
-],
-"src": "CBS Sports",
-"url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/"
-},
-{
-"id": "caf",
-"cat": "Sport",
-"zone": "Afrique de l'Ouest",
-"lieu": "Lagos, Nigeria",
-"lat": 6.5,
-"lon": 3.4,
-"img": "football",
-"titre": "CAF Awards : le Marocain Mohamed Ouahbi sacré entraîneur de l'année",
-"chapo": "La cérémonie s'est tenue à Lagos.",
-"texte": [
-"Le sélectionneur marocain Mohamed Ouahbi a reçu le trophée d'entraîneur de l'année 2026 de la Confédération africaine de football."
-],
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/africa/"
-},
-{
-"id": "caf-ldc",
-"cat": "Sport",
-"zone": "Afrique de l'Ouest",
-"lieu": "Nouadhibou, Mauritanie",
-"lat": 20.95,
-"lon": -17.03,
-"img": "but",
-"titre": "Ligue des champions CAF : Nouadhibou et Horoya ramènent un nul de leur premier match",
-"chapo": "Les deux clubs ouest-africains ont fait 0-0, à Luanda et à Omdurman. Ils reçoivent ce dimanche.",
-"texte": [
-"Le FC Nouadhibou (Mauritanie) a obtenu le nul 0-0 face à Petro de Luanda, et le Horoya (Guinée) a fait de même contre Al Hilal Omdurman, lors de la première journée de la phase de groupes.",
-"Dimanche 6 décembre, Nouadhibou reçoit l'Espérance de Tunis, victorieuse 3-0 de Wiliete, et le Horoya accueille Pyramids FC."
-],
-"src": "Sport News Africa",
-"url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/"
-},
-{
-"id": "f1-abu-dhabi",
-"cat": "Sport",
-"lieu": "Abu Dhabi, Émirats arabes unis",
-"lat": 24.47,
-"lon": 54.6,
-"img": "formule1",
-"titre": "F1 : dernier Grand Prix à Abu Dhabi, Antonelli déjà champion du monde",
-"chapo": "La saison s'achève ce week-end à Yas Marina. Les deux titres sont attribués, la 3e place reste à jouer.",
-"texte": [
-"Kimi Antonelli, sacré champion du monde, aborde la finale avec 427 points, et Mercedes a déjà remporté le titre des constructeurs.",
-"La lutte pour la troisième place du championnat pilotes est serrée : George Russell compte 282 points, Lewis Hamilton 275 et Lando Norris 274. La course a lieu dimanche 6 décembre."
-],
-"src": "ESPN",
-"url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
-},
-{
-"id": "chirurgie",
-"cat": "Tech & Science",
-"zone": "Afrique de l'Ouest",
-"lieu": "Nigeria",
-"lat": 9.07,
-"lon": 7.4,
-"img": "robot",
-"titre": "Le Nigeria réalise la première chirurgie télérobotique d'Afrique de l'Ouest",
-"chapo": "Une première pour la région.",
-"texte": [
-"Une opération chirurgicale pilotée à distance par robot a été menée au Nigeria, une première en Afrique de l'Ouest."
-],
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/africa/"
-},
-{
-"id": "deepfakes",
-"cat": "Tech & Science",
-"lieu": "Union européenne",
-"lat": 48.6,
-"lon": 7.75,
-"img": "ia",
-"titre": "L'UE commence à appliquer l'interdiction des IA de deepfakes sexuels",
-"chapo": "Une nouvelle étape de la régulation européenne de l'intelligence artificielle.",
-"texte": [
-"L'Union européenne a commencé à faire appliquer l'interdiction des outils d'IA générant des deepfakes à caractère sexuel."
-],
-"src": "Newscura",
-"url": "https://newscura.com/global/timeline/2026-12-03"
-},
-{
-"id": "elnino",
-"cat": "Climat",
-"lieu": "Genève, Suisse",
-"lat": 46.2,
-"lon": 6.1,
-"img": "secheresse",
-"titre": "El Niño devrait durer jusqu'en mars, l'ONU alerte sur la famine dans la Corne de l'Afrique",
-"chapo": "Prévision de l'Organisation météorologique mondiale.",
-"texte": [
-"L'agence météo de l'ONU prévoit que l'épisode El Niño se prolonge jusqu'en mars. Le secrétaire général des Nations unies met en garde contre un risque de famine dans la Corne de l'Afrique."
-],
-"src": "US News",
-"url": "https://www.usnews.com/news/world"
-},
-{
-"id": "froid",
-"cat": "Climat",
-"lieu": "Balkans",
-"lat": 44.8,
-"lon": 20.5,
-"img": "froid",
-"titre": "Vague de froid dans les Balkans, inondations en Basse-Californie",
-"chapo": "Jusqu'à −20 °C dans les Balkans.",
-"texte": [
-"Les Balkans subissent une vague de froid avec des températures descendant jusqu'à −20 °C, tandis que des inondations touchent la Basse-Californie, au Mexique."
-],
-"src": "Newscura",
-"url": "https://newscura.com/global/timeline/2026-12-03"
-}
-],
-"videos": [
-{
-"id": "naufrage",
-"article": "mauritanie",
-"cat": "Afrique de l'Ouest",
-"titre": "Naufrage de Bargny : la route de l'Atlantique endeuille le Sénégal",
-"plans": [
-{
-"img": "pirogue",
-"key": "v1a",
-"legende": "Départ du Sénégal, cap sur les Canaries",
-"texte": "Ils étaient 395 à bord d'une pirogue partie des côtes sénégalaises, avec un seul objectif : atteindre les îles Canaries, en Espagne."
-},
-{
-"img": "haute-mer",
-"key": "v1b",
-"legende": "Au large de Nouadhibou, en Mauritanie",
-"texte": "Au large de Nouadhibou, en Mauritanie, l'embarcation a chaviré. Le bilan est terrible : au moins 224 morts."
-},
-{
-"img": "memoire",
-"key": "v1c",
-"legende": "« L'hécatombe de Bargny »",
-"texte": "Au Sénégal, la quasi-totalité des journaux parlent de « l'hécatombe de Bargny », du nom de la commune d'où serait partie la pirogue. La population est en colère."
-},
-{
-"img": "pirogue",
-"key": "v1d",
-"legende": "L'une des routes migratoires les plus meurtrières",
-"texte": "Ce naufrage est l'un des plus meurtriers de la route atlantique. Un reportage DTV Infos."
-}
-]
-},
-{
-"id": "kyiv",
-"article": "kyiv",
-"cat": "Monde",
-"titre": "Kyiv, une nuit sous les frappes russes",
-"plans": [
-{
-"img": "ville-nuit",
-"key": "v2a",
-"legende": "Kyiv, nuit de mercredi",
-"texte": "Dans la nuit de mercredi, la Russie a lancé une nouvelle vague de frappes sur l'Ukraine. La capitale, Kyiv, a été la cible principale."
-},
-{
-"img": "ville-nuit",
-"key": "v2b",
-"legende": "Au moins 21 morts en Ukraine",
-"texte": "Au moins 21 personnes ont été tuées à travers le pays, dont 9 à Kyiv, où une soixantaine de personnes ont été blessées. Une frappe sur un centre commercial a fait quatre autres morts. Certaines sources parlent d'au moins 24 morts."
-},
-{
-"img": "diplomatie",
-"key": "v2c",
-"legende": "Berlin convoque l'ambassadeur de Russie",
-"texte": "Un drone a frappé près de l'ambassade d'Allemagne. Berlin a convoqué l'ambassadeur de Russie et assure que son soutien à Kyiv ne faiblira pas."
-},
-{
-"img": "capitole",
-"key": "v2d",
-"legende": "Washington craint une extension du conflit",
-"texte": "À Washington, le secrétaire d'État Marco Rubio avertit que la guerre risque de plus en plus de s'étendre à d'autres pays. Un reportage DTV Infos."
-}
-]
-},
-{
-"id": "thiaroye",
-"article": "thiaroye",
-"cat": "Afrique de l'Ouest",
-"titre": "Thiaroye, 82 ans après : la mémoire et les archives",
-"plans": [
-{
-"img": "memoire",
-"key": "v3a",
-"legende": "Thiaroye, Sénégal",
-"texte": "Quatre-vingt-deux ans après, le Sénégal se souvient. En 1944, à Thiaroye, des tirailleurs africains ont été tués par l'armée coloniale française."
-},
-{
-"img": "diplomatie",
-"key": "v3b",
-"legende": "Le président Faye préside la commémoration",
-"texte": "Le président Bassirou Diomaye Faye a présidé la cérémonie marquant le 82e anniversaire du massacre."
-},
-{
-"img": "memoire",
-"key": "v3c",
-"legende": "Dakar demande l'ouverture des archives",
-"texte": "Il a demandé à la France d'ouvrir ses archives sur cet épisode. Un reportage DTV Infos."
-}
-]
-},
-{
-"id": "ormuz",
-"article": "ormuz",
-"cat": "Monde",
-"titre": "Ormuz : un pétrolier, une mine et un blocus",
-"plans": [
-{
-"img": "petrolier",
-"key": "v4a",
-"legende": "Détroit d'Ormuz",
-"texte": "Près du détroit d'Ormuz, un pétrolier a explosé et pris feu après avoir heurté une mine, selon la marine des Gardiens de la révolution iraniens."
-},
-{
-"img": "capitole",
-"key": "v4b",
-"legende": "Washington change de ton",
-"texte": "Donald Trump affirme désormais qu'un accord avec l'Iran n'est plus nécessaire. Un changement de cap dans les efforts pour mettre fin au conflit."
-},
-{
-"img": "petrole",
-"key": "v4c",
-"legende": "Téhéran promet de briser le blocus",
-"texte": "De son côté, Téhéran promet de briser le blocus américain, alors que sa crise économique s'aggrave. Un reportage DTV Infos."
-}
-]
-},
-{
-"id": "gaz",
-"article": "gaz-abidjan",
-"cat": "Afrique de l'Ouest",
-"titre": "Gaz : Abidjan, Cotonou et Lomé unissent leurs forces",
-"plans": [
-{
-"img": "gaz",
-"key": "v5a",
-"legende": "Abidjan, Côte d'Ivoire",
-"texte": "À Abidjan, la Côte d'Ivoire, le Bénin et le Togo ont signé un protocole d'accord sur le gaz."
-},
-{
-"img": "diplomatie",
-"key": "v5b",
-"legende": "Sous l'égide de la Banque mondiale",
-"texte": "Le texte s'inscrit dans le programme Clean Gas de la Banque mondiale."
-},
-{
-"img": "gaz",
-"key": "v5c",
-"legende": "Vers un approvisionnement commun en GNL",
-"texte": "Les trois voisins vont étudier un approvisionnement commun en gaz naturel liquéfié et des échanges de gaz entre eux. Un reportage DTV Infos."
-}
-]
-},
-{
-"id": "marches",
-"article": "fed",
-"cat": "Économie",
-"titre": "Bourse : la Fed, l'IA et la chute du bitcoin",
-"plans": [
-{
-"img": "bourse",
-"key": "v6a",
-"legende": "Wall Street",
-"texte": "Le Nasdaq sort de son pire mois de novembre depuis la crise financière de 2008, plombé par les doutes sur l'intelligence artificielle."
-},
-{
-"img": "finance",
-"key": "v6b",
-"legende": "Hausse des taux attendue le 9 décembre",
-"texte": "Les opérateurs considèrent comme acquise une hausse des taux de la Réserve fédérale le 9 décembre. En Europe, un membre de la BCE juge une hausse en décembre hautement probable."
-},
-{
-"img": "ia",
-"key": "v6c",
-"legende": "Le bitcoin chute de 12 %",
-"texte": "Le bitcoin a perdu 12 %, sur des craintes liées à l'impact de l'intelligence artificielle sur la sécurité des cryptoactifs. Un reportage DTV Infos."
-}
-]
-}
-],
-"journaux": [
-{
-"titre": "L'info du jour, édition de la mi-journée",
-"chaine": "Euronews",
-"url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee",
-"img": "studio"
-},
-{
-"titre": "L'info du jour, édition du matin",
-"chaine": "Euronews",
-"url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-matin",
-"img": "studio"
-},
-{
-"titre": "Le journal de l'Afrique australe du 3 décembre",
-"chaine": "Africa24",
-"url": "https://africa24tv.com/le-journal-de-lafrique-australe-du-jeudi-03-decembre-2026/",
-"img": "studio"
-},
-{
-"titre": "Journal de l'Afrique, toutes les éditions",
-"chaine": "France 24",
-"url": "https://www.france24.com/fr/%C3%A9missions/journal-afrique/",
-"img": "studio"
-},
-{
-"titre": "Latest news bulletin (en anglais)",
-"chaine": "Euronews",
-"url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-midday",
-"img": "studio"
-}
-],
-"sport": {
-"resultats": [
-{
-"comp": "Premier League",
-"date": "Mercredi 2 décembre",
-"src": "LiveScore",
-"url": "https://www.livescores.com/football/2026-12-02/",
-"matchs": [
-[
-"Liverpool",
-2,
-1,
-"Sunderland"
-],
-[
-"Manchester City",
-2,
-0,
-"Leeds United"
-],
-[
-"Chelsea",
-2,
-1,
-"Crystal Palace"
-],
-[
-"Aston Villa",
-2,
-1,
-"Everton"
-],
-[
-"Brentford",
-1,
-1,
-"Arsenal"
-],
-[
-"Hull City",
-1,
-1,
-"Nottingham Forest"
-],
-[
-"Bournemouth",
-0,
-0,
-"Brighton"
-]
-]
-},
-{
-"comp": "Liga",
-"date": "Mercredi 2 décembre",
-"src": "Foot Mercato",
-"url": "https://www.footmercato.net/live/2026-12-02",
-"matchs": [
-[
-"Real Sociedad",
-0,
-4,
-"Real Madrid"
-],
-[
-"FC Barcelone",
-2,
-1,
-"Atlético de Madrid"
-]
-]
-},
-{
-"comp": "Ligue des champions CAF, 1re journée",
-"date": "28 et 29 novembre",
-"ao": true,
-"src": "Sport News Africa",
-"url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-"matchs": [
-[
-"ES Tunis",
-3,
-0,
-"Wiliete"
-],
-[
-"Petro de Luanda",
-0,
-0,
-"FC Nouadhibou"
-],
-[
-"Young Africans",
-0,
-1,
-"MC Alger"
-],
-[
-"Zamalek",
-1,
-0,
-"Club Africain"
-],
-[
-"Renaissance Berkane",
-4,
-1,
-"Colombe"
-],
-[
-"Simba",
-2,
-2,
-"Orlando Pirates"
-],
-[
-"Pyramids FC",
-2,
-0,
-"Maghreb Fès"
-],
-[
-"Al Hilal Omdurman",
-0,
-0,
-"Horoya"
-]
-]
-},
-{
-"comp": "NBA",
-"date": "Nuit du 2 au 3 décembre",
-"basket": true,
-"src": "NBA.com / CBS Sports",
-"url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/",
-"matchs": [
-[
-"San Antonio Spurs",
-120,
-109,
-"Toronto Raptors"
-],
-[
-"Philadelphia 76ers",
-119,
-103,
-"Denver Nuggets"
-],
-[
-"Boston Celtics",
-105,
-99,
-"Charlotte Hornets"
-],
-[
-"Dallas Mavericks",
-96,
-104,
-"Orlando Magic"
-],
-[
-"Atlanta Hawks",
-119,
-127,
-"Indiana Pacers"
-],
-[
-"LA Clippers",
-122,
-124,
-"Minnesota Timberwolves"
-]
-]
-}
-],
-"classements": [
-{
-"titre": "Premier League",
-"note": "Tête du classement après le 2 décembre",
-"src": "Sky Sports",
-"url": "https://www.skysports.com/premier-league-table",
-"cols": [
-"Club",
-"J",
-"Pts"
-],
-"lignes": [
-[
-"Arsenal",
-"13",
-"30"
-],
-[
-"Manchester City",
-"13",
-"26"
-],
-[
-"Liverpool",
-"13",
-"25"
-]
-]
-},
-{
-"titre": "Formule 1, pilotes",
-"note": "Avant le GP d'Abu Dhabi. 2e place : non précisée par nos sources.",
-"src": "ESPN",
-"url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-"cols": [
-"Pilote",
-"Pts"
-],
-"pos": [
-"1",
-"–",
-"–",
-"–"
-],
-"lignes": [
-[
-"Kimi Antonelli (champion)",
-"427"
-],
-[
-"George Russell",
-"282"
-],
-[
-"Lewis Hamilton",
-"275"
-],
-[
-"Lando Norris",
-"274"
-]
-]
-},
-{
-"titre": "LdC CAF, groupe A",
-"ao": true,
-"note": "Après la 1re journée",
-"src": "Sport News Africa",
-"url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-"cols": [
-"Club",
-"J",
-"Diff",
-"Pts"
-],
-"lignes": [
-[
-"ES Tunis",
-"1",
-"+3",
-"3"
-],
-[
-"Petro de Luanda",
-"1",
-"0",
-"1"
-],
-[
-"FC Nouadhibou",
-"1",
-"0",
-"1"
-],
-[
-"Wiliete",
-"1",
-"−3",
-"0"
-]
-]
-},
-{
-"titre": "LdC CAF, groupe B",
-"note": "Après la 1re journée",
-"src": "Sport News Africa",
-"url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-"cols": [
-"Club",
-"J",
-"Diff",
-"Pts"
-],
-"lignes": [
-[
-"Zamalek",
-"1",
-"+1",
-"3"
-],
-[
-"MC Alger",
-"1",
-"+1",
-"3"
-],
-[
-"Club Africain",
-"1",
-"−1",
-"0"
-],
-[
-"Young Africans",
-"1",
-"−1",
-"0"
-]
-]
-},
-{
-"titre": "LdC CAF, groupe C",
-"note": "Après la 1re journée",
-"src": "Sport News Africa",
-"url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-"cols": [
-"Club",
-"J",
-"Diff",
-"Pts"
-],
-"lignes": [
-[
-"Renaissance Berkane",
-"1",
-"+3",
-"3"
-],
-[
-"Simba",
-"1",
-"0",
-"1"
-],
-[
-"Orlando Pirates",
-"1",
-"0",
-"1"
-],
-[
-"Colombe",
-"1",
-"−3",
-"0"
-]
-]
-},
-{
-"titre": "LdC CAF, groupe D",
-"ao": true,
-"note": "Après la 1re journée",
-"src": "Sport News Africa",
-"url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-"cols": [
-"Club",
-"J",
-"Diff",
-"Pts"
-],
-"lignes": [
-[
-"Pyramids FC",
-"1",
-"+2",
-"3"
-],
-[
-"Al Hilal Omdurman",
-"1",
-"0",
-"1"
-],
-[
-"Horoya",
-"1",
-"0",
-"1"
-],
-[
-"Maghreb Fès",
-"1",
-"−2",
-"0"
-]
-]
-}
-],
-"agenda": [
-{
-"date": "Ven. 4 déc.",
-"comp": "Ligue des champions CAF, 2e journée",
-"affiche": "MC Alger – Zamalek"
-},
-{
-"date": "Ven. 4 déc.",
-"comp": "Ligue 1",
-"affiche": "Début de la prochaine journée"
-},
-{
-"date": "4 au 6 déc.",
-"comp": "Formule 1",
-"affiche": "Grand Prix d'Abu Dhabi, finale de la saison (course dimanche)"
-},
-{
-"date": "Sam. 5 déc.",
-"comp": "Ligue des champions CAF, 2e journée",
-"affiche": "Orlando Pirates – Renaissance Berkane · Club Africain – Young Africans"
-},
-{
-"date": "Dim. 6 déc.",
-"comp": "Ligue des champions CAF, 2e journée",
-"affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
-"ao": true
-}
-]
-}
+ "edition": "2026-12-03",
+ "maj": "Jeudi 3 décembre 2026, 21 h 50 (UTC)",
+ "marches": [
+  {
+   "n": "S&P 500",
+   "v": "7 405,98",
+   "c": "+0,06 %",
+   "up": true
+  },
+  {
+   "n": "Nasdaq 100",
+   "v": "27 611,0",
+   "c": "+0,89 %",
+   "up": true
+  },
+  {
+   "n": "Dow Jones",
+   "v": "51 156,87",
+   "c": "−0,20 %",
+   "up": false
+  },
+  {
+   "n": "Pétrole WTI",
+   "v": "84,36 $",
+   "c": "−2,63 $",
+   "up": false
+  },
+  {
+   "n": "Dollar / Yen",
+   "v": "≈ 160–161",
+   "c": "+0,39 %",
+   "up": true
+  },
+  {
+   "n": "Bitcoin",
+   "v": "≈ 52 400 $",
+   "c": "plus bas 50 785 $",
+   "up": false
+  }
+ ],
+ "marchesNote": "Indices : clôture du jeudi 3 décembre à New York (Reuters via Boursorama, 22 h heure de Paris). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk). Bitcoin : environ 52 438 $ jeudi après un plus bas de 50 785 $ (Bitcoin Magazine). Yen : relevé de jeudi, variation du jour, niveau approximatif.",
+ "articles": [
+  {
+   "id": "mauritanie",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Bargny, Sénégal",
+   "lat": 14.7,
+   "lon": -17.23,
+   "img": "pirogue",
+   "titre": "Drame de Bargny : Dakar rapatrie les Sénégalais bloqués à Dakhla, trois morts à l'hôpital",
+   "chapo": "Après le naufrage au large de la Mauritanie, le Premier ministre annonce le retour d'environ 2 800 Sénégalais et des poursuites renforcées contre les passeurs.",
+   "texte": [
+    "En visite à Bargny mercredi, le Premier ministre Ahmadou Al Aminou Lô a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc, répartis dans trois centres d'hébergement. Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles passent en priorité. Il a aussi promis un durcissement des poursuites contre les réseaux de passeurs.",
+    "Selon le maire de Bargny, 125 migrants ont été rapatriés mardi et 143 autres sont arrivés à Dakar mercredi ; 399 sont attendus ce jeudi. Trois Sénégalais hospitalisés à Dakhla sont décédés.",
+    "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère."
+   ],
+   "src": "Senego",
+   "url": "https://senego.com/rapatriement-des-migrants-de-dakhla-268-senegalais-deja-arrives-a-dakar-399-attendus-ce-jeudi-et-3-deces-signales_2031155.html",
+   "une": true
+  },
+  {
+   "id": "kyiv",
+   "cat": "Monde",
+   "lieu": "Kyiv, Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "img": "ville-nuit",
+   "titre": "Frappes russes sur l'Ukraine : 24 morts selon Kyiv, Berlin convoque l'ambassadeur russe",
+   "chapo": "Le ministre ukrainien de l'Intérieur fait état de 24 morts et 90 blessés. Moscou rejette toute responsabilité dans les dégâts à l'ambassade d'Allemagne.",
+   "texte": [
+    "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, selon Reuters, une frappe sur un centre commercial de Kyiv a fait quatre morts ; le maire Vitali Klitschko a indiqué qu'un missile avait touché le toit du bâtiment.",
+    "Jeudi, le ministre allemand des Affaires étrangères Johann Wadephul a fait convoquer l'ambassadeur de Russie à Berlin, qualifiant d'« inacceptable » la frappe qui a soufflé les vitres de l'ambassade d'Allemagne à Kyiv ; le personnel, réfugié dans un abri, est indemne. La porte-parole de la diplomatie russe, Maria Zakharova, affirme que la Russie « n'est pas responsable » des conséquences des opérations de la défense antiaérienne ukrainienne. Le Royaume-Uni a lui aussi convoqué l'ambassadeur russe cette semaine."
+   ],
+   "src": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/91961"
+  },
+  {
+   "id": "fed",
+   "cat": "Économie",
+   "lieu": "New York, États-Unis",
+   "lat": 40.7,
+   "lon": -74.0,
+   "img": "bourse",
+   "titre": "Bitcoin au plus bas depuis deux ans, Wall Street termine en ordre dispersé",
+   "chapo": "La crainte pour le chiffrement fait plonger les cryptomonnaies ; le Dow Jones cède 0,20 %, le Nasdaq 100 gagne 0,89 %, porté par les puces et la cybersécurité.",
+   "texte": [
+    "Le bitcoin est tombé jeudi à son plus bas depuis deux ans, avec un plus bas en séance de 50 785 dollars avant de revenir vers 52 400 dollars. En cause : l'appel de la NSA, le 2 décembre, à accélérer le passage au chiffrement post-quantique, et la crainte que l'IA et l'informatique quantique affaiblissent un jour la cryptographie du bitcoin. Le Centre national de cybersécurité britannique et Coinbase estiment toutefois qu'il n'y a aucune menace immédiate.",
+    "À la clôture, selon Reuters, le Dow Jones a cédé 0,20 % à 51 156,87 points, tandis que le S&P 500 a pris 0,06 % à 7 405,98 points et le Nasdaq 100 0,89 % à 27 611 points, avant les chiffres de l'emploi américain de novembre. AMD (+7,1 %) et Micron (+5,8 %) ont mené les puces ; Palo Alto Networks, Zscaler et CrowdStrike ont pris 14 % et Cloudflare 13 %. Strategy a chuté de 16 % et Coinbase de 10 %.",
+    "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
+   ],
+   "src": "Boursorama (Reuters) / Bitcoin Magazine / Newsquawk",
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
+  },
+  {
+   "id": "huang-senat",
+   "cat": "Tech & Science",
+   "lieu": "Washington, États-Unis",
+   "lat": 38.89,
+   "lon": -77.01,
+   "img": "capitole",
+   "titre": "Jensen Huang reconnaît devant le Sénat que des puces Nvidia sont passées en contrebande",
+   "chapo": "Le patron de Nvidia nie toutefois que la société Megaspeed ait détourné ses puces vers la Chine.",
+   "texte": [
+    "Entendu jeudi par la commission bancaire du Sénat américain, Jensen Huang a déclaré que « des ordinateurs sont passés en contrebande avec nos puces à l'intérieur », tout en répétant ne pas croire que Megaspeed ait détourné des puces vers la Chine. Nvidia a placé cette société sur sa liste d'interdiction de vente.",
+    "L'audience a largement porté sur sa relation passée avec Alice Huang, ex-dirigeante de Megaspeed soupçonnée de liens avec le renseignement chinois ; il a reconnu des « erreurs » personnelles mais nié lui avoir transmis des informations sensibles. Le président de la commission, Tim Scott, veut « claquer la porte » aux exportations de puces vers la Chine ; la sénatrice Elizabeth Warren évoque un possible volet pénal. Accusé de mensonge par Elizabeth Warren pour avoir nié par le passé tout détournement, il a répondu : « Ce n'était pas un mensonge »."
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+  },
+  {
+   "id": "post-quantique",
+   "cat": "Tech & Science",
+   "lieu": "Washington, États-Unis",
+   "lat": 38.9,
+   "lon": -77.04,
+   "img": "ia",
+   "titre": "Chiffrement post-quantique : huit géants de la tech appellent à accélérer, l'action Anthropic au plus haut",
+   "chapo": "Anthropic, Microsoft, Cloudflare et cinq autres groupes soutiennent un passage plus rapide aux normes post-quantiques du NIST.",
+   "texte": [
+    "Huit entreprises technologiques, dont Anthropic, Microsoft et Cloudflare, ont signé une déclaration commune en faveur d'une adoption accélérée des normes de chiffrement post-quantique publiées par l'institut américain des normes (NIST), dans la foulée de l'appel de Washington à renforcer le chiffrement face aux futurs ordinateurs quantiques.",
+    "Jeudi, l'action Anthropic a atteint un record en séance, à environ 123 dollars, au-dessus de son plus haut du jour de son introduction en Bourse (115,10 dollars). Les valeurs de cybersécurité ont bondi, tandis que le bitcoin tombait à son plus bas depuis août 2024."
+   ],
+   "src": "Benzinga / StockAnalysis",
+   "url": "https://stockanalysis.com/news/anthropic-stock-record-high-cybersecurity-rally/"
+  },
+  {
+   "id": "senegal-fuite",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Dakar, Sénégal",
+   "lat": 14.69,
+   "lon": -17.44,
+   "img": "helico",
+   "titre": "Sénégal : l'armée enquête sur une fuite présumée de documents de coopération avec la France",
+   "chapo": "Des documents attribués au ministère français des Armées ont été diffusés sur Telegram et X. L'état-major dit n'avoir aucun élément impliquant un militaire sénégalais.",
+   "texte": [
+    "L'état-major général des Armées sénégalaises a ouvert une enquête après la publication, rapportée par RFI, de documents attribués au ministère français des Armées et diffusés par le canal Rybar sur Telegram et X. Ils porteraient sur des propositions de coopération en matière de renseignement, de déminage, de surveillance spatiale, de drones et d'exercices conjoints.",
+    "Selon le communiqué, ces documents proviendraient de l'ambassade de France à Dakar et seraient destinés à l'état-major ; rien n'établit à ce stade l'implication d'un militaire sénégalais. RFI évoque aussi la publication d'une correspondance présentée comme venant de l'état-major sénégalais et adressée à un responsable de la sécurité de l'ambassade des États-Unis."
+   ],
+   "src": "APA News",
+   "url": "https://fr.apanews.net/security/senegal-france-larmee-ouvre-une-enquete-sur-une-presumee-fuite-de-documents-militaires/"
+  },
+  {
+   "id": "niger-state",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Borgu, État du Niger, Nigeria",
+   "lat": 10.0,
+   "lon": 4.0,
+   "img": "route",
+   "titre": "Nigeria : plus de 40 morts dans des attaques dans l'État du Niger",
+   "chapo": "Les violences ont frappé la zone de Borgu pendant une tournée de campagne du gouverneur Mohammed Bago.",
+   "texte": [
+    "Des hommes armés ont attaqué plusieurs localités de la zone de gouvernement local de Borgu. Reuters fait état de plus de 40 morts, un rapport de renseignement cité par l'AFP de plus de 50, et un autre bilan évoque au moins 52 victimes. Ces chiffres n'ont pas été vérifiés de manière indépendante.",
+    "Des habitants dénoncent l'absence d'intervention des forces de sécurité. Des sources sécuritaires attribuent les tueries à des représailles d'éleveurs peuls ayant recours à des bandits."
+   ],
+   "src": "allAfrica",
+   "url": "https://allafrica.com/stories/202612030122.html"
+  },
+  {
+   "id": "cedeao-arrieres",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Abuja, Nigeria",
+   "lat": 9.06,
+   "lon": 7.49,
+   "img": "finance",
+   "titre": "CEDEAO : 873 millions de dollars d'arriérés, un plan de redressement financier annoncé",
+   "chapo": "Les contributions impayées des États membres, environ 525 milliards de FCFA, fragilisent le budget de l'organisation régionale.",
+   "texte": [
+    "La CEDEAO accuse environ 873 millions de dollars d'arriérés de contributions communautaires, selon l'Agence ivoirienne de presse. Ces prélèvements représentent normalement plus de 85 % de son budget, mais pèsent un peu moins de la moitié du budget 2026, après le départ du Mali, du Burkina Faso et du Niger qui a réduit l'organisation de 15 à 12 membres.",
+    "Le président de la Commission, le général Birame Diop, veut explorer le financement par le secteur privé, les partenariats public-privé, la diaspora et la finance verte ; des plans de recouvrement propres à chaque pays pourraient être exigés. Le Nigeria a réglé une partie de ses arriérés ces derniers mois."
+   ],
+   "src": "AIP / Africanews",
+   "url": "https://www.aip.ci/cote-divoire-aip-inter-cedeao-un-plan-de-redressement-financier-annonce-face-a-873-millions-de-dollars-darrieres/"
+  },
+  {
+   "id": "nigeria-cpi",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "La Haye, Pays-Bas",
+   "lat": 52.08,
+   "lon": 4.31,
+   "img": "diplomatie",
+   "titre": "CPI : le Nigeria s'oppose aux pressions extérieures contre la Cour",
+   "chapo": "Devant l'Assemblée des États parties à La Haye, le ministre nigérian de la Justice a défendu la Cour pénale internationale.",
+   "texte": [
+    "Le procureur général et ministre de la Justice du Nigeria, Lateef Fagbemi, a exprimé mercredi à La Haye, devant l'Assemblée des États parties au Statut de Rome, l'opposition de son pays à toute pression extérieure visant à contraindre des États à se retourner contre la Cour pénale internationale.",
+    "Ses propos sont présentés par la presse africaine comme une réponse aux pressions américaines contre la CPI."
+   ],
+   "src": "allAfrica",
+   "url": "https://allafrica.com/stories/202612030179.html"
+  },
+  {
+   "id": "ormuz",
+   "cat": "Monde",
+   "lieu": "Détroit d'Ormuz",
+   "lat": 26.6,
+   "lon": 56.3,
+   "img": "petrolier",
+   "titre": "Ormuz : les Gardiens de la révolution revendiquent un nouveau pétrolier touché par une mine",
+   "chapo": "Téhéran affirme aussi avoir abattu un drone américain ; Donald Trump juge qu'un accord avec l'Iran n'est « plus nécessaire ».",
+   "texte": [
+    "Selon la marine des Gardiens de la révolution, citée par l'agence Fars, un pétrolier a explosé et pris feu jeudi après avoir heurté une mine en quittant le détroit d'Ormuz par une route méridionale non autorisée par l'Iran, sous couverture aérienne américaine selon eux. Le navire n'a pas été nommé et ces affirmations n'ont pas été confirmées de source indépendante. Les médias d'État iraniens affirment aussi qu'un drone de reconnaissance américain a été abattu à l'ouest du détroit.",
+    "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre. Le chef des forces armées iraniennes, Ali Abdollahi, a menacé de détruire « toutes les infrastructures de la région » si les installations énergétiques iraniennes étaient visées. Mardi, Donald Trump a déclaré que les États-Unis ne jugeaient plus un accord nécessaire."
+   ],
+   "src": "Reuters via ThePrint / CBS News",
+   "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/"
+  },
+  {
+   "id": "gambie",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Banjul, Gambie",
+   "lat": 13.45,
+   "lon": -16.58,
+   "img": "diplomatie",
+   "titre": "Gambie : présidentielle samedi, Adama Barrow brigue un troisième mandat",
+   "chapo": "Plus de 1,1 million d'électeurs sont appelés aux urnes le 5 décembre.",
+   "texte": [
+    "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
+    "Neuf candidats sont en lice. Face à lui : Ousainou Darboe (UDP, premier parti du pays), Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
+    "À deux jours du scrutin, Ousainou Darboe a achevé dimanche 29 novembre une tournée des zones rurales en promettant des réformes constitutionnelles, économiques et du secteur de la sécurité. Adama Barrow, en meeting, a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Les sondages publiés divergent fortement. Pour l'emporter au premier tour, un candidat doit dépasser 50 % des voix ; sinon, les deux premiers s'affronteront au second tour."
+   ],
+   "src": "Africa Center / Rio Times / Koaci",
+   "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/"
+  },
+  {
+   "id": "caf",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Lagos, Nigeria",
+   "lat": 6.5,
+   "lon": 3.4,
+   "img": "football",
+   "titre": "CAF Awards : Hakimi conserve son titre, l'Ivoirien Yan Diomande meilleur jeune joueur",
+   "chapo": "À Lagos, le Maroc a dominé le palmarès ; la Malawite Temwa Chawinga est sacrée chez les femmes.",
+   "texte": [
+    "Le Marocain Achraf Hakimi (PSG) a été élu joueur africain de l'année pour la deuxième année de suite, mercredi soir à Lagos. Temwa Chawinga devient la première Malawite à remporter le trophée féminin. L'Ivoirien Yan Diomande est élu meilleur jeune joueur.",
+    "Le Maroc rafle aussi les prix du gardien (Yassine Bounou), de l'entraîneur (Mohamed Ouahbi) et de la sélection masculine de l'année ; le Cameroun est sacré chez les femmes. Le Sud-Africain Teboho Mokoena est joueur interclubs de l'année, Mamelodi Sundowns club de l'année."
+   ],
+   "src": "ESPN",
+   "url": "https://www.espn.com/espn/story/_/id/50665752/full-list-caf-award-winners-2026-morocco-mokoena-more"
+  },
+  {
+   "id": "thiaroye",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Thiaroye, Sénégal",
+   "lat": 14.75,
+   "lon": -17.38,
+   "img": "memoire",
+   "titre": "Thiaroye, 82 ans après : Dakar demande à la France d'ouvrir ses archives",
+   "chapo": "Le président Bassirou Diomaye Faye a présidé la commémoration du massacre des tirailleurs.",
+   "texte": [
+    "Le Sénégal a marqué le 82e anniversaire du massacre de Thiaroye, où des tirailleurs africains furent tués par l'armée coloniale française en 1944.",
+    "Le chef de l'État a demandé à la France d'ouvrir ses archives sur cet épisode."
+   ],
+   "src": "Afrik.com",
+   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
+  },
+  {
+   "id": "xikim",
+   "cat": "Monde",
+   "lieu": "Pékin, Chine",
+   "lat": 39.9,
+   "lon": 116.4,
+   "img": "diplomatie",
+   "titre": "Xi Jinping reçoit Kim Jong-un à Pékin pour une visite d'État",
+   "chapo": "Les deux dirigeants veulent renforcer leur coopération, sur fond de tensions entre la Chine et le Japon.",
+   "texte": [
+    "Le dirigeant nord-coréen est accueilli à Pékin. Parallèlement, la Chine mène des patrouilles aériennes alors que les tensions montent avec Tokyo."
+   ],
+   "src": "Euronews",
+   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee"
+  },
+  {
+   "id": "ue-taxes",
+   "cat": "Économie",
+   "lieu": "Bruxelles, Belgique",
+   "lat": 50.85,
+   "lon": 4.35,
+   "img": "conteneurs",
+   "titre": "Les États-Unis envisagent une surtaxe de 15 % sur les produits européens",
+   "chapo": "L'acier européen est déjà taxé jusqu'à 50 %. Le chômage de la zone euro atteint son plus haut niveau depuis trois ans.",
+   "texte": [
+    "Washington voudrait surtaxer de 15 % les produits de l'Union européenne. Côté européen, le taux de chômage de la zone euro grimpe à son plus haut depuis trois ans, et un membre de la BCE, Yannis Stournaras, juge une hausse des taux en décembre « hautement probable »."
+   ],
+   "src": "Euronews",
+   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-matin"
+  },
+  {
+   "id": "gaz-abidjan",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Abidjan, Côte d'Ivoire",
+   "lat": 5.36,
+   "lon": -4.01,
+   "img": "gaz",
+   "titre": "Côte d'Ivoire, Bénin et Togo signent un accord gazier à Abidjan",
+   "chapo": "Sous l'égide de la Banque mondiale, les trois pays vont étudier un approvisionnement commun en gaz naturel liquéfié.",
+   "texte": [
+    "Le protocole d'accord, signé dans le cadre du programme Clean Gas de la Banque mondiale, prévoit l'étude d'un approvisionnement commun en GNL et d'échanges de gaz entre les trois voisins."
+   ],
+   "src": "Mediacongo",
+   "url": "https://www.mediacongo.net/article-actualite-170167_le_benin_la_cote_d_ivoire_et_le_togo_passent_a_du_tres_concret_autour_du_gaz.html"
+  },
+  {
+   "id": "refugies",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Niamey, Niger",
+   "lat": 13.51,
+   "lon": 2.11,
+   "img": "refugies",
+   "titre": "Mali, Niger et HCR relancent les discussions sur le retour des réfugiés",
+   "chapo": "La commission tripartite s'est réunie à Niamey après sept ans d'interruption.",
+   "texte": [
+    "Le Mali, le Niger et le Haut-Commissariat des Nations unies pour les réfugiés ont repris à Niamey les travaux de leur commission tripartite consacrée au retour des réfugiés, interrompus depuis sept ans."
+   ],
+   "src": "APA News",
+   "url": "https://fr.apanews.net/community/mali-niger-reprise-des-concertations-sur-le-retour-des-refugies-apres-sept-ans-dinterruption/"
+  },
+  {
+   "id": "senegal-fmi",
+   "cat": "Économie",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Dakar, Sénégal",
+   "lat": 14.69,
+   "lon": -17.44,
+   "img": "finance",
+   "titre": "Sénégal : les créanciers officiels s'organisent, étape vers un nouveau programme du FMI",
+   "chapo": "La formation d'un comité de créanciers est une condition clé pour un nouveau prêt.",
+   "texte": [
+    "Les créanciers officiels du Sénégal ont formé un comité la semaine dernière, selon Reuters, cité par la presse sénégalaise. C'est une étape clé vers l'obtention d'un nouveau programme de prêt du Fonds monétaire international."
+   ],
+   "src": "Afrik.com",
+   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
+  },
+  {
+   "id": "kenya",
+   "cat": "Afrique",
+   "lieu": "Turkana, Kenya",
+   "lat": 3.1,
+   "lon": 35.6,
+   "img": "petrole",
+   "titre": "Le Kenya lance ses premières opérations pétrolières dans le Turkana",
+   "chapo": "William Ruto veut que la richesse pétrolière serve le développement à long terme.",
+   "texte": [
+    "Le président kényan a inauguré les premières opérations de brut avec Gulf Energy dans le comté de Turkana, dans le nord-ouest du pays."
+   ],
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/africa/"
+  },
+  {
+   "id": "vih",
+   "cat": "Afrique",
+   "lieu": "Afrique",
+   "lat": -1,
+   "lon": 22,
+   "img": "sante",
+   "titre": "VIH : les pays africains puisent dans leurs budgets face aux coupes américaines",
+   "chapo": "À l'occasion de la Journée mondiale du sida, plusieurs gouvernements augmentent leurs dépenses de santé.",
+   "texte": [
+    "Après d'importantes réductions des financements américains, des États africains relèvent leurs propres budgets de lutte contre le VIH. Dans plusieurs pays, les infections repartent à la hausse à mesure que les fonds pour la prévention diminuent."
+   ],
+   "src": "OkayAfrica",
+   "url": "https://www.okayafrica.com/today-in-africa-december-1-2026-african-nations-turn-to-domestic-budgets-to-counter-us-hiv-aid-cuts-at-least-224-killed-in-atlantic-migrant-boat-tragedy-off-mauritania/1442449"
+  },
+  {
+   "id": "haute-mer",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Lomé, Togo",
+   "lat": 6.17,
+   "lon": 1.25,
+   "img": "haute-mer",
+   "titre": "Haute mer : treize pays ouest-africains préparent une position commune à Lomé",
+   "chapo": "Objectif : peser à la première COP de l'accord sur la biodiversité en haute mer (BBNJ).",
+   "texte": [
+    "Le Bénin et douze autres pays côtiers participent à Lomé à un atelier régional pour préparer leur position avant la COP1 de l'accord BBNJ. Selon l'ONU, les instruments de ratification doivent être déposés au plus tard le 12 décembre 2026."
+   ],
+   "src": "Bénin Web TV",
+   "url": "https://beninwebtv.com/haute-mer-13-pays-ouest-africains-cop1-lome-bbnj/"
+  },
+  {
+   "id": "premier-league",
+   "cat": "Sport",
+   "lieu": "Londres, Angleterre",
+   "lat": 51.5,
+   "lon": -0.12,
+   "img": "but",
+   "titre": "Premier League : Arsenal accroché à Brentford mais toujours leader",
+   "chapo": "Les Gunners comptent 30 points après 13 journées, devant Manchester City (26) et Liverpool (25).",
+   "texte": [
+    "Arsenal a concédé le nul 1-1 sur la pelouse de Brentford mercredi. Manchester City a battu Leeds 2-0 et Liverpool s'est imposé 2-1 face à Sunderland à Anfield.",
+    "Chelsea a dominé Crystal Palace 2-1, Aston Villa a battu Everton sur le même score, tandis que Bournemouth et Brighton se sont quittés sur un 0-0."
+   ],
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/premier-league-table"
+  },
+  {
+   "id": "liga",
+   "cat": "Sport",
+   "lieu": "Madrid, Espagne",
+   "lat": 40.4,
+   "lon": -3.7,
+   "img": "but",
+   "titre": "Liga : le Real Madrid écrase la Real Sociedad, le Barça bat l'Atlético",
+   "chapo": "Victoire 4-0 des Madrilènes à Saint-Sébastien, succès 2-1 des Catalans dans le choc de la soirée.",
+   "texte": [
+    "Le Real Madrid s'est imposé 4-0 sur la pelouse de la Real Sociedad grâce à Camavinga, Rüdiger, Güler et Vinícius Júnior.",
+    "Le FC Barcelone a battu l'Atlético de Madrid 2-1, avec des buts de Raphinha et Lamine Yamal."
+   ],
+   "src": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/2026-12-02"
+  },
+  {
+   "id": "wembanyama",
+   "cat": "Sport",
+   "lieu": "San Antonio, États-Unis",
+   "lat": 29.4,
+   "lon": -98.5,
+   "img": "basket",
+   "titre": "NBA : Wembanyama (34 points) porte San Antonio face à Toronto",
+   "chapo": "Les Spurs se sont imposés 120-109, avec aussi 31 points de Dylan Harper.",
+   "texte": [
+    "Le Français Victor Wembanyama a inscrit 34 points et Dylan Harper 31 pour mener la remontée de San Antonio contre les Raptors.",
+    "Dans les autres matchs de la nuit, Philadelphie a battu Denver 119-103, Boston a dominé Charlotte 105-99 et Orlando, mené de 17 points, s'est imposé 104-96 à Dallas."
+   ],
+   "src": "CBS Sports",
+   "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/"
+  },
+  {
+   "id": "caf-ldc",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Nouadhibou, Mauritanie",
+   "lat": 20.95,
+   "lon": -17.03,
+   "img": "but",
+   "titre": "Ligue des champions CAF : Nouadhibou et Horoya ramènent un nul de leur premier match",
+   "chapo": "Les deux clubs ouest-africains ont fait 0-0, à Luanda et à Omdurman. Ils reçoivent ce dimanche.",
+   "texte": [
+    "Le FC Nouadhibou (Mauritanie) a obtenu le nul 0-0 face à Petro de Luanda, et le Horoya (Guinée) a fait de même contre Al Hilal Omdurman, lors de la première journée de la phase de groupes.",
+    "Dimanche 6 décembre, Nouadhibou reçoit l'Espérance de Tunis, victorieuse 3-0 de Wiliete, et le Horoya accueille Pyramids FC."
+   ],
+   "src": "Sport News Africa",
+   "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/"
+  },
+  {
+   "id": "f1-abu-dhabi",
+   "cat": "Sport",
+   "lieu": "Abu Dhabi, Émirats arabes unis",
+   "lat": 24.47,
+   "lon": 54.6,
+   "img": "formule1",
+   "titre": "F1 : dernier Grand Prix à Abu Dhabi, Antonelli déjà champion du monde",
+   "chapo": "La saison s'achève ce week-end à Yas Marina. Les deux titres sont attribués, la 3e place reste à jouer.",
+   "texte": [
+    "Kimi Antonelli, sacré champion du monde, aborde la finale avec 427 points, et Mercedes a déjà remporté le titre des constructeurs.",
+    "La lutte pour la troisième place du championnat pilotes est serrée : George Russell compte 282 points, Lewis Hamilton 275 et Lando Norris 274. La course a lieu dimanche 6 décembre."
+   ],
+   "src": "ESPN",
+   "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+  },
+  {
+   "id": "chirurgie",
+   "cat": "Tech & Science",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Nigeria",
+   "lat": 9.07,
+   "lon": 7.4,
+   "img": "robot",
+   "titre": "Le Nigeria réalise la première chirurgie télérobotique d'Afrique de l'Ouest",
+   "chapo": "Une première pour la région.",
+   "texte": [
+    "Une opération chirurgicale pilotée à distance par robot a été menée au Nigeria, une première en Afrique de l'Ouest."
+   ],
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/africa/"
+  },
+  {
+   "id": "elnino",
+   "cat": "Climat",
+   "lieu": "Genève, Suisse",
+   "lat": 46.2,
+   "lon": 6.1,
+   "img": "secheresse",
+   "titre": "El Niño devrait durer jusqu'en mars, l'ONU alerte sur la famine dans la Corne de l'Afrique",
+   "chapo": "Prévision de l'Organisation météorologique mondiale.",
+   "texte": [
+    "L'agence météo de l'ONU prévoit que l'épisode El Niño se prolonge jusqu'en mars. Le secrétaire général des Nations unies met en garde contre un risque de famine dans la Corne de l'Afrique."
+   ],
+   "src": "US News",
+   "url": "https://www.usnews.com/news/world"
+  }
+ ],
+ "videos": [
+  {
+   "id": "naufrage",
+   "article": "mauritanie",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Bargny : le retour des Sénégalais bloqués à Dakhla",
+   "plans": [
+    {
+     "img": "diplomatie",
+     "key": "v7a",
+     "legende": "Le Premier ministre à Bargny",
+     "texte": "Mercredi, le Premier ministre Ahmadou Al Aminou Lô s'est rendu à Bargny, endeuillée par le naufrage d'une pirogue au large de la Mauritanie. Il a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc."
+    },
+    {
+     "img": "route",
+     "key": "v7b",
+     "legende": "Les malades et les mineurs d'abord",
+     "texte": "Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles rentreront en priorité. 125 migrants ont été rapatriés mardi, 143 mercredi, et 399 sont attendus ce jeudi à Dakar."
+    },
+    {
+     "img": "sante",
+     "key": "v7c",
+     "legende": "Trois morts à l'hôpital de Dakhla",
+     "texte": "Selon le maire de Bargny, trois Sénégalais hospitalisés à Dakhla sont décédés. Après le naufrage, les autorités parlent de 224 disparus."
+    },
+    {
+     "img": "pirogue",
+     "key": "v7d",
+     "legende": "Les passeurs dans le viseur",
+     "texte": "Le gouvernement promet des poursuites renforcées contre les réseaux de passeurs. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "kyiv",
+   "article": "kyiv",
+   "cat": "Monde",
+   "titre": "Kyiv, une nuit sous les frappes russes",
+   "plans": [
+    {
+     "img": "ville-nuit",
+     "key": "v2a",
+     "legende": "Kyiv, nuit de mercredi",
+     "texte": "Dans la nuit de mercredi, la Russie a lancé une nouvelle vague de frappes sur l'Ukraine. La capitale, Kyiv, a été la cible principale."
+    },
+    {
+     "img": "ville-nuit",
+     "key": "v2b",
+     "legende": "Au moins 21 morts en Ukraine",
+     "texte": "Au moins 21 personnes ont été tuées à travers le pays, dont 9 à Kyiv, où une soixantaine de personnes ont été blessées. Une frappe sur un centre commercial a fait quatre autres morts. Certaines sources parlent d'au moins 24 morts."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v2c",
+     "legende": "Berlin convoque l'ambassadeur de Russie",
+     "texte": "Un drone a frappé près de l'ambassade d'Allemagne. Berlin a convoqué l'ambassadeur de Russie et assure que son soutien à Kyiv ne faiblira pas."
+    },
+    {
+     "img": "capitole",
+     "key": "v2d",
+     "legende": "Washington craint une extension du conflit",
+     "texte": "À Washington, le secrétaire d'État Marco Rubio avertit que la guerre risque de plus en plus de s'étendre à d'autres pays. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "caf-awards",
+   "article": "caf",
+   "cat": "Sport",
+   "titre": "CAF Awards : la nuit marocaine de Lagos",
+   "plans": [
+    {
+     "img": "football",
+     "key": "v8a",
+     "legende": "Lagos accueille les CAF Awards",
+     "texte": "Mercredi soir, Lagos accueillait la cérémonie des CAF Awards 2026. Le Marocain Achraf Hakimi est élu joueur africain de l'année pour la deuxième fois de suite."
+    },
+    {
+     "img": "football",
+     "key": "v8b",
+     "legende": "Temwa Chawinga, une première pour le Malawi",
+     "texte": "Chez les femmes, Temwa Chawinga devient la première Malawite sacrée joueuse africaine de l'année."
+    },
+    {
+     "img": "but",
+     "key": "v8c",
+     "legende": "L'Ivoirien Yan Diomande meilleur jeune",
+     "texte": "L'Ivoirien Yan Diomande est élu meilleur jeune joueur. Le Maroc remporte aussi les prix du gardien, de l'entraîneur et de la sélection de l'année. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "thiaroye",
+   "article": "thiaroye",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Thiaroye, 82 ans après : la mémoire et les archives",
+   "plans": [
+    {
+     "img": "memoire",
+     "key": "v3a",
+     "legende": "Thiaroye, Sénégal",
+     "texte": "Quatre-vingt-deux ans après, le Sénégal se souvient. En 1944, à Thiaroye, des tirailleurs africains ont été tués par l'armée coloniale française."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v3b",
+     "legende": "Le président Faye préside la commémoration",
+     "texte": "Le président Bassirou Diomaye Faye a présidé la cérémonie marquant le 82e anniversaire du massacre."
+    },
+    {
+     "img": "memoire",
+     "key": "v3c",
+     "legende": "Dakar demande l'ouverture des archives",
+     "texte": "Il a demandé à la France d'ouvrir ses archives sur cet épisode. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "gaz",
+   "article": "gaz-abidjan",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Gaz : Abidjan, Cotonou et Lomé unissent leurs forces",
+   "plans": [
+    {
+     "img": "gaz",
+     "key": "v5a",
+     "legende": "Abidjan, Côte d'Ivoire",
+     "texte": "À Abidjan, la Côte d'Ivoire, le Bénin et le Togo ont signé un protocole d'accord sur le gaz."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v5b",
+     "legende": "Sous l'égide de la Banque mondiale",
+     "texte": "Le texte s'inscrit dans le programme Clean Gas de la Banque mondiale."
+    },
+    {
+     "img": "gaz",
+     "key": "v5c",
+     "legende": "Vers un approvisionnement commun en GNL",
+     "texte": "Les trois voisins vont étudier un approvisionnement commun en gaz naturel liquéfié et des échanges de gaz entre eux. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "article": "fed",
+   "cat": "Économie",
+   "titre": "Bitcoin au plus bas depuis deux ans, Wall Street partagée",
+   "plans": [
+    {
+     "img": "finance",
+     "key": "v9f",
+     "legende": "Le bitcoin au plus bas depuis deux ans",
+     "texte": "Jeudi, le bitcoin est tombé jusqu'à 50 785 dollars, son plus bas niveau depuis deux ans, avant de revenir vers 52 400 dollars."
+    },
+    {
+     "img": "ia",
+     "key": "v9b",
+     "legende": "Alerte sur le chiffrement",
+     "texte": "En cause : un appel d'agences fédérales américaines et de grands groupes technologiques à passer plus vite à un chiffrement résistant aux ordinateurs quantiques. Plus de 2 milliards de dollars de positions ont été liquidées."
+    },
+    {
+     "img": "bourse",
+     "key": "v9g",
+     "legende": "Wall Street termine en ordre dispersé",
+     "texte": "À la clôture, le Dow Jones a cédé 0,20 %, le S&P 500 a pris 0,06 % et le Nasdaq 100 0,89 %. Les valeurs de cybersécurité ont bondi de 13 à 14 %, Strategy a chuté de 16 % et Coinbase de 10 %. Un reportage DTV Infos."
+    }
+   ]
+  }
+ ],
+ "journaux": [
+  {
+   "titre": "Le JT de l'Afrique de l'Ouest du jeudi 3 décembre",
+   "chaine": "Africa24",
+   "url": "https://africa24tv.com/le-jt-de-lafrique-de-louest-du-jeudi-03-decembre-2026/",
+   "img": "studio"
+  },
+  {
+   "titre": "L'info du jour, édition de la mi-journée",
+   "chaine": "Euronews",
+   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee",
+   "img": "studio"
+  },
+  {
+   "titre": "L'info du jour, édition du matin",
+   "chaine": "Euronews",
+   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-matin",
+   "img": "studio"
+  },
+  {
+   "titre": "Le journal de l'Afrique australe du 3 décembre",
+   "chaine": "Africa24",
+   "url": "https://africa24tv.com/le-journal-de-lafrique-australe-du-jeudi-03-decembre-2026/",
+   "img": "studio"
+  },
+  {
+   "titre": "Journal de l'Afrique, toutes les éditions",
+   "chaine": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-afrique/",
+   "img": "studio"
+  },
+  {
+   "titre": "Latest news bulletin, édition du soir (en anglais)",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-evening",
+   "img": "studio"
+  }
+ ],
+ "sport": {
+  "resultats": [
+   {
+    "comp": "Premier League",
+    "date": "Mercredi 2 décembre",
+    "src": "LiveScore",
+    "url": "https://www.livescores.com/football/2026-12-02/",
+    "matchs": [
+     [
+      "Liverpool",
+      2,
+      1,
+      "Sunderland"
+     ],
+     [
+      "Manchester City",
+      2,
+      0,
+      "Leeds United"
+     ],
+     [
+      "Chelsea",
+      2,
+      1,
+      "Crystal Palace"
+     ],
+     [
+      "Aston Villa",
+      2,
+      1,
+      "Everton"
+     ],
+     [
+      "Brentford",
+      1,
+      1,
+      "Arsenal"
+     ],
+     [
+      "Hull City",
+      1,
+      1,
+      "Nottingham Forest"
+     ],
+     [
+      "Bournemouth",
+      0,
+      0,
+      "Brighton"
+     ]
+    ]
+   },
+   {
+    "comp": "Liga",
+    "date": "Mercredi 2 décembre",
+    "src": "Foot Mercato",
+    "url": "https://www.footmercato.net/live/2026-12-02",
+    "matchs": [
+     [
+      "Real Sociedad",
+      0,
+      4,
+      "Real Madrid"
+     ],
+     [
+      "FC Barcelone",
+      2,
+      1,
+      "Atlético de Madrid"
+     ]
+    ]
+   },
+   {
+    "comp": "Ligue des champions CAF, 1re journée",
+    "date": "28 et 29 novembre",
+    "ao": true,
+    "src": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+    "matchs": [
+     [
+      "ES Tunis",
+      3,
+      0,
+      "Wiliete"
+     ],
+     [
+      "Petro de Luanda",
+      0,
+      0,
+      "FC Nouadhibou"
+     ],
+     [
+      "Young Africans",
+      0,
+      1,
+      "MC Alger"
+     ],
+     [
+      "Zamalek",
+      1,
+      0,
+      "Club Africain"
+     ],
+     [
+      "Renaissance Berkane",
+      4,
+      1,
+      "Colombe"
+     ],
+     [
+      "Simba",
+      2,
+      2,
+      "Orlando Pirates"
+     ],
+     [
+      "Pyramids FC",
+      2,
+      0,
+      "Maghreb Fès"
+     ],
+     [
+      "Al Hilal Omdurman",
+      0,
+      0,
+      "Horoya"
+     ]
+    ]
+   },
+   {
+    "comp": "NBA",
+    "date": "Nuit du 2 au 3 décembre",
+    "basket": true,
+    "src": "NBA.com / CBS Sports",
+    "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/",
+    "matchs": [
+     [
+      "San Antonio Spurs",
+      120,
+      109,
+      "Toronto Raptors"
+     ],
+     [
+      "Philadelphia 76ers",
+      119,
+      103,
+      "Denver Nuggets"
+     ],
+     [
+      "Boston Celtics",
+      105,
+      99,
+      "Charlotte Hornets"
+     ],
+     [
+      "Dallas Mavericks",
+      96,
+      104,
+      "Orlando Magic"
+     ],
+     [
+      "Atlanta Hawks",
+      119,
+      127,
+      "Indiana Pacers"
+     ],
+     [
+      "LA Clippers",
+      122,
+      124,
+      "Minnesota Timberwolves"
+     ]
+    ]
+   }
+  ],
+  "classements": [
+   {
+    "titre": "Premier League",
+    "note": "Tête du classement après le 2 décembre",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/premier-league-table",
+    "cols": [
+     "Club",
+     "J",
+     "Pts"
+    ],
+    "lignes": [
+     [
+      "Arsenal",
+      "13",
+      "30"
+     ],
+     [
+      "Manchester City",
+      "13",
+      "26"
+     ],
+     [
+      "Liverpool",
+      "13",
+      "25"
+     ]
+    ]
+   },
+   {
+    "titre": "Formule 1, pilotes",
+    "note": "Avant le GP d'Abu Dhabi. 2e place : non précisée par nos sources.",
+    "src": "ESPN",
+    "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+    "cols": [
+     "Pilote",
+     "Pts"
+    ],
+    "pos": [
+     "1",
+     "–",
+     "–",
+     "–"
+    ],
+    "lignes": [
+     [
+      "Kimi Antonelli (champion)",
+      "427"
+     ],
+     [
+      "George Russell",
+      "282"
+     ],
+     [
+      "Lewis Hamilton",
+      "275"
+     ],
+     [
+      "Lando Norris",
+      "274"
+     ]
+    ]
+   },
+   {
+    "titre": "LdC CAF, groupe A",
+    "ao": true,
+    "note": "Après la 1re journée",
+    "src": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+    "cols": [
+     "Club",
+     "J",
+     "Diff",
+     "Pts"
+    ],
+    "lignes": [
+     [
+      "ES Tunis",
+      "1",
+      "+3",
+      "3"
+     ],
+     [
+      "Petro de Luanda",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "FC Nouadhibou",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "Wiliete",
+      "1",
+      "−3",
+      "0"
+     ]
+    ]
+   },
+   {
+    "titre": "LdC CAF, groupe B",
+    "note": "Après la 1re journée",
+    "src": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+    "cols": [
+     "Club",
+     "J",
+     "Diff",
+     "Pts"
+    ],
+    "lignes": [
+     [
+      "Zamalek",
+      "1",
+      "+1",
+      "3"
+     ],
+     [
+      "MC Alger",
+      "1",
+      "+1",
+      "3"
+     ],
+     [
+      "Club Africain",
+      "1",
+      "−1",
+      "0"
+     ],
+     [
+      "Young Africans",
+      "1",
+      "−1",
+      "0"
+     ]
+    ]
+   },
+   {
+    "titre": "LdC CAF, groupe C",
+    "note": "Après la 1re journée",
+    "src": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+    "cols": [
+     "Club",
+     "J",
+     "Diff",
+     "Pts"
+    ],
+    "lignes": [
+     [
+      "Renaissance Berkane",
+      "1",
+      "+3",
+      "3"
+     ],
+     [
+      "Simba",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "Orlando Pirates",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "Colombe",
+      "1",
+      "−3",
+      "0"
+     ]
+    ]
+   },
+   {
+    "titre": "LdC CAF, groupe D",
+    "ao": true,
+    "note": "Après la 1re journée",
+    "src": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+    "cols": [
+     "Club",
+     "J",
+     "Diff",
+     "Pts"
+    ],
+    "lignes": [
+     [
+      "Pyramids FC",
+      "1",
+      "+2",
+      "3"
+     ],
+     [
+      "Al Hilal Omdurman",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "Horoya",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "Maghreb Fès",
+      "1",
+      "−2",
+      "0"
+     ]
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "date": "Ven. 4 déc.",
+    "comp": "Ligue des champions CAF, 2e journée",
+    "affiche": "MC Alger – Zamalek"
+   },
+   {
+    "date": "Ven. 4 déc.",
+    "comp": "Ligue 1",
+    "affiche": "Début de la prochaine journée"
+   },
+   {
+    "date": "4 au 6 déc.",
+    "comp": "Formule 1",
+    "affiche": "Grand Prix d'Abu Dhabi, finale de la saison (course dimanche)"
+   },
+   {
+    "date": "Sam. 5 déc.",
+    "comp": "Ligue des champions CAF, 2e journée",
+    "affiche": "Orlando Pirates – Renaissance Berkane · Club Africain – Young Africans"
+   },
+   {
+    "date": "Dim. 6 déc.",
+    "comp": "Ligue des champions CAF, 2e journée",
+    "affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
+    "ao": true
+   },
+   {
+    "date": "Mar. 8 et mer. 9 déc.",
+    "comp": "Ligue des champions UEFA, 6e journée",
+    "affiche": "Phase de ligue"
+   }
+  ]
+ }
 }
