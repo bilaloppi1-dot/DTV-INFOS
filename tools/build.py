@@ -15,6 +15,7 @@ desc="DTV INFOS, l'information en continu : actualité mondiale, Afrique de l'Ou
 ld=[{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"DTV INFOS","slogan":"Le monde, en direct","url":SITE+'/',"logo":SITE+'/icon-512.png'},
     {"@context":"https://schema.org","@type":"WebSite","name":"DTV INFOS","inLanguage":"fr","url":SITE+'/'}]
 ld+= [{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":a["titre"]} for i,a in enumerate(d['articles'][:10])]}]
+ldjson=json.dumps(ld,ensure_ascii=False).replace('<','\\u003c')
 meta=f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -41,7 +42,7 @@ meta=f'''<!doctype html>
 <meta name="twitter:title" content="DTV INFOS : le monde, en direct">
 <meta name="twitter:description" content="{e('À la une : '+une['titre'])}">
 <meta name="twitter:image" content="{SITE}/og-image.png">
-<script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace('<','\\u003c')}</script>
+<script type="application/ld+json">{ldjson}</script>
 '''
 seo='<section class="g" id="seo-list"><div class="in"><h2>À la une : '+e(d.get('maj',''))+'</h2>'+''.join(f'<article><h3>{e(a["titre"])}</h3><p>{e(a["chapo"])}</p></article>' for a in d['articles'])+'</div></section>\n'
 body=body.replace('<main>\n','<main>\n'+seo,1)
