@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-03",
- "maj": "Jeudi 3 décembre 2026, 22 h 50 (UTC)",
+ "maj": "Jeudi 3 décembre 2026, 23 h 50 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -39,7 +39,7 @@
    "up": false
   }
  ],
- "marchesNote": "Indices : clôture du jeudi 3 décembre à New York (Reuters via Boursorama, 22 h heure de Paris). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk). Bitcoin : environ 52 438 $ jeudi après un plus bas de 50 785 $ (Bitcoin Magazine). Yen : relevé de jeudi, variation du jour, niveau approximatif.",
+ "marchesNote": "Derniers cours disponibles (marchés américains fermés). Indices : clôture du jeudi 3 décembre à New York (Reuters via Boursorama, 22 h heure de Paris). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk). Bitcoin : environ 52 438 $ jeudi après un plus bas de 50 785 $ (Bitcoin Magazine). Yen : relevé de jeudi, variation du jour, niveau approximatif.",
  "articles": [
   {
    "id": "mauritanie",
