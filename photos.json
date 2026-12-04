@@ -8,6 +8,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg"
 },
+"obasanjo": {
+"f": "photos/obasanjo.jpg",
+"q": "Olusegun Obasanjo",
+"titre": "File:John Kerry & Olusegun Obasanjo 2014.jpg",
+"auteur": "U.S. Department of State",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Kerry_%26_Olusegun_Obasanjo_2014.jpg"
+},
 "kyiv": {
 "f": "photos/kyiv.jpg",
 "q": "Kyiv Maidan Nezalezhnosti",
@@ -169,15 +178,6 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Plateau_Abidjan_de_nuit.jpg"
-},
-"refugies": {
-"f": "photos/refugies.jpg",
-"q": "UNHCR refugee camp Niger",
-"titre": "File:Niamey, Niger 2.jpg",
-"auteur": "Lars Rosendahl Appelquist",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Niamey,_Niger_2.jpg"
 },
 "senegal-fmi": {
 "f": "photos/senegal-fmi.jpg",

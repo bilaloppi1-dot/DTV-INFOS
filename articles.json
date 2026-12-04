@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 9 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 10 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -21,9 +21,15 @@
    "up": false
   },
   {
+   "n": "STOXX 600",
+   "v": "654,91",
+   "c": "−0,25 %",
+   "up": false
+  },
+  {
    "n": "Pétrole WTI",
-   "v": "≈ 84 $",
-   "c": "séance asiatique",
+   "v": "83,87 $",
+   "c": "−0,6 %",
    "up": false
   },
   {
@@ -34,12 +40,12 @@
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 51 000 $",
-   "c": "volatil",
+   "v": "≈ 51 900 $",
+   "c": "−8,8 % sur 24 h",
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 9 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; vendredi matin, les contrats à terme sur le Nasdaq reculaient après l'article du WSJ sur les revenus d'OpenAI (FXStreet). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture (MLQ) ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI stable au-dessus de 83,50 $ (FXStreet), Brent entre 90 et 92,5 $ selon les sources. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48 ; euro proche de 1,08 $ (FXStreet). Bitcoin : autour de 51 000 $, après un passage près de 50 000 $ (relevés divergents selon l'heure). Chiffres de l'emploi américain (novembre) attendus cet après-midi.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 10 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Europe : STOXX 600 −0,25 % à 654,91 points à 8 h GMT (Reuters) ; DAX −0,5 %, CAC 40 −0,1 %, FTSE 100 +0,2 % en matinée. Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (contrats de février, Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 900 $ à 6 h 48 UTC, en baisse de 8,8 % sur 24 h (Crypto Times). Chiffres de l'emploi américain (novembre) attendus à 13 h 30 GMT.",
  "articles": [
   {
    "id": "mauritanie",
@@ -61,6 +67,23 @@
    "photo": "Senegal fishing pirogue"
   },
   {
+   "id": "obasanjo",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Kano, Nigeria",
+   "lat": 12.0,
+   "lon": 8.52,
+   "img": "diplomatie",
+   "photo": "Olusegun Obasanjo",
+   "titre": "Nigeria : Obasanjo soutient le ticket Obi-Kwankwaso et appelle Tinubu et Atiku à se retirer",
+   "chapo": "L'ancien président apporte son appui à Peter Obi et Rabiu Musa Kwankwaso, sous la bannière du Nigeria Democratic Congress, en vue de la présidentielle de 2027.",
+   "texte": [
+    "L'ancien président nigérian Olusegun Obasanjo a annoncé vendredi 4 décembre son soutien à Peter Obi, candidat du Nigeria Democratic Congress (NDC), avec Rabiu Musa Kwankwaso comme colistier, pour l'élection présidentielle de 2027. Il a appelé les Nigérians à juger les deux hommes sur leurs mérites plutôt que sur leur origine et plaidé pour une meilleure inclusion politique du Sud-Est.",
+    "Olusegun Obasanjo a également exhorté le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions présidentielles. Les médias nigérians divergent sur la forme de l'annonce : vidéo diffusée dans l'émission matinale d'Arise TV, déclaration à la presse ou lettre ouverte. La veille, il avait été reçu à Kano par Rabiu Musa Kwankwaso, qui l'a conduit vendredi matin au palais de l'émir."
+   ],
+   "src": "Tribune / Naija News / New Telegraph",
+   "url": "https://tribuneonlineng.com/breaking-obasanjo-endorses-peter-obi-south-east-presidency-in-2027/"
+  },
+  {
    "id": "kyiv",
    "cat": "Monde",
    "lieu": "Kyiv, Ukraine",
@@ -70,7 +93,7 @@
    "titre": "Frappes russes sur l'Ukraine : 24 morts selon Kyiv, Berlin convoque l'ambassadeur russe",
    "chapo": "Le ministre ukrainien de l'Intérieur fait état de 24 morts et 90 blessés. Moscou rejette toute responsabilité dans les dégâts à l'ambassade d'Allemagne.",
    "texte": [
-    "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, selon Reuters, une frappe sur un centre commercial de Kyiv a fait quatre morts ; le maire Vitali Klitschko a indiqué qu'un missile avait touché le toit du bâtiment. France 24 fait état, pour jeudi, de cinq morts et d'une trentaine de blessés dans les nouvelles frappes sur Kyiv, tandis que l'Ukraine a lancé des centaines de drones vers la Russie.",
+    "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, une frappe sur le centre commercial Oasis, dans le quartier d'Obolon à Kyiv, a fait quatre morts ; la police a ensuite porté le nombre de blessés à 26, selon Interfax-Ukraine. Le maire Vitali Klitschko a indiqué que le toit du bâtiment avait été touché ; un incendie s'est déclaré et un immeuble voisin a été endommagé. France 24 fait état, pour jeudi, de cinq morts et d'une trentaine de blessés dans les nouvelles frappes sur Kyiv, tandis que l'Ukraine a lancé des centaines de drones vers la Russie.",
     "Jeudi, le ministre allemand des Affaires étrangères Johann Wadephul a fait convoquer l'ambassadeur de Russie à Berlin, qualifiant d'« inacceptable » la frappe qui a soufflé les vitres de l'ambassade d'Allemagne à Kyiv ; le personnel, réfugié dans un abri, est indemne. La porte-parole de la diplomatie russe, Maria Zakharova, affirme que la Russie « n'est pas responsable » des conséquences des opérations de la défense antiaérienne ukrainienne. Le Royaume-Uni a lui aussi convoqué l'ambassadeur russe cette semaine.",
     "Sur l'ensemble de la journée, le Kyiv Independent fait état de 33 morts et 124 blessés à travers l'Ukraine. Dans la nuit du 2 au 3 décembre, l'armée de l'air ukrainienne avait recensé 88 drones russes, dont 76 abattus ou neutralisés. De son côté, Moscou affirme avoir abattu un très grand nombre de drones ukrainiens ; les chiffres cités divergent (852 ou 918). L'Allemagne a annoncé l'envoi de missiles de défense aérienne IRIS-T SLM supplémentaires."
    ],
@@ -103,14 +126,15 @@
    "lat": 37.57,
    "lon": 126.98,
    "img": "ia",
-   "titre": "Asie : le Kospi chute de 5 %, le rapport sur les revenus d'OpenAI ravive les doutes sur l'IA",
-   "chapo": "Le Kospi perd 5 %, le Nikkei termine en baisse de 2,7 % et les contrats à terme sur le Nasdaq reculent, avant les chiffres de l'emploi américain.",
+   "titre": "Doutes sur l'IA : après l'Asie, les Bourses européennes reculent, ASML chute",
+   "chapo": "Le Kospi a perdu 5 % et le Nikkei 2,7 % ; en Europe, le STOXX 600 met fin à six séances de hausse, avant les chiffres de l'emploi américain.",
    "texte": [
     "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI s'établissait à environ 50 milliards de dollars fin novembre, quasiment inchangé en deux mois, en deçà des objectifs internes du quatrième trimestre. L'information a ravivé les doutes sur la capacité des revenus de l'IA à suivre les dépenses d'infrastructure.",
     "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. À Tokyo, le Nikkei 225 a clôturé en recul de 2,70 % à 59 944,73 points, et SoftBank, grand investisseur d'OpenAI, a perdu de 6 à 7 % selon les relevés ; à Taïwan, le Taiex a cédé 2,57 %. Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive.",
+    "En Europe, l'indice STOXX 600 reculait de 0,25 % à 654,91 points vers 8 h GMT, lesté par une baisse de 1,24 % du secteur technologique, selon Reuters ; il reste en passe de terminer la semaine en hausse. Le néerlandais ASML perdait 4,4 % après avoir annoncé revoir un plan de restructuration et le réassureur Swiss Re 5,3 % après des prévisions de bénéfice 2027 jugées décevantes. Le DAX reculait de 0,5 %, le CAC 40 de 0,1 %, tandis que le FTSE 100 gagnait 0,2 %.",
     "Le bitcoin restait vendredi matin autour de 51 000 dollars, après être passé près des 50 000 dollars selon FXStreet, son niveau le plus faible depuis 2024. Le dollar s'échangeait autour de 161 yens, près de son plus haut de cinq mois (161,48), la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen. L'euro glissait vers 1,08 dollar. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre."
    ],
-   "src": "PiQ / MoneyToday / MLQ / FXStreet",
+   "src": "Reuters / PiQ / MLQ / FXStreet",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
    "photo": "Tokyo Stock Exchange"
   },
@@ -177,7 +201,8 @@
    "chapo": "Les violences ont frappé la zone de Borgu pendant une tournée de campagne du gouverneur Mohammed Bago.",
    "texte": [
     "Des hommes armés ont attaqué plusieurs localités de la zone de gouvernement local de Borgu. Reuters fait état de plus de 40 morts, un rapport de renseignement cité par l'AFP de plus de 50, et un autre bilan évoque au moins 52 victimes. Ces chiffres n'ont pas été vérifiés de manière indépendante.",
-    "Des habitants dénoncent l'absence d'intervention des forces de sécurité. Des sources sécuritaires attribuent les tueries à des représailles d'éleveurs peuls ayant recours à des bandits."
+    "Des habitants dénoncent l'absence d'intervention des forces de sécurité. Des sources sécuritaires attribuent les tueries à des représailles d'éleveurs peuls ayant recours à des bandits.",
+    "Selon le quotidien Leadership, au moins 52 personnes ont été tuées dans de nouvelles attaques contre trois localités du district de Wawa. Ces violences s'inscrivent dans un cycle de représailles : le gouverneur Mohammed Umaru Bago a fait état de 74 morts dans des affrontements entre vigilants kambari et éleveurs peuls, la police de 30 morts dans une attaque contre Wawa. Les bilans divergent fortement selon les sources."
    ],
    "src": "allAfrica",
    "url": "https://allafrica.com/stories/202612030122.html",
@@ -245,7 +270,8 @@
    "chapo": "Téhéran affirme aussi avoir abattu un drone américain ; Donald Trump juge qu'un accord avec l'Iran n'est « plus nécessaire ».",
    "texte": [
     "Selon la marine des Gardiens de la révolution, citée par l'agence Fars, un pétrolier a explosé et pris feu jeudi après avoir heurté une mine en quittant le détroit d'Ormuz par une route méridionale non autorisée par l'Iran, sous couverture aérienne américaine selon eux. Le navire n'a pas été nommé et ces affirmations n'ont pas été confirmées de source indépendante. Les médias d'État iraniens affirment aussi qu'un drone de reconnaissance américain a été abattu à l'ouest du détroit.",
-    "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre. Le chef des forces armées iraniennes, Ali Abdollahi, a menacé de détruire « toutes les infrastructures de la région » si les installations énergétiques iraniennes étaient visées. Mardi, Donald Trump a déclaré que les États-Unis ne jugeaient plus un accord nécessaire."
+    "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre. Le chef des forces armées iraniennes, Ali Abdollahi, a menacé de détruire « toutes les infrastructures de la région » si les installations énergétiques iraniennes étaient visées. Mardi, Donald Trump a déclaré que les États-Unis ne jugeaient plus un accord nécessaire.",
+    "Vendredi, la marine des Gardiens de la révolution affirme que trois pétroliers ont été touchés par des mines dans le détroit depuis jeudi soir, deux au nord du port omanais de Khasab et un au large du Musandam, et que deux autres ont rebroussé chemin ; ces affirmations n'ont pas été confirmées de source indépendante. Mohsen Rezaei a répété que le détroit resterait fermé tant que les sept conditions de l'Iran ne seraient pas remplies. Le commandement américain CENTCOM dit avoir fait rebrousser chemin à 163 navires commerciaux dans le cadre de son blocus."
    ],
    "src": "Reuters via ThePrint / CBS News",
    "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/",
@@ -295,7 +321,7 @@
    "lon": -16.58,
    "img": "diplomatie",
    "titre": "Gambie : les électeurs aux urnes samedi, Adama Barrow brigue un troisième mandat",
-   "chapo": "Campagne close jeudi, plus de 1,1 million d'électeurs votent ce samedi 5 décembre, de 8 h à 17 h, en un seul tour ; les résultats sont attendus dès le lendemain.",
+   "chapo": "Silence électoral ce vendredi : 1 146 474 électeurs sont appelés aux urnes samedi 5 décembre dans 1 773 bureaux de vote, en un seul tour ; les résultats sont attendus dès le lendemain.",
    "texte": [
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
     "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
@@ -318,7 +344,7 @@
    "chapo": "Derniers représentants africains au Qatar, les Lionceaux affrontent la Grèce et les Aiglons le Venezuela. Le Maroc a chuté 2-0 face au Brésil jeudi.",
    "texte": [
     "Jeudi 3 décembre à Doha, le Brésil a éliminé le Maroc (2-0) en huitièmes de finale de la Coupe du monde U17 : Caramico a ouvert le score à la 74e minute et Rodrigo Junior a doublé la mise à la 89e. Le Brésil affrontera l'Italie au tour suivant.",
-    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Sénégal, vainqueur de l'Australie (2-0) en seizièmes grâce à Sega Fall Mbodji et Ibrahima Dione, affronte la Grèce ; le Mali, qui a battu la République dominicaine (4-1), joue le Venezuela. Les horaires annoncés diffèrent selon les sources."
+    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Sénégal, vainqueur de l'Australie (2-0) en seizièmes grâce à Sega Fall Mbodji et Ibrahima Dione, affronte la Grèce ; le Mali, qui a battu la République dominicaine (4-1), joue le Venezuela. Le match Sénégal-Grèce se joue à l'Aspire Zone de Doha, à 14 h GMT selon la plupart des sources (15 h selon d'autres) ; le Sénégal n'a jamais atteint les quarts de finale d'un Mondial U17."
    ],
    "src": "Sport News Africa / Afrik.com / Wiwsport",
    "url": "https://sportnewsafrica.com/actualites/mondial-u17-battu-par-le-bresil-le-maroc-s-arrete-en-huitiemes/",
@@ -374,22 +400,6 @@
    "src": "Mediacongo",
    "url": "https://www.mediacongo.net/article-actualite-170167_le_benin_la_cote_d_ivoire_et_le_togo_passent_a_du_tres_concret_autour_du_gaz.html",
    "photo": "Abidjan Plateau skyline"
-  },
-  {
-   "id": "refugies",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Niamey, Niger",
-   "lat": 13.51,
-   "lon": 2.11,
-   "img": "refugies",
-   "titre": "Mali, Niger et HCR relancent les discussions sur le retour des réfugiés",
-   "chapo": "La commission tripartite s'est réunie à Niamey après sept ans d'interruption.",
-   "texte": [
-    "Le Mali, le Niger et le Haut-Commissariat des Nations unies pour les réfugiés ont repris à Niamey les travaux de leur commission tripartite consacrée au retour des réfugiés, interrompus depuis sept ans."
-   ],
-   "src": "APA News",
-   "url": "https://fr.apanews.net/community/mali-niger-reprise-des-concertations-sur-le-retour-des-refugies-apres-sept-ans-dinterruption/",
-   "photo": "UNHCR refugee camp Niger"
   },
   {
    "id": "senegal-fmi",
@@ -562,28 +572,28 @@
    ]
   },
   {
-   "id": "gaza-isf",
-   "article": "gaza-isf",
-   "cat": "Monde",
-   "titre": "Gaza : 500 soldats internationaux attendus",
+   "id": "obasanjo",
+   "article": "obasanjo",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Nigeria : Obasanjo choisit Obi et Kwankwaso",
    "plans": [
     {
      "img": "diplomatie",
-     "key": "v11a",
-     "legende": "Une force internationale pour Gaza",
-     "texte": "Le commandant de la Force internationale de stabilisation, le général américain Jasper Jeffers, annonce le déploiement de jusqu'à 500 personnels à Gaza dans les 60 jours."
+     "key": "v13a",
+     "legende": "Obasanjo entre dans la course de 2027",
+     "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027."
     },
     {
-     "img": "helico",
-     "key": "v11b",
-     "legende": "Maroc, Kosovo, Albanie parmi les contributeurs",
-     "texte": "Le Maroc, le Kosovo et l'Albanie figurent parmi les pays contributeurs. Les soldats seront déployés dans une zone de Gaza contrôlée par l'armée israélienne."
+     "img": "capitole",
+     "key": "v13b",
+     "legende": "Tinubu et Atiku appelés à se retirer",
+     "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites."
     },
     {
-     "img": "missile",
-     "key": "v11c",
-     "legende": "Pas de soldats américains à Gaza",
-     "texte": "Washington assure qu'aucune force américaine ne sera déployée à Gaza. À Riyad, des débris d'un missile intercepté ont blessé quatre personnes. Un reportage DTV Infos."
+     "img": "ville-nuit",
+     "key": "v13c",
+     "legende": "Une visite à Kano",
+     "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos."
     }
    ]
   },
@@ -1192,6 +1202,30 @@
   ]
  },
  "direct": [
+  {
+   "t": "2026-12-04T08:00Z",
+   "cat": "Économie",
+   "texte": "Europe : le STOXX 600 recule de 0,25 % à 654,91 points à 8 h GMT, plombé par la tech (−1,24 %). ASML perd 4,4 %, Swiss Re 5,3 %.",
+   "article": "tokyo-yen",
+   "src": "Reuters",
+   "url": "https://wkzo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/"
+  },
+  {
+   "t": "2026-12-04T07:22Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Nigeria : l'ancien président Olusegun Obasanjo soutient le ticket Peter Obi-Rabiu Kwankwaso pour 2027 et appelle Bola Tinubu et Atiku Abubakar à se retirer.",
+   "article": "obasanjo",
+   "src": "Naija News",
+   "url": "https://www.naijanews.com/2026/12/04/obasanjo-endorses-peter-obi-kwankwaso-for-2027-presidency/"
+  },
+  {
+   "t": "2026-12-04T06:48Z",
+   "cat": "Économie",
+   "texte": "Le bitcoin s'échange autour de 51 896 dollars, en baisse de 8,77 % sur 24 heures, à son plus bas niveau depuis deux ans.",
+   "article": "fed",
+   "src": "Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/04/bitcoin-price-crash-btc-hits-2-year-low-near-51k-after-ai-warning/"
+  },
   {
    "t": "2026-12-04T08:29Z",
    "cat": "Économie",
