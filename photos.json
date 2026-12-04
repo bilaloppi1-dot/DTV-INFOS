@@ -17,15 +17,6 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
 },
-"nvidia-10q": {
-"f": "photos/nvidia-10q.jpg",
-"q": "Nvidia headquarters Santa Clara",
-"titre": "File:NVIDIA Headquarters.jpg",
-"auteur": "Coolcaesar",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
-},
 "f1-abu-dhabi": {
 "f": "photos/f1-abu-dhabi.jpg",
 "q": "Yas Marina Circuit",
@@ -52,15 +43,6 @@
 "licence": "CC BY-SA 3.0",
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG"
-},
-"tokyo-yen": {
-"f": "photos/tokyo-yen.jpg",
-"q": "Tokyo Stock Exchange",
-"titre": "File:Artefacts at Tokyo Stock Exchange (96849).jpg",
-"auteur": "Syced",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(96849).jpg"
 },
 "sarov": {
 "f": "photos/sarov.jpg",
@@ -269,6 +251,33 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Village_Mar.jpg"
 },
+"tchad-transport-loi": {
+"f": "photos/tchad-transport-loi.jpg",
+"q": "N'Djamena Chad road traffic",
+"titre": "File:Place de la nation2 (Tchad).jpg",
+"auteur": "Yacoub",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Place_de_la_nation2_(Tchad).jpg"
+},
+"tchad-kousseri-pompiers": {
+"f": "photos/tchad-kousseri-pompiers.jpg",
+"q": "firefighters fire truck Africa",
+"titre": "File:NSA Naples Fire Department Performs Maintenance on Fire Truck (5953949).jpg",
+"auteur": "U.S. Navy photo by Lt. Jamie Moroney",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:NSA_Naples_Fire_Department_Performs_Maintenance_on_Fire_Truck_(5953949).jpg"
+},
+"ethiopie-abiy": {
+"f": "photos/ethiopie-abiy.jpg",
+"q": "Abiy Ahmed",
+"titre": "File:Abiy Ahmed - 2019.jpg",
+"auteur": "The Kremlin, Moscow",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abiy_Ahmed_-_2019.jpg"
+},
 "mauritanie": {
 "f": "photos/mauritanie.jpg",
 "q": "Senegal fishing pirogue",
@@ -277,15 +286,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg"
-},
-"tchad-youyi": {
-"f": "photos/tchad-youyi.jpg",
-"q": "N'Djamena stadium Chad",
-"titre": "File:Chadian gendarmes in front of the municipal stadium of the 7th district of N'Djamena, 2016.jpg",
-"auteur": "André Kodmadjingar (VOA)",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Chadian_gendarmes_in_front_of_the_municipal_stadium_of_the_7th_district_of_N%27Djamena,_2016.jpg"
 },
 "v:v18a": {
 "f": "photos/v-v18a.jpg",
@@ -448,5 +448,32 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
+},
+"nvidia-10q": {
+"f": "photos/nvidia-10q.jpg",
+"q": "Nvidia headquarters Santa Clara",
+"titre": "File:NVIDIA Headquarters.jpg",
+"auteur": "Coolcaesar",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+},
+"tchad-youyi": {
+"f": "photos/tchad-youyi.jpg",
+"q": "N'Djamena stadium Chad",
+"titre": "File:Chadian gendarmes in front of the municipal stadium of the 7th district of N'Djamena, 2016.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chadian_gendarmes_in_front_of_the_municipal_stadium_of_the_7th_district_of_N%27Djamena,_2016.jpg"
+},
+"tokyo-yen": {
+"f": "photos/tokyo-yen.jpg",
+"q": "Tokyo Stock Exchange",
+"titre": "File:Artefacts at Tokyo Stock Exchange (96849).jpg",
+"auteur": "Syced",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(96849).jpg"
 }
 }

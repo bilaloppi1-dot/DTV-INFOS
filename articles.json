@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 20 h 00 (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 21 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours chiffrés disponibles au vendredi 4 décembre, vers 16 h 45 UTC (Yahoo Finance) ; clôture de Wall Street pas encore connue. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 45 UTC vendredi, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 % ; une dépêche AP plus tardive donnait S&P 500 −1,1 % et Nasdaq −2,1 %, Nvidia −8,3 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
+ "marchesNote": "Derniers cours chiffrés disponibles au vendredi 4 décembre, vers 16 h 45 UTC (Yahoo Finance) ; clôture de Wall Street pas encore connue. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 45 UTC vendredi, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 % ; une dépêche AP plus tardive donnait S&P 500 −1,1 % et Nasdaq −2,1 %, Nvidia −8,3 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure. Benzinga donnait par ailleurs, en séance, un S&P 500 en baisse d'environ 1 % vers 7 335 points et un Dow Jones en recul d'environ 0,1 % vers 51 104 points.",
  "articles": [
   {
    "id": "emploi-us",
@@ -58,10 +58,10 @@
    "chapo": "Les valeurs de l'IA plongent après un article du Wall Street Journal sur des revenus d'OpenAI stagnants, sur fond de rapport sur l'emploi américain bien plus faible que prévu. En milieu de séance, le S&P 500 cédait environ 1,1 % et le Nasdaq 2,1 %.",
    "texte": [
     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
-    "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga.",
+    "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
     "Vers 16 h 45 UTC, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 %, selon Yahoo Finance. Une dépêche ultérieure de l'AP faisait état d'un S&P 500 en baisse de 1,1 % et d'un Nasdaq en recul de 2,1 %, alors même que la majorité des actions américaines progressaient. La clôture définitive n'était pas encore connue à l'heure de cette édition."
    ],
-   "src": "BLS / Yahoo Finance / AP / Boursorama (Reuters)",
+   "src": "BLS / Yahoo Finance / AP / Benzinga / Boursorama (Reuters)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-nvidia-getting-142017660.html",
    "photo": "Bureau of Labor Statistics building Washington",
    "date": "2026-12-04T17:13Z",
@@ -85,24 +85,6 @@
    "url": "https://pollar.news/en/event/greece-u17-out-of-world-cup",
    "photo": "Aspire Zone Doha stadium",
    "date": "2026-12-04T15:50Z"
-  },
-  {
-   "id": "nvidia-10q",
-   "cat": "Économie",
-   "lieu": "New York, États-Unis",
-   "lat": 40.71,
-   "lon": -74.01,
-   "img": "bourse",
-   "photo": "Nvidia headquarters Santa Clara",
-   "titre": "Wall Street : Nvidia, AMD et Broadcom chutent, l'IA à nouveau dans le doute",
-   "chapo": "Le titre Nvidia perdait plus de 6 % vendredi, entre un probable retard de son rapport trimestriel et l'article du Wall Street Journal sur les revenus d'OpenAI.",
-   "texte": [
-    "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer auprès de la SEC son rapport trimestriel (10-Q). Le groupe, qui le publie d'ordinaire le jour de ses résultats, ne l'avait pas fait le 17 novembre ; sa directrice financière Colette Kress avait indiqué le 1er décembre qu'il fallait davantage de « diligence » sur les informations relatives aux risques liées aux enquêtes en cours. L'action a reculé d'environ 6,5 à 7 % vendredi.",
-    "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI a atteint environ 50 milliards de dollars fin novembre, stable sur deux mois et près de 20 % sous ses objectifs internes ; l'entreprise ne l'a pas confirmé. Broadcom, Oracle et AMD reculaient aussi. À l'ouverture, le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 %, le Dow Jones gagnant 0,22 % (JBizNews). Jeudi, le patron de Nvidia Jensen Huang avait été entendu au Sénat sur des puces passées en contrebande en Chine."
-   ],
-   "src": "Investing.com / 24/7 Wall St. / JBizNews",
-   "url": "https://za.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-4611596",
-   "date": "2026-12-04T14:40Z"
   },
   {
    "id": "f1-abu-dhabi",
@@ -157,28 +139,6 @@
    ],
    "src": "VIPSG / Kickfootball",
    "url": "https://www.vipsg.fr/ligue1-psg/toulouse-psg-les-compositions-probables-ce-soir-selon-la-presse-300965/"
-  },
-  {
-   "id": "tokyo-yen",
-   "cat": "Économie",
-   "lieu": "Séoul et Tokyo",
-   "lat": 37.57,
-   "lon": 126.98,
-   "img": "ia",
-   "titre": "Doutes sur l'IA : après l'Asie, les Bourses européennes reculent, ASML chute",
-   "chapo": "Le Kospi a perdu 5 % et le Nikkei 2,7 % ; en Europe, le STOXX 600 met fin à six séances de hausse, avant les chiffres de l'emploi américain.",
-   "texte": [
-    "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI s'établissait à environ 50 milliards de dollars fin novembre, quasiment inchangé en deux mois, en deçà des objectifs internes du quatrième trimestre. L'information a ravivé les doutes sur la capacité des revenus de l'IA à suivre les dépenses d'infrastructure.",
-    "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. À Tokyo, le Nikkei 225 a clôturé en recul de 2,70 % à 59 944,73 points, et SoftBank, grand investisseur d'OpenAI, a perdu de 6 à 7 % selon les relevés ; à Taïwan, le Taiex a cédé 2,57 %. Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive.",
-    "En Europe, l'indice STOXX 600 reculait de 0,25 % à 654,91 points vers 8 h GMT, lesté par une baisse de 1,24 % du secteur technologique, selon Reuters ; il reste en passe de terminer la semaine en hausse. Le néerlandais ASML perdait 4,4 % après avoir annoncé revoir un plan de restructuration et le réassureur Swiss Re 5,3 % après des prévisions de bénéfice 2027 jugées décevantes. Le DAX reculait de 0,5 %, le CAC 40 de 0,1 %, tandis que le FTSE 100 gagnait 0,2 %.",
-    "Le bitcoin restait vendredi matin autour de 51 000 dollars, après être passé près des 50 000 dollars selon FXStreet, son niveau le plus faible depuis 2024. Le dollar s'échangeait autour de 161 yens, près de son plus haut de cinq mois (161,48), la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen. L'euro glissait vers 1,08 dollar. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre.",
-    "Vers 9 h 53 GMT, selon Reuters, le STOXX 600 ne cédait plus que moins de 0,1 % et restait en route pour un gain hebdomadaire d'environ 2 %, tandis que le FTSE 100 londonien prenait 0,5 %. Le dollar évolue près d'un plus haut de 21 mois, l'euro teste 1,08 dollar et la livre sterling est tombée vers 1,2934 dollar, au plus bas depuis avril 2025, avant le rapport sur l'emploi américain de novembre (13 h 30 GMT), pour lequel les prévisions tournent autour de 80 000 à 92 000 créations de postes.",
-    "Selon une autre dépêche de la matinée, le STOXX 600 était stable à 656,44 points. Les relevés divergent sur la baisse d'ASML, de 2,3 % à 4,4 % selon l'heure. D'après le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI se situe environ 20 % sous ses prévisions internes du quatrième trimestre. Le chiffre de l'emploi américain de novembre n'était pas encore publié vers 12 h UTC."
-   ],
-   "src": "Reuters / PiQ / MLQ / FXStreet / Finimize",
-   "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
-   "photo": "Tokyo Stock Exchange",
-   "date": "2026-12-04T09:53Z"
   },
   {
    "id": "sarov",
@@ -613,6 +573,61 @@
    "url": "https://tchadinfos.com/2026/12/04/mayo-kebbi-ouest-400-000-fcfa-et-des-marchandises-consumes-dans-un-incendie-presume-criminel-a-mankana/"
   },
   {
+   "id": "tchad-transport-loi",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "route",
+   "photo": "N'Djamena Chad road traffic",
+   "titre": "Tchad : l'Assemblée nationale adopte la nouvelle loi sur le transport routier",
+   "chapo": "Les députés ont validé le texte portant régime des transports routiers au Tchad par 137 voix pour, 4 contre et aucune abstention.",
+   "texte": [
+    "L'Assemblée nationale tchadienne a approuvé le projet de loi relatif au régime des transports routiers au Tchad, par 137 voix pour, 4 contre et aucune abstention, rapporte Tchadinfos ce vendredi 4 décembre 2026."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/transport-routier-lassemblee-nationale-valide-la-nouvelle-loi/"
+  },
+  {
+   "id": "tchad-kousseri-pompiers",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "helico",
+   "photo": "firefighters fire truck Africa",
+   "titre": "N'Djamena distingue les agents intervenus lors de l'incendie du marché central de Kousseri",
+   "chapo": "Les sapeurs-pompiers qui ont combattu l'incendie du 18 novembre au marché central de Kousseri, ville camerounaise voisine de N'Djamena, ont été honorés.",
+   "texte": [
+    "Les agents intervenus lors de l'incendie qui a frappé le 18 novembre le marché central de Kousseri, de l'autre côté du fleuve Logone, ont été distingués à N'Djamena, selon Tchadinfos, qui publie l'information ce vendredi 4 décembre 2026."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/les-agents-intervenus-lors-de-lincendie-du-marche-central-de-kousseri-distingues/"
+  },
+  {
+   "id": "ethiopie-abiy",
+   "cat": "Afrique",
+   "pays": "Éthiopie",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "Addis-Abeba, Éthiopie",
+   "lat": 9.03,
+   "lon": 38.74,
+   "img": "diplomatie",
+   "photo": "Abiy Ahmed",
+   "titre": "Éthiopie : Abiy Ahmed défend la révision constitutionnelle qui doit faire de lui le président",
+   "chapo": "Le Premier ministre assure que l'amendement, qui doit entrer en vigueur le 8 décembre, n'enfreint aucune loi ; deux partis d'opposition dénoncent une concentration du pouvoir.",
+   "texte": [
+    "Le Premier ministre éthiopien Abiy Ahmed a affirmé vendredi que l'amendement constitutionnel qui doit faire de lui le président en avril ne viole aucune loi, selon Daily News Egypt. Deux partis d'opposition estiment au contraire que la réforme concentre le pouvoir entre les mains d'un seul homme.",
+    "Le texte, issu des recommandations du dialogue national et adopté par le Parlement, doit entrer en vigueur le 8 décembre."
+   ],
+   "src": "Daily News Egypt",
+   "url": "https://africa.dailynewsegypt.com/africa-news-today-abiy-drc/"
+  },
+  {
    "id": "mauritanie",
    "cat": "Afrique de l'Ouest",
    "lieu": "Bargny, Sénégal",
@@ -632,26 +647,6 @@
    "url": "https://www.ndarinfo.com/Bargny-un-dernier-convoi-de-399-rescapes-rapatrie-de-Mauritanie_a47426.html",
    "photo": "Senegal fishing pirogue",
    "date": "2026-12-03T22:00Z"
-  },
-  {
-   "id": "tchad-youyi",
-   "cat": "Sport",
-   "pays": "Tchad",
-   "zone": "Afrique centrale",
-   "date": "2026-12-03T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.1348,
-   "lon": 15.0557,
-   "img": "football",
-   "photo": "N'Djamena stadium Chad",
-   "titre": "Coupe de Youyi 2026 : le sport au service de l'amitié sino-tchadienne",
-   "chapo": "La troisième édition de la Coupe de Youyi s'est tenue jeudi 3 décembre à N'Djamena, en présence du ministre de la Jeunesse et des Sports.",
-   "texte": [
-    "La 3e édition de la Coupe de Youyi (« amitié » en chinois) s'est déroulée le 3 décembre à N'Djamena, en présence du chargé d'affaires de l'ambassade de Chine, Qiu Xianming, et du ministre tchadien de la Jeunesse et des Sports, selon Alwihda Info.",
-    "L'événement est présenté comme une vitrine de la coopération entre la Chine et le Tchad par le sport."
-   ],
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/coupe-de-youyi-2026-le-sport-au-service-de-lamitie-entre-la-chine-et-le-tchad-3/"
   }
  ],
  "videos": [
@@ -1254,16 +1249,6 @@
     "ao": true
    },
    {
-    "date": "Ven. 4 déc.",
-    "comp": "Ligue des champions CAF, 2e journée",
-    "affiche": "MC Alger – Zamalek"
-   },
-   {
-    "date": "Ven. 4 déc.",
-    "comp": "Ligue 1, 13e journée",
-    "affiche": "Toulouse – Paris Saint-Germain (20 h 45, heure de Paris)"
-   },
-   {
     "date": "5 et 6 déc.",
     "comp": "Formule 1",
     "affiche": "Grand Prix d'Abu Dhabi : qualifications samedi, course dimanche"
@@ -1352,7 +1337,6 @@
    "t": "2026-12-04T14:30Z",
    "cat": "Économie",
    "texte": "Ouverture de Wall Street : le S&P 500 recule de 0,6 % à 0,7 % et le Nasdaq Composite d'environ 1,6 %, le Dow Jones est proche de l'équilibre. Nvidia chute d'environ 7 %.",
-   "article": "nvidia-10q",
    "src": "The Standard (Reuters) / Yahoo Finance",
    "url": "https://www.thestandard.com.hk/finance/article/350505/Nasdaq-SP-500-open-lower-as-Nvidia-falls-on-report-of-delayed-quarterly-filing"
   },
@@ -1416,7 +1400,6 @@
    "t": "2026-12-04T10:42Z",
    "cat": "Économie",
    "texte": "Avant-Bourse à New York : les contrats à terme sur le Nasdaq 100 cèdent 1,9 %, le S&P 500 0,7 % et le Dow Jones 0,1 %, après l'article du WSJ sur les revenus d'OpenAI. Arm perd 6,8 % et Marvell 6,3 % en préouverture.",
-   "article": "tokyo-yen",
    "src": "Stocktwits / TradingView",
    "url": "https://www.tradingview.com/news/stocktwits:e307ab1b6094b:0-stock-futures-slide-as-ai-fears-rattle-tech-nvda-s-amzn-in-focus-while-jobs-data-looms/"
   },
@@ -1432,7 +1415,6 @@
    "t": "2026-12-04T09:53Z",
    "cat": "Économie",
    "texte": "Europe : le STOXX 600 réduit ses pertes et ne recule plus que de moins de 0,1 % ; il reste en route pour un gain hebdomadaire d'environ 2 %. Le FTSE 100 prend 0,5 %.",
-   "article": "tokyo-yen",
    "src": "Reuters (Investing.com)",
    "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
   },
@@ -1448,7 +1430,6 @@
    "t": "2026-12-04T08:51Z",
    "cat": "Économie",
    "texte": "Changes : l'euro teste 1,08 dollar ; selon ING, la vague d'aversion au risque liée aux doutes sur OpenAI pourrait peser davantage que le rapport sur l'emploi américain.",
-   "article": "tokyo-yen",
    "src": "FXStreet (ING)",
    "url": "https://www.fxstreet.com/analysis/fx-daily-risk-off-wave-can-overshadow-payrolls-202612040851"
   },
@@ -1456,7 +1437,6 @@
    "t": "2026-12-04T08:29Z",
    "cat": "Économie",
    "texte": "Le yen recule face au dollar, qui poursuit sa hausse avant la publication des chiffres de l'emploi américain de novembre.",
-   "article": "tokyo-yen",
    "src": "FXStreet",
    "url": "https://www.fxstreet.com/news/japanese-yen-weakens-against-us-dollar-as-latter-rallies-further-ahead-of-nfp-release-202612040829"
   },
@@ -1471,7 +1451,6 @@
    "t": "2026-12-04T08:00Z",
    "cat": "Économie",
    "texte": "Europe : le STOXX 600 recule de 0,25 % à 654,91 points à 8 h GMT, plombé par la tech (−1,24 %). ASML perd 4,4 %, Swiss Re 5,3 %.",
-   "article": "tokyo-yen",
    "src": "Reuters",
    "url": "https://wkzo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/"
   },
@@ -1495,7 +1474,6 @@
    "t": "2026-12-04T06:45Z",
    "cat": "Économie",
    "texte": "Les contrats à terme sur le Nasdaq reculent après l'article prudent du Wall Street Journal sur les performances financières d'OpenAI.",
-   "article": "tokyo-yen",
    "src": "FXStreet",
    "url": "https://www.fxstreet.com/analysis/nasdaq-futs-decline-on-cautious-wsj-report-regarding-openais-financial-performance-202612040645"
   },
@@ -1503,7 +1481,6 @@
    "t": "2026-12-04T06:30Z",
    "cat": "Économie",
    "texte": "Tokyo : le Nikkei 225 clôture en baisse de 2,70 % à 59 944,73 points ; SoftBank, investisseur d'OpenAI, perd de 6 à 7 %.",
-   "article": "tokyo-yen",
    "src": "MLQ",
    "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
   },
@@ -1511,7 +1488,6 @@
    "t": "2026-12-04T06:30Z",
    "cat": "Économie",
    "texte": "Séoul : le Kospi termine en chute de 5,1 % à 5 241,55 points, mettant fin à six séances de hausse, après un article sur des revenus d'OpenAI inférieurs à ses objectifs.",
-   "article": "tokyo-yen",
    "src": "PiQ",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally"
   },
@@ -1519,7 +1495,6 @@
    "t": "2026-12-04T04:55Z",
    "cat": "Économie",
    "texte": "L'indice du dollar américain repasse au-dessus de 105 points avant les chiffres de l'emploi aux États-Unis.",
-   "article": "tokyo-yen",
    "src": "FXStreet",
    "url": "https://www.fxstreet.com/news/united-states-dollar-index-strengthens-above-10500-ahead-of-us-nfp-data-202612040455"
   },
@@ -1535,7 +1510,6 @@
    "t": "2026-12-04T04:38Z",
    "cat": "Économie",
    "texte": "Les investisseurs étrangers redeviennent vendeurs nets à Séoul après six séances ; le « choc OpenAI » fait passer le Kospi sous les 5 400 points.",
-   "article": "tokyo-yen",
    "src": "MoneyToday",
    "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
   },
@@ -1543,7 +1517,6 @@
    "t": "2026-12-04T03:42Z",
    "cat": "Économie",
    "texte": "Dollar/yen : la hausse marque une pause près de 161,50, les marchés redoutant une intervention japonaise.",
-   "article": "tokyo-yen",
    "src": "FXStreet",
    "url": "https://www.fxstreet.com/news/16150-usd-jpys-rally-pauses-near-this-level-amid-japan-intervention-risks-202612040342"
   },
@@ -1566,7 +1539,6 @@
    "t": "2026-12-04T01:39Z",
    "cat": "Économie",
    "texte": "La ministre japonaise des Finances Satsuki Katayama promet d'agir contre les mouvements excessifs du yen après des échanges avec les États-Unis.",
-   "article": "tokyo-yen",
    "src": "FXStreet",
    "url": "https://www.fxstreet.com/news/japans-katayama-vows-action-against-excessive-yen-moves-after-us-talks-202612040139"
   },
@@ -1584,20 +1556,12 @@
    "article": "tchad-am-timan",
    "src": "Alwihda Info",
    "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
-  },
-  {
-   "t": "2026-12-03T21:00Z",
-   "cat": "Économie",
-   "texte": "Clôture à New York : S&P 500 +0,06 % à 7 405,98, Nasdaq 100 +0,89 %, Dow Jones −0,20 % à 51 156,87.",
-   "article": "fed",
-   "src": "Boursorama (Reuters)",
-   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
   }
  ],
- "heure": "2026-12-04T20:00Z",
+ "heure": "2026-12-04T21:00Z",
  "avant": {
   "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 19 h 00 (UTC)",
+  "maj": "Vendredi 4 décembre 2026, 20 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1655,10 +1619,10 @@
     "chapo": "Les valeurs de l'IA plongent après un article du Wall Street Journal sur des revenus d'OpenAI stagnants, sur fond de rapport sur l'emploi américain bien plus faible que prévu. En milieu de séance, le S&P 500 cédait environ 1,1 % et le Nasdaq 2,1 %.",
     "texte": [
      "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
-     "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga.",
+     "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
      "Vers 16 h 45 UTC, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 %, selon Yahoo Finance. Une dépêche ultérieure de l'AP faisait état d'un S&P 500 en baisse de 1,1 % et d'un Nasdaq en recul de 2,1 %, alors même que la majorité des actions américaines progressaient. La clôture définitive n'était pas encore connue à l'heure de cette édition."
     ],
-    "src": "BLS / Yahoo Finance / AP / Boursorama (Reuters)",
+    "src": "BLS / Yahoo Finance / AP / Benzinga / Boursorama (Reuters)",
     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-nvidia-getting-142017660.html",
     "photo": "Bureau of Labor Statistics building Washington",
     "date": "2026-12-04T17:13Z",
@@ -2851,16 +2815,6 @@
      "ao": true
     },
     {
-     "date": "Ven. 4 déc.",
-     "comp": "Ligue des champions CAF, 2e journée",
-     "affiche": "MC Alger – Zamalek"
-    },
-    {
-     "date": "Ven. 4 déc.",
-     "comp": "Ligue 1, 13e journée",
-     "affiche": "Toulouse – Paris Saint-Germain (20 h 45, heure de Paris)"
-    },
-    {
      "date": "5 et 6 déc.",
      "comp": "Formule 1",
      "affiche": "Grand Prix d'Abu Dhabi : qualifications samedi, course dimanche"
@@ -3189,14 +3143,6 @@
     "article": "fed",
     "src": "Boursorama (Reuters)",
     "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
-   },
-   {
-    "t": "2026-12-03T19:15Z",
-    "cat": "Économie",
-    "texte": "Le bitcoin chute de 13,7 % en séance, à son plus bas depuis août 2024, après l'appel de la NSA à accélérer le passage au chiffrement post-quantique.",
-    "article": "fed",
-    "src": "Al Jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
    }
   ]
  }
