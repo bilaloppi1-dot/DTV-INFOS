@@ -26,6 +26,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Ghana_High_Street.jpg"
 },
+"accra-reset": {
+"f": "photos/accra-reset.jpg",
+"q": "John Mahama",
+"titre": "File:President John Dramani Mahama at Aliu Mahama funeral.jpg",
+"auteur": "U.S. Embassy Ghana",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:President_John_Dramani_Mahama_at_Aliu_Mahama_funeral.jpg"
+},
 "kyiv": {
 "f": "photos/kyiv.jpg",
 "q": "Kyiv Maidan Nezalezhnosti",
@@ -35,14 +44,23 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
 },
-"ue-visas-russes": {
-"f": "photos/ue-visas-russes.jpg",
-"q": "Justus Lipsius building Brussels",
-"titre": "File:Justus Lipsius building, 2010, Brussels - panoramio.jpg",
-"auteur": "Aulo Aasmaa",
-"licence": "CC BY 3.0",
-"licUrl": "https://creativecommons.org/licenses/by/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Justus_Lipsius_building,_2010,_Brussels_-_panoramio.jpg"
+"russie-ambassadeurs": {
+"f": "photos/russie-ambassadeurs.jpg",
+"q": "Russian Foreign Ministry building Moscow",
+"titre": "File:Moscow - 2025 - The Russian Ministry of Foreign Affairs building. Smolenskaya-Sennaya Square and Smolenskaya Street.jpg",
+"auteur": "Юрий Д.К.",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_The_Russian_Ministry_of_Foreign_Affairs_building._Smolenskaya-Sennaya_Square_and_Smolenskaya_Street.jpg"
+},
+"riyad-houthis": {
+"f": "photos/riyad-houthis.jpg",
+"q": "Riyadh skyline Kingdom Centre",
+"titre": "File:Riyadh Skyline.jpg",
+"auteur": "B.alotaby",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
 },
 "fed": {
 "f": "photos/fed.jpg",
@@ -197,15 +215,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_-_East_stand_Club_Level.jpg"
 },
-"liga": {
-"f": "photos/liga.jpg",
-"q": "Santiago Bernabeu stadium",
-"titre": "File:Santiagobernabeupanoramav45.JPG",
-"auteur": "لا روسا",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Santiagobernabeupanoramav45.JPG"
-},
 "wembanyama": {
 "f": "photos/wembanyama.jpg",
 "q": "Victor Wembanyama",
@@ -241,14 +250,5 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Somalia-_WASH_programme_(P-040782-00-09).jpg"
-},
-"france-record-chaleur": {
-"f": "photos/france-record-chaleur.jpg",
-"q": "France forest fire Gironde",
-"titre": "File:Monument incendie 1949.jpg",
-"auteur": "TitLimo",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Monument_incendie_1949.jpg"
 }
 }

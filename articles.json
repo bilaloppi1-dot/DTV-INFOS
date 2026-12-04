@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 12 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 13 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -40,12 +40,12 @@
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 51 900 $",
-   "c": "−8,8 % sur 24 h",
+   "v": "≈ 51 500 $",
+   "c": "−1,7 % (vendredi matin)",
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 12 h UTC (aucun relevé plus récent trouvé). Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters), après −0,25 % à 654,91 points à 8 h GMT ; une autre dépêche le donne stable à 656,44 points ; FTSE 100 +0,5 %. Changes : euro vers 1,080 dollar, livre vers 1,2934 dollar (plus bas depuis avril 2025). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (contrats de février, Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 900 $ à 6 h 48 UTC, en baisse de 8,8 % sur 24 h (Crypto Times). Chiffres de l'emploi américain (novembre) attendus à 13 h 30 GMT.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 12 h 45 UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Avant-Bourse vendredi : contrats à terme sur le Nasdaq 100 −1,9 %, S&P 500 −0,7 %, Dow Jones −0,1 % à 5 h 42 (heure de New York), après un article du Wall Street Journal selon lequel OpenAI manque son objectif interne de chiffre d'affaires du 4e trimestre ; Arm −6,8 %, Marvell −6,3 %, Nvidia −3,9 % en préouverture (Stocktwits via TradingView). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : autour de 51 500 $, en baisse de 1,7 % vendredi matin (Investing.com), après environ 51 900 $ à 6 h 48 UTC. Emploi américain (novembre) attendu à 13 h 30 GMT : consensus autour de 86 000 à 90 000 créations et chômage à 4,1 %.",
  "articles": [
   {
    "id": "mauritanie",
@@ -59,7 +59,8 @@
    "texte": [
     "En visite à Bargny mercredi, le Premier ministre Ahmadou Al Aminou Lô a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc, répartis dans trois centres d'hébergement. Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles passent en priorité. Il a aussi promis un durcissement des poursuites contre les réseaux de passeurs.",
     "Selon le maire de Bargny, 125 migrants ont été rapatriés mardi et 143 autres sont arrivés à Dakar mercredi ; 399 sont attendus ce jeudi. Trois Sénégalais hospitalisés à Dakhla sont décédés.",
-    "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère."
+    "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère.",
+    "Selon un rapport du consul général daté du 2 décembre, environ 2 800 Sénégalais, majoritairement originaires de Bargny, sont hébergés dans trois centres d'accueil de la région de Dakhla, et 35 blessés sont soignés à l'hôpital régional. En raison du drame, le président Bassirou Diomaye Faye a annulé son déplacement à Doha ; son voyage à Abou Dhabi, du 7 au 10 décembre, est maintenu. Les chiffres de rescapés et de disparus varient selon les sources."
    ],
    "src": "Senego",
    "url": "https://senego.com/rapatriement-des-migrants-de-dakhla-268-senegalais-deja-arrives-a-dakar-399-attendus-ce-jeudi-et-3-deces-signales_2031155.html",
@@ -101,6 +102,23 @@
    "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline"
   },
   {
+   "id": "accra-reset",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Accra, Ghana",
+   "lat": 5.6,
+   "lon": -0.19,
+   "img": "finance",
+   "photo": "John Mahama",
+   "titre": "Sommet d'Accra : Mahama, Obasanjo et Dangote plaident pour une Afrique qui se finance elle-même",
+   "chapo": "Le président ghanéen promeut son initiative « Accra Reset » ; le Ghana prévoit de mobiliser 10 milliards de dollars de ressources propres à partir de 2027.",
+   "texte": [
+    "Réunis jeudi 3 décembre à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé une série de protocoles d'accord dans ce cadre. L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États à mobiliser leurs ressources intérieures.",
+    "« Dans trop de pays, les paiements d'intérêts absorbent des ressources dont la santé et l'éducation ont besoin de toute urgence », a déclaré John Mahama. Le Ghana prévoit d'investir 10 milliards de dollars de fonds propres dans un programme économique à partir de 2027 ; la durée du programme varie selon les sources (quatre ou cinq ans)."
+   ],
+   "src": "allAfrica / 3News",
+   "url": "https://allafrica.com/stories/202612040128.html"
+  },
+  {
    "id": "kyiv",
    "cat": "Monde",
    "lieu": "Kyiv, Ukraine",
@@ -119,21 +137,38 @@
    "photo": "Kyiv Maidan Nezalezhnosti"
   },
   {
-   "id": "ue-visas-russes",
+   "id": "russie-ambassadeurs",
    "cat": "Monde",
-   "lieu": "Bruxelles, Belgique",
-   "lat": 50.84,
-   "lon": 4.38,
+   "lieu": "Moscou, Russie",
+   "lat": 55.75,
+   "lon": 37.62,
    "img": "diplomatie",
-   "photo": "Justus Lipsius building Brussels",
-   "titre": "L'UE s'engage à réduire « au minimum » les visas touristiques pour les Russes",
-   "chapo": "Les ministres de l'Intérieur des Vingt-Sept ont adopté jeudi un engagement non contraignant, sans objectif chiffré : chaque État reste maître de ses visas.",
+   "photo": "Russian Foreign Ministry building Moscow",
+   "titre": "Moscou convoque les ambassadeurs britannique et français pour un appel Burnham-Macron jugé « faux »",
+   "chapo": "La Russie dénonce la transcription d'un prétendu échange sur l'Ukraine entre le Premier ministre britannique et le président français ; Londres et Paris parlent d'un faux grossier.",
    "texte": [
-    "Réunis jeudi 3 décembre, les ministres de l'Intérieur de l'Union européenne sont convenus de réduire les visas accordés aux Russes, les visas touristiques devant être ramenés « au minimum ». L'engagement n'est pas contraignant et ne fixe ni quotas ni calendrier : sa mise en œuvre revient aux États membres, qui délivrent les visas. Les ministres ont aussi décidé d'activer des interdictions de visa pour les soldats et anciens combattants russes et de restreindre davantage la reconnaissance des passeports russes non biométriques.",
-    "Les pays du nord et de l'est de l'Europe réclamaient des restrictions plus dures ; la plupart des visas touristiques passent par la France, l'Italie et l'Espagne. Une interdiction d'entrée distincte visant les combattants russes reste en discussion, la France et l'Italie y ayant objecté. Selon le commissaire européen Magnus Brunner, environ 450 000 visas Schengen ont été accordés à des Russes en 2026, en baisse de 10 %."
+    "La Russie a convoqué jeudi 3 décembre les ambassadeurs du Royaume-Uni et de la France au sujet d'une transcription présumée d'un appel téléphonique entre le Premier ministre Andy Burnham et le président Emmanuel Macron. Le document serait apparu d'abord en japonais, publié par un utilisateur anonyme sur la plateforme Medium ; Reuters n'a pas pu en vérifier l'authenticité.",
+    "La porte-parole de la diplomatie russe, Maria Zakharova, a annoncé des « décisions pratiques » non précisées. Un responsable français a dénoncé « un faux grossier », et un porte-parole de Downing Street a lui aussi parlé de faux. Vendredi, l'ambassadeur britannique Nigel Casey s'est rendu au ministère russe des Affaires étrangères, où il est resté une trentaine de minutes selon Interfax. Moscou a jugé difficile d'imaginer négocier avec l'Europe sur la paix en Ukraine dans ce contexte."
    ],
-   "src": "Euronews / The Moscow Times",
-   "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
+   "src": "France 24 / AP",
+   "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+  },
+  {
+   "id": "riyad-houthis",
+   "cat": "Monde",
+   "lieu": "Riyad, Arabie saoudite",
+   "lat": 24.71,
+   "lon": 46.68,
+   "img": "missile",
+   "photo": "Riyadh skyline Kingdom Centre",
+   "titre": "Riyad : la coalition saoudienne dit avoir intercepté un missile de croisière houthi",
+   "chapo": "Selon le porte-parole de la coalition, le missile visait la région de Riyad ; des débris d'une précédente interception avaient blessé quatre personnes dans une tour de bureaux.",
+   "texte": [
+    "La coalition menée par l'Arabie saoudite affirme que sa défense aérienne a intercepté et détruit un missile de croisière lancé par les Houthis du Yémen vers la région de Riyad. Son porte-parole, Turki al-Maliki, n'a pas précisé la cible et promet une « réponse ferme » aux attaques visant des civils.",
+    "Selon les autorités saoudiennes, quatre personnes avaient été blessées lors d'un précédent incident, quand des débris d'un missile intercepté sont tombés sur une tour de bureaux de la capitale. Un porte-parole houthi affirme que la première opération visait l'aéroport international King Khalid et un autre site « sensible ». Les sources divergent sur la chronologie exacte des deux interceptions."
+   ],
+   "src": "Middle East Eye / Express Tribune",
+   "url": "https://tribune.com.pk/story/2643862/saudi-led-coalition-intercepts-houthi-cruise-missile-over-riyadh-vows-firm-response"
   },
   {
    "id": "fed",
@@ -437,23 +472,6 @@
    "photo": "Emirates Stadium Arsenal"
   },
   {
-   "id": "liga",
-   "cat": "Sport",
-   "lieu": "Madrid, Espagne",
-   "lat": 40.4,
-   "lon": -3.7,
-   "img": "but",
-   "titre": "Liga : le Real Madrid écrase la Real Sociedad, le Barça bat l'Atlético",
-   "chapo": "Victoire 4-0 des Madrilènes à Saint-Sébastien, succès 2-1 des Catalans dans le choc de la soirée.",
-   "texte": [
-    "Le Real Madrid s'est imposé 4-0 sur la pelouse de la Real Sociedad grâce à Camavinga, Rüdiger, Güler et Vinícius Júnior.",
-    "Le FC Barcelone a battu l'Atlético de Madrid 2-1, avec des buts de Raphinha et Lamine Yamal."
-   ],
-   "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/live/2026-12-02",
-   "photo": "Santiago Bernabeu stadium"
-  },
-  {
    "id": "wembanyama",
    "cat": "Sport",
    "lieu": "San Antonio, États-Unis",
@@ -520,23 +538,6 @@
    "src": "US News",
    "url": "https://www.usnews.com/news/world",
    "photo": "Somalia drought"
-  },
-  {
-   "id": "france-record-chaleur",
-   "cat": "Climat",
-   "lieu": "Paris, France",
-   "lat": 48.86,
-   "lon": 2.35,
-   "img": "secheresse",
-   "photo": "France forest fire Gironde",
-   "titre": "2026, année la plus chaude jamais mesurée en France, confirme Météo-France",
-   "chapo": "Température moyenne de 15 °C, près de 8 000 morts liés aux canicules et environ 100 000 hectares de forêt brûlés, selon le bilan publié jeudi.",
-   "texte": [
-    "Selon le bilan climatique annuel de Météo-France publié jeudi 3 décembre, 2026 est l'année la plus chaude en France depuis le début des relevés nationaux en 1900, avec une température moyenne de 15 °C, soit 3,3 °C au-dessus de l'ère préindustrielle ; 1,9 °C est directement attribuable au changement climatique, selon l'agence.",
-    "Les canicules ont causé près de 8 000 décès cette année et environ 100 000 hectares de forêt ont brûlé, un autre record, rapporte Reuters. Une trentaine de départements du centre, du sud-ouest et d'Île-de-France ont passé plus de dix jours en vigilance rouge. Au niveau mondial, selon Copernicus, les températures ont dépassé en novembre de plus de 2 °C les niveaux préindustriels, une première."
-   ],
-   "src": "France 24 (Reuters)",
-   "url": "https://www.france24.com/en/live-news/20261203-france-logs-its-hottest-year-on-record-in-2026"
   }
  ],
  "videos": [
@@ -651,28 +652,28 @@
    ]
   },
   {
-   "id": "gaz",
-   "article": "gaz-abidjan",
+   "id": "accra",
+   "article": "accra-reset",
    "cat": "Afrique de l'Ouest",
-   "titre": "Gaz : Abidjan, Cotonou et Lomé unissent leurs forces",
+   "titre": "Sommet d'Accra : l'Afrique veut se financer seule",
    "plans": [
     {
-     "img": "gaz",
-     "key": "v5a",
-     "legende": "Abidjan, Côte d'Ivoire",
-     "texte": "À Abidjan, la Côte d'Ivoire, le Bénin et le Togo ont signé un protocole d'accord sur le gaz."
-    },
-    {
      "img": "diplomatie",
-     "key": "v5b",
-     "legende": "Sous l'égide de la Banque mondiale",
-     "texte": "Le texte s'inscrit dans le programme Clean Gas de la Banque mondiale."
+     "key": "v15a",
+     "legende": "L'« Accra Reset » de John Mahama",
+     "texte": "Jeudi à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé plusieurs protocoles d'accord."
     },
     {
-     "img": "gaz",
-     "key": "v5c",
-     "legende": "Vers un approvisionnement commun en GNL",
-     "texte": "Les trois voisins vont étudier un approvisionnement commun en gaz naturel liquéfié et des échanges de gaz entre eux. Un reportage DTV Infos."
+     "img": "finance",
+     "key": "v15b",
+     "legende": "Obasanjo et Dangote pour les ressources locales",
+     "texte": "L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États africains à mobiliser leurs ressources intérieures. Selon John Mahama, les intérêts de la dette absorbent des fonds urgents pour la santé et l'éducation."
+    },
+    {
+     "img": "conteneurs",
+     "key": "v15c",
+     "legende": "10 milliards de dollars de fonds propres",
+     "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos."
     }
    ]
   },
@@ -1216,6 +1217,14 @@
  },
  "direct": [
   {
+   "t": "2026-12-04T10:42Z",
+   "cat": "Économie",
+   "texte": "Avant-Bourse à New York : les contrats à terme sur le Nasdaq 100 cèdent 1,9 %, le S&P 500 0,7 % et le Dow Jones 0,1 %, après l'article du WSJ sur les revenus d'OpenAI. Arm perd 6,8 % et Marvell 6,3 % en préouverture.",
+   "article": "tokyo-yen",
+   "src": "Stocktwits / TradingView",
+   "url": "https://www.tradingview.com/news/stocktwits:e307ab1b6094b:0-stock-futures-slide-as-ai-fears-rattle-tech-nvda-s-amzn-in-focus-while-jobs-data-looms/"
+  },
+  {
    "t": "2026-12-04T09:53Z",
    "cat": "Économie",
    "texte": "Europe : le STOXX 600 réduit ses pertes et ne recule plus que de moins de 0,1 % ; il reste en route pour un gain hebdomadaire d'environ 2 %. Le FTSE 100 prend 0,5 %.",
@@ -1371,6 +1380,14 @@
    "article": "fed",
    "src": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+  },
+  {
+   "t": "2026-12-03T15:23Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Ghana : le ministre des Communications Sam George annonce au Parlement l'arrestation de six « personnes d'intérêt » en 48 heures dans l'enquête sur les cyberattaques contre le secteur bancaire.",
+   "article": "ghana-cyberattaque",
+   "src": "Pulse Ghana",
+   "url": "https://www.pulse.com.gh/story/ghana-bank-hack-6-arrested-over-cyberattacks-targeting-ghanas-banking-sector-2026120315230786582"
   },
   {
    "t": "2026-12-03T15:00Z",
