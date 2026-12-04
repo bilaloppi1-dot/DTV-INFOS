@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-03",
- "maj": "Jeudi 3 décembre 2026, 23 h 50 (UTC)",
+ "edition": "2026-12-04",
+ "maj": "Vendredi 4 décembre 2026, 1 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -39,7 +39,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles (marchés américains fermés). Indices : clôture du jeudi 3 décembre à New York (Reuters via Boursorama, 22 h heure de Paris). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk). Bitcoin : environ 52 438 $ jeudi après un plus bas de 50 785 $ (Bitcoin Magazine). Yen : relevé de jeudi, variation du jour, niveau approximatif.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 1 h UTC (marchés américains fermés, aucun nouveau relevé trouvé). Indices : clôture du jeudi 3 décembre à New York (Reuters via Boursorama, 22 h heure de Paris). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk). Bitcoin : environ 52 438 $ jeudi après un plus bas de 50 785 $ (Bitcoin Magazine). Yen : relevé de jeudi, variation du jour, niveau approximatif.",
  "articles": [
   {
    "id": "mauritanie",
@@ -331,21 +331,6 @@
    "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
   },
   {
-   "id": "kenya",
-   "cat": "Afrique",
-   "lieu": "Turkana, Kenya",
-   "lat": 3.1,
-   "lon": 35.6,
-   "img": "petrole",
-   "titre": "Le Kenya lance ses premières opérations pétrolières dans le Turkana",
-   "chapo": "William Ruto veut que la richesse pétrolière serve le développement à long terme.",
-   "texte": [
-    "Le président kényan a inauguré les premières opérations de brut avec Gulf Energy dans le comté de Turkana, dans le nord-ouest du pays."
-   ],
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/africa/"
-  },
-  {
    "id": "vih",
    "cat": "Afrique",
    "lieu": "Afrique",
@@ -422,6 +407,22 @@
    ],
    "src": "CBS Sports",
    "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/"
+  },
+  {
+   "id": "doncic",
+   "cat": "Sport",
+   "lieu": "La Nouvelle-Orléans, États-Unis",
+   "lat": 29.95,
+   "lon": -90.07,
+   "img": "basket",
+   "titre": "NBA : triple-double historique de Luka Dončić (45 points) à La Nouvelle-Orléans",
+   "chapo": "Les Lakers ont renversé les Pelicans 129-123 grâce à 16 points de leur meneur dans les neuf dernières minutes.",
+   "texte": [
+    "Luka Dončić a compilé 45 points, 12 rebonds, 11 passes décisives et 5 interceptions (13 sur 25 aux tirs, 7 sur 16 à trois points) lors de la victoire des Lakers 129-123 chez les Pelicans. Menés 101-97 avant le dernier quart-temps, les Californiens ont fait la différence quand il est revenu en jeu à 9 min 22 de la fin.",
+    "Selon la NBA, il devient le premier joueur à réussir plus d'un match à au moins 45 points, 10 rebonds, 10 passes et 5 interceptions. C'est son deuxième triple-double à 45 points avec Los Angeles, autant qu'Elgin Baylor, le record du club. Il tourne à 36,3 points de moyenne cette saison."
+   ],
+   "src": "NBA.com / ESPN",
+   "url": "https://www.nba.com/news/luka-doncic-continues-historic-hot-start-to-2026-27-season"
   },
   {
    "id": "caf-ldc",
@@ -660,39 +661,15 @@
  ],
  "journaux": [
   {
-   "titre": "Le JT de l'Afrique de l'Ouest du jeudi 3 décembre",
+   "titre": "CEDEAO Report, édition du 4 décembre",
    "chaine": "Africa24",
-   "url": "https://africa24tv.com/le-jt-de-lafrique-de-louest-du-jeudi-03-decembre-2026/",
-   "img": "studio"
-  },
-  {
-   "titre": "L'info du jour, édition de la mi-journée",
-   "chaine": "Euronews",
-   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee",
-   "img": "studio"
-  },
-  {
-   "titre": "L'info du jour, édition du matin",
-   "chaine": "Euronews",
-   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-matin",
-   "img": "studio"
-  },
-  {
-   "titre": "Le journal de l'Afrique australe du 3 décembre",
-   "chaine": "Africa24",
-   "url": "https://africa24tv.com/le-journal-de-lafrique-australe-du-jeudi-03-decembre-2026/",
+   "url": "https://africa24tv.com/journal-cedeao-report-edition-du-04-decembre-2026/",
    "img": "studio"
   },
   {
    "titre": "Journal de l'Afrique, toutes les éditions",
    "chaine": "France 24",
    "url": "https://www.france24.com/fr/%C3%A9missions/journal-afrique/",
-   "img": "studio"
-  },
-  {
-   "titre": "Latest news bulletin, édition du soir (en anglais)",
-   "chaine": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-evening",
    "img": "studio"
   }
  ],
@@ -832,6 +809,12 @@
     "src": "NBA.com / CBS Sports",
     "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/",
     "matchs": [
+     [
+      "New Orleans Pelicans",
+      123,
+      129,
+      "Los Angeles Lakers"
+     ],
      [
       "San Antonio Spurs",
       120,
