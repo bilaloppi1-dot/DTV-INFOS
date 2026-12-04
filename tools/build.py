@@ -11,7 +11,7 @@ head=re.sub(r'<meta name="claude:viewport-fit-sides"[^>]*>\n','',head)
 head=re.sub(r'<link rel="icon" href="data:[^>]*>\n','',head)
 une=next((a for a in d['articles'] if a.get('une')),d['articles'][0])
 e=lambda t:html.escape(str(t),quote=True)
-desc="DTV INFOS, l'information en continu : actualité mondiale, Afrique de l'Ouest, économie, sport avec résultats et classements, reportages vidéo. Mis à jour toutes les heures."
+desc="DTV INFOS, l'information en continu : actualité du Tchad, de l'Afrique centrale, de l'Afrique de l'Ouest et du monde, économie, sport avec résultats et classements, reportages vidéo. Mis à jour toutes les heures."
 ld=[{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"DTV INFOS","slogan":"Le monde, en direct","url":SITE+'/',"logo":SITE+'/icon-512.png'},
     {"@context":"https://schema.org","@type":"WebSite","name":"DTV INFOS","inLanguage":"fr","url":SITE+'/'}]
 ld+= [{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":a["titre"]} for i,a in enumerate(d['articles'][:10])]}]
@@ -21,7 +21,7 @@ meta=f'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>DTV INFOS : actualité du monde, de l'Afrique de l'Ouest, sport et vidéos</title>
+<title>DTV INFOS : actualité du Tchad, de l'Afrique et du monde, sport et vidéos</title>
 <meta name="description" content="{e(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0b0b0c">

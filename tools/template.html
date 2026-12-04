@@ -208,6 +208,8 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
 .vlink{display:inline-flex;align-items:center;gap:7px;font:700 14px Archivo,sans-serif;color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:7px 11px;margin:2px 0 10px}
 .vlink:hover{border-color:var(--red)}
 .vlink svg{width:10px;height:10px;fill:var(--red)}
+.ac{background:#0c2240}
+.ac .kente{background:repeating-linear-gradient(90deg,#002664 0 30px,#fecb00 30px 60px,#c60c30 60px 90px)}
 .ao .vlink{color:#fff;border-color:rgba(255,255,255,.3)}
 .strip{padding-block:22px 18px;border-bottom:1px solid var(--line)}
 .strip .bh h2{font-size:22px}
@@ -325,6 +327,14 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
     </div>
   </div></section>
 
+  <section class="ao ac" id="acband">
+    <div class="kente"></div>
+    <div class="g"><div class="in">
+      <div class="bh"><h2>Tchad et Afrique centrale</h2><span id="account"></span></div>
+      <div class="grid" id="acgrid"></div>
+    </div></div>
+  </section>
+
   <section class="ao" id="aoband">
     <div class="kente"></div>
     <div class="g"><div class="in">
@@ -361,12 +371,17 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
 <script>
 {
 const AO="Afrique de l'Ouest";
-const CATS=["À la une","Vidéo","Monde","Afrique",AO,"Économie","Tech & Science","Climat","Sport"];
+const AC="Afrique centrale",TD="Tchad";
+const CATS=["À la une","Vidéo",TD,AC,AO,"Afrique","Monde","Économie","Tech & Science","Climat","Sport"];
 const IC={tri:`<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z"/></svg>`,play:`<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg>`,playW:`<svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l13 8-13 8z"/></svg>`,pause:`<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>`,spk:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14"/></svg>`,mute:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/></svg>`};
 let VMAP={};
-const isAO=a=>a.cat===AO||a.zone===AO;
-const inCat=(a,c)=>c==="À la une"||(c==="Afrique"?(a.cat==="Afrique"||isAO(a)):c===AO?isAO(a):a.cat===c);
-const FALL={"Basket":"basket","Monde":"diplomatie","Afrique":"refugies",[AO]:"route","Économie":"bourse","Tech & Science":"ia","Climat":"secheresse","Sport":"football"};
+const isTD=a=>a.pays===TD||/tchad|djamena/i.test(a.lieu||"");
+const isAC=a=>a.cat===AC||a.zone===AC||isTD(a);
+const isAO=a=>!isAC(a)&&(a.cat===AO||a.zone===AO);
+const inCat=(a,c)=>c==="À la une"||(c==="Afrique"?(a.cat==="Afrique"||isAO(a)||isAC(a)):c===TD?isTD(a):c===AC?isAC(a):c===AO?isAO(a):a.cat===c);
+/* priorité d'affichage : Tchad, Afrique centrale, reste de l'Afrique, monde */
+const rank=a=>isTD(a)?0:isAC(a)?1:(isAO(a)||a.cat==="Afrique")?2:3;
+const FALL={"Basket":"basket","Monde":"diplomatie","Afrique":"refugies",[AO]:"route",[AC]:"route","Économie":"bourse","Tech & Science":"ia","Climat":"secheresse","Sport":"football"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
 const slug=c=>c.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -526,25 +541,29 @@ const card=(a,cls="")=>`<article class="card ${cls}" id="a-${esc(a.id)}">${pic(a
 
 function render(){
   renderDirect();
-  $("nav").innerHTML=CATS.map(c=>`<a href="#${c==="À la une"?"une":slug(c)}" class="${c===AO?"aonav":""}" aria-current="${c===cat}">${c==="Vidéo"?IC.tri:""}${esc(c)}</a>`).join("");
+  $("nav").innerHTML=CATS.map(c=>`<a href="#${c==="À la une"?"une":slug(c)}" class="${c===AO||c===AC||c===TD?"aonav":""}" aria-current="${c===cat}">${c==="Vidéo"?IC.tri:""}${esc(c)}</a>`).join("");
   const vid=cat==="Vidéo",homeV=cat==="À la une";
   $("topsec").hidden=vid;$("worldsec").hidden=vid;$("videoband").hidden=!(homeV||vid)||!VV().length;
   if(!(homeV||vid)&&stage!=="idle"&&VV().length)loadVideo(VI);
   $("sportsec").hidden=cat!=="Sport"||!D.sport;$("scorestrip").hidden=!homeV||!D.sport;
-  if(vid){$("aoband").hidden=true;$("secall").hidden=true;return}
+  if(vid){$("aoband").hidden=true;$("acband").hidden=true;$("secall").hidden=true;return}
   const list=D.articles.filter(a=>inCat(a,cat));
   const lead=list.find(a=>a.une)||list[0];
-  const rest=list.filter(a=>a!==lead);
+  let rest=list.filter(a=>a!==lead);
+  if(cat==="À la une"||cat==="Afrique")rest=rest.map((a,i)=>[a,i]).sort((x,y)=>rank(x[0])-rank(y[0])||x[1]-y[1]).map(x=>x[0]);
   const L=document.querySelector(".lead");L.id="a-"+lead.id;
   L.innerHTML=pic(lead,1)+kick(lead)+`<h1>${esc(lead.titre)}</h1><p class="chapo">${esc(lead.chapo)}</p>`+vlink(lead)+body(lead);
   const ess=rest.slice(0,8);
   $("ess").hidden=!ess.length;$("top").classList.toggle("solo",!ess.length);
   $("ess").innerHTML=`<h2>L'essentiel</h2>`+ess.map(a=>`<a href="#a-${esc(a.id)}">${pic(a)}<div>${kick(a)}<h3>${esc(a.titre)}</h3></div></a>`).join("");
   const home=cat==="À la une";
+  const acList=D.articles.filter(a=>isAC(a)&&a!==lead).map((a,i)=>[a,i]).sort((x,y)=>rank(x[0])-rank(y[0])||x[1]-y[1]).map(x=>x[0]);
+  $("acband").hidden=!home||!acList.length;
+  if(home){$("account").textContent=acList.length+" article"+(acList.length>1?"s":"");$("acgrid").innerHTML=acList.map((a,i)=>card(a,i===0?"big":"")).join("")}
   const aoList=D.articles.filter(a=>isAO(a)&&a!==lead);
   $("aoband").hidden=!home;
   if(home){$("aocount").textContent=aoList.length+" articles";$("aogrid").innerHTML=aoList.map((a,i)=>card(a,i===0?"big":"")).join("")}
-  const grid=home?rest.filter(a=>!isAO(a)):rest;
+  const grid=home?rest.filter(a=>!isAO(a)&&!isAC(a)):rest;
   $("secall").hidden=!grid.length;
   $("sectitle").textContent=home?"Toute l'actualité":cat;
   $("seccount").textContent=grid.length+" article"+(grid.length>1?"s":"");
@@ -565,8 +584,8 @@ function draw(){
   g+=REG.map(([n,lo,la])=>`<text x="${x(lo)}" y="${y(la)}" text-anchor="middle" font-family="Archivo" font-size="13" font-weight="600" fill="var(--mute)">${n}</text>`).join("");
   const pts=D.articles.map((a,i)=>({a,i,X:x(a.lon),Y:y(a.lat)})),placed=[];
   pts.forEach(p=>{let t=0;while(placed.some(q=>Math.hypot(q.X-p.X,q.Y-p.Y)<19)&&t<16){p.X+=Math.cos(t*1.9)*12;p.Y+=Math.sin(t*1.9)*12;t++}placed.push(p)});
-  g+=pts.map(p=>{const on=inCat(p.a,cat);const r=p.a.une?13:10;const col=isAO(p.a)?"#1f8a4c":"var(--red)";return `<g class="mk" tabindex="0" data-id="${esc(p.a.id)}" opacity="${on?1:.18}"><title>${esc(p.a.titre)}</title>${p.a.une?`<circle cx="${p.X}" cy="${p.Y}" r="${r+7}" fill="none" stroke="var(--red)" stroke-width="2"/>`:""}<circle cx="${p.X}" cy="${p.Y}" r="${r}" fill="${col}"/><text x="${p.X}" y="${p.Y+4.5}" text-anchor="middle" font-family="Archivo" font-size="${p.a.une?13:11}" font-weight="800" fill="#fff" style="stroke:none">${p.i+1}</text></g>`}).join("");
-  s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Carte des événements du jour (vert : Afrique de l'Ouest)">${g}</svg>`;
+  g+=pts.map(p=>{const on=inCat(p.a,cat);const r=p.a.une?13:10;const col=isAC(p.a)?"#1d5fa8":isAO(p.a)?"#1f8a4c":"var(--red)";return `<g class="mk" tabindex="0" data-id="${esc(p.a.id)}" opacity="${on?1:.18}"><title>${esc(p.a.titre)}</title>${p.a.une?`<circle cx="${p.X}" cy="${p.Y}" r="${r+7}" fill="none" stroke="var(--red)" stroke-width="2"/>`:""}<circle cx="${p.X}" cy="${p.Y}" r="${r}" fill="${col}"/><text x="${p.X}" y="${p.Y+4.5}" text-anchor="middle" font-family="Archivo" font-size="${p.a.une?13:11}" font-weight="800" fill="#fff" style="stroke:none">${p.i+1}</text></g>`}).join("");
+  s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Carte des événements du jour (bleu : Tchad et Afrique centrale, vert : Afrique de l'Ouest)">${g}</svg>`;
 }
 const ro=new ResizeObserver(draw);ro.observe(s);
 s.addEventListener("click",e=>{const el=e.target.closest(".mk");if(el)location.hash="a-"+el.dataset.id});
@@ -741,7 +760,7 @@ function apply(d,ph,first){
   $("when").textContent="Édition du "+d0.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})+" · mise à jour : "+d.maj;
   const t=d.articles.map(a=>`<a href="#a-${esc(a.id)}">${esc(a.titre)}</a>`).join("");
   $("crawl").innerHTML=t+t;
-  $("mapcount").textContent=d.articles.length+" événements · en vert : Afrique de l'Ouest";
+  $("mapcount").textContent=d.articles.length+" événements · en bleu : Tchad et Afrique centrale · en vert : Afrique de l'Ouest";
   $("mkts").innerHTML=d.marches.map(k=>`<div class="mrow"><b>${esc(k.n)}</b><strong>${esc(k.v)}</strong><em style="color:var(${k.up?"--up":"--down"})">${esc(k.c)}</em></div>`).join("");
   $("mnote").textContent=d.marchesNote;
   VMAP={};VV().forEach(v=>{VMAP[v.article]=v.id});
