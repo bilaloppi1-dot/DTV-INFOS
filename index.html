@@ -165,12 +165,13 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
 .lay{position:absolute;inset:0}
 .layer{position:absolute;inset:0;opacity:0;transition:opacity .8s}
 .layer.on{opacity:1}
-.layer svg{position:absolute;inset:0;width:100%;height:100%;display:block;animation:var(--kb) var(--d,8s) linear forwards}
+.layer svg,.layer img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;animation:var(--kb) var(--d,8s) linear forwards}
+.vcr{position:absolute;right:12px;top:44px;z-index:3;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#000a;color:#e6e6e8;font:500 11px/1.2 Archivo,sans-serif;padding:4px 7px;text-decoration:none}
 @keyframes kb0{from{transform:scale(1.02)}to{transform:scale(1.16) translate(-2%,-1%)}}
 @keyframes kb1{from{transform:scale(1.16) translate(2%,1%)}to{transform:scale(1.03)}}
 @keyframes kb2{from{transform:scale(1.08) translate(-3%,0)}to{transform:scale(1.12) translate(3%,-1%)}}
 @keyframes kb3{from{transform:scale(1.12) translate(0,2%)}to{transform:scale(1.03) translate(0,-1%)}}
-.player.paused .layer svg,.player.paused .seg i{animation-play-state:paused}
+.player.paused .layer svg,.player.paused .layer img,.player.paused .seg i{animation-play-state:paused}
 .bug{position:absolute;left:12px;top:10px;display:flex;align-items:center;gap:7px;font:800 15px Archivo,sans-serif;color:#fff;text-shadow:0 1px 3px #0009}
 .bug svg{width:24px;height:24px}
 .rtag{position:absolute;right:12px;top:12px;background:var(--red);color:#fff;font:700 13px Archivo,sans-serif;padding:4px 8px}
@@ -265,7 +266,7 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
 .ag span{font:600 13px Archivo,sans-serif;color:var(--mute);display:block}
 .ag p{margin:0;font:700 17px/1.3 Archivo,sans-serif}
 @media(max-width:560px){.ag{grid-template-columns:minmax(0,1fr)}.mt{font-size:14px;gap:8px}.sc{min-width:54px}}
-@media(prefers-reduced-motion:reduce){.layer svg{animation:none}}
+@media(prefers-reduced-motion:reduce){.layer svg,.layer img{animation:none}}
 @media(max-width:900px){.vgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.l3 p{font-size:13px;padding:5px 8px}.l3 b{font-size:11px}.bug b{display:none}.rtag{font-size:11px}.bigplay{width:60px;height:60px}.subs{font-size:16px}.pi{grid-template-columns:104px minmax(0,1fr);padding:8px 4px}.poster{padding:12px}.poster .m{display:none}.poster h3{font-size:17px}.bigplay{position:static;transform:none;align-self:center;margin:auto 0;width:54px;height:54px;box-shadow:0 0 0 6px #d6001c55}.bigplay svg{width:22px;height:22px}}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.big{grid-row:auto}.wgrid{grid-template-columns:minmax(0,1fr)}}
@@ -305,6 +306,7 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
       <div class="player paused" id="player">
         <div class="screen" id="screen">
           <div class="lay" id="lay"></div>
+          <a class="vcr" id="vcr" hidden></a>
           <div class="bug" id="bug"></div>
           <span class="rtag">Reportage</span>
           <div class="l3" id="l3" hidden><b id="l3k"></b><p id="l3t"></p></div>
@@ -529,6 +531,8 @@ let D=null,cat="À la une";
 const num=a=>D.articles.indexOf(a)+1;
 let PH={};
 const photo=a=>{const p=PH[a.id];return p&&/^photos\/[a-z0-9-]+\.jpg$/.test(p.f)?p:null};
+const planPhoto=p=>{const k="v:"+String(p&&p.key||"").toLowerCase().replace(/[^a-z0-9-]/g,"-").replace(/^-+|-+$/g,"");const x=PH[k];return x&&/^photos\/[a-z0-9-]+\.jpg$/.test(x.f)?x:null};
+const planArt=p=>{const x=planPhoto(p);return x?`<img src="${esc(x.f)}" alt="" decoding="async" onerror="this.outerHTML=DTV_ART('${esc(p.img||"studio")}','${esc(p.key||"")}')">`:art(p.img,p.key)};
 const credit=p=>`<a class="cr" href="${esc(safeUrl(p.page))}" title="${esc(p.titre)}">Photo d’illustration · ${esc(p.auteur)} · ${esc(p.licence)}</a>`;
 const pic=(a,cap)=>{const p=photo(a);return `<div class="pic${p?" ph":""}">${p?`<img src="${esc(p.f)}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('ph');this.outerHTML=DTV_ART('${esc(a.img||FALL[a.cat]||"diplomatie")}','${esc(a.id)}')">`:art(a.img||FALL[a.cat],a.id)}<span class="n">${num(a)}</span>${cap?`<span class="c">${esc(a.lieu)}</span>`:""}${p&&cap?credit(p):""}</div>`};
 const body=a=>a.texte.map(t=>`<p>${esc(t)}</p>`).join("")+`<p class="meta">Source : <a href="${esc(safeUrl(a.url))}">${esc(a.src)}</a></p>`;
@@ -613,8 +617,9 @@ function voiceUI(){const b=$("bvoice");b.hidden=!TTS;b.setAttribute("aria-presse
 function ui(){$("player").classList.toggle("paused",!playing);$("bplay").innerHTML=playing?IC.pause:IC.play;$("bplay").setAttribute("aria-label",playing?"Pause":"Lecture");$("poster").hidden=stage!=="idle";$("endcard").hidden=stage!=="end";$("l3").hidden=stage!=="run";$("bstop").hidden=stage!=="run"}
 function showPlan(i){
   const v=VV()[VI],p=v&&v.plans[i];if(!p)return;PI=i;const d=est(p);
-  if(shown!==i){shown=i;const lay=$("lay"),el=document.createElement("div");el.className="layer";el.style.setProperty("--kb","kb"+(kbn++%4));el.style.setProperty("--d",(d/1000+1.5)+"s");el.innerHTML=art(p.img,p.key);const old=[...lay.children];lay.appendChild(el);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add("on")));setTimeout(()=>old.forEach(o=>o.remove()),900)}
+  if(shown!==i){shown=i;const lay=$("lay"),el=document.createElement("div");el.className="layer";el.style.setProperty("--kb","kb"+(kbn++%4));el.style.setProperty("--d",(d/1000+1.5)+"s");el.innerHTML=planArt(p);const old=[...lay.children];lay.appendChild(el);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add("on")));setTimeout(()=>old.forEach(o=>o.remove()),900)}
   $("l3k").textContent=v.cat;$("l3t").textContent=p.legende;$("subs").textContent=p.texte;
+  {const ph=planPhoto(p),c=$("vcr");c.hidden=!ph;if(ph){c.href=safeUrl(ph.page);c.title=ph.titre||"";c.textContent="Photo d’illustration · "+ph.auteur+" · "+ph.licence}}
   [...$("segs").children].forEach((s,j)=>{s.className="seg"+(j<i?" done":j===i?" cur":"");s.style.setProperty("--d",d/1000+"s");s.replaceChildren(document.createElement("i"))});
 }
 function halt(){clearTimeout(timer);if(mode==="tts"&&TTS){tok++;TTS.stop().catch(()=>{})}mode=null;playing=false}
@@ -671,7 +676,7 @@ $("chips").addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("chips").scr
 function initVideo(){
   const all=VV();if(!all.length)return;
   $("bug").innerHTML=MARK+"<b>DTV INFOS</b>";
-  $("plist").innerHTML=`<h3>Les reportages du jour</h3>`+all.map((v,i)=>`<button class="pi" data-i="${i}"><div class="pic">${art(v.plans[0].img,v.plans[0].key)}<span class="play-s"><i>${IC.playW}</i></span></div><div><p class="k">${esc(v.cat)}</p><h4>${esc(v.titre)}</h4><span class="d">${fmt(vdur(v))} · ${v.plans.length} plans</span></div></button>`).join("");
+  $("plist").innerHTML=`<h3>Les reportages du jour</h3>`+all.map((v,i)=>`<button class="pi" data-i="${i}"><div class="pic${planPhoto(v.plans[0])?" ph":""}">${planArt(v.plans[0])}<span class="play-s"><i>${IC.playW}</i></span></div><div><p class="k">${esc(v.cat)}</p><h4>${esc(v.titre)}</h4><span class="d">${fmt(vdur(v))} · ${v.plans.length} plans</span></div></button>`).join("");
   const J=D.journaux||[];$("jhead").hidden=!J.length;
   $("jgrid").innerHTML=J.map(j=>`<a class="jcard" href="${esc(safeUrl(j.url))}"><div class="pic">${art(j.img||"studio",j.titre)}<span class="play-s"><i>${IC.playW}</i></span><span class="c">${esc(j.chaine)}</span></div><h4>${esc(j.titre)}</h4><span class="d">Regarder sur le site de ${esc(j.chaine)}</span></a>`).join("");
   voiceUI();loadVideo(0);
@@ -722,7 +727,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D)poll()}
 addEventListener("hashchange",route);
 Promise.all([fetch("articles.json",{cache:"no-store"}).then(r=>r.json()),fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,ph])=>{
   D=d;PH=ph&&typeof ph==="object"?ph:{};
-  const pl=D.articles.map(a=>[a,photo(a)]).filter(x=>x[1]);
+  const pl=D.articles.map(a=>[a,photo(a)]).filter(x=>x[1]).concat(VV().flatMap(v=>v.plans.map(p=>[{titre:"Reportage « "+v.titre+" » : "+p.legende},planPhoto(p)])).filter(x=>x[1]));
   $("pcred").hidden=!pl.length;
   $("pcred").innerHTML=`<summary>Crédits photos (${pl.length})</summary>`+pl.map(([a,p])=>`<div>${esc(a.titre)} : <a href="${esc(safeUrl(p.page))}">${esc(p.auteur)}</a>, licence ${p.licUrl?`<a href="${esc(safeUrl(p.licUrl))}">${esc(p.licence)}</a>`:esc(p.licence)}, via Wikimedia Commons</div>`).join("");
   {const sl=document.getElementById("seo-list");if(sl)sl.remove();}

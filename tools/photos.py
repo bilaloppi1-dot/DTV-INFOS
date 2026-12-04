@@ -1,7 +1,9 @@
-"""Choisit une photo libre de droits (Wikimedia Commons) pour chaque article de articles.json.
+"""Choisit une photo libre de droits (Wikimedia Commons) pour chaque article de articles.json
+et pour chaque plan des reportages vidéo (clé "v:<key>" dans photos.json, fichier photos/v-<key>.jpg).
 Usage : python3 tools/photos.py   (depuis la racine du dépôt)
 
 - Recherche : champ "photo" de l'article (mots-clés donnés par la rédaction), sinon son "lieu".
+  Plans vidéo : champ "photo" du plan, sinon celui de l'article lié ; une photo n'est jamais réutilisée.
 - Licences acceptées : domaine public, CC0, CC BY, CC BY-SA (crédit et licence affichés sous la photo).
 - Écrit photos/<id>.jpg (960 px de large) et photos.json ; supprime les photos des articles retirés.
 - Une photo déjà choisie est gardée tant que la recherche de l'article ne change pas.
@@ -63,15 +65,27 @@ def main():
     os.makedirs(f'{ROOT}/photos', exist_ok=True)
     new, added = {}, []
     used = {v['titre'] for v in old.values()}
+    arts = {a['id']: a for a in d['articles']}
+    items = []  # (clé photos.json, fichier, recherche, recherches de secours, libellé)
     for a in d['articles']:
         q = (a.get('photo') or a.get('lieu') or '').strip()
-        prev = old.get(a['id'])
+        items.append((a['id'], f"photos/{a['id']}.jpg", q, [a.get('lieu') or ''], a['id']))
+    for v in d.get('videos', []):
+        a = arts.get(v.get('article'), {})
+        for pl in v.get('plans', []):
+            k = re.sub(r'[^a-z0-9-]', '-', str(pl.get('key', '')).lower()).strip('-')
+            if not k:
+                continue
+            q = (pl.get('photo') or a.get('photo') or a.get('lieu') or '').strip()
+            items.append(('v:' + k, f'photos/v-{k}.jpg', q, [a.get('photo') or '', a.get('lieu') or ''], 'vidéo ' + k))
+    for key, f, q, alt, label in items:
+        prev = old.get(key)
         if prev and prev.get('q') == q and os.path.exists(f"{ROOT}/{prev['f']}"):
-            new[a['id']] = prev
+            new[key] = prev
             continue
         if not q:
             continue
-        tries = [q] + ([a['lieu']] if a.get('lieu') and a['lieu'] != q else []) + [q.split(',')[0]]
+        tries = [q] + [t for t in alt if t and t != q] + [q.split(',')[0]]
         hit = None
         for t in tries:
             try:
@@ -81,10 +95,9 @@ def main():
             if hit:
                 break
         if not hit:
-            print('  aucune photo pour', a['id'], file=sys.stderr)
+            print('  aucune photo pour', label, file=sys.stderr)
             continue
         _, pg, ii, md, lic = hit
-        f = f"photos/{a['id']}.jpg"
         try:
             img = get(re.sub(r'^https://thumb\.wikimedia\.org/', 'https://upload.wikimedia.org/', ii['thumburl']).split('?')[0], raw=True)
             if img[:2] != b'\xff\xd8':
@@ -97,10 +110,10 @@ def main():
             except ImportError:
                 open(f'{ROOT}/{f}', 'wb').write(img)
         except Exception as e:
-            print('  téléchargement impossible :', a['id'], e, file=sys.stderr)
+            print('  téléchargement impossible :', label, e, file=sys.stderr)
             continue
         used.add(pg['title'])
-        new[a['id']] = {'f': f, 'q': q, 'titre': pg['title'],
+        new[key] = {'f': f, 'q': q, 'titre': pg['title'],
                         'auteur': text(md.get('Artist', {}).get('value'))[:80] or 'Auteur inconnu',
                         'licence': lic, 'licUrl': md.get('LicenseUrl', {}).get('value', ''),
                         'page': ii.get('descriptionurl', '')}
@@ -108,7 +121,7 @@ def main():
     removed = []
     for fn in os.listdir(f'{ROOT}/photos'):
         f = 'photos/' + fn
-        if f not in {v['f'] for v in new.values()}:
+        if f not in {v['f'] for v in new.values()} and not os.path.isdir(f'{ROOT}/{f}'):
             os.remove(f'{ROOT}/{f}')
             removed.append(f)
     json.dump(new, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
