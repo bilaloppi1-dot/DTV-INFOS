@@ -1,24 +1,24 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 15 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 16 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
    "v": "7 405,98",
-   "c": "−0,6 à −0,7 % (ouverture vendredi)",
+   "c": "−0,77 % (ouverture vendredi)",
    "up": false
   },
   {
    "n": "Nasdaq",
    "v": "27 611,0 (NDX jeudi)",
-   "c": "Composite ≈ −1,6 % (ouverture vendredi)",
+   "c": "Composite −1,48 % (ouverture vendredi)",
    "up": false
   },
   {
    "n": "Dow Jones",
    "v": "51 156,87",
-   "c": "≈ stable (ouverture vendredi)",
-   "up": false
+   "c": "+0,22 % (ouverture vendredi)",
+   "up": true
   },
   {
    "n": "STOXX 600",
@@ -45,114 +45,8 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; à l'ouverture vendredi (14 h 30 UTC), le S&P 500 reculait de 0,6 % à 0,73 % et le Nasdaq Composite d'environ 1,6 %, le Dow Jones étant proche de l'équilibre, selon les sources, qui divergent légèrement. Nvidia perdait environ 7 % sur un probable retard de son rapport trimestriel. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 50 957 $ à la mi-journée GMT ; d'autres relevés divergent selon l'heure.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h 40 UTC (aucun relevé plus récent trouvé). Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; environ dix minutes après l'ouverture vendredi (vers 14 h 40 UTC), le S&P 500 reculait de 0,77 %, le Nasdaq Composite de 1,48 % et le Dow Jones gagnait 0,22 % (JBizNews) ; les valeurs des semi-conducteurs chutaient de 5,96 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), les relevés divergeant selon l'heure. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; d'autres relevés divergent selon l'heure.",
  "articles": [
-  {
-   "id": "mauritanie",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Bargny, Sénégal",
-   "lat": 14.7,
-   "lon": -17.23,
-   "img": "pirogue",
-   "titre": "Drame de Bargny : Dakar rapatrie les Sénégalais bloqués à Dakhla, trois morts à l'hôpital",
-   "chapo": "Après le naufrage au large de la Mauritanie, le Premier ministre annonce le retour d'environ 2 800 Sénégalais et des poursuites renforcées contre les passeurs.",
-   "texte": [
-    "En visite à Bargny mercredi, le Premier ministre Ahmadou Al Aminou Lô a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc, répartis dans trois centres d'hébergement. Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles passent en priorité. Il a aussi promis un durcissement des poursuites contre les réseaux de passeurs.",
-    "Selon le maire de Bargny, 125 migrants ont été rapatriés mardi et 143 autres sont arrivés à Dakar mercredi ; 399 sont attendus ce jeudi. Trois Sénégalais hospitalisés à Dakhla sont décédés.",
-    "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère.",
-    "Selon un rapport du consul général daté du 2 décembre, environ 2 800 Sénégalais, majoritairement originaires de Bargny, sont hébergés dans trois centres d'accueil de la région de Dakhla, et 35 blessés sont soignés à l'hôpital régional. En raison du drame, le président Bassirou Diomaye Faye a annulé son déplacement à Doha ; son voyage à Abou Dhabi, du 7 au 10 décembre, est maintenu. Les chiffres de rescapés et de disparus varient selon les sources."
-   ],
-   "src": "Senego",
-   "url": "https://senego.com/rapatriement-des-migrants-de-dakhla-268-senegalais-deja-arrives-a-dakar-399-attendus-ce-jeudi-et-3-deces-signales_2031155.html",
-   "une": true,
-   "photo": "Senegal fishing pirogue"
-  },
-  {
-   "id": "obasanjo",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Kano, Nigeria",
-   "lat": 12.0,
-   "lon": 8.52,
-   "img": "diplomatie",
-   "photo": "Olusegun Obasanjo",
-   "titre": "Nigeria : Obasanjo soutient le ticket Obi-Kwankwaso et appelle Tinubu et Atiku à se retirer",
-   "chapo": "L'ancien président apporte son appui à Peter Obi et Rabiu Musa Kwankwaso, sous la bannière du Nigeria Democratic Congress, en vue de la présidentielle de 2027.",
-   "texte": [
-    "L'ancien président nigérian Olusegun Obasanjo a annoncé vendredi 4 décembre son soutien à Peter Obi, candidat du Nigeria Democratic Congress (NDC), avec Rabiu Musa Kwankwaso comme colistier, pour l'élection présidentielle de 2027. Il a appelé les Nigérians à juger les deux hommes sur leurs mérites plutôt que sur leur origine et plaidé pour une meilleure inclusion politique du Sud-Est.",
-    "Olusegun Obasanjo a également exhorté le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions présidentielles. Les médias nigérians divergent sur la forme de l'annonce : vidéo diffusée dans l'émission matinale d'Arise TV, déclaration à la presse ou lettre ouverte. La veille, il avait été reçu à Kano par Rabiu Musa Kwankwaso, qui l'a conduit vendredi matin au palais de l'émir."
-   ],
-   "src": "Tribune / Naija News / New Telegraph",
-   "url": "https://tribuneonlineng.com/breaking-obasanjo-endorses-peter-obi-south-east-presidency-in-2027/"
-  },
-  {
-   "id": "ghana-cyberattaque",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Accra, Ghana",
-   "lat": 5.56,
-   "lon": -0.2,
-   "img": "finance",
-   "photo": "Bank of Ghana Accra",
-   "titre": "Ghana : huit banques toujours hors ligne après les cyberattaques, Interpol associé à l'enquête",
-   "chapo": "La Banque du Ghana ne fixe aucune date pour lever les plafonds de transactions ; selon elle, l'argent volé sort du pays via des vendeurs de stablecoins non agréés.",
-   "texte": [
-    "Les cyberattaques visant des banques et des services de mobile money ghanéens ont commencé vers le 27 novembre. Jeudi 3 décembre, huit banques commerciales restaient hors ligne, selon le ministre des Communications devant le Parlement, qui ne les a pas nommées. La Banque du Ghana, qui a abaissé les plafonds quotidiens de transactions, n'a donné aucune date pour les lever ; un de ses responsables évoque une échéance allant de vendredi à une semaine, sans engagement.",
-    "Elhanan Owureku Asare, chef du département fintech et innovation de la banque centrale, affirme que les fonds volés quittent le pays par l'intermédiaire de vendeurs de stablecoins non agréés et qu'Interpol participe à la traque. Ni la police ghanéenne ni Interpol ne l'avaient confirmé publiquement vendredi matin. Six arrestations ont été annoncées ; selon la Banque du Ghana, ses propres systèmes n'ont pas été pénétrés. Elle évoque des « pertes opérationnelles » sans en donner le montant."
-   ],
-   "src": "3News / News Ghana",
-   "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline"
-  },
-  {
-   "id": "accra-reset",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Accra, Ghana",
-   "lat": 5.6,
-   "lon": -0.19,
-   "img": "finance",
-   "photo": "John Mahama",
-   "titre": "Sommet d'Accra : Mahama, Obasanjo et Dangote plaident pour une Afrique qui se finance elle-même",
-   "chapo": "Le président ghanéen promeut son initiative « Accra Reset » ; le Ghana prévoit de mobiliser 10 milliards de dollars de ressources propres à partir de 2027.",
-   "texte": [
-    "Réunis jeudi 3 décembre à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé une série de protocoles d'accord dans ce cadre. L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États à mobiliser leurs ressources intérieures.",
-    "« Dans trop de pays, les paiements d'intérêts absorbent des ressources dont la santé et l'éducation ont besoin de toute urgence », a déclaré John Mahama. Le Ghana prévoit d'investir 10 milliards de dollars de fonds propres dans un programme économique à partir de 2027 ; la durée du programme varie selon les sources (quatre ou cinq ans)."
-   ],
-   "src": "allAfrica / 3News",
-   "url": "https://allafrica.com/stories/202612040128.html"
-  },
-  {
-   "id": "sarov",
-   "cat": "Monde",
-   "lieu": "Sarov, Russie",
-   "lat": 54.93,
-   "lon": 43.32,
-   "img": "helico",
-   "photo": "Sarov Russia nuclear center",
-   "titre": "Russie : cinq morts dans un accident au principal centre de recherche nucléaire, à Sarov",
-   "chapo": "L'incident a provoqué un incendie vite maîtrisé. Les autorités assurent qu'il n'y a eu aucun rejet radioactif ni menace pour la population.",
-   "texte": [
-    "Cinq employés du Centre nucléaire fédéral russe (RFNC-VNIIEF), à Sarov, ont été tués dans un incident qui a déclenché un incendie, rapidement éteint, selon le ministère russe des Situations d'urgence. Celui-ci a évoqué une « situation anormale » sur un site industriel non nucléaire, dont la cause restait inexpliquée.",
-    "L'exploitant du centre a ensuite indiqué qu'une charge de poudre avait détoné d'elle-même dans un atelier expérimental qui fabrique des munitions conventionnelles. Selon le centre, l'incident s'est produit dans la soirée du 3 décembre ; certains médias le situent vendredi. Rosatom affirme que le site continue de fonctionner normalement et qu'il n'y a eu aucun rejet radioactif. Les autorités russes n'ont pas établi de lien avec les attaques de drones ukrainiens signalées le même jour."
-   ],
-   "src": "AP / CBS News / RFE/RL",
-   "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
-  },
-  {
-   "id": "kyiv",
-   "cat": "Monde",
-   "lieu": "Kyiv, Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "img": "ville-nuit",
-   "titre": "Frappes russes sur l'Ukraine : 24 morts selon Kyiv, Berlin convoque l'ambassadeur russe",
-   "chapo": "Le ministre ukrainien de l'Intérieur fait état de 24 morts et 90 blessés. Moscou rejette toute responsabilité dans les dégâts à l'ambassade d'Allemagne.",
-   "texte": [
-    "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, une frappe sur le centre commercial Oasis, dans le quartier d'Obolon à Kyiv, a fait quatre morts ; la police a ensuite porté le nombre de blessés à 26, selon Interfax-Ukraine. Le maire Vitali Klitschko a indiqué que le toit du bâtiment avait été touché ; un incendie s'est déclaré et un immeuble voisin a été endommagé. France 24 fait état, pour jeudi, de cinq morts et d'une trentaine de blessés dans les nouvelles frappes sur Kyiv, tandis que l'Ukraine a lancé des centaines de drones vers la Russie.",
-    "Jeudi, le ministre allemand des Affaires étrangères Johann Wadephul a fait convoquer l'ambassadeur de Russie à Berlin, qualifiant d'« inacceptable » la frappe qui a soufflé les vitres de l'ambassade d'Allemagne à Kyiv ; le personnel, réfugié dans un abri, est indemne. La porte-parole de la diplomatie russe, Maria Zakharova, affirme que la Russie « n'est pas responsable » des conséquences des opérations de la défense antiaérienne ukrainienne. Le Royaume-Uni a lui aussi convoqué l'ambassadeur russe cette semaine.",
-    "Sur l'ensemble de la journée, le Kyiv Independent fait état de 33 morts et 124 blessés à travers l'Ukraine. Dans la nuit du 2 au 3 décembre, l'armée de l'air ukrainienne avait recensé 88 drones russes, dont 76 abattus ou neutralisés. De son côté, Moscou affirme avoir abattu un très grand nombre de drones ukrainiens ; les chiffres cités divergent (852 ou 918). L'Allemagne a annoncé l'envoi de missiles de défense aérienne IRIS-T SLM supplémentaires."
-   ],
-   "src": "Kyiv Post / Kyiv Independent / LB.ua",
-   "url": "https://www.kyivpost.com/post/91961",
-   "photo": "Kyiv Maidan Nezalezhnosti"
-  },
   {
    "id": "emploi-us",
    "cat": "Économie",
@@ -160,15 +54,37 @@
    "lat": 38.9,
    "lon": -77.04,
    "img": "finance",
-   "titre": "Surprise sur l'emploi américain : 6 000 postes détruits en novembre, chômage à 4,0 %",
-   "chapo": "Les économistes attendaient entre 80 000 et 92 000 créations d'emplois. Le rapport tombe quelques jours avant la réunion de la Fed des 8 et 9 décembre.",
+   "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, Wall Street recule et la tech plonge",
+   "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. À l'ouverture, le Nasdaq perdait près de 1,5 % et les valeurs des puces près de 6 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
    "texte": [
     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
-    "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point. Avant l'ouverture, les contrats à terme sur le Nasdaq 100 restaient en baisse, pénalisés par les doutes sur les revenus d'OpenAI."
+    "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point, et les obligations du Trésor ont progressé après le rapport, selon Reuters.",
+    "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
    ],
-   "src": "Unusual Whales / CNBC / Yahoo Finance",
+   "src": "Unusual Whales / Yahoo Finance / JBizNews",
    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
-   "photo": "Bureau of Labor Statistics building Washington"
+   "photo": "Bureau of Labor Statistics building Washington",
+   "date": "2026-12-04T14:40Z",
+   "une": true
+  },
+  {
+   "id": "mondial-u17",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Doha, Qatar",
+   "lat": 25.29,
+   "lon": 51.53,
+   "img": "but",
+   "titre": "Mondial U17 : le Mali en quarts, le Sénégal mène la Grèce à la pause (1-0)",
+   "chapo": "Les Aiglonnets ont battu le Venezuela 2-0 malgré une expulsion. Dans la foulée, les Lionceaux menaient la Grèce à la mi-temps grâce à une tête de Séga Fall Mbodji.",
+   "texte": [
+    "Vendredi 4 décembre à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, puis Yaya Niang a doublé la mise à la 42e. Déjà averti, un joueur malien, nommé Youssif ou Youssouf Sylla selon les sources, a reçu un second carton jaune à la 64e minute ; le Mali a tenu jusqu'au coup de sifflet final. Le Venezuela était invaincu jusque-là.",
+    "Le Mali, qui a remporté ses cinq matchs au Qatar, attend en quarts le vainqueur de Sénégal-Grèce. Dans ce huitième de finale, coup d'envoi à 14 h GMT sur l'Aspire Zone, le Sénégal menait 1-0 à la pause : à la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye, selon Wiwsport et Foot Africa. Les Lionceaux sont privés du milieu Ibrahima Konté, suspendu, la FIFA ayant rejeté le recours de la fédération sénégalaise. Ils n'ont jamais atteint les quarts de finale d'un Mondial U17 ; la Grèce, qui découvre la compétition, était invaincue. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
+   ],
+   "src": "Wiwsport / Foot Africa / Senego",
+   "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-devant-la-grece-a-la-pause-grace-a-sega-fall-mbodji-0-1/",
+   "photo": "Aspire Zone Doha stadium",
+   "date": "2026-12-04T14:55Z"
   },
   {
    "id": "nvidia-10q",
@@ -178,32 +94,69 @@
    "lon": -74.01,
    "img": "bourse",
    "photo": "Nvidia headquarters Santa Clara",
-   "titre": "Wall Street ouvre en baisse : Nvidia chute sur un probable retard de son rapport trimestriel",
-   "chapo": "Le titre Nvidia perd environ 7 % après une information de Semafor. Le Nasdaq recule nettement, plombé par les doutes sur l'IA et un rapport sur l'emploi décevant.",
+   "titre": "Wall Street : Nvidia, AMD et Broadcom chutent, l'IA à nouveau dans le doute",
+   "chapo": "Le titre Nvidia perdait plus de 6 % vendredi, entre un probable retard de son rapport trimestriel et l'article du Wall Street Journal sur les revenus d'OpenAI.",
    "texte": [
     "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer auprès de la SEC son rapport trimestriel (10-Q). Le groupe, qui le publie d'ordinaire le jour de ses résultats, ne l'avait pas fait le 17 novembre ; sa directrice financière Colette Kress avait indiqué le 1er décembre qu'il fallait davantage de « diligence » sur les informations relatives aux risques liées aux enquêtes en cours. L'action a reculé d'environ 6,5 à 7 % vendredi.",
-    "À l'ouverture, les sources divergent sur l'ampleur des mouvements : le S&P 500 cédait entre 0,6 % et 0,73 %, le Nasdaq Composite environ 1,6 %, et le Dow Jones était proche de l'équilibre. Le marché digère l'article du Wall Street Journal selon lequel le chiffre d'affaires annualisé d'OpenAI a atteint 50 milliards de dollars en novembre, près de 20 % sous ses objectifs internes, ainsi que la destruction de 6 000 emplois en novembre aux États-Unis."
+    "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI a atteint environ 50 milliards de dollars fin novembre, stable sur deux mois et près de 20 % sous ses objectifs internes ; l'entreprise ne l'a pas confirmé. Broadcom, Oracle et AMD reculaient aussi. À l'ouverture, le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 %, le Dow Jones gagnant 0,22 % (JBizNews). Jeudi, le patron de Nvidia Jensen Huang avait été entendu au Sénat sur des puces passées en contrebande en Chine."
    ],
-   "src": "Investing.com / Yahoo Finance / The Standard (Reuters)",
-   "url": "https://za.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-4611596"
+   "src": "Investing.com / 24/7 Wall St. / JBizNews",
+   "url": "https://za.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-4611596",
+   "date": "2026-12-04T14:40Z"
   },
   {
-   "id": "fed",
-   "cat": "Économie",
-   "lieu": "New York, États-Unis",
-   "lat": 40.7,
-   "lon": -74.0,
-   "img": "bourse",
-   "titre": "Bitcoin au plus bas depuis deux ans, Wall Street termine en ordre dispersé",
-   "chapo": "La crainte pour le chiffrement fait plonger les cryptomonnaies ; le Dow Jones cède 0,20 %, le Nasdaq 100 gagne 0,89 %, porté par les puces et la cybersécurité.",
+   "id": "f1-abu-dhabi",
+   "cat": "Sport",
+   "lieu": "Abu Dhabi, Émirats arabes unis",
+   "lat": 24.47,
+   "lon": 54.6,
+   "img": "formule1",
+   "titre": "F1 à Abu Dhabi : Verstappen en tête des premiers essais, Norris le plus rapide en EL2",
+   "chapo": "Pour le dernier Grand Prix de la saison, le champion du monde Kimi Antonelli s'est classé 6e puis 5e des deux séances d'essais libres de vendredi.",
    "texte": [
-    "Le bitcoin est tombé jeudi à son plus bas depuis deux ans, avec un plus bas en séance de 50 785 dollars avant de revenir vers 52 400 dollars. En cause : l'appel de la NSA, le 2 décembre, à accélérer le passage au chiffrement post-quantique, et la crainte que l'IA et l'informatique quantique affaiblissent un jour la cryptographie du bitcoin. Le Centre national de cybersécurité britannique et Coinbase estiment toutefois qu'il n'y a aucune menace immédiate.",
-    "À la clôture, selon Reuters, le Dow Jones a cédé 0,20 % à 51 156,87 points, tandis que le S&P 500 a pris 0,06 % à 7 405,98 points et le Nasdaq 100 0,89 % à 27 611 points, avant les chiffres de l'emploi américain de novembre. AMD (+7,1 %) et Micron (+5,8 %) ont mené les puces ; Palo Alto Networks, Zscaler et CrowdStrike ont pris 14 % et Cloudflare 13 %. Strategy a chuté de 16 % et Coinbase de 10 %.",
-    "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
+    "Max Verstappen (Red Bull) a signé le meilleur temps de la première séance d'essais libres en 1 min 26 s 381, sans utiliser de pneus tendres, devant les Ferrari de Charles Leclerc (à 0,254 s) et Lewis Hamilton. Mercedes y a testé un nouvel aileron ; Kimi Antonelli a terminé 6e et Frederik Vesti 7e au volant de la voiture de George Russell. Lando Norris (McLaren) a ensuite été le plus rapide de la deuxième séance, devant Verstappen ; Antonelli a pris la 5e place.",
+    "Antonelli, sacré champion du monde, aborde la finale avec 427 points et Mercedes a déjà remporté le titre des constructeurs. La lutte pour la 3e place du championnat est serrée : Russell 282 points, Hamilton 275, Norris 274. La course a lieu dimanche 6 décembre à Yas Marina."
    ],
-   "src": "Boursorama (Reuters) / Bitcoin Magazine / Newsquawk",
-   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
-   "photo": "New York Stock Exchange"
+   "src": "Sky Sports / Autosport / The Race",
+   "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
+   "photo": "Yas Marina Circuit",
+   "date": "2026-12-04T14:00Z"
+  },
+  {
+   "id": "burkina-bilgo",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Bobo-Dioulasso, Burkina Faso",
+   "lat": 11.18,
+   "lon": -4.29,
+   "img": "memoire",
+   "photo": "Bobo-Dioulasso Burkina Faso",
+   "date": "2026-12-04T12:31Z",
+   "titre": "Burkina Faso : l'ex-ministre Lionel Bilgo relaxé dans l'affaire SITRAF",
+   "chapo": "Le pôle économique et financier du tribunal de Bobo-Dioulasso a relaxé l'ancien porte-parole du gouvernement « au bénéfice du doute » ; l'État burkinabè est débouté.",
+   "texte": [
+    "Le pôle économique et financier (ECOFI) du tribunal de grande instance de Bobo-Dioulasso a relaxé vendredi 4 décembre l'ancien ministre Lionel Bilgo, son coprévenu Vincent de Paul Kaboré et la société SITRAF, poursuivis dans une affaire de lotissement de parcelles et de blanchiment. Le tribunal a jugé les infractions non constituées et déclaré irrecevables les constitutions de partie civile, dont celle de l'État.",
+    "Le parquet avait requis cinq ans de prison ferme, une amende de plus de 21 milliards de FCFA et une interdiction d'exercer toute activité immobilière pendant cinq ans. La défense faisait valoir que les opérations d'aménagement remontaient à 2019 et qu'aucune parcelle n'avait été vendue après 2023, et invoquait la prescription et la non-rétroactivité de la loi pénale."
+   ],
+   "src": "APA News / Ouest Info / Minute.bf",
+   "url": "https://www.ouestinfo.bf/burkina-affaire-sitraf-lionel-bilgo-et-ses-co-prevenus-relaxes/"
+  },
+  {
+   "id": "toulouse-psg",
+   "cat": "Sport",
+   "lieu": "Toulouse, France",
+   "lat": 43.58,
+   "lon": 1.43,
+   "img": "but",
+   "photo": "Stadium de Toulouse",
+   "date": "2026-12-04T10:00Z",
+   "titre": "Ligue 1 : le PSG ouvre la 13e journée à Toulouse, avec une équipe remaniée",
+   "chapo": "Coup d'envoi à 20 h 45 (heure de Paris). Privé de Kvaratskhelia, Doué et Fabián Ruiz, Luis Enrique pourrait faire tourner avant la Ligue des champions.",
+   "texte": [
+    "Le Paris Saint-Germain se déplace vendredi soir au Stadium de Toulouse. Khvicha Kvaratskhelia et Désiré Doué, touchés au genou, ainsi que Fabián Ruiz sont absents. Selon la presse, Luis Enrique pourrait ménager plusieurs cadres avant le match de Ligue des champions contre Aston Villa, quatre jours plus tard ; les compositions probables divergent selon les journaux.",
+    "Côté toulousain, Rafik Messali et Nicolaisen sont blessés. La 13e journée se poursuit samedi avec notamment Lille-Auxerre."
+   ],
+   "src": "VIPSG / Kickfootball",
+   "url": "https://www.vipsg.fr/ligue1-psg/toulouse-psg-les-compositions-probables-ce-soir-selon-la-presse-300965/"
   },
   {
    "id": "tokyo-yen",
@@ -224,128 +177,26 @@
    ],
    "src": "Reuters / PiQ / MLQ / FXStreet / Finimize",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
-   "photo": "Tokyo Stock Exchange"
+   "photo": "Tokyo Stock Exchange",
+   "date": "2026-12-04T09:53Z"
   },
   {
-   "id": "huang-senat",
-   "cat": "Tech & Science",
-   "lieu": "Washington, États-Unis",
-   "lat": 38.89,
-   "lon": -77.01,
-   "img": "capitole",
-   "titre": "Jensen Huang reconnaît devant le Sénat que des puces Nvidia sont passées en contrebande",
-   "chapo": "Le patron de Nvidia nie toutefois que la société Megaspeed ait détourné ses puces vers la Chine.",
-   "texte": [
-    "Entendu jeudi par la commission bancaire du Sénat américain, Jensen Huang a déclaré que « des ordinateurs sont passés en contrebande avec nos puces à l'intérieur », tout en répétant ne pas croire que Megaspeed ait détourné des puces vers la Chine. Nvidia a placé cette société sur sa liste d'interdiction de vente.",
-    "L'audience a largement porté sur sa relation passée avec Alice Huang, ex-dirigeante de Megaspeed soupçonnée de liens avec le renseignement chinois ; il a reconnu des « erreurs » personnelles mais nié lui avoir transmis des informations sensibles. Le président de la commission, Tim Scott, veut « claquer la porte » aux exportations de puces vers la Chine ; la sénatrice Elizabeth Warren évoque un possible volet pénal. Accusé de mensonge par Elizabeth Warren pour avoir nié par le passé tout détournement, il a répondu : « Ce n'était pas un mensonge ».",
-    "L'audience a duré plus de trois heures, selon ABC News. Selon CNBC, Jensen Huang a exprimé des regrets sur sa liaison avec Alice Huang tout en défendant son entreprise et son maintien à la tête de Nvidia ; Elizabeth Warren l'a accusé d'avoir trompé le public et les investisseurs."
-   ],
-   "src": "CNBC / ABC News",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "photo": "Jensen Huang"
-  },
-  {
-   "id": "post-quantique",
-   "cat": "Tech & Science",
-   "lieu": "Washington, États-Unis",
-   "lat": 38.9,
-   "lon": -77.04,
-   "img": "ia",
-   "titre": "Chiffrement post-quantique : huit géants de la tech appellent à accélérer, l'action Anthropic au plus haut",
-   "chapo": "Anthropic, Microsoft, Cloudflare et cinq autres groupes soutiennent un passage plus rapide aux normes post-quantiques du NIST.",
-   "texte": [
-    "Huit entreprises technologiques, dont Anthropic, Microsoft et Cloudflare, ont signé une déclaration commune en faveur d'une adoption accélérée des normes de chiffrement post-quantique publiées par l'institut américain des normes (NIST), dans la foulée de l'appel de Washington à renforcer le chiffrement face aux futurs ordinateurs quantiques.",
-    "Jeudi, l'action Anthropic a atteint un record en séance, à environ 123 dollars, au-dessus de son plus haut du jour de son introduction en Bourse (115,10 dollars). Les valeurs de cybersécurité ont bondi, tandis que le bitcoin tombait à son plus bas depuis août 2024."
-   ],
-   "src": "Benzinga / StockAnalysis",
-   "url": "https://stockanalysis.com/news/anthropic-stock-record-high-cybersecurity-rally/",
-   "photo": "data center server racks"
-  },
-  {
-   "id": "senegal-fuite",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Dakar, Sénégal",
-   "lat": 14.69,
-   "lon": -17.44,
-   "img": "helico",
-   "titre": "Sénégal : l'armée enquête sur une fuite présumée de documents de coopération avec la France",
-   "chapo": "Des documents attribués au ministère français des Armées ont été diffusés sur Telegram et X. L'état-major dit n'avoir aucun élément impliquant un militaire sénégalais.",
-   "texte": [
-    "L'état-major général des Armées sénégalaises a ouvert une enquête après la publication, rapportée par RFI, de documents attribués au ministère français des Armées et diffusés par le canal Rybar sur Telegram et X. Ils porteraient sur des propositions de coopération en matière de renseignement, de déminage, de surveillance spatiale, de drones et d'exercices conjoints.",
-    "Selon le communiqué, ces documents proviendraient de l'ambassade de France à Dakar et seraient destinés à l'état-major ; rien n'établit à ce stade l'implication d'un militaire sénégalais. RFI évoque aussi la publication d'une correspondance présentée comme venant de l'état-major sénégalais et adressée à un responsable de la sécurité de l'ambassade des États-Unis."
-   ],
-   "src": "APA News",
-   "url": "https://fr.apanews.net/security/senegal-france-larmee-ouvre-une-enquete-sur-une-presumee-fuite-de-documents-militaires/",
-   "photo": "Senegalese Armed Forces"
-  },
-  {
-   "id": "niger-state",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Borgu, État du Niger, Nigeria",
-   "lat": 10.0,
-   "lon": 4.0,
-   "img": "route",
-   "titre": "Nigeria : plus de 40 morts dans des attaques dans l'État du Niger",
-   "chapo": "Les violences ont frappé la zone de Borgu pendant une tournée de campagne du gouverneur Mohammed Bago.",
-   "texte": [
-    "Des hommes armés ont attaqué plusieurs localités de la zone de gouvernement local de Borgu. Reuters fait état de plus de 40 morts, un rapport de renseignement cité par l'AFP de plus de 50, et un autre bilan évoque au moins 52 victimes. Ces chiffres n'ont pas été vérifiés de manière indépendante.",
-    "Des habitants dénoncent l'absence d'intervention des forces de sécurité. Des sources sécuritaires attribuent les tueries à des représailles d'éleveurs peuls ayant recours à des bandits.",
-    "Selon le quotidien Leadership, au moins 52 personnes ont été tuées dans de nouvelles attaques contre trois localités du district de Wawa. Ces violences s'inscrivent dans un cycle de représailles : le gouverneur Mohammed Umaru Bago a fait état de 74 morts dans des affrontements entre vigilants kambari et éleveurs peuls, la police de 30 morts dans une attaque contre Wawa. Les bilans divergent fortement selon les sources."
-   ],
-   "src": "allAfrica",
-   "url": "https://allafrica.com/stories/202612030122.html",
-   "photo": "Minna Niger State"
-  },
-  {
-   "id": "cedeao-arrieres",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Abuja, Nigeria",
-   "lat": 9.06,
-   "lon": 7.49,
-   "img": "finance",
-   "titre": "CEDEAO : 873 millions de dollars d'arriérés, un plan de redressement financier annoncé",
-   "chapo": "Les contributions impayées des États membres, environ 525 milliards de FCFA, fragilisent le budget de l'organisation régionale.",
-   "texte": [
-    "La CEDEAO accuse environ 873 millions de dollars d'arriérés de contributions communautaires, selon l'Agence ivoirienne de presse. Ces prélèvements représentent normalement plus de 85 % de son budget, mais pèsent un peu moins de la moitié du budget 2026, après le départ du Mali, du Burkina Faso et du Niger qui a réduit l'organisation de 15 à 12 membres.",
-    "Le président de la Commission, le général Birame Diop, veut explorer le financement par le secteur privé, les partenariats public-privé, la diaspora et la finance verte ; des plans de recouvrement propres à chaque pays pourraient être exigés. Le Nigeria a réglé une partie de ses arriérés ces derniers mois."
-   ],
-   "src": "AIP / Africanews",
-   "url": "https://www.aip.ci/cote-divoire-aip-inter-cedeao-un-plan-de-redressement-financier-annonce-face-a-873-millions-de-dollars-darrieres/",
-   "photo": "ECOWAS Commission Abuja"
-  },
-  {
-   "id": "niger-budget",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Niamey, Niger",
-   "lat": 13.51,
-   "lon": 2.11,
-   "img": "finance",
-   "photo": "Niamey Niger",
-   "titre": "Niger : un budget 2027 record de 3 429 milliards de FCFA, en hausse de 15 %",
-   "chapo": "Le Conseil des ministres a adopté le projet de loi de finances ; Niamey compte sur les exportations de pétrole brut et la production agricole.",
-   "texte": [
-    "Le Conseil des ministres du Niger a adopté mardi 1er décembre le projet de loi de finances 2027, arrêté en recettes et en dépenses à 3 429,21 milliards de FCFA. C'est 448,66 milliards (+15,05 %) de plus que le budget 2026 rectifié en août et plus de 17 % au-dessus du budget initial 2026, selon le communiqué relayé par l'Agence nigérienne de presse. Le texte s'inscrit dans le Programme de refondation de la République 2025-2029.",
-    "Les autorités misent sur la poursuite des exportations de pétrole brut et sur la production agricole, soutenue par l'irrigation, tout en préservant les dépenses de sécurité et sociales. La répartition par ministère n'a pas encore été publiée. Le même Conseil a adopté une ordonnance habilitant le Génie militaire à réaliser des infrastructures stratégiques."
-   ],
-   "src": "Bénin Web TV / Sika Finance",
-   "url": "https://beninwebtv.bj/niger-budget-2027-hausse-3429-milliards-fcfa/"
-  },
-  {
-   "id": "gaza-isf",
+   "id": "sarov",
    "cat": "Monde",
-   "lieu": "Gaza",
-   "lat": 31.5,
-   "lon": 34.47,
-   "img": "diplomatie",
-   "titre": "Gaza : la force internationale de stabilisation veut déployer 500 soldats d'ici 60 jours",
-   "chapo": "Le général américain Jasper Jeffers annonce un premier contingent, notamment marocain, kosovar et albanais ; aucun soldat américain ne sera déployé à Gaza, selon Washington.",
+   "lieu": "Sarov, Russie",
+   "lat": 54.93,
+   "lon": 43.32,
+   "img": "helico",
+   "photo": "Sarov Russia nuclear center",
+   "titre": "Russie : cinq morts dans un accident au principal centre de recherche nucléaire, à Sarov",
+   "chapo": "L'incident a provoqué un incendie vite maîtrisé. Les autorités assurent qu'il n'y a eu aucun rejet radioactif ni menace pour la population.",
    "texte": [
-    "Le commandant de la Force internationale de stabilisation (ISF), le général de division américain Jasper Jeffers, a indiqué jeudi que la force déploierait jusqu'à 500 personnels dans les 60 jours, dans une zone de Gaza contrôlée par l'armée israélienne. Le Maroc, le Kosovo et l'Albanie figurent parmi les contributeurs ; Arab News cite aussi l'Égypte et la Jordanie. Le général a donné peu de détails sur la composition du premier contingent.",
-    "Washington précise que, bien que l'ISF soit sous commandement américain, aucune force américaine ne sera déployée à Gaza. Le même jour, à Riyad, des débris d'un missile de croisière intercepté, attribué par les autorités saoudiennes aux Houthis du Yémen, ont touché une tour de bureaux et blessé quatre personnes, selon AP."
+    "Cinq employés du Centre nucléaire fédéral russe (RFNC-VNIIEF), à Sarov, ont été tués dans un incident qui a déclenché un incendie, rapidement éteint, selon le ministère russe des Situations d'urgence. Celui-ci a évoqué une « situation anormale » sur un site industriel non nucléaire, dont la cause restait inexpliquée.",
+    "L'exploitant du centre a ensuite indiqué qu'une charge de poudre avait détoné d'elle-même dans un atelier expérimental qui fabrique des munitions conventionnelles. Selon le centre, l'incident s'est produit dans la soirée du 3 décembre ; certains médias le situent vendredi. Rosatom affirme que le site continue de fonctionner normalement et qu'il n'y a eu aucun rejet radioactif. Les autorités russes n'ont pas établi de lien avec les attaques de drones ukrainiens signalées le même jour."
    ],
-   "src": "Al Jazeera / AP / Military Times",
-   "url": "https://aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
-   "photo": "Gaza City"
+   "src": "AP / CBS News / RFE/RL",
+   "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+   "date": "2026-12-04T09:14Z"
   },
   {
    "id": "ormuz",
@@ -363,7 +214,159 @@
    ],
    "src": "Reuters via ThePrint / CBS News",
    "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/",
-   "photo": "Strait of Hormuz"
+   "photo": "Strait of Hormuz",
+   "date": "2026-12-04T09:00Z"
+  },
+  {
+   "id": "gambie",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Banjul, Gambie",
+   "lat": 13.45,
+   "lon": -16.58,
+   "img": "diplomatie",
+   "titre": "Gambie : veille de présidentielle sous haute surveillance, Adama Barrow vise un troisième mandat",
+   "chapo": "Silence électoral ce vendredi : 1 146 474 électeurs sont appelés aux urnes samedi 5 décembre dans 1 773 bureaux de vote, en un seul tour ; les résultats sont attendus dès le lendemain.",
+   "texte": [
+    "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
+    "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
+    "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
+    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent. Dans les derniers jours, des échauffourées ont éclaté dans le sud de Banjul lorsque des cortèges rivaux se sont croisés ; les deux principaux partis ont appelé leurs partisans au calme et les forces de sécurité ont renforcé leur présence dans la capitale.",
+    "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin.",
+    "La CEDEAO a déployé une mission d'observation de 66 membres, dirigée par l'ancien Premier ministre cap-verdien José Ulisses Correia e Silva, qui a appelé candidats et militants à respecter le pacte de paix ; elle a aussi remis 480 000 dollars à la Commission électorale indépendante et à d'autres institutions. L'Union africaine envoie 40 observateurs, conduits par l'ancienne présidente du Malawi Joyce Banda."
+   ],
+   "src": "APA News / allAfrica / CNBC Africa (Reuters)",
+   "url": "https://allafrica.com/stories/202612040370.html",
+   "photo": "Banjul Arch 22",
+   "date": "2026-12-04T09:00Z"
+  },
+  {
+   "id": "beach-soccer-can",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Saly, Sénégal",
+   "lat": 14.45,
+   "lon": -17.02,
+   "img": "football",
+   "photo": "Saly Senegal beach",
+   "date": "2026-12-04T09:00Z",
+   "titre": "CAN de beach soccer : le Sénégal, tenant du titre, défie l'Angola en demi-finale à Saly",
+   "chapo": "Les deux finalistes seront qualifiés pour la Coupe du monde 2027. Le Maroc affronte le Mozambique dans l'autre demi-finale.",
+   "texte": [
+    "Pays hôte et tenant du titre, le Sénégal a remporté ses trois matchs du groupe A, dont une victoire 2-1 sur le Mozambique, avec 14 buts marqués et 5 encaissés. Il affronte ce vendredi l'Angola, qui dispute sa première CAN et s'est qualifié dans le groupe B en battant notamment la Mauritanie (5-4) et le Malawi. Une victoire offrirait aux Lions une sixième finale consécutive et un billet pour le Mondial.",
+    "Le sélectionneur Ngalla Sylla et le capitaine Al Seyni Ndiaye appellent à la prudence face à l'Angola. L'autre demi-finale oppose le Maroc au Mozambique ; la Mauritanie et le Ghana se disputent la 5e place."
+   ],
+   "src": "Senego / Sport News Africa / Madar",
+   "url": "https://senego.com/can-de-beach-soccer-les-lions-affrontent-langola-en-demi-finale-ce-vendredi_2031444.html"
+  },
+  {
+   "id": "obasanjo",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Kano, Nigeria",
+   "lat": 12.0,
+   "lon": 8.52,
+   "img": "diplomatie",
+   "photo": "Olusegun Obasanjo",
+   "titre": "Nigeria : Obasanjo soutient le ticket Obi-Kwankwaso et appelle Tinubu et Atiku à se retirer",
+   "chapo": "L'ancien président apporte son appui à Peter Obi et Rabiu Musa Kwankwaso, sous la bannière du Nigeria Democratic Congress, en vue de la présidentielle de 2027.",
+   "texte": [
+    "L'ancien président nigérian Olusegun Obasanjo a annoncé vendredi 4 décembre son soutien à Peter Obi, candidat du Nigeria Democratic Congress (NDC), avec Rabiu Musa Kwankwaso comme colistier, pour l'élection présidentielle de 2027. Il a appelé les Nigérians à juger les deux hommes sur leurs mérites plutôt que sur leur origine et plaidé pour une meilleure inclusion politique du Sud-Est.",
+    "Olusegun Obasanjo a également exhorté le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions présidentielles. Les médias nigérians divergent sur la forme de l'annonce : vidéo diffusée dans l'émission matinale d'Arise TV, déclaration à la presse ou lettre ouverte. La veille, il avait été reçu à Kano par Rabiu Musa Kwankwaso, qui l'a conduit vendredi matin au palais de l'émir."
+   ],
+   "src": "Tribune / Naija News / New Telegraph",
+   "url": "https://tribuneonlineng.com/breaking-obasanjo-endorses-peter-obi-south-east-presidency-in-2027/",
+   "date": "2026-12-04T07:22Z"
+  },
+  {
+   "id": "fed",
+   "cat": "Économie",
+   "lieu": "New York, États-Unis",
+   "lat": 40.7,
+   "lon": -74.0,
+   "img": "bourse",
+   "titre": "Bitcoin au plus bas depuis deux ans, Wall Street termine en ordre dispersé",
+   "chapo": "La crainte pour le chiffrement fait plonger les cryptomonnaies ; le Dow Jones cède 0,20 %, le Nasdaq 100 gagne 0,89 %, porté par les puces et la cybersécurité.",
+   "texte": [
+    "Le bitcoin est tombé jeudi à son plus bas depuis deux ans, avec un plus bas en séance de 50 785 dollars avant de revenir vers 52 400 dollars. En cause : l'appel de la NSA, le 2 décembre, à accélérer le passage au chiffrement post-quantique, et la crainte que l'IA et l'informatique quantique affaiblissent un jour la cryptographie du bitcoin. Le Centre national de cybersécurité britannique et Coinbase estiment toutefois qu'il n'y a aucune menace immédiate.",
+    "Les agences américaines ont précisé que ces découvertes ne représentent pas une menace « immédiate et généralisée » et que l'avertissement vise les systèmes liés à la sécurité nationale, pas le bitcoin ni les autres cryptomonnaies. La baisse a été amplifiée par des ventes de grands détenteurs et le projet de Metaplanet de céder une partie de ses avoirs ; vendredi matin, le bitcoin s'échangeait vers 51 500 dollars (−2,7 %, CoinDesk), selon AP.",
+    "À la clôture, selon Reuters, le Dow Jones a cédé 0,20 % à 51 156,87 points, tandis que le S&P 500 a pris 0,06 % à 7 405,98 points et le Nasdaq 100 0,89 % à 27 611 points, avant les chiffres de l'emploi américain de novembre. AMD (+7,1 %) et Micron (+5,8 %) ont mené les puces ; Palo Alto Networks, Zscaler et CrowdStrike ont pris 14 % et Cloudflare 13 %. Strategy a chuté de 16 % et Coinbase de 10 %.",
+    "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
+   ],
+   "src": "Boursorama (Reuters) / Al Jazeera / BNN Bloomberg (AP)",
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
+   "photo": "New York Stock Exchange",
+   "date": "2026-12-04T06:48Z"
+  },
+  {
+   "id": "ghana-cyberattaque",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Accra, Ghana",
+   "lat": 5.56,
+   "lon": -0.2,
+   "img": "finance",
+   "photo": "Bank of Ghana Accra",
+   "titre": "Ghana : huit banques toujours hors ligne après les cyberattaques, Interpol associé à l'enquête",
+   "chapo": "La Banque du Ghana ne fixe aucune date pour lever les plafonds de transactions ; selon elle, l'argent volé sort du pays via des vendeurs de stablecoins non agréés.",
+   "texte": [
+    "Les cyberattaques visant des banques et des services de mobile money ghanéens ont commencé vers le 27 novembre. Jeudi 3 décembre, huit banques commerciales restaient hors ligne, selon le ministre des Communications devant le Parlement, qui ne les a pas nommées. La Banque du Ghana, qui a abaissé les plafonds quotidiens de transactions, n'a donné aucune date pour les lever ; un de ses responsables évoque une échéance allant de vendredi à une semaine, sans engagement.",
+    "Elhanan Owureku Asare, chef du département fintech et innovation de la banque centrale, affirme que les fonds volés quittent le pays par l'intermédiaire de vendeurs de stablecoins non agréés et qu'Interpol participe à la traque. Ni la police ghanéenne ni Interpol ne l'avaient confirmé publiquement vendredi matin, et le site de la Banque du Ghana ne publiait rien de nouveau sur les plafonds. Six personnes ont été interpellées ; selon la banque centrale, les établissements financiers ont perdu de l'argent mais aucun client ne perdra ses fonds, et certains acteurs ont subi plus de 200 000 tentatives d'intrusion en une journée."
+   ],
+   "src": "3News / News Ghana",
+   "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline",
+   "date": "2026-12-04T06:00Z"
+  },
+  {
+   "id": "accra-reset",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Accra, Ghana",
+   "lat": 5.6,
+   "lon": -0.19,
+   "img": "finance",
+   "photo": "John Mahama",
+   "titre": "Sommet d'Accra : Mahama, Obasanjo et Dangote plaident pour une Afrique qui se finance elle-même",
+   "chapo": "Le président ghanéen promeut son initiative « Accra Reset » ; le Ghana prévoit de mobiliser 10 milliards de dollars de ressources propres à partir de 2027.",
+   "texte": [
+    "Réunis jeudi 3 décembre à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé une série de protocoles d'accord dans ce cadre. L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États à mobiliser leurs ressources intérieures.",
+    "« Dans trop de pays, les paiements d'intérêts absorbent des ressources dont la santé et l'éducation ont besoin de toute urgence », a déclaré John Mahama. Le Ghana prévoit d'investir 10 milliards de dollars de fonds propres dans un programme économique à partir de 2027 ; la durée du programme varie selon les sources (quatre ou cinq ans)."
+   ],
+   "src": "allAfrica / 3News",
+   "url": "https://allafrica.com/stories/202612040128.html",
+   "date": "2026-12-04T06:00Z"
+  },
+  {
+   "id": "nba-heat",
+   "cat": "Sport",
+   "lieu": "Miami, États-Unis",
+   "lat": 25.78,
+   "lon": -80.19,
+   "img": "basket",
+   "photo": "Kaseya Center Miami",
+   "date": "2026-12-04T05:00Z",
+   "titre": "NBA : Giannis Antetokounmpo (29 points) mène la remontée du Heat face à Washington",
+   "chapo": "Miami, mené de 16 points, s'est imposé 125-121. Cleveland et Portland ont aussi gagné dans la nuit de jeudi à vendredi.",
+   "texte": [
+    "Giannis Antetokounmpo a compilé 29 points et 13 rebonds pour Miami, vainqueur 125-121 des Wizards après avoir été mené de 16 points ; Klay Thompson a ajouté 18 points, Kyshawn George en a inscrit 28 pour Washington.",
+    "Cleveland a mis fin à une série de quatre défaites en battant Chicago 116-104 (22 points pour Jarrett Allen et Donovan Mitchell) ; James Harden, côté Bulls, a franchi la barre des 9 000 passes décisives en carrière. Portland a dominé Utah 118-109 grâce à Deni Avdija (27 points, 10 passes) et Scoot Henderson (26 points)."
+   ],
+   "src": "NBA.com / CBS Sports",
+   "url": "https://www.nba.com/game/was-vs-mia-0022600337"
+  },
+  {
+   "id": "nigeria-borno",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Maiduguri, Nigeria",
+   "lat": 11.85,
+   "lon": 13.16,
+   "img": "refugies",
+   "photo": "Maiduguri Borno State",
+   "date": "2026-12-04T05:00Z",
+   "titre": "Nigeria : 11 morts dans des attaques de Boko Haram dans les États de Borno et Zamfara",
+   "chapo": "Des maisons ont été incendiées ; l'armée a lancé des opérations dans les deux États, selon le Daily Trust.",
+   "texte": [
+    "Selon le Daily Trust, cité dans les revues de presse nigérianes de vendredi, des attaques attribuées à Boko Haram ont tué 11 personnes et détruit des habitations dans les États de Borno et de Zamfara ; les troupes ont lancé des opérations dans ces deux États. Le même quotidien publie un rapport de renseignement décrivant les tueries de la zone de Borgu, dans l'État du Niger, comme des attaques coordonnées contre des communautés kambari.",
+    "Sur le plan politique, la commission électorale INEC pourrait laisser sur les bulletins les noms des candidats qui se retireraient après la date limite légale, selon The Punch, au lendemain du soutien d'Olusegun Obasanjo au ticket Obi-Kwankwaso."
+   ],
+   "src": "OsunDefender / The Fellow Press (revues de presse)",
+   "url": "https://osundefender.com/nigerian-newspaper-review-friday-december-4-2026/"
   },
   {
    "id": "burkina-itie",
@@ -381,229 +384,193 @@
    ],
    "src": "Financial Afrik / APA News / Benin Web TV",
    "url": "https://www.financialafrik.com/2026/12/03/mines-le-burkina-faso-se-retire-de-litie-sur-fond-de-divergences/",
-   "photo": "Burkina Faso gold mine"
+   "photo": "Burkina Faso gold mine",
+   "date": "2026-12-04T02:21Z"
   },
   {
-   "id": "gambie",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Banjul, Gambie",
-   "lat": 13.45,
-   "lon": -16.58,
-   "img": "diplomatie",
-   "titre": "Gambie : les électeurs aux urnes samedi, Adama Barrow brigue un troisième mandat",
-   "chapo": "Silence électoral ce vendredi : 1 146 474 électeurs sont appelés aux urnes samedi 5 décembre dans 1 773 bureaux de vote, en un seul tour ; les résultats sont attendus dès le lendemain.",
+   "id": "tchad-am-timan",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T01:00Z",
+   "lieu": "Am-Timan, Tchad",
+   "lat": 10.98,
+   "lon": 20.28,
+   "img": "ville-nuit",
+   "photo": "Am Timan Chad",
+   "titre": "Salamat : un cambriolage nocturne tourne à la bagarre au couteau à Am-Timan",
+   "chapo": "Un homme s'est introduit vers 2 heures du matin dans une concession du quartier Al-Kessé ; une rixe au couteau a suivi avec le propriétaire.",
    "texte": [
-    "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
-    "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
-    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent. Dans les derniers jours, des échauffourées ont éclaté dans le sud de Banjul lorsque des cortèges rivaux se sont croisés ; les deux principaux partis ont appelé leurs partisans au calme et les forces de sécurité ont renforcé leur présence dans la capitale.",
-    "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin.",
-    "La CEDEAO a déployé une mission d'observation de 66 membres, dirigée par l'ancien Premier ministre cap-verdien José Ulisses Correia e Silva, qui a appelé candidats et militants à respecter le pacte de paix ; elle a aussi remis 480 000 dollars à la Commission électorale indépendante et à d'autres institutions. L'Union africaine envoie 40 observateurs, conduits par l'ancienne présidente du Malawi Joyce Banda."
+    "Dans la nuit de jeudi à vendredi 4 décembre, vers 2 heures (heure locale), un individu s'est introduit dans une concession du quartier Al-Kessé à Am-Timan, chef-lieu de la province du Salamat, rapporte Alwihda Info.",
+    "Surpris par le propriétaire, l'intrus s'est battu avec lui au couteau. Le bilan détaillé n'est pas précisé dans les éléments disponibles."
    ],
-   "src": "Africa Center / AP / allAfrica",
-   "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/",
-   "photo": "Banjul Arch 22"
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
   },
   {
-   "id": "mondial-u17",
-   "cat": "Sport",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Doha, Qatar",
-   "lat": 25.29,
-   "lon": 51.53,
-   "img": "but",
-   "titre": "Mondial U17 : le Mali mène 2-0 face au Venezuela à la pause, le Sénégal défie ensuite la Grèce",
-   "chapo": "Derniers représentants africains au Qatar, les Aiglons menaient 2-0 à la mi-temps de leur huitième de finale grâce à Kamissoko et Niang ; les Lionceaux affrontent ensuite la Grèce.",
-   "texte": [
-    "Jeudi 3 décembre à Doha, le Brésil a éliminé le Maroc (2-0) en huitièmes de finale de la Coupe du monde U17 : Caramico a ouvert le score à la 74e minute et Rodrigo Junior a doublé la mise à la 89e. Le Brésil affrontera l'Italie au tour suivant.",
-    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Mali, qui a gagné ses quatre matchs au Qatar, affronte le Venezuela, invaincu, sur l'Aspire Zone (coup d'envoi 13 h GMT). Ismail Kamissoko (30e) puis Yaya Niang (42e), sur une passe de Djigui Koïta, ont donné deux buts d'avance aux Aiglons à la mi-temps, selon Foot Africa ; le score final n'était pas encore confirmé par nos sources. Le Sénégal, vainqueur de l'Australie (2-0), joue ensuite la Grèce. Le vainqueur de Mali-Venezuela retrouvera celui de Grèce-Sénégal en quarts, le 7 décembre."
-   ],
-   "src": "Foot Africa / Sport News Africa / Afrik.com",
-   "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-mali-mene-face-au-venezuela-a-la-mi-temps-2-0-1439846",
-   "photo": "Aspire Zone Doha stadium"
-  },
-  {
-   "id": "thiaroye",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Thiaroye, Sénégal",
-   "lat": 14.75,
-   "lon": -17.38,
-   "img": "memoire",
-   "titre": "Thiaroye, 82 ans après : Dakar demande à la France d'ouvrir ses archives",
-   "chapo": "Le président Bassirou Diomaye Faye a présidé la commémoration du massacre des tirailleurs.",
-   "texte": [
-    "Le Sénégal a marqué le 82e anniversaire du massacre de Thiaroye, où des tirailleurs africains furent tués par l'armée coloniale française en 1944.",
-    "Le chef de l'État a demandé à la France d'ouvrir ses archives sur cet épisode."
-   ],
-   "src": "Afrik.com",
-   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une",
-   "photo": "Thiaroye"
-  },
-  {
-   "id": "senegal-fmi",
-   "cat": "Économie",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Dakar, Sénégal",
-   "lat": 14.69,
-   "lon": -17.44,
+   "id": "tchad-douanes-kondol",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
    "img": "finance",
-   "titre": "Sénégal : les créanciers officiels s'organisent, étape vers un nouveau programme du FMI",
-   "chapo": "La formation d'un comité de créanciers est une condition clé pour un nouveau prêt.",
+   "photo": "N'Djamena Chad",
+   "titre": "Tchad : Neldji Ismael Kondol prend la tête des douanes et promet des réformes « sans complaisance »",
+   "chapo": "Nommé par décret du 2 décembre, le nouveau directeur général des douanes et droits indirects a pris ses fonctions ce vendredi 4 décembre à N'Djamena.",
    "texte": [
-    "Les créanciers officiels du Sénégal ont formé un comité la semaine dernière, selon Reuters, cité par la presse sénégalaise. C'est une étape clé vers l'obtention d'un nouveau programme de prêt du Fonds monétaire international."
+    "Par décret du 2 décembre 2026, Neldji Ismael Kondol a été nommé directeur général des douanes du Tchad, avec Ousmane Mahamadine Kessou comme directeur général adjoint, selon Alwihda Info.",
+    "Installé ce vendredi 4 décembre, le nouveau patron des douanes a présenté une feuille de route axée sur la rigueur et la performance, et s'est engagé à réformer l'administration douanière « sans complaisance ». Il en était jusqu'ici le directeur général adjoint et avait notamment pris part, à la mi-octobre, à un atelier sur le plan de modernisation des douanes."
    ],
-   "src": "Afrik.com",
-   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une",
-   "photo": "International Monetary Fund headquarters"
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-sengage-a-reformer-les-douanes-sans-complaisance/"
   },
   {
-   "id": "premier-league",
+   "id": "rdc-kakina",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "Kisangani, RD Congo",
+   "lat": 0.5153,
+   "lon": 25.191,
+   "img": "sante",
+   "photo": "Kisangani Congo",
+   "titre": "RDC : le footballeur Shekinah Kakina meurt après un malaise en plein match à Kisangani",
+   "chapo": "Le joueur de Ligue 2 de la Linafoot s'est effondré pendant une rencontre jeudi 3 décembre à Kisangani et n'a pas survécu.",
+   "texte": [
+    "Shekinah Kakina N'Simba, joueur évoluant en Ligue 2 de la Linafoot, est décédé jeudi 3 décembre 2026 après un malaise survenu en plein match à Kisangani, rapporte Radio Okapi.",
+    "Par ailleurs, en sport, l'équipe féminine de handball de la RDC a battu le Maroc et s'est qualifiée pour les quarts de finale de la CAN Handball Dames 2026, selon la même source."
+   ],
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/2026/12/04/actualite/sport/linafoot-ligue-2-le-joueur-shekinah-kakina-meurt-apres-un-malaise-en"
+  },
+  {
+   "id": "mauritanie",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Bargny, Sénégal",
+   "lat": 14.7,
+   "lon": -17.23,
+   "img": "pirogue",
+   "titre": "Drame de Bargny : un dernier convoi de 399 rescapés rapatrié de Mauritanie",
+   "chapo": "Le troisième et dernier convoi depuis la Mauritanie devait arriver dans la nuit de jeudi à vendredi ; Dakar prépare aussi le retour d'environ 2 800 Sénégalais bloqués à Dakhla.",
+   "texte": [
+    "Selon Ndarinfo, un troisième et dernier convoi devait ramener de Mauritanie 399 rescapés, dont 125 originaires de Bargny, dans la nuit de jeudi à vendredi. Au total, 667 personnes auront été rapatriées, dont 233 de Bargny. Pour les Sénégalais bloqués à Dakhla, au Maroc, un fonds d'urgence a été créé et un retour par bus est en préparation, selon le ministère des Affaires étrangères ; aucune date de départ n'a été communiquée.",
+    "En visite à Bargny mercredi, le Premier ministre Ahmadou Al Aminou Lô a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc, répartis dans trois centres d'hébergement. Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles passent en priorité. Il a aussi promis un durcissement des poursuites contre les réseaux de passeurs.",
+    "Selon le maire de Bargny, 125 migrants ont été rapatriés mardi et 143 autres sont arrivés à Dakar mercredi ; 399 sont attendus ce jeudi. Trois Sénégalais hospitalisés à Dakhla sont décédés.",
+    "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère.",
+    "Selon un rapport du consul général daté du 2 décembre, environ 2 800 Sénégalais, majoritairement originaires de Bargny, sont hébergés dans trois centres d'accueil de la région de Dakhla, et 35 blessés sont soignés à l'hôpital régional. En raison du drame, le président Bassirou Diomaye Faye a annulé son déplacement à Doha ; son voyage à Abou Dhabi, du 7 au 10 décembre, est maintenu. Les chiffres de rescapés et de disparus varient selon les sources."
+   ],
+   "src": "Ndarinfo / Senego",
+   "url": "https://www.ndarinfo.com/Bargny-un-dernier-convoi-de-399-rescapes-rapatrie-de-Mauritanie_a47426.html",
+   "photo": "Senegal fishing pirogue",
+   "date": "2026-12-03T22:00Z"
+  },
+  {
+   "id": "tchad-youyi",
    "cat": "Sport",
-   "lieu": "Londres, Angleterre",
-   "lat": 51.5,
-   "lon": -0.12,
-   "img": "but",
-   "titre": "Premier League : Arsenal accroché à Brentford mais toujours leader",
-   "chapo": "Les Gunners comptent 30 points après 13 journées, devant Manchester City (26) et Liverpool (25).",
+   "pays": "Tchad",
+   "zone": "Afrique centrale",
+   "date": "2026-12-03T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "football",
+   "photo": "N'Djamena stadium Chad",
+   "titre": "Coupe de Youyi 2026 : le sport au service de l'amitié sino-tchadienne",
+   "chapo": "La troisième édition de la Coupe de Youyi s'est tenue jeudi 3 décembre à N'Djamena, en présence du ministre de la Jeunesse et des Sports.",
    "texte": [
-    "Arsenal a concédé le nul 1-1 sur la pelouse de Brentford mercredi. Manchester City a battu Leeds 2-0 et Liverpool s'est imposé 2-1 face à Sunderland à Anfield.",
-    "Chelsea a dominé Crystal Palace 2-1, Aston Villa a battu Everton sur le même score, tandis que Bournemouth et Brighton se sont quittés sur un 0-0."
+    "La 3e édition de la Coupe de Youyi (« amitié » en chinois) s'est déroulée le 3 décembre à N'Djamena, en présence du chargé d'affaires de l'ambassade de Chine, Qiu Xianming, et du ministre tchadien de la Jeunesse et des Sports, selon Alwihda Info.",
+    "L'événement est présenté comme une vitrine de la coopération entre la Chine et le Tchad par le sport."
    ],
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/premier-league-table",
-   "photo": "Emirates Stadium Arsenal"
-  },
-  {
-   "id": "wembanyama",
-   "cat": "Sport",
-   "lieu": "San Antonio, États-Unis",
-   "lat": 29.4,
-   "lon": -98.5,
-   "img": "basket",
-   "titre": "NBA : Wembanyama (34 points) porte San Antonio face à Toronto",
-   "chapo": "Les Spurs se sont imposés 120-109, avec aussi 31 points de Dylan Harper.",
-   "texte": [
-    "Le Français Victor Wembanyama a inscrit 34 points et Dylan Harper 31 pour mener la remontée de San Antonio contre les Raptors.",
-    "Dans les autres matchs de la nuit, Philadelphie a battu Denver 119-103, Boston a dominé Charlotte 105-99 et Orlando, mené de 17 points, s'est imposé 104-96 à Dallas."
-   ],
-   "src": "CBS Sports",
-   "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/",
-   "photo": "Victor Wembanyama"
-  },
-  {
-   "id": "caf-ldc",
-   "cat": "Sport",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Nouadhibou, Mauritanie",
-   "lat": 20.95,
-   "lon": -17.03,
-   "img": "but",
-   "titre": "Ligue des champions CAF : Nouadhibou et Horoya ramènent un nul de leur premier match",
-   "chapo": "Les deux clubs ouest-africains ont fait 0-0, à Luanda et à Omdurman. Ils reçoivent ce dimanche.",
-   "texte": [
-    "Le FC Nouadhibou (Mauritanie) a obtenu le nul 0-0 face à Petro de Luanda, et le Horoya (Guinée) a fait de même contre Al Hilal Omdurman, lors de la première journée de la phase de groupes.",
-    "Dimanche 6 décembre, Nouadhibou reçoit l'Espérance de Tunis, victorieuse 3-0 de Wiliete, et le Horoya accueille Pyramids FC."
-   ],
-   "src": "Sport News Africa",
-   "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-   "photo": "Nouadhibou"
-  },
-  {
-   "id": "f1-abu-dhabi",
-   "cat": "Sport",
-   "lieu": "Abu Dhabi, Émirats arabes unis",
-   "lat": 24.47,
-   "lon": 54.6,
-   "img": "formule1",
-   "titre": "F1 : dernier Grand Prix à Abu Dhabi, Antonelli déjà champion du monde",
-   "chapo": "La saison s'achève ce week-end à Yas Marina. Les deux titres sont attribués, la 3e place reste à jouer.",
-   "texte": [
-    "Kimi Antonelli, sacré champion du monde, aborde la finale avec 427 points, et Mercedes a déjà remporté le titre des constructeurs.",
-    "La lutte pour la troisième place du championnat pilotes est serrée : George Russell compte 282 points, Lewis Hamilton 275 et Lando Norris 274. La course a lieu dimanche 6 décembre."
-   ],
-   "src": "ESPN",
-   "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-   "photo": "Yas Marina Circuit"
-  },
-  {
-   "id": "elnino",
-   "cat": "Climat",
-   "lieu": "Genève, Suisse",
-   "lat": 46.2,
-   "lon": 6.1,
-   "img": "secheresse",
-   "titre": "El Niño devrait durer jusqu'en mars, l'ONU alerte sur la famine dans la Corne de l'Afrique",
-   "chapo": "Prévision de l'Organisation météorologique mondiale.",
-   "texte": [
-    "L'agence météo de l'ONU prévoit que l'épisode El Niño se prolonge jusqu'en mars. Le secrétaire général des Nations unies met en garde contre un risque de famine dans la Corne de l'Afrique."
-   ],
-   "src": "US News",
-   "url": "https://www.usnews.com/news/world",
-   "photo": "Somalia drought"
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/coupe-de-youyi-2026-le-sport-au-service-de-lamitie-entre-la-chine-et-le-tchad-3/"
   }
  ],
  "videos": [
   {
-   "id": "naufrage",
-   "article": "mauritanie",
-   "cat": "Afrique de l'Ouest",
-   "titre": "Bargny : le retour des Sénégalais bloqués à Dakhla",
+   "id": "emploi",
+   "article": "emploi-us",
+   "cat": "Économie",
+   "titre": "États-Unis : l'emploi recule, Wall Street vacille",
    "plans": [
     {
-     "img": "diplomatie",
-     "key": "v7a",
-     "legende": "Le Premier ministre à Bargny",
-     "texte": "Mercredi, le Premier ministre Ahmadou Al Aminou Lô s'est rendu à Bargny, endeuillée par le naufrage d'une pirogue au large de la Mauritanie. Il a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc.",
-     "photo": "Bargny Senegal"
+     "img": "capitole",
+     "key": "v18a",
+     "photo": "Bureau of Labor Statistics building Washington",
+     "legende": "6 000 emplois détruits en novembre",
+     "texte": "Selon le Bureau des statistiques du travail, l'économie américaine a perdu 6 000 emplois non agricoles en novembre, alors que les économistes attendaient jusqu'à 90 000 créations. Les mois précédents ont été révisés en baisse."
     },
     {
-     "img": "route",
-     "key": "v7b",
-     "legende": "Les malades et les mineurs d'abord",
-     "texte": "Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles rentreront en priorité. 125 migrants ont été rapatriés mardi, 143 mercredi, et 399 sont attendus ce jeudi à Dakar.",
-     "photo": "Dakhla Morocco"
+     "img": "finance",
+     "key": "v18b",
+     "photo": "Marriner S. Eccles Federal Reserve Board Building",
+     "legende": "Le chômage recule à 4,0 %",
+     "texte": "Le taux de chômage a reculé à 4,0 %, contre 4,1 % en octobre. La Réserve fédérale se réunit les 8 et 9 décembre ; les marchés anticipaient une hausse de taux d'un quart de point."
     },
     {
-     "img": "sante",
-     "key": "v7c",
-     "legende": "Trois morts à l'hôpital de Dakhla",
-     "texte": "Selon le maire de Bargny, trois Sénégalais hospitalisés à Dakhla sont décédés. Après le naufrage, les autorités parlent de 224 disparus.",
-     "photo": "Dakhla hospital Morocco"
-    },
-    {
-     "img": "pirogue",
-     "key": "v7d",
-     "legende": "Les passeurs dans le viseur",
-     "texte": "Le gouvernement promet des poursuites renforcées contre les réseaux de passeurs. Un reportage DTV Infos.",
-     "photo": "Senegal fishing pirogue"
+     "img": "bourse",
+     "key": "v18c",
+     "photo": "New York Stock Exchange facade",
+     "legende": "La tech plonge à Wall Street",
+     "texte": "À l'ouverture, le Nasdaq Composite perdait 1,48 % et le S&P 500 0,77 %, tandis que le Dow Jones gagnait 0,22 %. Les valeurs des semi-conducteurs chutaient de près de 6 %. Un reportage DTV Infos."
     }
    ]
   },
   {
-   "id": "obasanjo",
-   "article": "obasanjo",
-   "cat": "Afrique de l'Ouest",
-   "titre": "Nigeria : Obasanjo choisit Obi et Kwankwaso",
+   "id": "tchad-douanes",
+   "article": "tchad-douanes-kondol",
+   "cat": "Afrique centrale",
+   "titre": "Tchad : un nouveau patron pour les douanes",
    "plans": [
     {
-     "img": "diplomatie",
-     "key": "v13a",
-     "legende": "Obasanjo entre dans la course de 2027",
-     "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027.",
-     "photo": "Olusegun Obasanjo"
+     "img": "finance",
+     "key": "tchad-douanes-1",
+     "photo": "N'Djamena Chad",
+     "legende": "N'Djamena : relève à la tête des douanes",
+     "texte": "Au Tchad, Neldji Ismael Kondol a été nommé directeur général des douanes par décret du 2 décembre 2026, avec Ousmane Mahamadine Kessou comme adjoint."
     },
     {
-     "img": "capitole",
-     "key": "v13b",
-     "legende": "Tinubu et Atiku appelés à se retirer",
-     "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites.",
-     "photo": "Abuja Presidential Villa Aso Rock"
+     "img": "conteneurs",
+     "key": "tchad-douanes-2",
+     "photo": "Chad customs border post",
+     "legende": "Rigueur et performance au programme",
+     "texte": "Installé ce vendredi 4 décembre, il a présenté une feuille de route axée sur la rigueur et la performance, et promet de réformer les douanes sans complaisance."
     },
     {
-     "img": "ville-nuit",
-     "key": "v13c",
-     "legende": "Une visite à Kano",
-     "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos.",
-     "photo": "Kano Nigeria city"
+     "img": "route",
+     "key": "tchad-douanes-3",
+     "photo": "Chad road truck",
+     "legende": "Un ancien adjoint promu",
+     "texte": "Il était jusqu'ici directeur général adjoint et avait participé en octobre à un atelier sur la modernisation des douanes. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "u17",
+   "article": "mondial-u17",
+   "cat": "Sport",
+   "titre": "Mondial U17 : le Mali en quarts, le Sénégal en tête",
+   "plans": [
+    {
+     "img": "but",
+     "key": "v17a",
+     "photo": "Aspire Zone Doha stadium",
+     "legende": "Le Mali bat le Venezuela 2-0",
+     "texte": "Vendredi à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, Yaya Niang a doublé la mise à la 42e."
+    },
+    {
+     "img": "football",
+     "key": "v17b",
+     "photo": "Mali national football team",
+     "legende": "Réduits à dix, les Aiglonnets tiennent",
+     "texte": "Un joueur malien a été expulsé à la 64e minute, après un second carton jaune. Le Mali a tenu jusqu'au bout et reste invaincu au Qatar, avec cinq victoires."
+    },
+    {
+     "img": "but",
+     "key": "v17c",
+     "photo": "Senegal national football team",
+     "legende": "Le Sénégal mène la Grèce à la pause",
+     "texte": "Dans l'autre huitième, le Sénégal menait la Grèce 1-0 à la mi-temps, grâce à une tête de Séga Fall Mbodji à la 18e minute. Le vainqueur affrontera le Mali en quarts. Un reportage DTV Infos."
     }
    ]
   },
@@ -637,31 +604,31 @@
    ]
   },
   {
-   "id": "u17",
-   "article": "mondial-u17",
-   "cat": "Sport",
-   "titre": "Mondial U17 : le Sénégal et le Mali pour l'Afrique",
+   "id": "obasanjo",
+   "article": "obasanjo",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Nigeria : Obasanjo choisit Obi et Kwankwaso",
    "plans": [
     {
-     "img": "but",
-     "key": "v12a",
-     "legende": "Le Maroc éliminé par le Brésil",
-     "texte": "Jeudi à Doha, le Brésil a battu le Maroc 2-0 en huitièmes de finale de la Coupe du monde U17. Caramico a ouvert le score à la 74e minute, Rodrigo Junior a doublé la mise à la 89e.",
-     "photo": "Aspire Zone Doha stadium"
+     "img": "diplomatie",
+     "key": "v13a",
+     "legende": "Obasanjo entre dans la course de 2027",
+     "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027.",
+     "photo": "Olusegun Obasanjo"
     },
     {
-     "img": "football",
-     "key": "v12b",
-     "legende": "Les Lionceaux face à la Grèce",
-     "texte": "Ce vendredi, le Sénégal affronte la Grèce. En seizièmes, les Lionceaux avaient battu l'Australie 2-0, grâce à Sega Fall Mbodji et Ibrahima Dione.",
-     "photo": "Senegal national football team"
+     "img": "capitole",
+     "key": "v13b",
+     "legende": "Tinubu et Atiku appelés à se retirer",
+     "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites.",
+     "photo": "Abuja Presidential Villa Aso Rock"
     },
     {
-     "img": "but",
-     "key": "v12c",
-     "legende": "Les Aiglons face au Venezuela",
-     "texte": "Le Mali, vainqueur de la République dominicaine 4-1, joue lui aussi ses huitièmes ce vendredi, contre le Venezuela. Ce sont les deux derniers représentants africains. Un reportage DTV Infos.",
-     "photo": "Mali national football team"
+     "img": "ville-nuit",
+     "key": "v13c",
+     "legende": "Une visite à Kano",
+     "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos.",
+     "photo": "Kano Nigeria city"
     }
    ]
   },
@@ -693,35 +660,6 @@
      "photo": "Accra Ghana port"
     }
    ]
-  },
-  {
-   "id": "nvidia",
-   "article": "nvidia-10q",
-   "cat": "Économie",
-   "titre": "Nvidia fait plonger le Nasdaq",
-   "plans": [
-    {
-     "img": "bourse",
-     "key": "v16a",
-     "photo": "Nvidia headquarters Santa Clara",
-     "legende": "Nvidia chute d'environ 7 %",
-     "texte": "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer son rapport trimestriel auprès du gendarme boursier américain. L'action a reculé d'environ 7 % vendredi."
-    },
-    {
-     "img": "finance",
-     "key": "v16b",
-     "photo": "Colette Kress Nvidia",
-     "legende": "Plus de « diligence » sur les risques",
-     "texte": "Le 1er décembre, la directrice financière Colette Kress avait indiqué qu'il fallait davantage de diligence sur les informations relatives aux risques liées aux enquêtes en cours."
-    },
-    {
-     "img": "ia",
-     "key": "v16c",
-     "photo": "New York Stock Exchange trading floor",
-     "legende": "Wall Street ouvre en baisse",
-     "texte": "À l'ouverture, le S&P 500 cédait environ 0,6 à 0,7 % et le Nasdaq Composite 1,6 %, entre doutes sur les revenus d'OpenAI et 6 000 emplois détruits en novembre aux États-Unis. Un reportage DTV Infos."
-    }
-   ]
   }
  ],
  "journaux": [
@@ -748,17 +686,24 @@
   "resultats": [
    {
     "comp": "Coupe du monde U17, huitièmes de finale",
-    "date": "Jeudi 3 décembre",
-    "src": "Foot Mercato",
-    "url": "https://www.footmercato.net/live/5295214452864472550-bresil-u-17-vs-maroc-17",
+    "date": "3 et 4 décembre",
+    "src": "Wiwsport / Foot Africa",
+    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
     "matchs": [
+     [
+      "Mali",
+      2,
+      0,
+      "Venezuela"
+     ],
      [
       "Brésil",
       2,
       0,
       "Maroc"
      ]
-    ]
+    ],
+    "ao": true
    },
    {
     "comp": "NBA",
@@ -854,63 +799,6 @@
       2,
       1,
       "Atlético de Madrid"
-     ]
-    ]
-   },
-   {
-    "comp": "Ligue des champions CAF, 1re journée",
-    "date": "28 et 29 novembre",
-    "ao": true,
-    "src": "Sport News Africa",
-    "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
-    "matchs": [
-     [
-      "ES Tunis",
-      3,
-      0,
-      "Wiliete"
-     ],
-     [
-      "Petro de Luanda",
-      0,
-      0,
-      "FC Nouadhibou"
-     ],
-     [
-      "Young Africans",
-      0,
-      1,
-      "MC Alger"
-     ],
-     [
-      "Zamalek",
-      1,
-      0,
-      "Club Africain"
-     ],
-     [
-      "Renaissance Berkane",
-      4,
-      1,
-      "Colombe"
-     ],
-     [
-      "Simba",
-      2,
-      2,
-      "Orlando Pirates"
-     ],
-     [
-      "Pyramids FC",
-      2,
-      0,
-      "Maghreb Fès"
-     ],
-     [
-      "Al Hilal Omdurman",
-      0,
-      0,
-      "Horoya"
      ]
     ]
    },
@@ -1188,7 +1076,7 @@
    {
     "date": "Ven. 4 déc.",
     "comp": "Coupe du monde U17, huitièmes",
-    "affiche": "Mali – Venezuela (13 h GMT ; 2-0 à la mi-temps) · Sénégal – Grèce",
+    "affiche": "Sénégal – Grèce (14 h GMT ; Sénégal 1-0 à la pause), vainqueur contre le Mali en quarts le 7 décembre",
     "ao": true
    },
    {
@@ -1208,9 +1096,9 @@
     "affiche": "Toulouse – Paris Saint-Germain (20 h 45, heure de Paris)"
    },
    {
-    "date": "4 au 6 déc.",
+    "date": "5 et 6 déc.",
     "comp": "Formule 1",
-    "affiche": "Grand Prix d'Abu Dhabi, finale de la saison (course dimanche)"
+    "affiche": "Grand Prix d'Abu Dhabi : qualifications samedi, course dimanche"
    },
    {
     "date": "Sam. 5 déc.",
@@ -1237,12 +1125,52 @@
  },
  "direct": [
   {
+   "t": "2026-12-04T14:55Z",
+   "cat": "Sport",
+   "texte": "Mondial U17, coup de sifflet final : le Mali bat le Venezuela 2-0 (Kamissoko 30e, Niang 42e) malgré une expulsion à la 64e et se qualifie pour les quarts de finale.",
+   "article": "mondial-u17",
+   "src": "Wiwsport",
+   "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/"
+  },
+  {
+   "t": "2026-12-04T14:45Z",
+   "cat": "Sport",
+   "texte": "Mondial U17, mi-temps à Doha : le Sénégal mène 1-0 face à la Grèce en huitièmes de finale, grâce à Séga Fall Mbodji. Le vainqueur affrontera le Mali en quarts.",
+   "article": "mondial-u17",
+   "src": "Foot Africa",
+   "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-senegal-mene-face-a-la-grece-a-la-pause-1-0-1439900"
+  },
+  {
+   "t": "2026-12-04T14:40Z",
+   "cat": "Économie",
+   "texte": "Dix minutes après l'ouverture : Dow Jones +0,22 %, S&P 500 −0,77 %, Nasdaq Composite −1,48 % ; les valeurs des semi-conducteurs chutent de 5,96 %.",
+   "article": "emploi-us",
+   "src": "JBizNews",
+   "url": "https://jbiznews.com/stocks-open-mostly-lower-after-november-jobs-report-dow-jones-industrial-average-0-22-s-chip-stocks-drop-5-96/"
+  },
+  {
    "t": "2026-12-04T14:30Z",
    "cat": "Économie",
    "texte": "Ouverture de Wall Street : le S&P 500 recule de 0,6 % à 0,7 % et le Nasdaq Composite d'environ 1,6 %, le Dow Jones est proche de l'équilibre. Nvidia chute d'environ 7 %.",
    "article": "nvidia-10q",
    "src": "The Standard (Reuters) / Yahoo Finance",
    "url": "https://www.thestandard.com.hk/finance/article/350505/Nasdaq-SP-500-open-lower-as-Nvidia-falls-on-report-of-delayed-quarterly-filing"
+  },
+  {
+   "t": "2026-12-04T14:18Z",
+   "cat": "Sport",
+   "texte": "Mondial U17 : le Sénégal ouvre le score contre la Grèce à la 18e minute, d'une tête de Séga Fall Mbodji sur une longue passe de Mouhamed Faye.",
+   "article": "mondial-u17",
+   "src": "Wiwsport",
+   "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-ouvre-le-score-face-a-la-grece-grace-a-sega-fall-mbodji-video/"
+  },
+  {
+   "t": "2026-12-04T14:00Z",
+   "cat": "Sport",
+   "texte": "F1, Abu Dhabi : Lando Norris (McLaren) signe le meilleur temps des deuxièmes essais libres devant Max Verstappen ; le champion du monde Kimi Antonelli est 5e.",
+   "article": "f1-abu-dhabi",
+   "src": "The Race",
+   "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/"
   },
   {
    "t": "2026-12-04T13:45Z",
@@ -1277,12 +1205,28 @@
    "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-vs-venezuela-kick-off-time-tv-channels-and-predicted-line-ups-1439174/"
   },
   {
+   "t": "2026-12-04T12:31Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Burkina Faso : l'ancien ministre Lionel Bilgo et ses coprévenus relaxés par le pôle ECOFI de Bobo-Dioulasso dans l'affaire SITRAF ; le parquet avait requis cinq ans ferme.",
+   "article": "burkina-bilgo",
+   "src": "APA News",
+   "url": "https://fr.apanews.net/burkina-faso/burkina-lex-ministre-lionel-bilgo-relaxe/"
+  },
+  {
    "t": "2026-12-04T10:42Z",
    "cat": "Économie",
    "texte": "Avant-Bourse à New York : les contrats à terme sur le Nasdaq 100 cèdent 1,9 %, le S&P 500 0,7 % et le Dow Jones 0,1 %, après l'article du WSJ sur les revenus d'OpenAI. Arm perd 6,8 % et Marvell 6,3 % en préouverture.",
    "article": "tokyo-yen",
    "src": "Stocktwits / TradingView",
    "url": "https://www.tradingview.com/news/stocktwits:e307ab1b6094b:0-stock-futures-slide-as-ai-fears-rattle-tech-nvda-s-amzn-in-focus-while-jobs-data-looms/"
+  },
+  {
+   "t": "2026-12-04T10:30Z",
+   "cat": "Sport",
+   "texte": "F1, Abu Dhabi : Max Verstappen (Red Bull) domine les premiers essais libres en 1 min 26 s 381, devant les Ferrari de Charles Leclerc et Lewis Hamilton ; Antonelli 6e.",
+   "article": "f1-abu-dhabi",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
   },
   {
    "t": "2026-12-04T09:53Z",
@@ -1434,6 +1378,14 @@
    "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
   },
   {
+   "t": "2026-12-04T01:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Tchad : vers 2 h (heure locale), un cambriolage nocturne dans le quartier Al-Kessé d'Am-Timan (Salamat) s'est terminé en bagarre au couteau entre l'intrus et le propriétaire.",
+   "article": "tchad-am-timan",
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
+  },
+  {
    "t": "2026-12-03T21:00Z",
    "cat": "Économie",
    "texte": "Clôture à New York : S&P 500 +0,06 % à 7 405,98, Nasdaq 100 +0,89 %, Dow Jones −0,20 % à 51 156,87.",
@@ -1448,22 +1400,1310 @@
    "article": "fed",
    "src": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
-  },
-  {
-   "t": "2026-12-03T15:23Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Ghana : le ministre des Communications Sam George annonce au Parlement l'arrestation de six « personnes d'intérêt » en 48 heures dans l'enquête sur les cyberattaques contre le secteur bancaire.",
-   "article": "ghana-cyberattaque",
-   "src": "Pulse Ghana",
-   "url": "https://www.pulse.com.gh/story/ghana-bank-hack-6-arrested-over-cyberattacks-targeting-ghanas-banking-sector-2026120315230786582"
-  },
-  {
-   "t": "2026-12-03T15:00Z",
-   "cat": "Tech & Science",
-   "texte": "Début de l'audience publique de Jensen Huang, patron de Nvidia, devant la commission bancaire du Sénat américain, consacrée aux contrôles des exportations de puces.",
-   "article": "huang-senat",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
   }
- ]
+ ],
+ "heure": "2026-12-04T16:00Z",
+ "avant": {
+  "edition": "2026-12-04",
+  "maj": "Vendredi 4 décembre 2026, 15 h 15 (UTC)",
+  "marches": [
+   {
+    "n": "S&P 500",
+    "v": "7 405,98",
+    "c": "−0,77 % (ouverture vendredi)",
+    "up": false
+   },
+   {
+    "n": "Nasdaq",
+    "v": "27 611,0 (NDX jeudi)",
+    "c": "Composite −1,48 % (ouverture vendredi)",
+    "up": false
+   },
+   {
+    "n": "Dow Jones",
+    "v": "51 156,87",
+    "c": "+0,22 % (ouverture vendredi)",
+    "up": true
+   },
+   {
+    "n": "STOXX 600",
+    "v": "≈ 655",
+    "c": "−0,1 % (9 h 53 GMT)",
+    "up": false
+   },
+   {
+    "n": "Pétrole Brent",
+    "v": "≈ 90,6 – 91 $",
+    "c": "≈ −2 % (vendredi)",
+    "up": false
+   },
+   {
+    "n": "Dollar / Yen",
+    "v": "≈ 161,0",
+    "c": "plus haut 161,48",
+    "up": true
+   },
+   {
+    "n": "Bitcoin",
+    "v": "≈ 50 957 $",
+    "c": "≈ −5 % (mi-journée GMT)",
+    "up": false
+   }
+  ],
+  "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h 15 UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; environ dix minutes après l'ouverture vendredi (vers 14 h 40 UTC), le S&P 500 reculait de 0,77 %, le Nasdaq Composite de 1,48 % et le Dow Jones gagnait 0,22 % (JBizNews) ; les valeurs des semi-conducteurs chutaient de 5,96 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), les relevés divergeant selon l'heure. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; d'autres relevés divergent selon l'heure.",
+  "articles": [
+   {
+    "id": "emploi-us",
+    "cat": "Économie",
+    "lieu": "Washington, États-Unis",
+    "lat": 38.9,
+    "lon": -77.04,
+    "img": "finance",
+    "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, Wall Street recule et la tech plonge",
+    "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. À l'ouverture, le Nasdaq perdait près de 1,5 % et les valeurs des puces près de 6 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
+    "texte": [
+     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
+     "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point, et les obligations du Trésor ont progressé après le rapport, selon Reuters.",
+     "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
+    ],
+    "src": "Unusual Whales / Yahoo Finance / JBizNews",
+    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+    "photo": "Bureau of Labor Statistics building Washington",
+    "date": "2026-12-04T14:40Z",
+    "une": true
+   },
+   {
+    "id": "mondial-u17",
+    "cat": "Sport",
+    "zone": "Afrique de l'Ouest",
+    "lieu": "Doha, Qatar",
+    "lat": 25.29,
+    "lon": 51.53,
+    "img": "but",
+    "titre": "Mondial U17 : le Mali bat le Venezuela 2-0 et file en quarts, le Sénégal défie la Grèce",
+    "chapo": "Premiers Africains qualifiés pour les quarts de finale au Qatar, les Aiglonnets se sont imposés grâce à Kamissoko et Niang, malgré une expulsion à la 64e minute.",
+    "texte": [
+     "Vendredi 4 décembre à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, puis Yaya Niang a doublé la mise à la 42e. Déjà averti, un joueur malien, nommé Youssif ou Youssouf Sylla selon les sources, a reçu un second carton jaune à la 64e minute ; le Mali a tenu jusqu'au coup de sifflet final. Le Venezuela était invaincu jusque-là.",
+     "Le Mali, qui a remporté ses cinq matchs au Qatar, attend en quarts le vainqueur de Sénégal-Grèce, joué ensuite ce vendredi. Les Lionceaux, vainqueurs de l'Australie (2-0) en seizièmes, n'ont jamais dépassé les huitièmes de finale d'une Coupe du monde U17. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
+    ],
+    "src": "Wiwsport / Senego / Foot Africa",
+    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
+    "photo": "Aspire Zone Doha stadium",
+    "date": "2026-12-04T14:55Z"
+   },
+   {
+    "id": "nvidia-10q",
+    "cat": "Économie",
+    "lieu": "New York, États-Unis",
+    "lat": 40.71,
+    "lon": -74.01,
+    "img": "bourse",
+    "photo": "Nvidia headquarters Santa Clara",
+    "titre": "Wall Street : Nvidia, AMD et Broadcom chutent, l'IA à nouveau dans le doute",
+    "chapo": "Le titre Nvidia perdait plus de 6 % vendredi, entre un probable retard de son rapport trimestriel et l'article du Wall Street Journal sur les revenus d'OpenAI.",
+    "texte": [
+     "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer auprès de la SEC son rapport trimestriel (10-Q). Le groupe, qui le publie d'ordinaire le jour de ses résultats, ne l'avait pas fait le 17 novembre ; sa directrice financière Colette Kress avait indiqué le 1er décembre qu'il fallait davantage de « diligence » sur les informations relatives aux risques liées aux enquêtes en cours. L'action a reculé d'environ 6,5 à 7 % vendredi.",
+     "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI a atteint environ 50 milliards de dollars fin novembre, stable sur deux mois et près de 20 % sous ses objectifs internes ; l'entreprise ne l'a pas confirmé. Broadcom, Oracle et AMD reculaient aussi. À l'ouverture, le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 %, le Dow Jones gagnant 0,22 % (JBizNews). Jeudi, le patron de Nvidia Jensen Huang avait été entendu au Sénat sur des puces passées en contrebande en Chine."
+    ],
+    "src": "Investing.com / 24/7 Wall St. / JBizNews",
+    "url": "https://za.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-4611596",
+    "date": "2026-12-04T14:40Z"
+   },
+   {
+    "id": "f1-abu-dhabi",
+    "cat": "Sport",
+    "lieu": "Abu Dhabi, Émirats arabes unis",
+    "lat": 24.47,
+    "lon": 54.6,
+    "img": "formule1",
+    "titre": "F1 à Abu Dhabi : Verstappen en tête des premiers essais, Norris le plus rapide en EL2",
+    "chapo": "Pour le dernier Grand Prix de la saison, le champion du monde Kimi Antonelli s'est classé 6e puis 5e des deux séances d'essais libres de vendredi.",
+    "texte": [
+     "Max Verstappen (Red Bull) a signé le meilleur temps de la première séance d'essais libres en 1 min 26 s 381, sans utiliser de pneus tendres, devant les Ferrari de Charles Leclerc (à 0,254 s) et Lewis Hamilton. Mercedes y a testé un nouvel aileron ; Kimi Antonelli a terminé 6e et Frederik Vesti 7e au volant de la voiture de George Russell. Lando Norris (McLaren) a ensuite été le plus rapide de la deuxième séance, devant Verstappen ; Antonelli a pris la 5e place.",
+     "Antonelli, sacré champion du monde, aborde la finale avec 427 points et Mercedes a déjà remporté le titre des constructeurs. La lutte pour la 3e place du championnat est serrée : Russell 282 points, Hamilton 275, Norris 274. La course a lieu dimanche 6 décembre à Yas Marina."
+    ],
+    "src": "Sky Sports / Autosport / The Race",
+    "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
+    "photo": "Yas Marina Circuit",
+    "date": "2026-12-04T14:00Z"
+   },
+   {
+    "id": "burkina-bilgo",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Bobo-Dioulasso, Burkina Faso",
+    "lat": 11.18,
+    "lon": -4.29,
+    "img": "memoire",
+    "photo": "Bobo-Dioulasso Burkina Faso",
+    "date": "2026-12-04T12:31Z",
+    "titre": "Burkina Faso : l'ex-ministre Lionel Bilgo relaxé dans l'affaire SITRAF",
+    "chapo": "Le pôle économique et financier du tribunal de Bobo-Dioulasso a relaxé l'ancien porte-parole du gouvernement « au bénéfice du doute » ; l'État burkinabè est débouté.",
+    "texte": [
+     "Le pôle économique et financier (ECOFI) du tribunal de grande instance de Bobo-Dioulasso a relaxé vendredi 4 décembre l'ancien ministre Lionel Bilgo, son coprévenu Vincent de Paul Kaboré et la société SITRAF, poursuivis dans une affaire de lotissement de parcelles et de blanchiment. Le tribunal a jugé les infractions non constituées et déclaré irrecevables les constitutions de partie civile, dont celle de l'État.",
+     "Le parquet avait requis cinq ans de prison ferme, une amende de plus de 21 milliards de FCFA et une interdiction d'exercer toute activité immobilière pendant cinq ans. La défense faisait valoir que les opérations d'aménagement remontaient à 2019 et qu'aucune parcelle n'avait été vendue après 2023, et invoquait la prescription et la non-rétroactivité de la loi pénale."
+    ],
+    "src": "APA News / Ouest Info / Minute.bf",
+    "url": "https://www.ouestinfo.bf/burkina-affaire-sitraf-lionel-bilgo-et-ses-co-prevenus-relaxes/"
+   },
+   {
+    "id": "toulouse-psg",
+    "cat": "Sport",
+    "lieu": "Toulouse, France",
+    "lat": 43.58,
+    "lon": 1.43,
+    "img": "but",
+    "photo": "Stadium de Toulouse",
+    "date": "2026-12-04T10:00Z",
+    "titre": "Ligue 1 : le PSG ouvre la 13e journée à Toulouse, avec une équipe remaniée",
+    "chapo": "Coup d'envoi à 20 h 45 (heure de Paris). Privé de Kvaratskhelia, Doué et Fabián Ruiz, Luis Enrique pourrait faire tourner avant la Ligue des champions.",
+    "texte": [
+     "Le Paris Saint-Germain se déplace vendredi soir au Stadium de Toulouse. Khvicha Kvaratskhelia et Désiré Doué, touchés au genou, ainsi que Fabián Ruiz sont absents. Selon la presse, Luis Enrique pourrait ménager plusieurs cadres avant le match de Ligue des champions contre Aston Villa, quatre jours plus tard ; les compositions probables divergent selon les journaux.",
+     "Côté toulousain, Rafik Messali et Nicolaisen sont blessés. La 13e journée se poursuit samedi avec notamment Lille-Auxerre."
+    ],
+    "src": "VIPSG / Kickfootball",
+    "url": "https://www.vipsg.fr/ligue1-psg/toulouse-psg-les-compositions-probables-ce-soir-selon-la-presse-300965/"
+   },
+   {
+    "id": "tokyo-yen",
+    "cat": "Économie",
+    "lieu": "Séoul et Tokyo",
+    "lat": 37.57,
+    "lon": 126.98,
+    "img": "ia",
+    "titre": "Doutes sur l'IA : après l'Asie, les Bourses européennes reculent, ASML chute",
+    "chapo": "Le Kospi a perdu 5 % et le Nikkei 2,7 % ; en Europe, le STOXX 600 met fin à six séances de hausse, avant les chiffres de l'emploi américain.",
+    "texte": [
+     "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI s'établissait à environ 50 milliards de dollars fin novembre, quasiment inchangé en deux mois, en deçà des objectifs internes du quatrième trimestre. L'information a ravivé les doutes sur la capacité des revenus de l'IA à suivre les dépenses d'infrastructure.",
+     "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. À Tokyo, le Nikkei 225 a clôturé en recul de 2,70 % à 59 944,73 points, et SoftBank, grand investisseur d'OpenAI, a perdu de 6 à 7 % selon les relevés ; à Taïwan, le Taiex a cédé 2,57 %. Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive.",
+     "En Europe, l'indice STOXX 600 reculait de 0,25 % à 654,91 points vers 8 h GMT, lesté par une baisse de 1,24 % du secteur technologique, selon Reuters ; il reste en passe de terminer la semaine en hausse. Le néerlandais ASML perdait 4,4 % après avoir annoncé revoir un plan de restructuration et le réassureur Swiss Re 5,3 % après des prévisions de bénéfice 2027 jugées décevantes. Le DAX reculait de 0,5 %, le CAC 40 de 0,1 %, tandis que le FTSE 100 gagnait 0,2 %.",
+     "Le bitcoin restait vendredi matin autour de 51 000 dollars, après être passé près des 50 000 dollars selon FXStreet, son niveau le plus faible depuis 2024. Le dollar s'échangeait autour de 161 yens, près de son plus haut de cinq mois (161,48), la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen. L'euro glissait vers 1,08 dollar. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre.",
+     "Vers 9 h 53 GMT, selon Reuters, le STOXX 600 ne cédait plus que moins de 0,1 % et restait en route pour un gain hebdomadaire d'environ 2 %, tandis que le FTSE 100 londonien prenait 0,5 %. Le dollar évolue près d'un plus haut de 21 mois, l'euro teste 1,08 dollar et la livre sterling est tombée vers 1,2934 dollar, au plus bas depuis avril 2025, avant le rapport sur l'emploi américain de novembre (13 h 30 GMT), pour lequel les prévisions tournent autour de 80 000 à 92 000 créations de postes.",
+     "Selon une autre dépêche de la matinée, le STOXX 600 était stable à 656,44 points. Les relevés divergent sur la baisse d'ASML, de 2,3 % à 4,4 % selon l'heure. D'après le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI se situe environ 20 % sous ses prévisions internes du quatrième trimestre. Le chiffre de l'emploi américain de novembre n'était pas encore publié vers 12 h UTC."
+    ],
+    "src": "Reuters / PiQ / MLQ / FXStreet / Finimize",
+    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
+    "photo": "Tokyo Stock Exchange",
+    "date": "2026-12-04T09:53Z"
+   },
+   {
+    "id": "sarov",
+    "cat": "Monde",
+    "lieu": "Sarov, Russie",
+    "lat": 54.93,
+    "lon": 43.32,
+    "img": "helico",
+    "photo": "Sarov Russia nuclear center",
+    "titre": "Russie : cinq morts dans un accident au principal centre de recherche nucléaire, à Sarov",
+    "chapo": "L'incident a provoqué un incendie vite maîtrisé. Les autorités assurent qu'il n'y a eu aucun rejet radioactif ni menace pour la population.",
+    "texte": [
+     "Cinq employés du Centre nucléaire fédéral russe (RFNC-VNIIEF), à Sarov, ont été tués dans un incident qui a déclenché un incendie, rapidement éteint, selon le ministère russe des Situations d'urgence. Celui-ci a évoqué une « situation anormale » sur un site industriel non nucléaire, dont la cause restait inexpliquée.",
+     "L'exploitant du centre a ensuite indiqué qu'une charge de poudre avait détoné d'elle-même dans un atelier expérimental qui fabrique des munitions conventionnelles. Selon le centre, l'incident s'est produit dans la soirée du 3 décembre ; certains médias le situent vendredi. Rosatom affirme que le site continue de fonctionner normalement et qu'il n'y a eu aucun rejet radioactif. Les autorités russes n'ont pas établi de lien avec les attaques de drones ukrainiens signalées le même jour."
+    ],
+    "src": "AP / CBS News / RFE/RL",
+    "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+    "date": "2026-12-04T09:14Z"
+   },
+   {
+    "id": "ormuz",
+    "cat": "Monde",
+    "lieu": "Détroit d'Ormuz",
+    "lat": 26.6,
+    "lon": 56.3,
+    "img": "petrolier",
+    "titre": "Ormuz : les Gardiens de la révolution revendiquent un nouveau pétrolier touché par une mine",
+    "chapo": "Téhéran affirme aussi avoir abattu un drone américain ; Donald Trump juge qu'un accord avec l'Iran n'est « plus nécessaire ».",
+    "texte": [
+     "Selon la marine des Gardiens de la révolution, citée par l'agence Fars, un pétrolier a explosé et pris feu jeudi après avoir heurté une mine en quittant le détroit d'Ormuz par une route méridionale non autorisée par l'Iran, sous couverture aérienne américaine selon eux. Le navire n'a pas été nommé et ces affirmations n'ont pas été confirmées de source indépendante. Les médias d'État iraniens affirment aussi qu'un drone de reconnaissance américain a été abattu à l'ouest du détroit.",
+     "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre. Le chef des forces armées iraniennes, Ali Abdollahi, a menacé de détruire « toutes les infrastructures de la région » si les installations énergétiques iraniennes étaient visées. Mardi, Donald Trump a déclaré que les États-Unis ne jugeaient plus un accord nécessaire.",
+     "Vendredi, la marine des Gardiens de la révolution affirme que trois pétroliers ont été touchés par des mines dans le détroit depuis jeudi soir, deux au nord du port omanais de Khasab et un au large du Musandam, et que deux autres ont rebroussé chemin ; ces affirmations n'ont pas été confirmées de source indépendante. Mohsen Rezaei a répété que le détroit resterait fermé tant que les sept conditions de l'Iran ne seraient pas remplies. Le commandement américain CENTCOM dit avoir fait rebrousser chemin à 163 navires commerciaux dans le cadre de son blocus."
+    ],
+    "src": "Reuters via ThePrint / CBS News",
+    "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/",
+    "photo": "Strait of Hormuz",
+    "date": "2026-12-04T09:00Z"
+   },
+   {
+    "id": "gambie",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Banjul, Gambie",
+    "lat": 13.45,
+    "lon": -16.58,
+    "img": "diplomatie",
+    "titre": "Gambie : veille de présidentielle sous haute surveillance, Adama Barrow vise un troisième mandat",
+    "chapo": "Silence électoral ce vendredi : 1 146 474 électeurs sont appelés aux urnes samedi 5 décembre dans 1 773 bureaux de vote, en un seul tour ; les résultats sont attendus dès le lendemain.",
+    "texte": [
+     "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
+     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
+     "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
+     "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent. Dans les derniers jours, des échauffourées ont éclaté dans le sud de Banjul lorsque des cortèges rivaux se sont croisés ; les deux principaux partis ont appelé leurs partisans au calme et les forces de sécurité ont renforcé leur présence dans la capitale.",
+     "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin.",
+     "La CEDEAO a déployé une mission d'observation de 66 membres, dirigée par l'ancien Premier ministre cap-verdien José Ulisses Correia e Silva, qui a appelé candidats et militants à respecter le pacte de paix ; elle a aussi remis 480 000 dollars à la Commission électorale indépendante et à d'autres institutions. L'Union africaine envoie 40 observateurs, conduits par l'ancienne présidente du Malawi Joyce Banda."
+    ],
+    "src": "APA News / allAfrica / CNBC Africa (Reuters)",
+    "url": "https://allafrica.com/stories/202612040370.html",
+    "photo": "Banjul Arch 22",
+    "date": "2026-12-04T09:00Z"
+   },
+   {
+    "id": "beach-soccer-can",
+    "cat": "Sport",
+    "zone": "Afrique de l'Ouest",
+    "lieu": "Saly, Sénégal",
+    "lat": 14.45,
+    "lon": -17.02,
+    "img": "football",
+    "photo": "Saly Senegal beach",
+    "date": "2026-12-04T09:00Z",
+    "titre": "CAN de beach soccer : le Sénégal, tenant du titre, défie l'Angola en demi-finale à Saly",
+    "chapo": "Les deux finalistes seront qualifiés pour la Coupe du monde 2027. Le Maroc affronte le Mozambique dans l'autre demi-finale.",
+    "texte": [
+     "Pays hôte et tenant du titre, le Sénégal a remporté ses trois matchs du groupe A, dont une victoire 2-1 sur le Mozambique, avec 14 buts marqués et 5 encaissés. Il affronte ce vendredi l'Angola, qui dispute sa première CAN et s'est qualifié dans le groupe B en battant notamment la Mauritanie (5-4) et le Malawi. Une victoire offrirait aux Lions une sixième finale consécutive et un billet pour le Mondial.",
+     "Le sélectionneur Ngalla Sylla et le capitaine Al Seyni Ndiaye appellent à la prudence face à l'Angola. L'autre demi-finale oppose le Maroc au Mozambique ; la Mauritanie et le Ghana se disputent la 5e place."
+    ],
+    "src": "Senego / Sport News Africa / Madar",
+    "url": "https://senego.com/can-de-beach-soccer-les-lions-affrontent-langola-en-demi-finale-ce-vendredi_2031444.html"
+   },
+   {
+    "id": "obasanjo",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Kano, Nigeria",
+    "lat": 12.0,
+    "lon": 8.52,
+    "img": "diplomatie",
+    "photo": "Olusegun Obasanjo",
+    "titre": "Nigeria : Obasanjo soutient le ticket Obi-Kwankwaso et appelle Tinubu et Atiku à se retirer",
+    "chapo": "L'ancien président apporte son appui à Peter Obi et Rabiu Musa Kwankwaso, sous la bannière du Nigeria Democratic Congress, en vue de la présidentielle de 2027.",
+    "texte": [
+     "L'ancien président nigérian Olusegun Obasanjo a annoncé vendredi 4 décembre son soutien à Peter Obi, candidat du Nigeria Democratic Congress (NDC), avec Rabiu Musa Kwankwaso comme colistier, pour l'élection présidentielle de 2027. Il a appelé les Nigérians à juger les deux hommes sur leurs mérites plutôt que sur leur origine et plaidé pour une meilleure inclusion politique du Sud-Est.",
+     "Olusegun Obasanjo a également exhorté le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions présidentielles. Les médias nigérians divergent sur la forme de l'annonce : vidéo diffusée dans l'émission matinale d'Arise TV, déclaration à la presse ou lettre ouverte. La veille, il avait été reçu à Kano par Rabiu Musa Kwankwaso, qui l'a conduit vendredi matin au palais de l'émir."
+    ],
+    "src": "Tribune / Naija News / New Telegraph",
+    "url": "https://tribuneonlineng.com/breaking-obasanjo-endorses-peter-obi-south-east-presidency-in-2027/",
+    "date": "2026-12-04T07:22Z"
+   },
+   {
+    "id": "fed",
+    "cat": "Économie",
+    "lieu": "New York, États-Unis",
+    "lat": 40.7,
+    "lon": -74.0,
+    "img": "bourse",
+    "titre": "Bitcoin au plus bas depuis deux ans, Wall Street termine en ordre dispersé",
+    "chapo": "La crainte pour le chiffrement fait plonger les cryptomonnaies ; le Dow Jones cède 0,20 %, le Nasdaq 100 gagne 0,89 %, porté par les puces et la cybersécurité.",
+    "texte": [
+     "Le bitcoin est tombé jeudi à son plus bas depuis deux ans, avec un plus bas en séance de 50 785 dollars avant de revenir vers 52 400 dollars. En cause : l'appel de la NSA, le 2 décembre, à accélérer le passage au chiffrement post-quantique, et la crainte que l'IA et l'informatique quantique affaiblissent un jour la cryptographie du bitcoin. Le Centre national de cybersécurité britannique et Coinbase estiment toutefois qu'il n'y a aucune menace immédiate.",
+     "À la clôture, selon Reuters, le Dow Jones a cédé 0,20 % à 51 156,87 points, tandis que le S&P 500 a pris 0,06 % à 7 405,98 points et le Nasdaq 100 0,89 % à 27 611 points, avant les chiffres de l'emploi américain de novembre. AMD (+7,1 %) et Micron (+5,8 %) ont mené les puces ; Palo Alto Networks, Zscaler et CrowdStrike ont pris 14 % et Cloudflare 13 %. Strategy a chuté de 16 % et Coinbase de 10 %.",
+     "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
+    ],
+    "src": "Boursorama (Reuters) / Bitcoin Magazine / Newsquawk",
+    "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
+    "photo": "New York Stock Exchange",
+    "date": "2026-12-04T06:48Z"
+   },
+   {
+    "id": "ghana-cyberattaque",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Accra, Ghana",
+    "lat": 5.56,
+    "lon": -0.2,
+    "img": "finance",
+    "photo": "Bank of Ghana Accra",
+    "titre": "Ghana : huit banques toujours hors ligne après les cyberattaques, Interpol associé à l'enquête",
+    "chapo": "La Banque du Ghana ne fixe aucune date pour lever les plafonds de transactions ; selon elle, l'argent volé sort du pays via des vendeurs de stablecoins non agréés.",
+    "texte": [
+     "Les cyberattaques visant des banques et des services de mobile money ghanéens ont commencé vers le 27 novembre. Jeudi 3 décembre, huit banques commerciales restaient hors ligne, selon le ministre des Communications devant le Parlement, qui ne les a pas nommées. La Banque du Ghana, qui a abaissé les plafonds quotidiens de transactions, n'a donné aucune date pour les lever ; un de ses responsables évoque une échéance allant de vendredi à une semaine, sans engagement.",
+     "Elhanan Owureku Asare, chef du département fintech et innovation de la banque centrale, affirme que les fonds volés quittent le pays par l'intermédiaire de vendeurs de stablecoins non agréés et qu'Interpol participe à la traque. Ni la police ghanéenne ni Interpol ne l'avaient confirmé publiquement vendredi matin, et le site de la Banque du Ghana ne publiait rien de nouveau sur les plafonds. Six personnes ont été interpellées ; selon la banque centrale, les établissements financiers ont perdu de l'argent mais aucun client ne perdra ses fonds, et certains acteurs ont subi plus de 200 000 tentatives d'intrusion en une journée."
+    ],
+    "src": "3News / News Ghana",
+    "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline",
+    "date": "2026-12-04T06:00Z"
+   },
+   {
+    "id": "accra-reset",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Accra, Ghana",
+    "lat": 5.6,
+    "lon": -0.19,
+    "img": "finance",
+    "photo": "John Mahama",
+    "titre": "Sommet d'Accra : Mahama, Obasanjo et Dangote plaident pour une Afrique qui se finance elle-même",
+    "chapo": "Le président ghanéen promeut son initiative « Accra Reset » ; le Ghana prévoit de mobiliser 10 milliards de dollars de ressources propres à partir de 2027.",
+    "texte": [
+     "Réunis jeudi 3 décembre à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé une série de protocoles d'accord dans ce cadre. L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États à mobiliser leurs ressources intérieures.",
+     "« Dans trop de pays, les paiements d'intérêts absorbent des ressources dont la santé et l'éducation ont besoin de toute urgence », a déclaré John Mahama. Le Ghana prévoit d'investir 10 milliards de dollars de fonds propres dans un programme économique à partir de 2027 ; la durée du programme varie selon les sources (quatre ou cinq ans)."
+    ],
+    "src": "allAfrica / 3News",
+    "url": "https://allafrica.com/stories/202612040128.html",
+    "date": "2026-12-04T06:00Z"
+   },
+   {
+    "id": "nba-heat",
+    "cat": "Sport",
+    "lieu": "Miami, États-Unis",
+    "lat": 25.78,
+    "lon": -80.19,
+    "img": "basket",
+    "photo": "Kaseya Center Miami",
+    "date": "2026-12-04T05:00Z",
+    "titre": "NBA : Giannis Antetokounmpo (29 points) mène la remontée du Heat face à Washington",
+    "chapo": "Miami, mené de 16 points, s'est imposé 125-121. Cleveland et Portland ont aussi gagné dans la nuit de jeudi à vendredi.",
+    "texte": [
+     "Giannis Antetokounmpo a compilé 29 points et 13 rebonds pour Miami, vainqueur 125-121 des Wizards après avoir été mené de 16 points ; Klay Thompson a ajouté 18 points, Kyshawn George en a inscrit 28 pour Washington.",
+     "Cleveland a mis fin à une série de quatre défaites en battant Chicago 116-104 (22 points pour Jarrett Allen et Donovan Mitchell) ; James Harden, côté Bulls, a franchi la barre des 9 000 passes décisives en carrière. Portland a dominé Utah 118-109 grâce à Deni Avdija (27 points, 10 passes) et Scoot Henderson (26 points)."
+    ],
+    "src": "NBA.com / CBS Sports",
+    "url": "https://www.nba.com/game/was-vs-mia-0022600337"
+   },
+   {
+    "id": "nigeria-borno",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Maiduguri, Nigeria",
+    "lat": 11.85,
+    "lon": 13.16,
+    "img": "refugies",
+    "photo": "Maiduguri Borno State",
+    "date": "2026-12-04T05:00Z",
+    "titre": "Nigeria : 11 morts dans des attaques de Boko Haram dans les États de Borno et Zamfara",
+    "chapo": "Des maisons ont été incendiées ; l'armée a lancé des opérations dans les deux États, selon le Daily Trust.",
+    "texte": [
+     "Selon le Daily Trust, cité dans les revues de presse nigérianes de vendredi, des attaques attribuées à Boko Haram ont tué 11 personnes et détruit des habitations dans les États de Borno et de Zamfara ; les troupes ont lancé des opérations dans ces deux États. Le même quotidien publie un rapport de renseignement décrivant les tueries de la zone de Borgu, dans l'État du Niger, comme des attaques coordonnées contre des communautés kambari.",
+     "Sur le plan politique, la commission électorale INEC pourrait laisser sur les bulletins les noms des candidats qui se retireraient après la date limite légale, selon The Punch, au lendemain du soutien d'Olusegun Obasanjo au ticket Obi-Kwankwaso."
+    ],
+    "src": "OsunDefender / The Fellow Press (revues de presse)",
+    "url": "https://osundefender.com/nigerian-newspaper-review-friday-december-4-2026/"
+   },
+   {
+    "id": "burkina-itie",
+    "cat": "Afrique de l'Ouest",
+    "zone": "Afrique de l'Ouest",
+    "lieu": "Ouagadougou, Burkina Faso",
+    "lat": 12.37,
+    "lon": -1.52,
+    "img": "finance",
+    "titre": "Le Burkina Faso se retire de l'ITIE et crée son propre contrôle du secteur minier",
+    "chapo": "Ouagadougou quitte l'Initiative pour la transparence dans les industries extractives, qu'il avait rejointe en 2009, et la remplace par un secrétariat national.",
+    "texte": [
+     "Le gouvernement burkinabè a annoncé, à l'issue du Conseil des ministres de jeudi 3 décembre, son retrait de l'Initiative pour la transparence dans les industries extractives (ITIE). Le ministre de l'Économie et des Finances, Aboubakar Nacanabo, a présenté la création d'un Secrétariat permanent pour la transparence dans le secteur extractif (SPTSE), structure nationale chargée d'enquêter et de produire des rapports pour les autorités ; le retrait prendra effet avec la mise en place de cet organe.",
+     "Le ministre a évoqué des divergences avec l'ITIE depuis 2023, notamment sur l'évaluation des libertés de la société civile et les restrictions visant certains médias, et dit vouloir faire de la transparence « un instrument de souveraineté ». Membre de l'ITIE depuis le 15 mai 2009, le pays tire du secteur extractif 15,3 % de ses recettes publiques et 69,6 % de ses exportations, selon le rapport ITIE 2024, rappelle Financial Afrik."
+    ],
+    "src": "Financial Afrik / APA News / Benin Web TV",
+    "url": "https://www.financialafrik.com/2026/12/03/mines-le-burkina-faso-se-retire-de-litie-sur-fond-de-divergences/",
+    "photo": "Burkina Faso gold mine",
+    "date": "2026-12-04T02:21Z"
+   },
+   {
+    "id": "mauritanie",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Bargny, Sénégal",
+    "lat": 14.7,
+    "lon": -17.23,
+    "img": "pirogue",
+    "titre": "Drame de Bargny : un dernier convoi de 399 rescapés rapatrié de Mauritanie",
+    "chapo": "Le troisième et dernier convoi depuis la Mauritanie devait arriver dans la nuit de jeudi à vendredi ; Dakar prépare aussi le retour d'environ 2 800 Sénégalais bloqués à Dakhla.",
+    "texte": [
+     "Selon Ndarinfo, un troisième et dernier convoi devait ramener de Mauritanie 399 rescapés, dont 125 originaires de Bargny, dans la nuit de jeudi à vendredi. Au total, 667 personnes auront été rapatriées, dont 233 de Bargny. Pour les Sénégalais bloqués à Dakhla, au Maroc, un fonds d'urgence a été créé et un retour par bus est en préparation, selon le ministère des Affaires étrangères ; aucune date de départ n'a été communiquée.",
+     "En visite à Bargny mercredi, le Premier ministre Ahmadou Al Aminou Lô a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc, répartis dans trois centres d'hébergement. Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles passent en priorité. Il a aussi promis un durcissement des poursuites contre les réseaux de passeurs.",
+     "Selon le maire de Bargny, 125 migrants ont été rapatriés mardi et 143 autres sont arrivés à Dakar mercredi ; 399 sont attendus ce jeudi. Trois Sénégalais hospitalisés à Dakhla sont décédés.",
+     "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère.",
+     "Selon un rapport du consul général daté du 2 décembre, environ 2 800 Sénégalais, majoritairement originaires de Bargny, sont hébergés dans trois centres d'accueil de la région de Dakhla, et 35 blessés sont soignés à l'hôpital régional. En raison du drame, le président Bassirou Diomaye Faye a annulé son déplacement à Doha ; son voyage à Abou Dhabi, du 7 au 10 décembre, est maintenu. Les chiffres de rescapés et de disparus varient selon les sources."
+    ],
+    "src": "Ndarinfo / Senego",
+    "url": "https://www.ndarinfo.com/Bargny-un-dernier-convoi-de-399-rescapes-rapatrie-de-Mauritanie_a47426.html",
+    "photo": "Senegal fishing pirogue",
+    "date": "2026-12-03T22:00Z"
+   }
+  ],
+  "videos": [
+   {
+    "id": "emploi",
+    "article": "emploi-us",
+    "cat": "Économie",
+    "titre": "États-Unis : l'emploi recule, Wall Street vacille",
+    "plans": [
+     {
+      "img": "capitole",
+      "key": "v18a",
+      "photo": "Bureau of Labor Statistics building Washington",
+      "legende": "6 000 emplois détruits en novembre",
+      "texte": "Selon le Bureau des statistiques du travail, l'économie américaine a perdu 6 000 emplois non agricoles en novembre, alors que les économistes attendaient jusqu'à 90 000 créations. Les mois précédents ont été révisés en baisse."
+     },
+     {
+      "img": "finance",
+      "key": "v18b",
+      "photo": "Marriner S. Eccles Federal Reserve Board Building",
+      "legende": "Le chômage recule à 4,0 %",
+      "texte": "Le taux de chômage a reculé à 4,0 %, contre 4,1 % en octobre. La Réserve fédérale se réunit les 8 et 9 décembre ; les marchés anticipaient une hausse de taux d'un quart de point."
+     },
+     {
+      "img": "bourse",
+      "key": "v18c",
+      "photo": "New York Stock Exchange facade",
+      "legende": "La tech plonge à Wall Street",
+      "texte": "À l'ouverture, le Nasdaq Composite perdait 1,48 % et le S&P 500 0,77 %, tandis que le Dow Jones gagnait 0,22 %. Les valeurs des semi-conducteurs chutaient de près de 6 %. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "u17",
+    "article": "mondial-u17",
+    "cat": "Sport",
+    "titre": "Mondial U17 : le Mali en quarts de finale",
+    "plans": [
+     {
+      "img": "but",
+      "key": "v17a",
+      "photo": "Aspire Zone Doha stadium",
+      "legende": "Le Mali bat le Venezuela 2-0",
+      "texte": "Vendredi à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, Yaya Niang a doublé la mise à la 42e."
+     },
+     {
+      "img": "football",
+      "key": "v17b",
+      "photo": "Mali national football team",
+      "legende": "Réduits à dix, les Aiglonnets tiennent",
+      "texte": "Un joueur malien a été expulsé à la 64e minute, après un second carton jaune. Le Mali a tenu jusqu'au bout et reste invaincu au Qatar, avec cinq victoires."
+     },
+     {
+      "img": "but",
+      "key": "v17c",
+      "photo": "Senegal national football team",
+      "legende": "Le Sénégal défie la Grèce",
+      "texte": "En quarts, le Mali attend le vainqueur de Sénégal-Grèce, joué ensuite ce vendredi. Les Lionceaux n'ont jamais dépassé les huitièmes de finale d'un Mondial U17. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "ghana-cyber",
+    "article": "ghana-cyberattaque",
+    "cat": "Afrique de l'Ouest",
+    "titre": "Ghana : les banques face aux cyberattaques",
+    "plans": [
+     {
+      "img": "finance",
+      "key": "v14a",
+      "legende": "Huit banques toujours hors ligne",
+      "texte": "Au Ghana, les cyberattaques contre des banques et des services de mobile money ont commencé vers le 27 novembre. Jeudi, huit banques commerciales restaient hors ligne, selon le ministre des Communications.",
+      "photo": "Bank of Ghana Accra"
+     },
+     {
+      "img": "conteneurs",
+      "key": "v14b",
+      "legende": "Des plafonds sans date de levée",
+      "texte": "La Banque du Ghana a abaissé les plafonds quotidiens de transactions et ne donne aucune date pour les lever. Elle assure que ses propres systèmes n'ont pas été pénétrés.",
+      "photo": "Ghana mobile money kiosk"
+     },
+     {
+      "img": "ville-nuit",
+      "key": "v14c",
+      "legende": "Interpol associé à la traque",
+      "texte": "Selon un responsable de la banque centrale, l'argent volé sort du pays via des vendeurs de stablecoins non agréés, et Interpol participe à l'enquête. Six arrestations ont été annoncées. Un reportage DTV Infos.",
+      "photo": "Accra Ghana skyline"
+     }
+    ]
+   },
+   {
+    "id": "obasanjo",
+    "article": "obasanjo",
+    "cat": "Afrique de l'Ouest",
+    "titre": "Nigeria : Obasanjo choisit Obi et Kwankwaso",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "v13a",
+      "legende": "Obasanjo entre dans la course de 2027",
+      "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027.",
+      "photo": "Olusegun Obasanjo"
+     },
+     {
+      "img": "capitole",
+      "key": "v13b",
+      "legende": "Tinubu et Atiku appelés à se retirer",
+      "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites.",
+      "photo": "Abuja Presidential Villa Aso Rock"
+     },
+     {
+      "img": "ville-nuit",
+      "key": "v13c",
+      "legende": "Une visite à Kano",
+      "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos.",
+      "photo": "Kano Nigeria city"
+     }
+    ]
+   },
+   {
+    "id": "accra",
+    "article": "accra-reset",
+    "cat": "Afrique de l'Ouest",
+    "titre": "Sommet d'Accra : l'Afrique veut se financer seule",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "v15a",
+      "legende": "L'« Accra Reset » de John Mahama",
+      "texte": "Jeudi à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé plusieurs protocoles d'accord.",
+      "photo": "John Mahama"
+     },
+     {
+      "img": "finance",
+      "key": "v15b",
+      "legende": "Obasanjo et Dangote pour les ressources locales",
+      "texte": "L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États africains à mobiliser leurs ressources intérieures. Selon John Mahama, les intérêts de la dette absorbent des fonds urgents pour la santé et l'éducation.",
+      "photo": "Aliko Dangote"
+     },
+     {
+      "img": "conteneurs",
+      "key": "v15c",
+      "legende": "10 milliards de dollars de fonds propres",
+      "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos.",
+      "photo": "Accra Ghana port"
+     }
+    ]
+   },
+   {
+    "id": "nvidia",
+    "article": "nvidia-10q",
+    "cat": "Économie",
+    "titre": "Nvidia fait plonger le Nasdaq",
+    "plans": [
+     {
+      "img": "bourse",
+      "key": "v16a",
+      "photo": "Nvidia headquarters Santa Clara",
+      "legende": "Nvidia chute d'environ 7 %",
+      "texte": "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer son rapport trimestriel auprès du gendarme boursier américain. L'action a reculé d'environ 7 % vendredi."
+     },
+     {
+      "img": "finance",
+      "key": "v16b",
+      "photo": "Colette Kress Nvidia",
+      "legende": "Plus de « diligence » sur les risques",
+      "texte": "Le 1er décembre, la directrice financière Colette Kress avait indiqué qu'il fallait davantage de diligence sur les informations relatives aux risques liées aux enquêtes en cours."
+     },
+     {
+      "img": "ia",
+      "key": "v16c",
+      "photo": "New York Stock Exchange trading floor",
+      "legende": "Wall Street ouvre en baisse",
+      "texte": "À l'ouverture, le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 %, entre doutes sur les revenus d'OpenAI et 6 000 emplois détruits en novembre aux États-Unis. Un reportage DTV Infos."
+     }
+    ]
+   }
+  ],
+  "journaux": [
+   {
+    "titre": "Latest news bulletin, 4 décembre, édition du matin",
+    "chaine": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
+    "img": "studio"
+   },
+   {
+    "titre": "CEDEAO Report, édition du 4 décembre",
+    "chaine": "Africa24",
+    "url": "https://africa24tv.com/journal-cedeao-report-edition-du-04-decembre-2026/",
+    "img": "studio"
+   },
+   {
+    "titre": "Journal de l'Afrique, toutes les éditions",
+    "chaine": "France 24",
+    "url": "https://www.france24.com/fr/%C3%A9missions/journal-afrique/",
+    "img": "studio"
+   }
+  ],
+  "sport": {
+   "resultats": [
+    {
+     "comp": "Coupe du monde U17, huitièmes de finale",
+     "date": "3 et 4 décembre",
+     "src": "Wiwsport / Foot Africa",
+     "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
+     "matchs": [
+      [
+       "Mali",
+       2,
+       0,
+       "Venezuela"
+      ],
+      [
+       "Brésil",
+       2,
+       0,
+       "Maroc"
+      ]
+     ],
+     "ao": true
+    },
+    {
+     "comp": "NBA",
+     "date": "Nuit du 3 au 4 décembre",
+     "basket": true,
+     "src": "NBA.com / CBS Sports",
+     "url": "https://www.nba.com/game/cle-vs-chi-0022600338",
+     "matchs": [
+      [
+       "Miami Heat",
+       125,
+       121,
+       "Washington Wizards"
+      ],
+      [
+       "Chicago Bulls",
+       104,
+       116,
+       "Cleveland Cavaliers"
+      ],
+      [
+       "Portland Trail Blazers",
+       118,
+       109,
+       "Utah Jazz"
+      ]
+     ]
+    },
+    {
+     "comp": "Premier League",
+     "date": "Mercredi 2 décembre",
+     "src": "LiveScore",
+     "url": "https://www.livescores.com/football/2026-12-02/",
+     "matchs": [
+      [
+       "Liverpool",
+       2,
+       1,
+       "Sunderland"
+      ],
+      [
+       "Manchester City",
+       2,
+       0,
+       "Leeds United"
+      ],
+      [
+       "Chelsea",
+       2,
+       1,
+       "Crystal Palace"
+      ],
+      [
+       "Aston Villa",
+       2,
+       1,
+       "Everton"
+      ],
+      [
+       "Brentford",
+       1,
+       1,
+       "Arsenal"
+      ],
+      [
+       "Hull City",
+       1,
+       1,
+       "Nottingham Forest"
+      ],
+      [
+       "Bournemouth",
+       0,
+       0,
+       "Brighton"
+      ]
+     ]
+    },
+    {
+     "comp": "Liga",
+     "date": "Mercredi 2 décembre",
+     "src": "Foot Mercato",
+     "url": "https://www.footmercato.net/live/2026-12-02",
+     "matchs": [
+      [
+       "Real Sociedad",
+       0,
+       4,
+       "Real Madrid"
+      ],
+      [
+       "FC Barcelone",
+       2,
+       1,
+       "Atlético de Madrid"
+      ]
+     ]
+    },
+    {
+     "comp": "NBA",
+     "date": "Nuit du 2 au 3 décembre",
+     "basket": true,
+     "src": "NBA.com / CBS Sports",
+     "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/",
+     "matchs": [
+      [
+       "New Orleans Pelicans",
+       123,
+       129,
+       "Los Angeles Lakers"
+      ],
+      [
+       "San Antonio Spurs",
+       120,
+       109,
+       "Toronto Raptors"
+      ],
+      [
+       "Philadelphia 76ers",
+       119,
+       103,
+       "Denver Nuggets"
+      ],
+      [
+       "Boston Celtics",
+       105,
+       99,
+       "Charlotte Hornets"
+      ],
+      [
+       "Dallas Mavericks",
+       96,
+       104,
+       "Orlando Magic"
+      ],
+      [
+       "Atlanta Hawks",
+       119,
+       127,
+       "Indiana Pacers"
+      ],
+      [
+       "LA Clippers",
+       122,
+       124,
+       "Minnesota Timberwolves"
+      ]
+     ]
+    }
+   ],
+   "classements": [
+    {
+     "titre": "Premier League",
+     "note": "Tête du classement après le 2 décembre",
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/premier-league-table",
+     "cols": [
+      "Club",
+      "J",
+      "Pts"
+     ],
+     "lignes": [
+      [
+       "Arsenal",
+       "13",
+       "30"
+      ],
+      [
+       "Manchester City",
+       "13",
+       "26"
+      ],
+      [
+       "Liverpool",
+       "13",
+       "25"
+      ]
+     ]
+    },
+    {
+     "titre": "Formule 1, pilotes",
+     "note": "Avant le GP d'Abu Dhabi. 2e place : non précisée par nos sources.",
+     "src": "ESPN",
+     "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+     "cols": [
+      "Pilote",
+      "Pts"
+     ],
+     "pos": [
+      "1",
+      "–",
+      "–",
+      "–"
+     ],
+     "lignes": [
+      [
+       "Kimi Antonelli (champion)",
+       "427"
+      ],
+      [
+       "George Russell",
+       "282"
+      ],
+      [
+       "Lewis Hamilton",
+       "275"
+      ],
+      [
+       "Lando Norris",
+       "274"
+      ]
+     ]
+    },
+    {
+     "titre": "LdC CAF, groupe A",
+     "ao": true,
+     "note": "Après la 1re journée",
+     "src": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+     "cols": [
+      "Club",
+      "J",
+      "Diff",
+      "Pts"
+     ],
+     "lignes": [
+      [
+       "ES Tunis",
+       "1",
+       "+3",
+       "3"
+      ],
+      [
+       "Petro de Luanda",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "FC Nouadhibou",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "Wiliete",
+       "1",
+       "−3",
+       "0"
+      ]
+     ]
+    },
+    {
+     "titre": "LdC CAF, groupe B",
+     "note": "Après la 1re journée",
+     "src": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+     "cols": [
+      "Club",
+      "J",
+      "Diff",
+      "Pts"
+     ],
+     "lignes": [
+      [
+       "Zamalek",
+       "1",
+       "+1",
+       "3"
+      ],
+      [
+       "MC Alger",
+       "1",
+       "+1",
+       "3"
+      ],
+      [
+       "Club Africain",
+       "1",
+       "−1",
+       "0"
+      ],
+      [
+       "Young Africans",
+       "1",
+       "−1",
+       "0"
+      ]
+     ]
+    },
+    {
+     "titre": "LdC CAF, groupe C",
+     "note": "Après la 1re journée",
+     "src": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+     "cols": [
+      "Club",
+      "J",
+      "Diff",
+      "Pts"
+     ],
+     "lignes": [
+      [
+       "Renaissance Berkane",
+       "1",
+       "+3",
+       "3"
+      ],
+      [
+       "Simba",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "Orlando Pirates",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "Colombe",
+       "1",
+       "−3",
+       "0"
+      ]
+     ]
+    },
+    {
+     "titre": "LdC CAF, groupe D",
+     "ao": true,
+     "note": "Après la 1re journée",
+     "src": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+     "cols": [
+      "Club",
+      "J",
+      "Diff",
+      "Pts"
+     ],
+     "lignes": [
+      [
+       "Pyramids FC",
+       "1",
+       "+2",
+       "3"
+      ],
+      [
+       "Al Hilal Omdurman",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "Horoya",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "Maghreb Fès",
+       "1",
+       "−2",
+       "0"
+      ]
+     ]
+    }
+   ],
+   "agenda": [
+    {
+     "date": "Ven. 4 déc.",
+     "comp": "Coupe du monde U17, huitièmes",
+     "affiche": "Sénégal – Grèce (vainqueur contre le Mali en quarts, le 7 décembre)",
+     "ao": true
+    },
+    {
+     "date": "Ven. 4 déc.",
+     "comp": "CAN de beach soccer, demi-finales (Saly)",
+     "affiche": "Maroc – Mozambique (17 h GMT) · Sénégal – Angola (18 h 30 GMT)",
+     "ao": true
+    },
+    {
+     "date": "Ven. 4 déc.",
+     "comp": "Ligue des champions CAF, 2e journée",
+     "affiche": "MC Alger – Zamalek"
+    },
+    {
+     "date": "Ven. 4 déc.",
+     "comp": "Ligue 1, 13e journée",
+     "affiche": "Toulouse – Paris Saint-Germain (20 h 45, heure de Paris)"
+    },
+    {
+     "date": "5 et 6 déc.",
+     "comp": "Formule 1",
+     "affiche": "Grand Prix d'Abu Dhabi : qualifications samedi, course dimanche"
+    },
+    {
+     "date": "Sam. 5 déc.",
+     "comp": "Ligue des champions CAF, 2e journée",
+     "affiche": "Orlando Pirates – Renaissance Berkane · Club Africain – Young Africans"
+    },
+    {
+     "date": "Sam. 5 déc.",
+     "comp": "Ligue 1",
+     "affiche": "Lille – Auxerre (17 h 15, heure de Paris), puis Monaco – Angers, Lens – Le Havre…"
+    },
+    {
+     "date": "Dim. 6 déc.",
+     "comp": "Ligue des champions CAF, 2e journée",
+     "affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
+     "ao": true
+    },
+    {
+     "date": "Mar. 8 et mer. 9 déc.",
+     "comp": "Ligue des champions UEFA, 6e journée",
+     "affiche": "Phase de ligue"
+    }
+   ]
+  },
+  "direct": [
+   {
+    "t": "2026-12-04T14:55Z",
+    "cat": "Sport",
+    "texte": "Mondial U17, coup de sifflet final : le Mali bat le Venezuela 2-0 (Kamissoko 30e, Niang 42e) malgré une expulsion à la 64e et se qualifie pour les quarts de finale.",
+    "article": "mondial-u17",
+    "src": "Wiwsport",
+    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/"
+   },
+   {
+    "t": "2026-12-04T14:40Z",
+    "cat": "Économie",
+    "texte": "Dix minutes après l'ouverture : Dow Jones +0,22 %, S&P 500 −0,77 %, Nasdaq Composite −1,48 % ; les valeurs des semi-conducteurs chutent de 5,96 %.",
+    "article": "emploi-us",
+    "src": "JBizNews",
+    "url": "https://jbiznews.com/stocks-open-mostly-lower-after-november-jobs-report-dow-jones-industrial-average-0-22-s-chip-stocks-drop-5-96/"
+   },
+   {
+    "t": "2026-12-04T14:30Z",
+    "cat": "Économie",
+    "texte": "Ouverture de Wall Street : le S&P 500 recule de 0,6 % à 0,7 % et le Nasdaq Composite d'environ 1,6 %, le Dow Jones est proche de l'équilibre. Nvidia chute d'environ 7 %.",
+    "article": "nvidia-10q",
+    "src": "The Standard (Reuters) / Yahoo Finance",
+    "url": "https://www.thestandard.com.hk/finance/article/350505/Nasdaq-SP-500-open-lower-as-Nvidia-falls-on-report-of-delayed-quarterly-filing"
+   },
+   {
+    "t": "2026-12-04T14:00Z",
+    "cat": "Sport",
+    "texte": "F1, Abu Dhabi : Lando Norris (McLaren) signe le meilleur temps des deuxièmes essais libres devant Max Verstappen ; le champion du monde Kimi Antonelli est 5e.",
+    "article": "f1-abu-dhabi",
+    "src": "The Race",
+    "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/"
+   },
+   {
+    "t": "2026-12-04T13:45Z",
+    "cat": "Sport",
+    "texte": "Mondial U17, mi-temps : le Mali mène 2-0 face au Venezuela à Doha, grâce à Ismail Kamissoko (30e) et Yaya Niang (42e).",
+    "article": "mondial-u17",
+    "src": "Foot Africa",
+    "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-mali-mene-face-au-venezuela-a-la-mi-temps-2-0-1439846"
+   },
+   {
+    "t": "2026-12-04T13:30Z",
+    "cat": "Économie",
+    "texte": "États-Unis : l'économie a détruit 6 000 emplois non agricoles en novembre, contre 80 000 à 92 000 créations attendues. Le taux de chômage recule à 4,0 % (4,1 % attendu). Révisions : −78 000 emplois sur deux mois.",
+    "article": "emploi-us",
+    "src": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+   },
+   {
+    "t": "2026-12-04T13:30Z",
+    "cat": "Économie",
+    "texte": "Après le rapport sur l'emploi, les contrats à terme sur le Nasdaq 100 cèdent 1,4 % et ceux du S&P 500 0,4 %, tandis que ceux du Dow Jones gagnent 0,3 %, selon CNBC.",
+    "article": "emploi-us",
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+   },
+   {
+    "t": "2026-12-04T13:00Z",
+    "cat": "Sport",
+    "texte": "Mondial U17 : coup d'envoi du huitième de finale Mali – Venezuela sur l'Aspire Zone, à Doha. Le Mali a gagné ses quatre matchs au Qatar, le Venezuela est invaincu.",
+    "article": "mondial-u17",
+    "src": "Foot Africa / FIFA",
+    "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-vs-venezuela-kick-off-time-tv-channels-and-predicted-line-ups-1439174/"
+   },
+   {
+    "t": "2026-12-04T12:31Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Burkina Faso : l'ancien ministre Lionel Bilgo et ses coprévenus relaxés par le pôle ECOFI de Bobo-Dioulasso dans l'affaire SITRAF ; le parquet avait requis cinq ans ferme.",
+    "article": "burkina-bilgo",
+    "src": "APA News",
+    "url": "https://fr.apanews.net/burkina-faso/burkina-lex-ministre-lionel-bilgo-relaxe/"
+   },
+   {
+    "t": "2026-12-04T10:42Z",
+    "cat": "Économie",
+    "texte": "Avant-Bourse à New York : les contrats à terme sur le Nasdaq 100 cèdent 1,9 %, le S&P 500 0,7 % et le Dow Jones 0,1 %, après l'article du WSJ sur les revenus d'OpenAI. Arm perd 6,8 % et Marvell 6,3 % en préouverture.",
+    "article": "tokyo-yen",
+    "src": "Stocktwits / TradingView",
+    "url": "https://www.tradingview.com/news/stocktwits:e307ab1b6094b:0-stock-futures-slide-as-ai-fears-rattle-tech-nvda-s-amzn-in-focus-while-jobs-data-looms/"
+   },
+   {
+    "t": "2026-12-04T10:30Z",
+    "cat": "Sport",
+    "texte": "F1, Abu Dhabi : Max Verstappen (Red Bull) domine les premiers essais libres en 1 min 26 s 381, devant les Ferrari de Charles Leclerc et Lewis Hamilton ; Antonelli 6e.",
+    "article": "f1-abu-dhabi",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
+   },
+   {
+    "t": "2026-12-04T09:53Z",
+    "cat": "Économie",
+    "texte": "Europe : le STOXX 600 réduit ses pertes et ne recule plus que de moins de 0,1 % ; il reste en route pour un gain hebdomadaire d'environ 2 %. Le FTSE 100 prend 0,5 %.",
+    "article": "tokyo-yen",
+    "src": "Reuters (Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+   },
+   {
+    "t": "2026-12-04T09:14Z",
+    "cat": "Monde",
+    "texte": "Russie : cinq employés tués dans un incident suivi d'un incendie au centre nucléaire fédéral de Sarov. Selon le centre, une charge de poudre a détoné ; aucun rejet radioactif, selon les autorités.",
+    "article": "sarov",
+    "src": "AP via Yahoo",
+    "url": "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html"
+   },
+   {
+    "t": "2026-12-04T08:51Z",
+    "cat": "Économie",
+    "texte": "Changes : l'euro teste 1,08 dollar ; selon ING, la vague d'aversion au risque liée aux doutes sur OpenAI pourrait peser davantage que le rapport sur l'emploi américain.",
+    "article": "tokyo-yen",
+    "src": "FXStreet (ING)",
+    "url": "https://www.fxstreet.com/analysis/fx-daily-risk-off-wave-can-overshadow-payrolls-202612040851"
+   },
+   {
+    "t": "2026-12-04T08:29Z",
+    "cat": "Économie",
+    "texte": "Le yen recule face au dollar, qui poursuit sa hausse avant la publication des chiffres de l'emploi américain de novembre.",
+    "article": "tokyo-yen",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/japanese-yen-weakens-against-us-dollar-as-latter-rallies-further-ahead-of-nfp-release-202612040829"
+   },
+   {
+    "t": "2026-12-04T08:01Z",
+    "cat": "Économie",
+    "texte": "Le dollar évolue près d'un plus haut de 21 mois ; les marchés intègrent pleinement une hausse de 25 points de base des taux de la Fed la semaine prochaine.",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/analysis/risk-off-market-ahead-of-us-payrolls-202612040801"
+   },
+   {
+    "t": "2026-12-04T08:00Z",
+    "cat": "Économie",
+    "texte": "Europe : le STOXX 600 recule de 0,25 % à 654,91 points à 8 h GMT, plombé par la tech (−1,24 %). ASML perd 4,4 %, Swiss Re 5,3 %.",
+    "article": "tokyo-yen",
+    "src": "Reuters",
+    "url": "https://wkzo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/"
+   },
+   {
+    "t": "2026-12-04T07:22Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Nigeria : l'ancien président Olusegun Obasanjo soutient le ticket Peter Obi-Rabiu Kwankwaso pour 2027 et appelle Bola Tinubu et Atiku Abubakar à se retirer.",
+    "article": "obasanjo",
+    "src": "Naija News",
+    "url": "https://www.naijanews.com/2026/12/04/obasanjo-endorses-peter-obi-kwankwaso-for-2027-presidency/"
+   },
+   {
+    "t": "2026-12-04T06:48Z",
+    "cat": "Économie",
+    "texte": "Le bitcoin s'échange autour de 51 896 dollars, en baisse de 8,77 % sur 24 heures, à son plus bas niveau depuis deux ans.",
+    "article": "fed",
+    "src": "Crypto Times",
+    "url": "https://www.cryptotimes.io/2026/12/04/bitcoin-price-crash-btc-hits-2-year-low-near-51k-after-ai-warning/"
+   },
+   {
+    "t": "2026-12-04T06:45Z",
+    "cat": "Économie",
+    "texte": "Les contrats à terme sur le Nasdaq reculent après l'article prudent du Wall Street Journal sur les performances financières d'OpenAI.",
+    "article": "tokyo-yen",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/analysis/nasdaq-futs-decline-on-cautious-wsj-report-regarding-openais-financial-performance-202612040645"
+   },
+   {
+    "t": "2026-12-04T06:30Z",
+    "cat": "Économie",
+    "texte": "Tokyo : le Nikkei 225 clôture en baisse de 2,70 % à 59 944,73 points ; SoftBank, investisseur d'OpenAI, perd de 6 à 7 %.",
+    "article": "tokyo-yen",
+    "src": "MLQ",
+    "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
+   },
+   {
+    "t": "2026-12-04T06:30Z",
+    "cat": "Économie",
+    "texte": "Séoul : le Kospi termine en chute de 5,1 % à 5 241,55 points, mettant fin à six séances de hausse, après un article sur des revenus d'OpenAI inférieurs à ses objectifs.",
+    "article": "tokyo-yen",
+    "src": "PiQ",
+    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally"
+   },
+   {
+    "t": "2026-12-04T04:55Z",
+    "cat": "Économie",
+    "texte": "L'indice du dollar américain repasse au-dessus de 105 points avant les chiffres de l'emploi aux États-Unis.",
+    "article": "tokyo-yen",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/united-states-dollar-index-strengthens-above-10500-ahead-of-us-nfp-data-202612040455"
+   },
+   {
+    "t": "2026-12-04T04:41Z",
+    "cat": "Économie",
+    "texte": "Le bitcoin s'approche des 50 000 dollars, pénalisé par les craintes liées au calcul quantique et à l'IA.",
+    "article": "fed",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/cryptocurrencies/news/starknet-algorand-zcash-rally-as-bitcoin-nears-50-000-on-post-quantum-and-ai-threats-202612040441"
+   },
+   {
+    "t": "2026-12-04T04:38Z",
+    "cat": "Économie",
+    "texte": "Les investisseurs étrangers redeviennent vendeurs nets à Séoul après six séances ; le « choc OpenAI » fait passer le Kospi sous les 5 400 points.",
+    "article": "tokyo-yen",
+    "src": "MoneyToday",
+    "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
+   },
+   {
+    "t": "2026-12-04T03:42Z",
+    "cat": "Économie",
+    "texte": "Dollar/yen : la hausse marque une pause près de 161,50, les marchés redoutant une intervention japonaise.",
+    "article": "tokyo-yen",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/16150-usd-jpys-rally-pauses-near-this-level-amid-japan-intervention-risks-202612040342"
+   },
+   {
+    "t": "2026-12-04T02:21Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Le Burkina Faso se retire de l'ITIE et crée un Secrétariat permanent pour la transparence dans le secteur extractif.",
+    "article": "burkina-itie",
+    "src": "APA News",
+    "url": "https://fr.apanews.net/governance/le-burkina-se-retire-de-litie/"
+   },
+   {
+    "t": "2026-12-04T01:53Z",
+    "cat": "Économie",
+    "texte": "Pétrole : le WTI se stabilise au-dessus de 83,50 dollars après une baisse de plus de 3,5 % la veille.",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/wti-flatlines-above-8350-as-supply-surplus-counters-geopolitical-risks-202612040153"
+   },
+   {
+    "t": "2026-12-04T01:39Z",
+    "cat": "Économie",
+    "texte": "La ministre japonaise des Finances Satsuki Katayama promet d'agir contre les mouvements excessifs du yen après des échanges avec les États-Unis.",
+    "article": "tokyo-yen",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/japans-katayama-vows-action-against-excessive-yen-moves-after-us-talks-202612040139"
+   },
+   {
+    "t": "2026-12-04T01:16Z",
+    "cat": "Économie",
+    "texte": "L'euro peine près de 1,08 dollar, son plus bas depuis avril 2025, face à un dollar soutenu avant les chiffres de l'emploi américain.",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
+   },
+   {
+    "t": "2026-12-03T21:00Z",
+    "cat": "Économie",
+    "texte": "Clôture à New York : S&P 500 +0,06 % à 7 405,98, Nasdaq 100 +0,89 %, Dow Jones −0,20 % à 51 156,87.",
+    "article": "fed",
+    "src": "Boursorama (Reuters)",
+    "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
+   },
+   {
+    "t": "2026-12-03T19:15Z",
+    "cat": "Économie",
+    "texte": "Le bitcoin chute de 13,7 % en séance, à son plus bas depuis août 2024, après l'appel de la NSA à accélérer le passage au chiffrement post-quantique.",
+    "article": "fed",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+   }
+  ]
+ }
 }
