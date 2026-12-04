@@ -1,23 +1,23 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 14 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 15 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
    "v": "7 405,98",
-   "c": "+0,06 % (clôture jeudi)",
-   "up": true
+   "c": "−0,6 à −0,7 % (ouverture vendredi)",
+   "up": false
   },
   {
-   "n": "Nasdaq 100",
-   "v": "27 611,0",
-   "c": "+0,89 % (clôture jeudi)",
-   "up": true
+   "n": "Nasdaq",
+   "v": "27 611,0 (NDX jeudi)",
+   "c": "Composite ≈ −1,6 % (ouverture vendredi)",
+   "up": false
   },
   {
    "n": "Dow Jones",
    "v": "51 156,87",
-   "c": "−0,20 % (clôture jeudi)",
+   "c": "≈ stable (ouverture vendredi)",
    "up": false
   },
   {
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 14 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; l'ouverture de vendredi n'était pas encore confirmée par nos sources. Avant l'ouverture et après le rapport sur l'emploi (−6 000 postes en novembre, chômage à 4,0 %), CNBC faisait état de contrats à terme en baisse de 1,4 % sur le Nasdaq 100 et de 0,4 % sur le S&P 500, ceux du Dow Jones gagnant 0,3 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), WTI entre 82,7 et 84 $ selon les relevés, qui divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 50 957 $ à la mi-journée GMT, en baisse d'environ 5 % ; d'autres relevés donnent 51 140 $ ou plus de 52 000 $ selon l'heure.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; à l'ouverture vendredi (14 h 30 UTC), le S&P 500 reculait de 0,6 % à 0,73 % et le Nasdaq Composite d'environ 1,6 %, le Dow Jones étant proche de l'équilibre, selon les sources, qui divergent légèrement. Nvidia perdait environ 7 % sur un probable retard de son rapport trimestriel. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 50 957 $ à la mi-journée GMT ; d'autres relevés divergent selon l'heure.",
  "articles": [
   {
    "id": "mauritanie",
@@ -119,6 +119,23 @@
    "url": "https://allafrica.com/stories/202612040128.html"
   },
   {
+   "id": "sarov",
+   "cat": "Monde",
+   "lieu": "Sarov, Russie",
+   "lat": 54.93,
+   "lon": 43.32,
+   "img": "helico",
+   "photo": "Sarov Russia nuclear center",
+   "titre": "Russie : cinq morts dans un accident au principal centre de recherche nucléaire, à Sarov",
+   "chapo": "L'incident a provoqué un incendie vite maîtrisé. Les autorités assurent qu'il n'y a eu aucun rejet radioactif ni menace pour la population.",
+   "texte": [
+    "Cinq employés du Centre nucléaire fédéral russe (RFNC-VNIIEF), à Sarov, ont été tués dans un incident qui a déclenché un incendie, rapidement éteint, selon le ministère russe des Situations d'urgence. Celui-ci a évoqué une « situation anormale » sur un site industriel non nucléaire, dont la cause restait inexpliquée.",
+    "L'exploitant du centre a ensuite indiqué qu'une charge de poudre avait détoné d'elle-même dans un atelier expérimental qui fabrique des munitions conventionnelles. Selon le centre, l'incident s'est produit dans la soirée du 3 décembre ; certains médias le situent vendredi. Rosatom affirme que le site continue de fonctionner normalement et qu'il n'y a eu aucun rejet radioactif. Les autorités russes n'ont pas établi de lien avec les attaques de drones ukrainiens signalées le même jour."
+   ],
+   "src": "AP / CBS News / RFE/RL",
+   "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
+  },
+  {
    "id": "kyiv",
    "cat": "Monde",
    "lieu": "Kyiv, Ukraine",
@@ -137,23 +154,6 @@
    "photo": "Kyiv Maidan Nezalezhnosti"
   },
   {
-   "id": "russie-ambassadeurs",
-   "cat": "Monde",
-   "lieu": "Moscou, Russie",
-   "lat": 55.75,
-   "lon": 37.62,
-   "img": "diplomatie",
-   "photo": "Russian Foreign Ministry building Moscow",
-   "titre": "Moscou convoque les ambassadeurs britannique et français pour un appel Burnham-Macron jugé « faux »",
-   "chapo": "La Russie dénonce la transcription d'un prétendu échange sur l'Ukraine entre le Premier ministre britannique et le président français ; Londres et Paris parlent d'un faux grossier.",
-   "texte": [
-    "La Russie a convoqué jeudi 3 décembre les ambassadeurs du Royaume-Uni et de la France au sujet d'une transcription présumée d'un appel téléphonique entre le Premier ministre Andy Burnham et le président Emmanuel Macron. Le document serait apparu d'abord en japonais, publié par un utilisateur anonyme sur la plateforme Medium ; Reuters n'a pas pu en vérifier l'authenticité.",
-    "La porte-parole de la diplomatie russe, Maria Zakharova, a annoncé des « décisions pratiques » non précisées. Un responsable français a dénoncé « un faux grossier », et un porte-parole de Downing Street a lui aussi parlé de faux. Vendredi, l'ambassadeur britannique Nigel Casey s'est rendu au ministère russe des Affaires étrangères, où il est resté une trentaine de minutes selon Interfax. Moscou a jugé difficile d'imaginer négocier avec l'Europe sur la paix en Ukraine dans ce contexte."
-   ],
-   "src": "France 24 / AP",
-   "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
-  },
-  {
    "id": "emploi-us",
    "cat": "Économie",
    "lieu": "Washington, États-Unis",
@@ -169,6 +169,23 @@
    "src": "Unusual Whales / CNBC / Yahoo Finance",
    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
    "photo": "Bureau of Labor Statistics building Washington"
+  },
+  {
+   "id": "nvidia-10q",
+   "cat": "Économie",
+   "lieu": "New York, États-Unis",
+   "lat": 40.71,
+   "lon": -74.01,
+   "img": "bourse",
+   "photo": "Nvidia headquarters Santa Clara",
+   "titre": "Wall Street ouvre en baisse : Nvidia chute sur un probable retard de son rapport trimestriel",
+   "chapo": "Le titre Nvidia perd environ 7 % après une information de Semafor. Le Nasdaq recule nettement, plombé par les doutes sur l'IA et un rapport sur l'emploi décevant.",
+   "texte": [
+    "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer auprès de la SEC son rapport trimestriel (10-Q). Le groupe, qui le publie d'ordinaire le jour de ses résultats, ne l'avait pas fait le 17 novembre ; sa directrice financière Colette Kress avait indiqué le 1er décembre qu'il fallait davantage de « diligence » sur les informations relatives aux risques liées aux enquêtes en cours. L'action a reculé d'environ 6,5 à 7 % vendredi.",
+    "À l'ouverture, les sources divergent sur l'ampleur des mouvements : le S&P 500 cédait entre 0,6 % et 0,73 %, le Nasdaq Composite environ 1,6 %, et le Dow Jones était proche de l'équilibre. Le marché digère l'article du Wall Street Journal selon lequel le chiffre d'affaires annualisé d'OpenAI a atteint 50 milliards de dollars en novembre, près de 20 % sous ses objectifs internes, ainsi que la destruction de 6 000 emplois en novembre aux États-Unis."
+   ],
+   "src": "Investing.com / Yahoo Finance / The Standard (Reuters)",
+   "url": "https://za.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-4611596"
   },
   {
    "id": "fed",
@@ -394,14 +411,14 @@
    "lat": 25.29,
    "lon": 51.53,
    "img": "but",
-   "titre": "Mondial U17 : le Mali face au Venezuela, le Sénégal défie la Grèce en huitièmes",
-   "chapo": "Derniers représentants africains au Qatar, les Aiglons ont entamé leur huitième de finale à 13 h GMT ; les Lionceaux affrontent ensuite la Grèce. Le Maroc a chuté 2-0 face au Brésil jeudi.",
+   "titre": "Mondial U17 : le Mali mène 2-0 face au Venezuela à la pause, le Sénégal défie ensuite la Grèce",
+   "chapo": "Derniers représentants africains au Qatar, les Aiglons menaient 2-0 à la mi-temps de leur huitième de finale grâce à Kamissoko et Niang ; les Lionceaux affrontent ensuite la Grèce.",
    "texte": [
     "Jeudi 3 décembre à Doha, le Brésil a éliminé le Maroc (2-0) en huitièmes de finale de la Coupe du monde U17 : Caramico a ouvert le score à la 74e minute et Rodrigo Junior a doublé la mise à la 89e. Le Brésil affrontera l'Italie au tour suivant.",
-    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Mali, qui a gagné ses quatre matchs au Qatar dont la République dominicaine (4-1) en seizièmes, affronte le Venezuela, invaincu, à 13 h GMT sur l'Aspire Zone. Le Sénégal, vainqueur de l'Australie (2-0) grâce à Sega Fall Mbodji et Ibrahima Dione, joue ensuite la Grèce ; l'heure varie selon les sources (14 h ou 15 h GMT). Le vainqueur de Mali-Venezuela retrouvera celui de Grèce-Sénégal en quarts."
+    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Mali, qui a gagné ses quatre matchs au Qatar, affronte le Venezuela, invaincu, sur l'Aspire Zone (coup d'envoi 13 h GMT). Ismail Kamissoko (30e) puis Yaya Niang (42e), sur une passe de Djigui Koïta, ont donné deux buts d'avance aux Aiglons à la mi-temps, selon Foot Africa ; le score final n'était pas encore confirmé par nos sources. Le Sénégal, vainqueur de l'Australie (2-0), joue ensuite la Grèce. Le vainqueur de Mali-Venezuela retrouvera celui de Grèce-Sénégal en quarts, le 7 décembre."
    ],
-   "src": "Sport News Africa / Afrik.com / Wiwsport",
-   "url": "https://sportnewsafrica.com/actualites/mondial-u17-battu-par-le-bresil-le-maroc-s-arrete-en-huitiemes/",
+   "src": "Foot Africa / Sport News Africa / Afrik.com",
+   "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-mali-mene-face-au-venezuela-a-la-mi-temps-2-0-1439846",
    "photo": "Aspire Zone Doha stadium"
   },
   {
@@ -420,22 +437,6 @@
    "src": "Afrik.com",
    "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une",
    "photo": "Thiaroye"
-  },
-  {
-   "id": "gaz-abidjan",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Abidjan, Côte d'Ivoire",
-   "lat": 5.36,
-   "lon": -4.01,
-   "img": "gaz",
-   "titre": "Côte d'Ivoire, Bénin et Togo signent un accord gazier à Abidjan",
-   "chapo": "Sous l'égide de la Banque mondiale, les trois pays vont étudier un approvisionnement commun en gaz naturel liquéfié.",
-   "texte": [
-    "Le protocole d'accord, signé dans le cadre du programme Clean Gas de la Banque mondiale, prévoit l'étude d'un approvisionnement commun en GNL et d'échanges de gaz entre les trois voisins."
-   ],
-   "src": "Mediacongo",
-   "url": "https://www.mediacongo.net/article-actualite-170167_le_benin_la_cote_d_ivoire_et_le_togo_passent_a_du_tres_concret_autour_du_gaz.html",
-   "photo": "Abidjan Plateau skyline"
   },
   {
    "id": "senegal-fmi",
@@ -551,25 +552,29 @@
      "img": "diplomatie",
      "key": "v7a",
      "legende": "Le Premier ministre à Bargny",
-     "texte": "Mercredi, le Premier ministre Ahmadou Al Aminou Lô s'est rendu à Bargny, endeuillée par le naufrage d'une pirogue au large de la Mauritanie. Il a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc."
+     "texte": "Mercredi, le Premier ministre Ahmadou Al Aminou Lô s'est rendu à Bargny, endeuillée par le naufrage d'une pirogue au large de la Mauritanie. Il a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc.",
+     "photo": "Bargny Senegal"
     },
     {
      "img": "route",
      "key": "v7b",
      "legende": "Les malades et les mineurs d'abord",
-     "texte": "Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles rentreront en priorité. 125 migrants ont été rapatriés mardi, 143 mercredi, et 399 sont attendus ce jeudi à Dakar."
+     "texte": "Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles rentreront en priorité. 125 migrants ont été rapatriés mardi, 143 mercredi, et 399 sont attendus ce jeudi à Dakar.",
+     "photo": "Dakhla Morocco"
     },
     {
      "img": "sante",
      "key": "v7c",
      "legende": "Trois morts à l'hôpital de Dakhla",
-     "texte": "Selon le maire de Bargny, trois Sénégalais hospitalisés à Dakhla sont décédés. Après le naufrage, les autorités parlent de 224 disparus."
+     "texte": "Selon le maire de Bargny, trois Sénégalais hospitalisés à Dakhla sont décédés. Après le naufrage, les autorités parlent de 224 disparus.",
+     "photo": "Dakhla hospital Morocco"
     },
     {
      "img": "pirogue",
      "key": "v7d",
      "legende": "Les passeurs dans le viseur",
-     "texte": "Le gouvernement promet des poursuites renforcées contre les réseaux de passeurs. Un reportage DTV Infos."
+     "texte": "Le gouvernement promet des poursuites renforcées contre les réseaux de passeurs. Un reportage DTV Infos.",
+     "photo": "Senegal fishing pirogue"
     }
    ]
   },
@@ -583,19 +588,22 @@
      "img": "diplomatie",
      "key": "v13a",
      "legende": "Obasanjo entre dans la course de 2027",
-     "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027."
+     "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027.",
+     "photo": "Olusegun Obasanjo"
     },
     {
      "img": "capitole",
      "key": "v13b",
      "legende": "Tinubu et Atiku appelés à se retirer",
-     "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites."
+     "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites.",
+     "photo": "Abuja Presidential Villa Aso Rock"
     },
     {
      "img": "ville-nuit",
      "key": "v13c",
      "legende": "Une visite à Kano",
-     "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos."
+     "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos.",
+     "photo": "Kano Nigeria city"
     }
    ]
   },
@@ -609,19 +617,22 @@
      "img": "finance",
      "key": "v14a",
      "legende": "Huit banques toujours hors ligne",
-     "texte": "Au Ghana, les cyberattaques contre des banques et des services de mobile money ont commencé vers le 27 novembre. Jeudi, huit banques commerciales restaient hors ligne, selon le ministre des Communications."
+     "texte": "Au Ghana, les cyberattaques contre des banques et des services de mobile money ont commencé vers le 27 novembre. Jeudi, huit banques commerciales restaient hors ligne, selon le ministre des Communications.",
+     "photo": "Bank of Ghana Accra"
     },
     {
      "img": "conteneurs",
      "key": "v14b",
      "legende": "Des plafonds sans date de levée",
-     "texte": "La Banque du Ghana a abaissé les plafonds quotidiens de transactions et ne donne aucune date pour les lever. Elle assure que ses propres systèmes n'ont pas été pénétrés."
+     "texte": "La Banque du Ghana a abaissé les plafonds quotidiens de transactions et ne donne aucune date pour les lever. Elle assure que ses propres systèmes n'ont pas été pénétrés.",
+     "photo": "Ghana mobile money kiosk"
     },
     {
      "img": "ville-nuit",
      "key": "v14c",
      "legende": "Interpol associé à la traque",
-     "texte": "Selon un responsable de la banque centrale, l'argent volé sort du pays via des vendeurs de stablecoins non agréés, et Interpol participe à l'enquête. Six arrestations ont été annoncées. Un reportage DTV Infos."
+     "texte": "Selon un responsable de la banque centrale, l'argent volé sort du pays via des vendeurs de stablecoins non agréés, et Interpol participe à l'enquête. Six arrestations ont été annoncées. Un reportage DTV Infos.",
+     "photo": "Accra Ghana skyline"
     }
    ]
   },
@@ -635,19 +646,22 @@
      "img": "but",
      "key": "v12a",
      "legende": "Le Maroc éliminé par le Brésil",
-     "texte": "Jeudi à Doha, le Brésil a battu le Maroc 2-0 en huitièmes de finale de la Coupe du monde U17. Caramico a ouvert le score à la 74e minute, Rodrigo Junior a doublé la mise à la 89e."
+     "texte": "Jeudi à Doha, le Brésil a battu le Maroc 2-0 en huitièmes de finale de la Coupe du monde U17. Caramico a ouvert le score à la 74e minute, Rodrigo Junior a doublé la mise à la 89e.",
+     "photo": "Aspire Zone Doha stadium"
     },
     {
      "img": "football",
      "key": "v12b",
      "legende": "Les Lionceaux face à la Grèce",
-     "texte": "Ce vendredi, le Sénégal affronte la Grèce. En seizièmes, les Lionceaux avaient battu l'Australie 2-0, grâce à Sega Fall Mbodji et Ibrahima Dione."
+     "texte": "Ce vendredi, le Sénégal affronte la Grèce. En seizièmes, les Lionceaux avaient battu l'Australie 2-0, grâce à Sega Fall Mbodji et Ibrahima Dione.",
+     "photo": "Senegal national football team"
     },
     {
      "img": "but",
      "key": "v12c",
      "legende": "Les Aiglons face au Venezuela",
-     "texte": "Le Mali, vainqueur de la République dominicaine 4-1, joue lui aussi ses huitièmes ce vendredi, contre le Venezuela. Ce sont les deux derniers représentants africains. Un reportage DTV Infos."
+     "texte": "Le Mali, vainqueur de la République dominicaine 4-1, joue lui aussi ses huitièmes ce vendredi, contre le Venezuela. Ce sont les deux derniers représentants africains. Un reportage DTV Infos.",
+     "photo": "Mali national football team"
     }
    ]
   },
@@ -661,45 +675,51 @@
      "img": "diplomatie",
      "key": "v15a",
      "legende": "L'« Accra Reset » de John Mahama",
-     "texte": "Jeudi à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé plusieurs protocoles d'accord."
+     "texte": "Jeudi à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé plusieurs protocoles d'accord.",
+     "photo": "John Mahama"
     },
     {
      "img": "finance",
      "key": "v15b",
      "legende": "Obasanjo et Dangote pour les ressources locales",
-     "texte": "L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États africains à mobiliser leurs ressources intérieures. Selon John Mahama, les intérêts de la dette absorbent des fonds urgents pour la santé et l'éducation."
+     "texte": "L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États africains à mobiliser leurs ressources intérieures. Selon John Mahama, les intérêts de la dette absorbent des fonds urgents pour la santé et l'éducation.",
+     "photo": "Aliko Dangote"
     },
     {
      "img": "conteneurs",
      "key": "v15c",
      "legende": "10 milliards de dollars de fonds propres",
-     "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos."
+     "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos.",
+     "photo": "Accra Ghana port"
     }
    ]
   },
   {
-   "id": "asie-ia",
-   "article": "tokyo-yen",
+   "id": "nvidia",
+   "article": "nvidia-10q",
    "cat": "Économie",
-   "titre": "Asie : les Bourses se retournent, l'IA inquiète",
+   "titre": "Nvidia fait plonger le Nasdaq",
    "plans": [
     {
+     "img": "bourse",
+     "key": "v16a",
+     "photo": "Nvidia headquarters Santa Clara",
+     "legende": "Nvidia chute d'environ 7 %",
+     "texte": "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer son rapport trimestriel auprès du gendarme boursier américain. L'action a reculé d'environ 7 % vendredi."
+    },
+    {
      "img": "finance",
-     "key": "v10a",
-     "legende": "Volte-face sur les marchés asiatiques",
-     "texte": "Vendredi, le Nikkei avait touché un plus haut d'un mois en début de séance, avant de céder 0,6 %. L'indice MSCI Asie-Pacifique hors Japon est lui aussi repassé dans le rouge."
+     "key": "v16b",
+     "photo": "Colette Kress Nvidia",
+     "legende": "Plus de « diligence » sur les risques",
+     "texte": "Le 1er décembre, la directrice financière Colette Kress avait indiqué qu'il fallait davantage de diligence sur les informations relatives aux risques liées aux enquêtes en cours."
     },
     {
      "img": "ia",
-     "key": "v10b",
-     "legende": "Le doute sur l'IA ravivé par OpenAI",
-     "texte": "Selon une stratège de Saxo, ce retournement semble lié au manque à gagner d'OpenAI : d'après le Wall Street Journal, l'entreprise n'a pas atteint ses objectifs internes de chiffre d'affaires du quatrième trimestre."
-    },
-    {
-     "img": "bourse",
-     "key": "v10c",
-     "legende": "Le bitcoin poursuit sa chute",
-     "texte": "Le bitcoin a encore perdu 3,5 % à 51 835 dollars, après une chute de 9 % la veille. Le dollar est au plus haut depuis mars 2025, avant les chiffres de l'emploi américain. Un reportage DTV Infos."
+     "key": "v16c",
+     "photo": "New York Stock Exchange trading floor",
+     "legende": "Wall Street ouvre en baisse",
+     "texte": "À l'ouverture, le S&P 500 cédait environ 0,6 à 0,7 % et le Nasdaq Composite 1,6 %, entre doutes sur les revenus d'OpenAI et 6 000 emplois détruits en novembre aux États-Unis. Un reportage DTV Infos."
     }
    ]
   }
@@ -1168,7 +1188,7 @@
    {
     "date": "Ven. 4 déc.",
     "comp": "Coupe du monde U17, huitièmes",
-    "affiche": "Mali – Venezuela (13 h GMT, en cours) · Sénégal – Grèce",
+    "affiche": "Mali – Venezuela (13 h GMT ; 2-0 à la mi-temps) · Sénégal – Grèce",
     "ao": true
    },
    {
@@ -1217,6 +1237,22 @@
  },
  "direct": [
   {
+   "t": "2026-12-04T14:30Z",
+   "cat": "Économie",
+   "texte": "Ouverture de Wall Street : le S&P 500 recule de 0,6 % à 0,7 % et le Nasdaq Composite d'environ 1,6 %, le Dow Jones est proche de l'équilibre. Nvidia chute d'environ 7 %.",
+   "article": "nvidia-10q",
+   "src": "The Standard (Reuters) / Yahoo Finance",
+   "url": "https://www.thestandard.com.hk/finance/article/350505/Nasdaq-SP-500-open-lower-as-Nvidia-falls-on-report-of-delayed-quarterly-filing"
+  },
+  {
+   "t": "2026-12-04T13:45Z",
+   "cat": "Sport",
+   "texte": "Mondial U17, mi-temps : le Mali mène 2-0 face au Venezuela à Doha, grâce à Ismail Kamissoko (30e) et Yaya Niang (42e).",
+   "article": "mondial-u17",
+   "src": "Foot Africa",
+   "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-mali-mene-face-au-venezuela-a-la-mi-temps-2-0-1439846"
+  },
+  {
    "t": "2026-12-04T13:30Z",
    "cat": "Économie",
    "texte": "États-Unis : l'économie a détruit 6 000 emplois non agricoles en novembre, contre 80 000 à 92 000 créations attendues. Le taux de chômage recule à 4,0 % (4,1 % attendu). Révisions : −78 000 emplois sur deux mois.",
@@ -1255,6 +1291,14 @@
    "article": "tokyo-yen",
    "src": "Reuters (Investing.com)",
    "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+  },
+  {
+   "t": "2026-12-04T09:14Z",
+   "cat": "Monde",
+   "texte": "Russie : cinq employés tués dans un incident suivi d'un incendie au centre nucléaire fédéral de Sarov. Selon le centre, une charge de poudre a détoné ; aucun rejet radioactif, selon les autorités.",
+   "article": "sarov",
+   "src": "AP via Yahoo",
+   "url": "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html"
   },
   {
    "t": "2026-12-04T08:51Z",
@@ -1420,14 +1464,6 @@
    "article": "huang-senat",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
-  },
-  {
-   "t": "2026-12-03T14:49Z",
-   "cat": "Économie",
-   "texte": "Le dollar/yen revient dans la « zone de danger » d'une intervention japonaise, au-dessus de 160.",
-   "article": "tokyo-yen",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/16000-usd-jpy-is-back-in-the-intervention-danger-zone-202612031449"
   }
  ]
 }

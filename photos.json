@@ -35,6 +35,15 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:President_John_Dramani_Mahama_at_Aliu_Mahama_funeral.jpg"
 },
+"sarov": {
+"f": "photos/sarov.jpg",
+"q": "Sarov Russia nuclear center",
+"titre": "File:Rustam Minnikhanov in Sarov Nuclear Center (2017-04-06) 07.jpg",
+"auteur": "tatarstan.ru",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Rustam_Minnikhanov_in_Sarov_Nuclear_Center_(2017-04-06)_07.jpg"
+},
 "kyiv": {
 "f": "photos/kyiv.jpg",
 "q": "Kyiv Maidan Nezalezhnosti",
@@ -44,15 +53,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
 },
-"russie-ambassadeurs": {
-"f": "photos/russie-ambassadeurs.jpg",
-"q": "Russian Foreign Ministry building Moscow",
-"titre": "File:Moscow - 2025 - The Russian Ministry of Foreign Affairs building. Smolenskaya-Sennaya Square and Smolenskaya Street.jpg",
-"auteur": "Юрий Д.К.",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_The_Russian_Ministry_of_Foreign_Affairs_building._Smolenskaya-Sennaya_Square_and_Smolenskaya_Street.jpg"
-},
 "emploi-us": {
 "f": "photos/emploi-us.jpg",
 "q": "Bureau of Labor Statistics building Washington",
@@ -61,6 +61,15 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
+},
+"nvidia-10q": {
+"f": "photos/nvidia-10q.jpg",
+"q": "Nvidia headquarters Santa Clara",
+"titre": "File:NVIDIA Headquarters.jpg",
+"auteur": "Coolcaesar",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 },
 "fed": {
 "f": "photos/fed.jpg",
@@ -188,15 +197,6 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Thiaroye.jpg"
 },
-"gaz-abidjan": {
-"f": "photos/gaz-abidjan.jpg",
-"q": "Abidjan Plateau skyline",
-"titre": "File:Plateau Abidjan de nuit.jpg",
-"auteur": "abdallahh",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Plateau_Abidjan_de_nuit.jpg"
-},
 "senegal-fmi": {
 "f": "photos/senegal-fmi.jpg",
 "q": "International Monetary Fund headquarters",
@@ -253,30 +253,21 @@
 },
 "v:v7a": {
 "f": "photos/v-v7a.jpg",
-"q": "Senegal fishing pirogue",
-"titre": "File:Dakar - Pirogue au large.JPG",
-"auteur": "HaguardDuNord",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Dakar_-_Pirogue_au_large.JPG"
-},
-"v:v7b": {
-"f": "photos/v-v7b.jpg",
-"q": "Senegal fishing pirogue",
-"titre": "File:Scènes de pêche en pirogue au Sénégal (Ifremer 00563-67481 - 23486).jpg",
-"auteur": "Olivier Dugornay (Ifremer)",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8nes_de_p%C3%AAche_en_pirogue_au_S%C3%A9n%C3%A9gal_(Ifremer_00563-67481_-_23486).jpg"
+"q": "Bargny Senegal",
+"titre": "File:Rufisque-Village de Bargny (AOF).jpg",
+"auteur": "François-Edmond Fortier (1862-1928)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rufisque-Village_de_Bargny_(AOF).jpg"
 },
 "v:v7c": {
 "f": "photos/v-v7c.jpg",
-"q": "Senegal fishing pirogue",
-"titre": "File:Scènes de pêche en pirogue au Sénégal (Ifremer 00563-67481 - 42116).jpg",
+"q": "Dakhla hospital Morocco",
+"titre": "File:Scènes de pêche en pirogue au Sénégal (Ifremer 00563-67481 - 23488).jpg",
 "auteur": "Olivier Dugornay (Ifremer)",
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8nes_de_p%C3%AAche_en_pirogue_au_S%C3%A9n%C3%A9gal_(Ifremer_00563-67481_-_42116).jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8nes_de_p%C3%AAche_en_pirogue_au_S%C3%A9n%C3%A9gal_(Ifremer_00563-67481_-_23488).jpg"
 },
 "v:v7d": {
 "f": "photos/v-v7d.jpg",
@@ -295,6 +286,15 @@
 "licence": "CC BY-SA 2.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Christopher_Murray,_Jens_Stoltenberg,_Bill_Gates,_Gordon_Brown,_Olusegun_Obasanjo,_Fareed_Zakaria,_Giulio_Tremonti_-_World_Economic_Forum_Annual_Meeting_Davos_2006.jpg"
+},
+"v:v13c": {
+"f": "photos/v-v13c.jpg",
+"q": "Kano Nigeria city",
+"titre": "File:Kano Eitoku - Cypress Trees.jpg",
+"auteur": "Attributed to Kanō Eitoku",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kano_Eitoku_-_Cypress_Trees.jpg"
 },
 "v:v14a": {
 "f": "photos/v-v14a.jpg",
@@ -376,23 +376,5 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:HE_John_Dramani_Mahama,_President_of_the_Republic_of_Ghana_(15419961859).jpg"
-},
-"v:v10a": {
-"f": "photos/v-v10a.jpg",
-"q": "Tokyo Stock Exchange",
-"titre": "File:Artefacts at Tokyo Stock Exchange (26110).jpg",
-"auteur": "Syced",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(26110).jpg"
-},
-"v:v10c": {
-"f": "photos/v-v10c.jpg",
-"q": "Tokyo Stock Exchange",
-"titre": "File:Artefacts at Tokyo Stock Exchange (86209).jpg",
-"auteur": "Syced",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(86209).jpg"
 }
 }
