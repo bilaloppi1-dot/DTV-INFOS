@@ -1,23 +1,23 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 16 h 00 (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 17 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
    "v": "7 405,98",
-   "c": "−0,77 % (ouverture vendredi)",
+   "c": "−0,5 % (vendredi, 16 h 17 UTC)",
    "up": false
   },
   {
    "n": "Nasdaq",
    "v": "27 611,0 (NDX jeudi)",
-   "c": "Composite −1,48 % (ouverture vendredi)",
+   "c": "Composite −1,1 % (vendredi, 16 h 17 UTC)",
    "up": false
   },
   {
    "n": "Dow Jones",
    "v": "51 156,87",
-   "c": "+0,22 % (ouverture vendredi)",
+   "c": "+0,3 % (vendredi, 16 h 17 UTC)",
    "up": true
   },
   {
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h 40 UTC (aucun relevé plus récent trouvé). Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; environ dix minutes après l'ouverture vendredi (vers 14 h 40 UTC), le S&P 500 reculait de 0,77 %, le Nasdaq Composite de 1,48 % et le Dow Jones gagnait 0,22 % (JBizNews) ; les valeurs des semi-conducteurs chutaient de 5,96 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), les relevés divergeant selon l'heure. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; d'autres relevés divergent selon l'heure.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 16 h 17 UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 17 UTC vendredi, le Dow Jones gagnait 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 % (Yahoo Finance) ; d'autres relevés de la matinée donnaient un recul plus marqué (S&P 500 −1,25 %, Nasdaq −2,48 %). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
  "articles": [
   {
    "id": "emploi-us",
@@ -54,17 +54,17 @@
    "lat": 38.9,
    "lon": -77.04,
    "img": "finance",
-   "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, Wall Street recule et la tech plonge",
-   "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. À l'ouverture, le Nasdaq perdait près de 1,5 % et les valeurs des puces près de 6 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
+   "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, le Nasdaq recule nettement",
+   "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. Vers 16 h 15 UTC, le Nasdaq perdait 1,1 % et le S&P 500 0,5 %, tandis que le Dow Jones gagnait 0,3 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
    "texte": [
     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
     "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point, et les obligations du Trésor ont progressé après le rapport, selon Reuters.",
-    "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
+    "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Vers 16 h 17 UTC, selon le direct de Yahoo Finance, le Dow progressait de 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 %. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
    ],
-   "src": "Unusual Whales / Yahoo Finance / JBizNews",
+   "src": "BLS / Yahoo Finance / JBizNews",
    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
    "photo": "Bureau of Labor Statistics building Washington",
-   "date": "2026-12-04T14:40Z",
+   "date": "2026-12-04T16:17Z",
    "une": true
   },
   {
@@ -75,16 +75,16 @@
    "lat": 25.29,
    "lon": 51.53,
    "img": "but",
-   "titre": "Mondial U17 : le Mali en quarts, le Sénégal mène la Grèce à la pause (1-0)",
-   "chapo": "Les Aiglonnets ont battu le Venezuela 2-0 malgré une expulsion. Dans la foulée, les Lionceaux menaient la Grèce à la mi-temps grâce à une tête de Séga Fall Mbodji.",
+   "titre": "Mondial U17 : le Sénégal bat la Grèce (1-0) et rejoint le Mali en quarts de finale",
+   "chapo": "Une tête de Séga Fall Mbodji à la 18e minute a suffi aux Lionceaux, qualifiés pour la première fois pour les quarts d'un Mondial U17. Ils y retrouveront le Mali, vainqueur du Venezuela (2-0).",
    "texte": [
-    "Vendredi 4 décembre à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, puis Yaya Niang a doublé la mise à la 42e. Déjà averti, un joueur malien, nommé Youssif ou Youssouf Sylla selon les sources, a reçu un second carton jaune à la 64e minute ; le Mali a tenu jusqu'au coup de sifflet final. Le Venezuela était invaincu jusque-là.",
-    "Le Mali, qui a remporté ses cinq matchs au Qatar, attend en quarts le vainqueur de Sénégal-Grèce. Dans ce huitième de finale, coup d'envoi à 14 h GMT sur l'Aspire Zone, le Sénégal menait 1-0 à la pause : à la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye, selon Wiwsport et Foot Africa. Les Lionceaux sont privés du milieu Ibrahima Konté, suspendu, la FIFA ayant rejeté le recours de la fédération sénégalaise. Ils n'ont jamais atteint les quarts de finale d'un Mondial U17 ; la Grèce, qui découvre la compétition, était invaincue. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
+    "Vendredi 4 décembre à Doha, le Sénégal a battu la Grèce 1-0 en huitièmes de finale de la Coupe du monde U17. À la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye. La Grèce, qui découvrait la compétition et était invaincue, a joué une grande partie de la seconde période à dix après l'expulsion d'un attaquant pour un second carton jaune. Les Lionceaux, privés du milieu suspendu Ibrahima Konté, n'avaient jamais atteint les quarts de finale d'un Mondial U17.",
+    "Plus tôt dans la journée, le Mali avait battu le Venezuela 2-0 (Ismaïl Kamissoko 30e, Yaya Niang 42e), malgré l'expulsion d'un de ses joueurs à la 64e minute. Les deux sélections ouest-africaines s'affronteront donc en quarts de finale. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
    ],
-   "src": "Wiwsport / Foot Africa / Senego",
-   "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-devant-la-grece-a-la-pause-grace-a-sega-fall-mbodji-0-1/",
+   "src": "Foot Africa / Pollar / Wiwsport",
+   "url": "https://pollar.news/en/event/greece-u17-out-of-world-cup",
    "photo": "Aspire Zone Doha stadium",
-   "date": "2026-12-04T14:55Z"
+   "date": "2026-12-04T15:50Z"
   },
   {
    "id": "nvidia-10q",
@@ -445,6 +445,116 @@
    "url": "https://www.radiookapi.net/2026/12/04/actualite/sport/linafoot-ligue-2-le-joueur-shekinah-kakina-meurt-apres-un-malaise-en"
   },
   {
+   "id": "tchad-hilton",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "finance",
+   "photo": "N'Djamena Chad hotel",
+   "titre": "Tchad : l'ex-hôtel Hilton de N'Djamena revient officiellement dans le giron de l'État",
+   "chapo": "Le ministre du Développement touristique, Abakar Rozzi Teguil, a signé ce vendredi une convention avec plusieurs banques pour la reprise de l'établissement.",
+   "texte": [
+    "Ce vendredi 4 décembre 2026, dans un hôtel de N'Djamena, le ministre du Développement touristique, de la Culture et de l'Artisanat, Abakar Rozzi Teguil, a officiellement signé une convention avec plusieurs banques, qui consacre le retour de l'ex-hôtel Hilton dans le patrimoine de l'État tchadien, selon Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/lex-hotel-hilton-revient-officiellement-dans-le-giron-de-letat-tchadien/"
+  },
+  {
+   "id": "tchad-monaco",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "Paris, France",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "img": "diplomatie",
+   "photo": "Monaco Prince Palace",
+   "titre": "Le Tchad et la principauté de Monaco établissent des relations diplomatiques",
+   "chapo": "L'accord a été officialisé jeudi 3 décembre à Paris, selon Tchadinfos.",
+   "texte": [
+    "Le Tchad et la principauté de Monaco ont officiellement établi, le jeudi 3 décembre 2026 à Paris, des relations diplomatiques, rapporte Tchadinfos dans un article publié vendredi."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/le-tchad-et-la-principaute-de-monaco-etablissent-des-relations-diplomatiques/"
+  },
+  {
+   "id": "tchad-cost",
+   "cat": "Sport",
+   "pays": "Tchad",
+   "zone": "Afrique centrale",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "football",
+   "photo": "Chad Olympic team flag",
+   "titre": "Le Comité olympique tchadien fait le bilan et prépare les Jeux de 2028",
+   "chapo": "Le COST a tenu ce vendredi son assemblée générale ordinaire pour évaluer l'action sportive.",
+   "texte": [
+    "Le Comité olympique et sportif tchadien (COST) a tenu, ce vendredi 4 décembre 2026, son assemblée générale ordinaire. Ses membres ont évalué l'action sportive menée et préparé la participation du Tchad aux Jeux olympiques de 2028 à Los Angeles, selon Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/le-cost-reunit-ses-membres-pour-evaluer-laction-sportive-et-preparer-les-jeux-olympiques-de-2028/"
+  },
+  {
+   "id": "tchad-baume",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "sante",
+   "photo": "N'Djamena market Chad",
+   "titre": "N'Djamena interdit la vente ambulante des produits « Baume François »",
+   "chapo": "Selon le ministère de la Santé, ces produits sont d'origine inconnue et n'ont pas d'autorisation de mise sur le marché.",
+   "texte": [
+    "Les autorités de N'Djamena ont interdit la vente ambulante des produits « Baume François », que le ministère de la Santé publique présente comme d'origine inconnue et dépourvus d'autorisation de mise sur le marché, rapporte Tchadinfos ce vendredi 4 décembre."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/ndjamena-interdiction-de-la-vente-ambulante-des-produits-baume-francois/"
+  },
+  {
+   "id": "tchad-detenus",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "memoire",
+   "photo": "Chad Ministry of Justice",
+   "titre": "Tchad : un recensement biométrique des détenus lancé dans les maisons d'arrêt",
+   "chapo": "L'opération, annoncée par le ministère de la Justice, court du 2 décembre 2026 au 30 mai 2027.",
+   "texte": [
+    "Le ministère de la Justice a annoncé un recensement biométrique des détenus dans les maisons d'arrêt du pays, prévu du 2 décembre 2026 au 30 mai 2027, selon Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/le-ministere-de-la-justice-annonce-un-recensement-biometrique-des-detenus-dans-les-maisons-darret/"
+  },
+  {
+   "id": "tchad-fonction-publique",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "route",
+   "photo": "University of N'Djamena",
+   "titre": "Tchad : 6 265 jeunes diplômés à recruter en 2027, les pharmaciens réclament un processus transparent",
+   "chapo": "Le recrutement passera surtout par des concours organisés par province ; les jeunes oscillent entre espoir et méfiance.",
+   "texte": [
+    "Le gouvernement tchadien prévoit de recruter 6 265 jeunes diplômés dans la fonction publique en 2027, principalement par des concours organisés par province, selon Tchadinfos.",
+    "Le Collectif des pharmaciens plaide pour un processus « équitable et transparent », tandis que de nombreux jeunes candidats disent leur espoir mais aussi leur méfiance."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
+  },
+  {
    "id": "mauritanie",
    "cat": "Afrique de l'Ouest",
    "lieu": "Bargny, Sénégal",
@@ -546,10 +656,39 @@
    ]
   },
   {
+   "id": "tchad-hilton-v",
+   "article": "tchad-hilton",
+   "cat": "Afrique centrale",
+   "titre": "L'ex-Hilton de N'Djamena revient à l'État",
+   "plans": [
+    {
+     "img": "finance",
+     "key": "vhil1",
+     "photo": "N'Djamena Chad",
+     "legende": "Convention signée à N'Djamena",
+     "texte": "Ce vendredi 4 décembre, à N'Djamena, le ministre tchadien du Développement touristique, Abakar Rozzi Teguil, a signé une convention avec plusieurs banques."
+    },
+    {
+     "img": "ville-nuit",
+     "key": "vhil2",
+     "photo": "Chari river N'Djamena",
+     "legende": "L'ex-Hilton dans le patrimoine public",
+     "texte": "Ce texte consacre le retour officiel de l'ex-hôtel Hilton dans le giron de l'État tchadien, selon Tchadinfos."
+    },
+    {
+     "img": "diplomatie",
+     "key": "vhil3",
+     "photo": "Monaco Prince Palace",
+     "legende": "Relations avec Monaco",
+     "texte": "La veille, à Paris, le Tchad et la principauté de Monaco avaient établi des relations diplomatiques. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
    "id": "u17",
    "article": "mondial-u17",
    "cat": "Sport",
-   "titre": "Mondial U17 : le Mali en quarts, le Sénégal en tête",
+   "titre": "Mondial U17 : Sénégal et Mali en quarts",
    "plans": [
     {
      "img": "but",
@@ -567,10 +706,10 @@
     },
     {
      "img": "but",
-     "key": "v17c",
+     "key": "v17d",
      "photo": "Senegal national football team",
-     "legende": "Le Sénégal mène la Grèce à la pause",
-     "texte": "Dans l'autre huitième, le Sénégal menait la Grèce 1-0 à la mi-temps, grâce à une tête de Séga Fall Mbodji à la 18e minute. Le vainqueur affrontera le Mali en quarts. Un reportage DTV Infos."
+     "legende": "Le Sénégal bat la Grèce 1-0",
+     "texte": "Dans l'autre huitième, le Sénégal a battu la Grèce 1-0, grâce à une tête de Séga Fall Mbodji à la 18e minute. Les Lionceaux, qui atteignent les quarts pour la première fois, y affronteront le Mali. Un reportage DTV Infos."
     }
    ]
   },
@@ -631,35 +770,6 @@
      "photo": "Kano Nigeria city"
     }
    ]
-  },
-  {
-   "id": "accra",
-   "article": "accra-reset",
-   "cat": "Afrique de l'Ouest",
-   "titre": "Sommet d'Accra : l'Afrique veut se financer seule",
-   "plans": [
-    {
-     "img": "diplomatie",
-     "key": "v15a",
-     "legende": "L'« Accra Reset » de John Mahama",
-     "texte": "Jeudi à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé plusieurs protocoles d'accord.",
-     "photo": "John Mahama"
-    },
-    {
-     "img": "finance",
-     "key": "v15b",
-     "legende": "Obasanjo et Dangote pour les ressources locales",
-     "texte": "L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États africains à mobiliser leurs ressources intérieures. Selon John Mahama, les intérêts de la dette absorbent des fonds urgents pour la santé et l'éducation.",
-     "photo": "Aliko Dangote"
-    },
-    {
-     "img": "conteneurs",
-     "key": "v15c",
-     "legende": "10 milliards de dollars de fonds propres",
-     "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos.",
-     "photo": "Accra Ghana port"
-    }
-   ]
   }
  ],
  "journaux": [
@@ -687,9 +797,15 @@
    {
     "comp": "Coupe du monde U17, huitièmes de finale",
     "date": "3 et 4 décembre",
-    "src": "Wiwsport / Foot Africa",
+    "src": "Foot Africa / Pollar / Wiwsport",
     "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
     "matchs": [
+     [
+      "Grèce",
+      0,
+      1,
+      "Sénégal"
+     ],
      [
       "Mali",
       2,
@@ -1074,9 +1190,9 @@
   ],
   "agenda": [
    {
-    "date": "Ven. 4 déc.",
-    "comp": "Coupe du monde U17, huitièmes",
-    "affiche": "Sénégal – Grèce (14 h GMT ; Sénégal 1-0 à la pause), vainqueur contre le Mali en quarts le 7 décembre",
+    "date": "Lun. 7 déc.",
+    "comp": "Coupe du monde U17, quarts de finale",
+    "affiche": "Mali – Sénégal",
     "ao": true
    },
    {
@@ -1124,6 +1240,14 @@
   ]
  },
  "direct": [
+  {
+   "t": "2026-12-04T16:17Z",
+   "cat": "Économie",
+   "texte": "Wall Street : vers 16 h 17 UTC, le Dow Jones gagne 0,3 %, le S&P 500 recule de 0,5 % et le Nasdaq de 1,1 %, entre craintes sur l'IA et recul surprise de l'emploi américain.",
+   "article": "emploi-us",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  },
   {
    "t": "2026-12-04T14:55Z",
    "cat": "Sport",
@@ -1402,10 +1526,10 @@
    "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
   }
  ],
- "heure": "2026-12-04T16:00Z",
+ "heure": "2026-12-04T17:00Z",
  "avant": {
   "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 15 h 15 (UTC)",
+  "maj": "Vendredi 4 décembre 2026, 16 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1450,7 +1574,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h 15 UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; environ dix minutes après l'ouverture vendredi (vers 14 h 40 UTC), le S&P 500 reculait de 0,77 %, le Nasdaq Composite de 1,48 % et le Dow Jones gagnait 0,22 % (JBizNews) ; les valeurs des semi-conducteurs chutaient de 5,96 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), les relevés divergeant selon l'heure. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; d'autres relevés divergent selon l'heure.",
+  "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h 40 UTC (aucun relevé plus récent trouvé). Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; environ dix minutes après l'ouverture vendredi (vers 14 h 40 UTC), le S&P 500 reculait de 0,77 %, le Nasdaq Composite de 1,48 % et le Dow Jones gagnait 0,22 % (JBizNews) ; les valeurs des semi-conducteurs chutaient de 5,96 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), les relevés divergeant selon l'heure. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; d'autres relevés divergent selon l'heure.",
   "articles": [
    {
     "id": "emploi-us",
@@ -1480,14 +1604,14 @@
     "lat": 25.29,
     "lon": 51.53,
     "img": "but",
-    "titre": "Mondial U17 : le Mali bat le Venezuela 2-0 et file en quarts, le Sénégal défie la Grèce",
-    "chapo": "Premiers Africains qualifiés pour les quarts de finale au Qatar, les Aiglonnets se sont imposés grâce à Kamissoko et Niang, malgré une expulsion à la 64e minute.",
+    "titre": "Mondial U17 : le Mali en quarts, le Sénégal mène la Grèce à la pause (1-0)",
+    "chapo": "Les Aiglonnets ont battu le Venezuela 2-0 malgré une expulsion. Dans la foulée, les Lionceaux menaient la Grèce à la mi-temps grâce à une tête de Séga Fall Mbodji.",
     "texte": [
      "Vendredi 4 décembre à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, puis Yaya Niang a doublé la mise à la 42e. Déjà averti, un joueur malien, nommé Youssif ou Youssouf Sylla selon les sources, a reçu un second carton jaune à la 64e minute ; le Mali a tenu jusqu'au coup de sifflet final. Le Venezuela était invaincu jusque-là.",
-     "Le Mali, qui a remporté ses cinq matchs au Qatar, attend en quarts le vainqueur de Sénégal-Grèce, joué ensuite ce vendredi. Les Lionceaux, vainqueurs de l'Australie (2-0) en seizièmes, n'ont jamais dépassé les huitièmes de finale d'une Coupe du monde U17. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
+     "Le Mali, qui a remporté ses cinq matchs au Qatar, attend en quarts le vainqueur de Sénégal-Grèce. Dans ce huitième de finale, coup d'envoi à 14 h GMT sur l'Aspire Zone, le Sénégal menait 1-0 à la pause : à la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye, selon Wiwsport et Foot Africa. Les Lionceaux sont privés du milieu Ibrahima Konté, suspendu, la FIFA ayant rejeté le recours de la fédération sénégalaise. Ils n'ont jamais atteint les quarts de finale d'un Mondial U17 ; la Grèce, qui découvre la compétition, était invaincue. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
     ],
-    "src": "Wiwsport / Senego / Foot Africa",
-    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
+    "src": "Wiwsport / Foot Africa / Senego",
+    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-devant-la-grece-a-la-pause-grace-a-sega-fall-mbodji-0-1/",
     "photo": "Aspire Zone Doha stadium",
     "date": "2026-12-04T14:55Z"
    },
@@ -1692,10 +1816,11 @@
     "chapo": "La crainte pour le chiffrement fait plonger les cryptomonnaies ; le Dow Jones cède 0,20 %, le Nasdaq 100 gagne 0,89 %, porté par les puces et la cybersécurité.",
     "texte": [
      "Le bitcoin est tombé jeudi à son plus bas depuis deux ans, avec un plus bas en séance de 50 785 dollars avant de revenir vers 52 400 dollars. En cause : l'appel de la NSA, le 2 décembre, à accélérer le passage au chiffrement post-quantique, et la crainte que l'IA et l'informatique quantique affaiblissent un jour la cryptographie du bitcoin. Le Centre national de cybersécurité britannique et Coinbase estiment toutefois qu'il n'y a aucune menace immédiate.",
+     "Les agences américaines ont précisé que ces découvertes ne représentent pas une menace « immédiate et généralisée » et que l'avertissement vise les systèmes liés à la sécurité nationale, pas le bitcoin ni les autres cryptomonnaies. La baisse a été amplifiée par des ventes de grands détenteurs et le projet de Metaplanet de céder une partie de ses avoirs ; vendredi matin, le bitcoin s'échangeait vers 51 500 dollars (−2,7 %, CoinDesk), selon AP.",
      "À la clôture, selon Reuters, le Dow Jones a cédé 0,20 % à 51 156,87 points, tandis que le S&P 500 a pris 0,06 % à 7 405,98 points et le Nasdaq 100 0,89 % à 27 611 points, avant les chiffres de l'emploi américain de novembre. AMD (+7,1 %) et Micron (+5,8 %) ont mené les puces ; Palo Alto Networks, Zscaler et CrowdStrike ont pris 14 % et Cloudflare 13 %. Strategy a chuté de 16 % et Coinbase de 10 %.",
      "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
     ],
-    "src": "Boursorama (Reuters) / Bitcoin Magazine / Newsquawk",
+    "src": "Boursorama (Reuters) / Al Jazeera / BNN Bloomberg (AP)",
     "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
     "photo": "New York Stock Exchange",
     "date": "2026-12-04T06:48Z"
@@ -1792,6 +1917,63 @@
     "date": "2026-12-04T02:21Z"
    },
    {
+    "id": "tchad-am-timan",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T01:00Z",
+    "lieu": "Am-Timan, Tchad",
+    "lat": 10.98,
+    "lon": 20.28,
+    "img": "ville-nuit",
+    "photo": "Am Timan Chad",
+    "titre": "Salamat : un cambriolage nocturne tourne à la bagarre au couteau à Am-Timan",
+    "chapo": "Un homme s'est introduit vers 2 heures du matin dans une concession du quartier Al-Kessé ; une rixe au couteau a suivi avec le propriétaire.",
+    "texte": [
+     "Dans la nuit de jeudi à vendredi 4 décembre, vers 2 heures (heure locale), un individu s'est introduit dans une concession du quartier Al-Kessé à Am-Timan, chef-lieu de la province du Salamat, rapporte Alwihda Info.",
+     "Surpris par le propriétaire, l'intrus s'est battu avec lui au couteau. Le bilan détaillé n'est pas précisé dans les éléments disponibles."
+    ],
+    "src": "Alwihda Info",
+    "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
+   },
+   {
+    "id": "tchad-douanes-kondol",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "finance",
+    "photo": "N'Djamena Chad",
+    "titre": "Tchad : Neldji Ismael Kondol prend la tête des douanes et promet des réformes « sans complaisance »",
+    "chapo": "Nommé par décret du 2 décembre, le nouveau directeur général des douanes et droits indirects a pris ses fonctions ce vendredi 4 décembre à N'Djamena.",
+    "texte": [
+     "Par décret du 2 décembre 2026, Neldji Ismael Kondol a été nommé directeur général des douanes du Tchad, avec Ousmane Mahamadine Kessou comme directeur général adjoint, selon Alwihda Info.",
+     "Installé ce vendredi 4 décembre, le nouveau patron des douanes a présenté une feuille de route axée sur la rigueur et la performance, et s'est engagé à réformer l'administration douanière « sans complaisance ». Il en était jusqu'ici le directeur général adjoint et avait notamment pris part, à la mi-octobre, à un atelier sur le plan de modernisation des douanes."
+    ],
+    "src": "Alwihda Info",
+    "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-sengage-a-reformer-les-douanes-sans-complaisance/"
+   },
+   {
+    "id": "rdc-kakina",
+    "cat": "Afrique centrale",
+    "pays": "RD Congo",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "Kisangani, RD Congo",
+    "lat": 0.5153,
+    "lon": 25.191,
+    "img": "sante",
+    "photo": "Kisangani Congo",
+    "titre": "RDC : le footballeur Shekinah Kakina meurt après un malaise en plein match à Kisangani",
+    "chapo": "Le joueur de Ligue 2 de la Linafoot s'est effondré pendant une rencontre jeudi 3 décembre à Kisangani et n'a pas survécu.",
+    "texte": [
+     "Shekinah Kakina N'Simba, joueur évoluant en Ligue 2 de la Linafoot, est décédé jeudi 3 décembre 2026 après un malaise survenu en plein match à Kisangani, rapporte Radio Okapi.",
+     "Par ailleurs, en sport, l'équipe féminine de handball de la RDC a battu le Maroc et s'est qualifiée pour les quarts de finale de la CAN Handball Dames 2026, selon la même source."
+    ],
+    "src": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/04/actualite/sport/linafoot-ligue-2-le-joueur-shekinah-kakina-meurt-apres-un-malaise-en"
+   },
+   {
     "id": "mauritanie",
     "cat": "Afrique de l'Ouest",
     "lieu": "Bargny, Sénégal",
@@ -1811,6 +1993,26 @@
     "url": "https://www.ndarinfo.com/Bargny-un-dernier-convoi-de-399-rescapes-rapatrie-de-Mauritanie_a47426.html",
     "photo": "Senegal fishing pirogue",
     "date": "2026-12-03T22:00Z"
+   },
+   {
+    "id": "tchad-youyi",
+    "cat": "Sport",
+    "pays": "Tchad",
+    "zone": "Afrique centrale",
+    "date": "2026-12-03T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "football",
+    "photo": "N'Djamena stadium Chad",
+    "titre": "Coupe de Youyi 2026 : le sport au service de l'amitié sino-tchadienne",
+    "chapo": "La troisième édition de la Coupe de Youyi s'est tenue jeudi 3 décembre à N'Djamena, en présence du ministre de la Jeunesse et des Sports.",
+    "texte": [
+     "La 3e édition de la Coupe de Youyi (« amitié » en chinois) s'est déroulée le 3 décembre à N'Djamena, en présence du chargé d'affaires de l'ambassade de Chine, Qiu Xianming, et du ministre tchadien de la Jeunesse et des Sports, selon Alwihda Info.",
+     "L'événement est présenté comme une vitrine de la coopération entre la Chine et le Tchad par le sport."
+    ],
+    "src": "Alwihda Info",
+    "url": "https://www.alwihdainfo.com/coupe-de-youyi-2026-le-sport-au-service-de-lamitie-entre-la-chine-et-le-tchad-3/"
    }
   ],
   "videos": [
@@ -1844,10 +2046,39 @@
     ]
    },
    {
+    "id": "tchad-douanes",
+    "article": "tchad-douanes-kondol",
+    "cat": "Afrique centrale",
+    "titre": "Tchad : un nouveau patron pour les douanes",
+    "plans": [
+     {
+      "img": "finance",
+      "key": "tchad-douanes-1",
+      "photo": "N'Djamena Chad",
+      "legende": "N'Djamena : relève à la tête des douanes",
+      "texte": "Au Tchad, Neldji Ismael Kondol a été nommé directeur général des douanes par décret du 2 décembre 2026, avec Ousmane Mahamadine Kessou comme adjoint."
+     },
+     {
+      "img": "conteneurs",
+      "key": "tchad-douanes-2",
+      "photo": "Chad customs border post",
+      "legende": "Rigueur et performance au programme",
+      "texte": "Installé ce vendredi 4 décembre, il a présenté une feuille de route axée sur la rigueur et la performance, et promet de réformer les douanes sans complaisance."
+     },
+     {
+      "img": "route",
+      "key": "tchad-douanes-3",
+      "photo": "Chad road truck",
+      "legende": "Un ancien adjoint promu",
+      "texte": "Il était jusqu'ici directeur général adjoint et avait participé en octobre à un atelier sur la modernisation des douanes. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
     "id": "u17",
     "article": "mondial-u17",
     "cat": "Sport",
-    "titre": "Mondial U17 : le Mali en quarts de finale",
+    "titre": "Mondial U17 : le Mali en quarts, le Sénégal en tête",
     "plans": [
      {
       "img": "but",
@@ -1867,8 +2098,8 @@
       "img": "but",
       "key": "v17c",
       "photo": "Senegal national football team",
-      "legende": "Le Sénégal défie la Grèce",
-      "texte": "En quarts, le Mali attend le vainqueur de Sénégal-Grèce, joué ensuite ce vendredi. Les Lionceaux n'ont jamais dépassé les huitièmes de finale d'un Mondial U17. Un reportage DTV Infos."
+      "legende": "Le Sénégal mène la Grèce à la pause",
+      "texte": "Dans l'autre huitième, le Sénégal menait la Grèce 1-0 à la mi-temps, grâce à une tête de Séga Fall Mbodji à la 18e minute. Le vainqueur affrontera le Mali en quarts. Un reportage DTV Infos."
      }
     ]
    },
@@ -1956,35 +2187,6 @@
       "legende": "10 milliards de dollars de fonds propres",
       "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos.",
       "photo": "Accra Ghana port"
-     }
-    ]
-   },
-   {
-    "id": "nvidia",
-    "article": "nvidia-10q",
-    "cat": "Économie",
-    "titre": "Nvidia fait plonger le Nasdaq",
-    "plans": [
-     {
-      "img": "bourse",
-      "key": "v16a",
-      "photo": "Nvidia headquarters Santa Clara",
-      "legende": "Nvidia chute d'environ 7 %",
-      "texte": "Selon Semafor, Nvidia s'apprête à manquer la date limite du 4 décembre pour déposer son rapport trimestriel auprès du gendarme boursier américain. L'action a reculé d'environ 7 % vendredi."
-     },
-     {
-      "img": "finance",
-      "key": "v16b",
-      "photo": "Colette Kress Nvidia",
-      "legende": "Plus de « diligence » sur les risques",
-      "texte": "Le 1er décembre, la directrice financière Colette Kress avait indiqué qu'il fallait davantage de diligence sur les informations relatives aux risques liées aux enquêtes en cours."
-     },
-     {
-      "img": "ia",
-      "key": "v16c",
-      "photo": "New York Stock Exchange trading floor",
-      "legende": "Wall Street ouvre en baisse",
-      "texte": "À l'ouverture, le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 %, entre doutes sur les revenus d'OpenAI et 6 000 emplois détruits en novembre aux États-Unis. Un reportage DTV Infos."
      }
     ]
    }
@@ -2403,7 +2605,7 @@
     {
      "date": "Ven. 4 déc.",
      "comp": "Coupe du monde U17, huitièmes",
-     "affiche": "Sénégal – Grèce (vainqueur contre le Mali en quarts, le 7 décembre)",
+     "affiche": "Sénégal – Grèce (14 h GMT ; Sénégal 1-0 à la pause), vainqueur contre le Mali en quarts le 7 décembre",
      "ao": true
     },
     {
@@ -2460,6 +2662,14 @@
     "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/"
    },
    {
+    "t": "2026-12-04T14:45Z",
+    "cat": "Sport",
+    "texte": "Mondial U17, mi-temps à Doha : le Sénégal mène 1-0 face à la Grèce en huitièmes de finale, grâce à Séga Fall Mbodji. Le vainqueur affrontera le Mali en quarts.",
+    "article": "mondial-u17",
+    "src": "Foot Africa",
+    "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-senegal-mene-face-a-la-grece-a-la-pause-1-0-1439900"
+   },
+   {
     "t": "2026-12-04T14:40Z",
     "cat": "Économie",
     "texte": "Dix minutes après l'ouverture : Dow Jones +0,22 %, S&P 500 −0,77 %, Nasdaq Composite −1,48 % ; les valeurs des semi-conducteurs chutent de 5,96 %.",
@@ -2474,6 +2684,14 @@
     "article": "nvidia-10q",
     "src": "The Standard (Reuters) / Yahoo Finance",
     "url": "https://www.thestandard.com.hk/finance/article/350505/Nasdaq-SP-500-open-lower-as-Nvidia-falls-on-report-of-delayed-quarterly-filing"
+   },
+   {
+    "t": "2026-12-04T14:18Z",
+    "cat": "Sport",
+    "texte": "Mondial U17 : le Sénégal ouvre le score contre la Grèce à la 18e minute, d'une tête de Séga Fall Mbodji sur une longue passe de Mouhamed Faye.",
+    "article": "mondial-u17",
+    "src": "Wiwsport",
+    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-ouvre-le-score-face-a-la-grece-grace-a-sega-fall-mbodji-video/"
    },
    {
     "t": "2026-12-04T14:00Z",
@@ -2687,6 +2905,14 @@
     "texte": "L'euro peine près de 1,08 dollar, son plus bas depuis avril 2025, face à un dollar soutenu avant les chiffres de l'emploi américain.",
     "src": "FXStreet",
     "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
+   },
+   {
+    "t": "2026-12-04T01:00Z",
+    "cat": "Afrique centrale",
+    "texte": "Tchad : vers 2 h (heure locale), un cambriolage nocturne dans le quartier Al-Kessé d'Am-Timan (Salamat) s'est terminé en bagarre au couteau entre l'intrus et le propriétaire.",
+    "article": "tchad-am-timan",
+    "src": "Alwihda Info",
+    "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
    },
    {
     "t": "2026-12-03T21:00Z",

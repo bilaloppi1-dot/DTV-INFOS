@@ -170,6 +170,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Marche_du_dimanche_%C3%A0_AM-TIMAN.jpg"
 },
+"tchad-douanes-kondol": {
+"f": "photos/tchad-douanes-kondol.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Police officers in N'Djamena, Chad, 2017.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Police_officers_in_N%27Djamena,_Chad,_2017.jpg"
+},
 "rdc-kakina": {
 "f": "photos/rdc-kakina.jpg",
 "q": "Kisangani Congo",
@@ -178,6 +187,60 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:DR_Congo_Kisangani_forest_loss_oli_2024_lrg.jpg"
+},
+"tchad-hilton": {
+"f": "photos/tchad-hilton.jpg",
+"q": "N'Djamena Chad hotel",
+"titre": "File:Kempinski Hotel Pool (8079997285).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kempinski_Hotel_Pool_(8079997285).jpg"
+},
+"tchad-monaco": {
+"f": "photos/tchad-monaco.jpg",
+"q": "Monaco Prince Palace",
+"titre": "File:Princely Palace of Monaco.JPG",
+"auteur": "Niels Mickers",
+"licence": "CC BY 3.0 nl",
+"licUrl": "https://creativecommons.org/licenses/by/3.0/nl/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Princely_Palace_of_Monaco.JPG"
+},
+"tchad-cost": {
+"f": "photos/tchad-cost.jpg",
+"q": "Chad Olympic team flag",
+"titre": "File:ShesaidTchad.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:ShesaidTchad.jpg"
+},
+"tchad-baume": {
+"f": "photos/tchad-baume.jpg",
+"q": "N'Djamena market Chad",
+"titre": "File:Marché central de N'djamena.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
+},
+"tchad-detenus": {
+"f": "photos/tchad-detenus.jpg",
+"q": "Chad Ministry of Justice",
+"titre": "File:Atelier Shesaid au Tchad à N'Djamena 2.jpg",
+"auteur": "MAKIA ANNAELLE Hyacinthe",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Atelier_Shesaid_au_Tchad_%C3%A0_N%27Djamena_2.jpg"
+},
+"tchad-fonction-publique": {
+"f": "photos/tchad-fonction-publique.jpg",
+"q": "University of N'Djamena",
+"titre": "File:(Barcelona) Nu Femení - Ramon Casas - Museu Nacional d'Art de Catalunya.jpg",
+"auteur": "Didier Descouens",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Nu_Femen%C3%AD_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg"
 },
 "mauritanie": {
 "f": "photos/mauritanie.jpg",
@@ -196,6 +259,42 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Chadian_gendarmes_in_front_of_the_municipal_stadium_of_the_7th_district_of_N%27Djamena,_2016.jpg"
+},
+"v:v18a": {
+"f": "photos/v-v18a.jpg",
+"q": "Bureau of Labor Statistics building Washington",
+"titre": "File:Washington Dulles International Airport at Dusk.jpg",
+"auteur": "Joe Ravi (Shutterstock iStock Dreamstime)",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg"
+},
+"v:v18b": {
+"f": "photos/v-v18b.jpg",
+"q": "Marriner S. Eccles Federal Reserve Board Building",
+"titre": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
+"auteur": "AgnosticPreachersKid",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+},
+"v:v18c": {
+"f": "photos/v-v18c.jpg",
+"q": "New York Stock Exchange facade",
+"titre": "File:New York City (New York, USA), Wall Street -- 2012 -- 6614.jpg",
+"auteur": "Dietmar Rabich",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
+},
+"v:tchad-douanes-1": {
+"f": "photos/v-tchad-douanes-1.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Storm clouds over N'Djamena (15386229016).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg"
 },
 "v:v14a": {
 "f": "photos/v-v14a.jpg",
@@ -242,14 +341,14 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Kano_Eitoku_-_Cypress_Trees.jpg"
 },
-"v:v15a": {
-"f": "photos/v-v15a.jpg",
+"v:v15c": {
+"f": "photos/v-v15c.jpg",
 "q": "John Mahama",
-"titre": "File:John Dramani Mahama 2.jpg",
-"auteur": "Amuzujoe",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:John_Dramani_Mahama_2.jpg"
+"titre": "File:HE John Dramani Mahama, President of the Republic of Ghana (15419961859).jpg",
+"auteur": "Chatham House, London",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:HE_John_Dramani_Mahama,_President_of_the_Republic_of_Ghana_(15419961859).jpg"
 },
 "v:v15b": {
 "f": "photos/v-v15b.jpg",
@@ -260,13 +359,13 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:John_Dramani_Mahama_1.jpg"
 },
-"v:v15c": {
-"f": "photos/v-v15c.jpg",
+"v:v15a": {
+"f": "photos/v-v15a.jpg",
 "q": "John Mahama",
-"titre": "File:HE John Dramani Mahama, President of the Republic of Ghana (15419961859).jpg",
-"auteur": "Chatham House, London",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:HE_John_Dramani_Mahama,_President_of_the_Republic_of_Ghana_(15419961859).jpg"
+"titre": "File:John Dramani Mahama 2.jpg",
+"auteur": "Amuzujoe",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:John_Dramani_Mahama_2.jpg"
 }
 }
