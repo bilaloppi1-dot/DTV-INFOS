@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 19 h 00 (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 20 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -58,7 +58,7 @@
    "chapo": "Les valeurs de l'IA plongent après un article du Wall Street Journal sur des revenus d'OpenAI stagnants, sur fond de rapport sur l'emploi américain bien plus faible que prévu. En milieu de séance, le S&P 500 cédait environ 1,1 % et le Nasdaq 2,1 %.",
    "texte": [
     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
-    "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %.",
+    "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga.",
     "Vers 16 h 45 UTC, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 %, selon Yahoo Finance. Une dépêche ultérieure de l'AP faisait état d'un S&P 500 en baisse de 1,1 % et d'un Nasdaq en recul de 2,1 %, alors même que la majorité des actions américaines progressaient. La clôture définitive n'était pas encore connue à l'heure de cette édition."
    ],
    "src": "BLS / Yahoo Finance / AP / Boursorama (Reuters)",
@@ -1592,38 +1592,30 @@
    "article": "fed",
    "src": "Boursorama (Reuters)",
    "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
-  },
-  {
-   "t": "2026-12-03T19:15Z",
-   "cat": "Économie",
-   "texte": "Le bitcoin chute de 13,7 % en séance, à son plus bas depuis août 2024, après l'appel de la NSA à accélérer le passage au chiffrement post-quantique.",
-   "article": "fed",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
   }
  ],
- "heure": "2026-12-04T19:00Z",
+ "heure": "2026-12-04T20:00Z",
  "avant": {
   "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 18 h 00 (UTC)",
+  "maj": "Vendredi 4 décembre 2026, 19 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
     "v": "7 405,98",
-    "c": "−0,5 % (vendredi, 16 h 17 UTC)",
+    "c": "−1,16 % (vendredi, 16 h 45 UTC)",
     "up": false
    },
    {
     "n": "Nasdaq",
     "v": "27 611,0 (NDX jeudi)",
-    "c": "Composite −1,1 % (vendredi, 16 h 17 UTC)",
+    "c": "Composite −2,11 % (vendredi, 16 h 45 UTC)",
     "up": false
    },
    {
     "n": "Dow Jones",
     "v": "51 156,87",
-    "c": "+0,3 % (vendredi, 16 h 17 UTC)",
-    "up": true
+    "c": "−0,24 % (vendredi, 16 h 45 UTC)",
+    "up": false
    },
    {
     "n": "STOXX 600",
@@ -1650,7 +1642,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Derniers cours chiffrés disponibles au vendredi 4 décembre, vers 16 h 17 UTC ; vers 17 h 13 UTC, Wall Street restait en baisse, sans nouveaux niveaux précis dans nos sources (Boursorama/Reuters). Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 17 UTC vendredi, le Dow Jones gagnait 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 % (Yahoo Finance) ; d'autres relevés de la matinée donnaient un recul plus marqué (S&P 500 −1,25 %, Nasdaq −2,48 %). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
+  "marchesNote": "Derniers cours chiffrés disponibles au vendredi 4 décembre, vers 16 h 45 UTC (Yahoo Finance) ; clôture de Wall Street pas encore connue. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 45 UTC vendredi, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 % ; une dépêche AP plus tardive donnait S&P 500 −1,1 % et Nasdaq −2,1 %, Nvidia −8,3 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
   "articles": [
    {
     "id": "emploi-us",
@@ -1659,15 +1651,15 @@
     "lat": 38.9,
     "lon": -77.04,
     "img": "finance",
-    "titre": "Choc sur l'emploi américain et doutes sur l'IA : Wall Street recule, Nvidia sous pression",
-    "chapo": "L'économie américaine a détruit 6 000 emplois en novembre, contre jusqu'à 90 000 créations attendues. En fin de séance européenne, Wall Street restait dans le rouge, plombée par Nvidia et par les doutes sur les revenus d'OpenAI.",
+    "titre": "Wall Street : Nvidia chute de plus de 8 %, le Nasdaq perd plus de 2 % entre doutes sur l'IA et choc sur l'emploi",
+    "chapo": "Les valeurs de l'IA plongent après un article du Wall Street Journal sur des revenus d'OpenAI stagnants, sur fond de rapport sur l'emploi américain bien plus faible que prévu. En milieu de séance, le S&P 500 cédait environ 1,1 % et le Nasdaq 2,1 %.",
     "texte": [
-     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
-     "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point, et les obligations du Trésor ont progressé après le rapport, selon Reuters.",
-     "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Vers 16 h 17 UTC, selon le direct de Yahoo Finance, le Dow progressait de 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 %. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes. Selon Boursorama (Reuters), Wall Street reculait encore en milieu de séance : Nvidia, qui a cédé plus de 7 % à l'ouverture, pâtit de l'annonce d'un possible report de la publication de ses résultats trimestriels, et les valeurs liées à l'IA souffrent de l'article du Wall Street Journal selon lequel OpenAI serait en retard sur ses objectifs de chiffre d'affaires du quatrième trimestre."
+     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
+     "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga.",
+     "Vers 16 h 45 UTC, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 %, selon Yahoo Finance. Une dépêche ultérieure de l'AP faisait état d'un S&P 500 en baisse de 1,1 % et d'un Nasdaq en recul de 2,1 %, alors même que la majorité des actions américaines progressaient. La clôture définitive n'était pas encore connue à l'heure de cette édition."
     ],
-    "src": "BLS / Yahoo Finance / Boursorama (Reuters)",
-    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+    "src": "BLS / Yahoo Finance / AP / Boursorama (Reuters)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-nvidia-getting-142017660.html",
     "photo": "Bureau of Labor Statistics building Washington",
     "date": "2026-12-04T17:13Z",
     "une": true
@@ -1684,7 +1676,7 @@
     "chapo": "Une tête de Séga Fall Mbodji à la 18e minute a suffi aux Lionceaux, qualifiés pour la première fois pour les quarts d'un Mondial U17. Ils y retrouveront le Mali, vainqueur du Venezuela (2-0).",
     "texte": [
      "Vendredi 4 décembre à Doha, le Sénégal a battu la Grèce 1-0 en huitièmes de finale de la Coupe du monde U17. À la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye. La Grèce, qui découvrait la compétition et était invaincue, a joué une grande partie de la seconde période à dix après l'expulsion d'un attaquant pour un second carton jaune. Les Lionceaux, privés du milieu suspendu Ibrahima Konté, n'avaient jamais atteint les quarts de finale d'un Mondial U17.",
-     "Plus tôt dans la journée, le Mali avait battu le Venezuela 2-0 (Ismaïl Kamissoko 30e, Yaya Niang 42e), malgré l'expulsion d'un de ses joueurs à la 64e minute. Les deux sélections ouest-africaines s'affronteront donc en quarts de finale. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
+     "Plus tôt dans la journée, le Mali avait battu le Venezuela 2-0 (Ismaïl Kamissoko 30e, Yaya Niang 42e), malgré l'expulsion d'un de ses joueurs à la 64e minute. Les deux sélections ouest-africaines s'affronteront donc en quarts de finale. Jeudi, le Brésil avait éliminé le Maroc (2-0). Ce quart de finale 100 % ouest-africain est programmé le lundi 7 décembre."
     ],
     "src": "Foot Africa / Pollar / Wiwsport",
     "url": "https://pollar.news/en/event/greece-u17-out-of-world-cup",
@@ -2044,7 +2036,8 @@
     "chapo": "Nommé par décret du 2 décembre, le nouveau directeur général des douanes et droits indirects a pris ses fonctions ce vendredi 4 décembre à N'Djamena.",
     "texte": [
      "Par décret du 2 décembre 2026, Neldji Ismael Kondol a été nommé directeur général des douanes du Tchad, avec Ousmane Mahamadine Kessou comme directeur général adjoint, selon Alwihda Info.",
-     "Installé ce vendredi 4 décembre, le nouveau patron des douanes a présenté une feuille de route axée sur la rigueur et la performance, et s'est engagé à réformer l'administration douanière « sans complaisance ». Il en était jusqu'ici le directeur général adjoint et avait notamment pris part, à la mi-octobre, à un atelier sur le plan de modernisation des douanes."
+     "Installé ce vendredi 4 décembre, le nouveau patron des douanes a présenté une feuille de route axée sur la rigueur et la performance, et s'est engagé à réformer l'administration douanière « sans complaisance ». Il en était jusqu'ici le directeur général adjoint et avait notamment pris part, à la mi-octobre, à un atelier sur le plan de modernisation des douanes.",
+     "Selon Tchadinfos, les recettes douanières atteignaient 305,997 milliards de FCFA au 3 décembre, pour un objectif annuel de 315,786 milliards de FCFA, et le nouveau directeur général a annoncé une lutte renforcée contre la fraude."
     ],
     "src": "Alwihda Info",
     "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-sengage-a-reformer-les-douanes-sans-complaisance/"
@@ -2179,6 +2172,44 @@
     "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
    },
    {
+    "id": "rdc-m23-sud-kivu",
+    "cat": "Afrique centrale",
+    "pays": "RD Congo",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "Kinshasa, RD Congo",
+    "lat": -4.32,
+    "lon": 15.31,
+    "img": "diplomatie",
+    "photo": "South Kivu Congo",
+    "titre": "RDC : Kinshasa accuse Kigali de soutenir une nouvelle offensive du M23 au Sud-Kivu",
+    "chapo": "Un an après les accords de Washington, le ministère congolais des Affaires étrangères dénonce une nouvelle offensive et réclame des mesures internationales. À Kalehe, de nouveaux combats opposent le FRN à l'armée.",
+    "texte": [
+     "Dans un communiqué publié le 4 décembre, au lendemain du premier anniversaire des accords de Washington, le ministère des Affaires étrangères de la RD Congo accuse le Rwanda de soutenir une nouvelle offensive du M23 au Sud-Kivu et demande des mesures de la communauté internationale, rapportent APA et Wakat Séra. Selon Wakat Séra, plus de 354 assassinats et exécutions sommaires auraient été recensés entre septembre et novembre 2026 au Nord-Kivu et au Sud-Kivu, un chiffre que Kinshasa attribue en partie à un groupe d'experts de l'ONU.",
+     "Dans le territoire de Kalehe, Radio Okapi fait état de nouveaux affrontements entre le FRN et les FARDC, appuyées par les Wazalendo, dans le groupement de Bitale, après des violences qui ont fait au moins six civils tués à Cifunzi et Rambo ; de nombreux habitants se confinent ou fuient. À Kinshasa, le Sénat a adopté la loi de programmation militaire 2027-2030, selon Actualite.CD."
+    ],
+    "src": "APA / Wakat Séra / Radio Okapi",
+    "url": "https://www.wakatsera.com/kinshasa-accuse-kigali-de-soutenir-une-nouvelle-offensive-du-m23-au-sud-kivu/"
+   },
+   {
+    "id": "tchad-mankana-incendie",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "Mankana, Mayo-Kebbi Ouest, Tchad",
+    "lat": 9.9,
+    "lon": 14.9,
+    "img": "ville-nuit",
+    "photo": "Mayo-Kebbi Chad village",
+    "titre": "Mayo-Kebbi Ouest : une boutique ravagée par un incendie présumé criminel à Mankana",
+    "chapo": "Dans la nuit de jeudi à vendredi, un incendie a détruit 400 000 FCFA et des marchandises ; une bouteille d'essence retrouvée sur place fait soupçonner un acte criminel.",
+    "texte": [
+     "Une boutique de Mankana, dans la province du Mayo-Kebbi Ouest, a été détruite par un incendie dans la nuit du jeudi 3 au vendredi 4 décembre, rapporte Tchadinfos. Les pertes s'élèvent à 400 000 FCFA en espèces et à des marchandises.",
+     "Une bouteille d'essence retrouvée sur les lieux laisse penser à un acte criminel."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/mayo-kebbi-ouest-400-000-fcfa-et-des-marchandises-consumes-dans-un-incendie-presume-criminel-a-mankana/"
+   },
+   {
     "id": "mauritanie",
     "cat": "Afrique de l'Ouest",
     "lieu": "Bargny, Sénégal",
@@ -2247,6 +2278,35 @@
       "photo": "New York Stock Exchange facade",
       "legende": "La tech plonge à Wall Street",
       "texte": "À l'ouverture, le Nasdaq Composite perdait 1,48 % et le S&P 500 0,77 %, tandis que le Dow Jones gagnait 0,22 %. Les valeurs des semi-conducteurs chutaient de près de 6 %. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "rdc-m23",
+    "article": "rdc-m23-sud-kivu",
+    "cat": "Afrique centrale",
+    "titre": "RDC : Kinshasa accuse Kigali au Sud-Kivu",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "rdc-m23-1",
+      "photo": "Kinshasa Congo",
+      "legende": "Kinshasa hausse le ton contre Kigali",
+      "texte": "En RD Congo, le ministère des Affaires étrangères accuse le Rwanda de soutenir une nouvelle offensive du M23 au Sud-Kivu, un an après les accords de Washington, et réclame des mesures internationales."
+     },
+     {
+      "img": "refugies",
+      "key": "rdc-m23-2",
+      "photo": "South Kivu Congo",
+      "legende": "Des centaines d'exactions signalées",
+      "texte": "Selon Wakat Séra, plus de 354 assassinats et exécutions sommaires auraient été recensés entre septembre et novembre au Nord et au Sud-Kivu."
+     },
+     {
+      "img": "helico",
+      "key": "rdc-m23-3",
+      "photo": "Kalehe South Kivu",
+      "legende": "Combats à Kalehe",
+      "texte": "À Kalehe, Radio Okapi signale de nouveaux combats entre le FRN et l'armée, appuyée par les Wazalendo ; des habitants fuient. Un reportage DTV Infos."
      }
     ]
    },
@@ -2363,35 +2423,6 @@
       "legende": "Interpol associé à la traque",
       "texte": "Selon un responsable de la banque centrale, l'argent volé sort du pays via des vendeurs de stablecoins non agréés, et Interpol participe à l'enquête. Six arrestations ont été annoncées. Un reportage DTV Infos.",
       "photo": "Accra Ghana skyline"
-     }
-    ]
-   },
-   {
-    "id": "obasanjo",
-    "article": "obasanjo",
-    "cat": "Afrique de l'Ouest",
-    "titre": "Nigeria : Obasanjo choisit Obi et Kwankwaso",
-    "plans": [
-     {
-      "img": "diplomatie",
-      "key": "v13a",
-      "legende": "Obasanjo entre dans la course de 2027",
-      "texte": "L'ancien président nigérian Olusegun Obasanjo apporte son soutien à Peter Obi, candidat du Nigeria Democratic Congress, avec Rabiu Musa Kwankwaso comme colistier, pour la présidentielle de 2027.",
-      "photo": "Olusegun Obasanjo"
-     },
-     {
-      "img": "capitole",
-      "key": "v13b",
-      "legende": "Tinubu et Atiku appelés à se retirer",
-      "texte": "Il exhorte le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions, et demande aux Nigérians de juger les candidats sur leurs mérites.",
-      "photo": "Abuja Presidential Villa Aso Rock"
-     },
-     {
-      "img": "ville-nuit",
-      "key": "v13c",
-      "legende": "Une visite à Kano",
-      "texte": "Reçu à Kano par Rabiu Musa Kwankwaso, Olusegun Obasanjo a été conduit vendredi matin au palais de l'émir. Il plaide pour une meilleure inclusion politique du Sud-Est. Un reportage DTV Infos.",
-      "photo": "Kano Nigeria city"
      }
     ]
    }
@@ -2821,12 +2852,6 @@
     },
     {
      "date": "Ven. 4 déc.",
-     "comp": "CAN de beach soccer, demi-finales (Saly)",
-     "affiche": "Maroc – Mozambique (17 h GMT) · Sénégal – Angola (18 h 30 GMT)",
-     "ao": true
-    },
-    {
-     "date": "Ven. 4 déc.",
      "comp": "Ligue des champions CAF, 2e journée",
      "affiche": "MC Alger – Zamalek"
     },
@@ -2873,12 +2898,28 @@
     "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-alors-que-nvidia-et-openai-ravivent-les-craintes-liees-a-l-ia-b0aba842a4f9a0be6fd753c60d9b08be"
    },
    {
+    "t": "2026-12-04T16:45Z",
+    "cat": "Économie",
+    "texte": "Wall Street vers 16 h 45 UTC : Dow Jones −0,24 %, S&P 500 −1,16 %, Nasdaq Composite −2,11 %. Nvidia, Oracle et les valeurs des puces plongent après l'article du WSJ sur des revenus d'OpenAI stagnants à 50 milliards de dollars.",
+    "article": "emploi-us",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-tech-wobbles-141733249.html"
+   },
+   {
     "t": "2026-12-04T16:17Z",
     "cat": "Économie",
     "texte": "Wall Street : vers 16 h 17 UTC, le Dow Jones gagne 0,3 %, le S&P 500 recule de 0,5 % et le Nasdaq de 1,1 %, entre craintes sur l'IA et recul surprise de l'emploi américain.",
     "article": "emploi-us",
     "src": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+   },
+   {
+    "t": "2026-12-04T15:00Z",
+    "cat": "Économie",
+    "texte": "Nvidia recule de 7,8 % une demi-heure après l'ouverture (10 h, heure de New York), dans une vague de ventes sur l'IA après un rapport du WSJ sur OpenAI.",
+    "article": "emploi-us",
+    "src": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"
    },
    {
     "t": "2026-12-04T14:55Z",
