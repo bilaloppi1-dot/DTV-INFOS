@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 1 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 2 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "n": "Dollar / Yen",
-   "v": "≈ 160–161",
-   "c": "+0,39 %",
+   "v": "≈ 160,90",
+   "c": "séance asiatique",
    "up": true
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 52 400 $",
-   "c": "plus bas 50 785 $",
+   "v": "≈ 53 540 $",
+   "c": "−0,29 %",
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 1 h UTC (marchés américains fermés, aucun nouveau relevé trouvé). Indices : clôture du jeudi 3 décembre à New York (Reuters via Boursorama, 22 h heure de Paris). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk). Bitcoin : environ 52 438 $ jeudi après un plus bas de 50 785 $ (Bitcoin Magazine). Yen : relevé de jeudi, variation du jour, niveau approximatif.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 2 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk) ; les relevés asiatiques de vendredi divergent et ne sont pas retenus. Dollar/yen : environ 160,90 en début de séance asiatique vendredi (FXStreet). Bitcoin : environ 53 541 $ vendredi matin (ABC News). Tokyo : Nikkei +1,8 % vendredi en séance (investingLive).",
  "articles": [
   {
    "id": "mauritanie",
@@ -91,6 +91,23 @@
    ],
    "src": "Boursorama (Reuters) / Bitcoin Magazine / Newsquawk",
    "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
+  },
+  {
+   "id": "tokyo-yen",
+   "cat": "Économie",
+   "lieu": "Tokyo, Japon",
+   "lat": 35.68,
+   "lon": 139.69,
+   "img": "finance",
+   "titre": "Asie : Tokyo et Séoul rebondissent, le yen sous la menace d'une intervention",
+   "chapo": "Vendredi matin, le Nikkei gagne 1,8 % et le Kospi 3,5 % malgré le repli des valeurs technologiques à Wall Street ; le dollar s'échange autour de 160,90 yens.",
+   "texte": [
+    "Les Bourses asiatiques ont ouvert la séance de vendredi en hausse : le Nikkei prenait 1,8 % à Tokyo et le Kospi sud-coréen bondissait de 3,5 %, selon le point de séance d'investingLive, malgré les ventes sur la technologie la veille à New York.",
+    "Le dollar évoluait autour de 160,90 yens en début de séance asiatique. Les opérateurs surveillent le risque d'une intervention des autorités japonaises sur le marché des changes, alors que Katayama, à la tête des Finances japonaises, et le secrétaire américain au Trésor, Scott Bessent, doivent s'entretenir. Les marchés attendent désormais les chiffres de l'emploi américain de novembre.",
+    "Le bitcoin restait sous pression, autour de 53 500 dollars selon ABC News, à son plus bas niveau depuis plus de deux ans."
+   ],
+   "src": "investingLive / FXStreet / ABC News",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/"
   },
   {
    "id": "huang-senat",
@@ -171,22 +188,6 @@
    ],
    "src": "AIP / Africanews",
    "url": "https://www.aip.ci/cote-divoire-aip-inter-cedeao-un-plan-de-redressement-financier-annonce-face-a-873-millions-de-dollars-darrieres/"
-  },
-  {
-   "id": "nigeria-cpi",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "La Haye, Pays-Bas",
-   "lat": 52.08,
-   "lon": 4.31,
-   "img": "diplomatie",
-   "titre": "CPI : le Nigeria s'oppose aux pressions extérieures contre la Cour",
-   "chapo": "Devant l'Assemblée des États parties à La Haye, le ministre nigérian de la Justice a défendu la Cour pénale internationale.",
-   "texte": [
-    "Le procureur général et ministre de la Justice du Nigeria, Lateef Fagbemi, a exprimé mercredi à La Haye, devant l'Assemblée des États parties au Statut de Rome, l'opposition de son pays à toute pression extérieure visant à contraindre des États à se retourner contre la Cour pénale internationale.",
-    "Ses propos sont présentés par la presse africaine comme une réponse aux pressions américaines contre la CPI."
-   ],
-   "src": "allAfrica",
-   "url": "https://allafrica.com/stories/202612030179.html"
   },
   {
    "id": "ormuz",
