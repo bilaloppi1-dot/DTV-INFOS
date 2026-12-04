@@ -170,6 +170,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Marche_du_dimanche_%C3%A0_AM-TIMAN.jpg"
 },
+"tchad-farcha-saisies": {
+"f": "photos/tchad-farcha-saisies.jpg",
+"q": "N'Djamena Chad police",
+"titre": "File:Patrol of the Chadian National Police patrols in Ndjamena, 2018.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Patrol_of_the_Chadian_National_Police_patrols_in_Ndjamena,_2018.jpg"
+},
 "tchad-douanes-kondol": {
 "f": "photos/tchad-douanes-kondol.jpg",
 "q": "N'Djamena Chad",
@@ -296,6 +305,78 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg"
 },
+"v:tchad-douanes-2": {
+"f": "photos/v-tchad-douanes-2.jpg",
+"q": "Chad customs border post",
+"titre": "File:DHS Acting Secretary Chad Wolf press event marking the installation of 100 miles of new border wall system (50436840166).jpg",
+"auteur": "CBP Photography",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:DHS_Acting_Secretary_Chad_Wolf_press_event_marking_the_installation_of_100_miles_of_new_border_wall_system_(50436840166).jpg"
+},
+"v:tchad-douanes-3": {
+"f": "photos/v-tchad-douanes-3.jpg",
+"q": "Chad road truck",
+"titre": "File:Crandon 2013 Pro 2 Chad Hord 9.jpg",
+"auteur": "I, the copyright holder of this work, hereby publish it under the following lice",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Crandon_2013_Pro_2_Chad_Hord_9.jpg"
+},
+"v:vhil1": {
+"f": "photos/v-vhil1.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Couché de Soleil (N'Djamena).jpg",
+"auteur": "YACOUB DOUNGOUS",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Couch%C3%A9_de_Soleil_(N%27Djamena).jpg"
+},
+"v:vhil2": {
+"f": "photos/v-vhil2.jpg",
+"q": "Chari river N'Djamena",
+"titre": "File:ISS022-E-60686 - View of Chad.jpg",
+"auteur": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISS022-E-60686_-_View_of_Chad.jpg"
+},
+"v:vhil3": {
+"f": "photos/v-vhil3.jpg",
+"q": "Monaco Prince Palace",
+"titre": "File:PrincePalace of Monaco.jpg",
+"auteur": "Pufacz",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:PrincePalace_of_Monaco.jpg"
+},
+"v:v17a": {
+"f": "photos/v-v17a.jpg",
+"q": "Aspire Zone Doha stadium",
+"titre": "File:Souq Waqif, Doha, Catar, 2013-08-05, DD 107.JPG",
+"auteur": "Diego Delso",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_107.JPG"
+},
+"v:v17b": {
+"f": "photos/v-v17b.jpg",
+"q": "Mali national football team",
+"titre": "File:2018 IBSA Blind Football Madrid Iran v Mali (June 16).JPG",
+"auteur": "Laura Hale",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:2018_IBSA_Blind_Football_Madrid_Iran_v_Mali_(June_16).JPG"
+},
+"v:v17d": {
+"f": "photos/v-v17d.jpg",
+"q": "Senegal national football team",
+"titre": "File:FC Semenivka v Senegal under-21 football team (2016-05-20) 17.jpg",
+"auteur": "У джерелі не вказаний автор",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
+},
 "v:v14a": {
 "f": "photos/v-v14a.jpg",
 "q": "Bank of Ghana Accra",
@@ -307,12 +388,12 @@
 },
 "v:v14b": {
 "f": "photos/v-v14b.jpg",
-"q": "Bank of Ghana Accra",
-"titre": "File:EcoBank, University of Ghana 1.jpg",
-"auteur": "Pre-inz",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:EcoBank,_University_of_Ghana_1.jpg"
+"q": "Ghana mobile money kiosk",
+"titre": "File:Ghanaian Mobile Money Kiosk.jpg",
+"auteur": "Fanti Salms",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Mobile_Money_Kiosk.jpg"
 },
 "v:v14c": {
 "f": "photos/v-v14c.jpg",
@@ -340,32 +421,5 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Kano_Eitoku_-_Cypress_Trees.jpg"
-},
-"v:v15c": {
-"f": "photos/v-v15c.jpg",
-"q": "John Mahama",
-"titre": "File:HE John Dramani Mahama, President of the Republic of Ghana (15419961859).jpg",
-"auteur": "Chatham House, London",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:HE_John_Dramani_Mahama,_President_of_the_Republic_of_Ghana_(15419961859).jpg"
-},
-"v:v15b": {
-"f": "photos/v-v15b.jpg",
-"q": "John Mahama",
-"titre": "File:John Dramani Mahama 1.jpg",
-"auteur": "Amuzujoe",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:John_Dramani_Mahama_1.jpg"
-},
-"v:v15a": {
-"f": "photos/v-v15a.jpg",
-"q": "John Mahama",
-"titre": "File:John Dramani Mahama 2.jpg",
-"auteur": "Amuzujoe",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:John_Dramani_Mahama_2.jpg"
 }
 }

@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 17 h 00 (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 18 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 16 h 17 UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 17 UTC vendredi, le Dow Jones gagnait 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 % (Yahoo Finance) ; d'autres relevés de la matinée donnaient un recul plus marqué (S&P 500 −1,25 %, Nasdaq −2,48 %). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
+ "marchesNote": "Derniers cours chiffrés disponibles au vendredi 4 décembre, vers 16 h 17 UTC ; vers 17 h 13 UTC, Wall Street restait en baisse, sans nouveaux niveaux précis dans nos sources (Boursorama/Reuters). Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 17 UTC vendredi, le Dow Jones gagnait 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 % (Yahoo Finance) ; d'autres relevés de la matinée donnaient un recul plus marqué (S&P 500 −1,25 %, Nasdaq −2,48 %). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
  "articles": [
   {
    "id": "emploi-us",
@@ -54,17 +54,17 @@
    "lat": 38.9,
    "lon": -77.04,
    "img": "finance",
-   "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, le Nasdaq recule nettement",
-   "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. Vers 16 h 15 UTC, le Nasdaq perdait 1,1 % et le S&P 500 0,5 %, tandis que le Dow Jones gagnait 0,3 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
+   "titre": "Choc sur l'emploi américain et doutes sur l'IA : Wall Street recule, Nvidia sous pression",
+   "chapo": "L'économie américaine a détruit 6 000 emplois en novembre, contre jusqu'à 90 000 créations attendues. En fin de séance européenne, Wall Street restait dans le rouge, plombée par Nvidia et par les doutes sur les revenus d'OpenAI.",
    "texte": [
     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
     "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point, et les obligations du Trésor ont progressé après le rapport, selon Reuters.",
-    "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Vers 16 h 17 UTC, selon le direct de Yahoo Finance, le Dow progressait de 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 %. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
+    "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Vers 16 h 17 UTC, selon le direct de Yahoo Finance, le Dow progressait de 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 %. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes. Selon Boursorama (Reuters), Wall Street reculait encore en milieu de séance : Nvidia, qui a cédé plus de 7 % à l'ouverture, pâtit de l'annonce d'un possible report de la publication de ses résultats trimestriels, et les valeurs liées à l'IA souffrent de l'article du Wall Street Journal selon lequel OpenAI serait en retard sur ses objectifs de chiffre d'affaires du quatrième trimestre."
    ],
-   "src": "BLS / Yahoo Finance / JBizNews",
+   "src": "BLS / Yahoo Finance / Boursorama (Reuters)",
    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
    "photo": "Bureau of Labor Statistics building Washington",
-   "date": "2026-12-04T16:17Z",
+   "date": "2026-12-04T17:13Z",
    "une": true
   },
   {
@@ -405,6 +405,25 @@
    ],
    "src": "Alwihda Info",
    "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
+  },
+  {
+   "id": "tchad-farcha-saisies",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "Farcha, N'Djamena, Tchad",
+   "lat": 12.12,
+   "lon": 14.99,
+   "img": "helico",
+   "photo": "N'Djamena Chad police",
+   "titre": "N'Djamena : six interpellations et d'importantes saisies d'armes et de drogue à Farcha",
+   "chapo": "Les forces de sécurité intérieure ont mené une opération dans le 1er arrondissement de la capitale tchadienne, avec à la clé des saisies d'armes, de carburant et de stupéfiants.",
+   "texte": [
+    "Selon Alwihda Info, les forces de sécurité intérieure ont procédé à six interpellations lors d'une opération menée dans les quartiers Farcha Milezi, Djougoulié et Coq ville, dans le 1er arrondissement de N'Djamena.",
+    "Des fusils d'assaut et des munitions figurent parmi les saisies, aux côtés de carburant et de stupéfiants, d'après le média tchadien."
+   ],
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/ndjamena-six-interpellations-et-dimportantes-saisies-darmes-et-de-drogue-a-farcha/"
   },
   {
    "id": "tchad-douanes-kondol",
@@ -1241,6 +1260,14 @@
  },
  "direct": [
   {
+   "t": "2026-12-04T17:13Z",
+   "cat": "Économie",
+   "texte": "Wall Street recule toujours : Nvidia, en chute de plus de 7 % à l'ouverture après l'annonce d'un possible report de ses résultats, et les doutes sur les revenus d'OpenAI pèsent sur les valeurs de l'IA (Reuters).",
+   "article": "emploi-us",
+   "src": "Boursorama / Reuters",
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-alors-que-nvidia-et-openai-ravivent-les-craintes-liees-a-l-ia-b0aba842a4f9a0be6fd753c60d9b08be"
+  },
+  {
    "t": "2026-12-04T16:17Z",
    "cat": "Économie",
    "texte": "Wall Street : vers 16 h 17 UTC, le Dow Jones gagne 0,3 %, le S&P 500 recule de 0,5 % et le Nasdaq de 1,1 %, entre craintes sur l'IA et recul surprise de l'emploi américain.",
@@ -1526,27 +1553,27 @@
    "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
   }
  ],
- "heure": "2026-12-04T17:00Z",
+ "heure": "2026-12-04T18:00Z",
  "avant": {
   "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 16 h 00 (UTC)",
+  "maj": "Vendredi 4 décembre 2026, 17 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
     "v": "7 405,98",
-    "c": "−0,77 % (ouverture vendredi)",
+    "c": "−0,5 % (vendredi, 16 h 17 UTC)",
     "up": false
    },
    {
     "n": "Nasdaq",
     "v": "27 611,0 (NDX jeudi)",
-    "c": "Composite −1,48 % (ouverture vendredi)",
+    "c": "Composite −1,1 % (vendredi, 16 h 17 UTC)",
     "up": false
    },
    {
     "n": "Dow Jones",
     "v": "51 156,87",
-    "c": "+0,22 % (ouverture vendredi)",
+    "c": "+0,3 % (vendredi, 16 h 17 UTC)",
     "up": true
    },
    {
@@ -1574,7 +1601,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 15 h 40 UTC (aucun relevé plus récent trouvé). Indices américains : niveaux de clôture du jeudi 3 décembre (Reuters via Boursorama : S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; environ dix minutes après l'ouverture vendredi (vers 14 h 40 UTC), le S&P 500 reculait de 0,77 %, le Nasdaq Composite de 1,48 % et le Dow Jones gagnait 0,22 % (JBizNews) ; les valeurs des semi-conducteurs chutaient de 5,96 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), les relevés divergeant selon l'heure. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; d'autres relevés divergent selon l'heure.",
+  "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 16 h 17 UTC. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 17 UTC vendredi, le Dow Jones gagnait 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 % (Yahoo Finance) ; d'autres relevés de la matinée donnaient un recul plus marqué (S&P 500 −1,25 %, Nasdaq −2,48 %). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure.",
   "articles": [
    {
     "id": "emploi-us",
@@ -1583,17 +1610,17 @@
     "lat": 38.9,
     "lon": -77.04,
     "img": "finance",
-    "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, Wall Street recule et la tech plonge",
-    "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. À l'ouverture, le Nasdaq perdait près de 1,5 % et les valeurs des puces près de 6 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
+    "titre": "Choc sur l'emploi américain : 6 000 postes détruits en novembre, le Nasdaq recule nettement",
+    "chapo": "Les économistes attendaient jusqu'à 90 000 créations d'emplois. Vers 16 h 15 UTC, le Nasdaq perdait 1,1 % et le S&P 500 0,5 %, tandis que le Dow Jones gagnait 0,3 %, à quelques jours de la réunion de la Fed des 8 et 9 décembre.",
     "texte": [
      "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
      "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point, et les obligations du Trésor ont progressé après le rapport, selon Reuters.",
-     "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
+     "Environ dix minutes après l'ouverture de Wall Street, le Dow Jones gagnait 0,22 %, tandis que le S&P 500 cédait 0,77 % et le Nasdaq Composite 1,48 % ; l'indice des valeurs des semi-conducteurs chutait de 5,96 %, selon JBizNews. Vers 16 h 17 UTC, selon le direct de Yahoo Finance, le Dow progressait de 0,3 %, le S&P 500 reculait de 0,5 % et le Nasdaq de 1,1 %. Le marché digère aussi l'article du Wall Street Journal sur des revenus d'OpenAI inférieurs à ses objectifs internes."
     ],
-    "src": "Unusual Whales / Yahoo Finance / JBizNews",
+    "src": "BLS / Yahoo Finance / JBizNews",
     "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
     "photo": "Bureau of Labor Statistics building Washington",
-    "date": "2026-12-04T14:40Z",
+    "date": "2026-12-04T16:17Z",
     "une": true
    },
    {
@@ -1604,16 +1631,16 @@
     "lat": 25.29,
     "lon": 51.53,
     "img": "but",
-    "titre": "Mondial U17 : le Mali en quarts, le Sénégal mène la Grèce à la pause (1-0)",
-    "chapo": "Les Aiglonnets ont battu le Venezuela 2-0 malgré une expulsion. Dans la foulée, les Lionceaux menaient la Grèce à la mi-temps grâce à une tête de Séga Fall Mbodji.",
+    "titre": "Mondial U17 : le Sénégal bat la Grèce (1-0) et rejoint le Mali en quarts de finale",
+    "chapo": "Une tête de Séga Fall Mbodji à la 18e minute a suffi aux Lionceaux, qualifiés pour la première fois pour les quarts d'un Mondial U17. Ils y retrouveront le Mali, vainqueur du Venezuela (2-0).",
     "texte": [
-     "Vendredi 4 décembre à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, puis Yaya Niang a doublé la mise à la 42e. Déjà averti, un joueur malien, nommé Youssif ou Youssouf Sylla selon les sources, a reçu un second carton jaune à la 64e minute ; le Mali a tenu jusqu'au coup de sifflet final. Le Venezuela était invaincu jusque-là.",
-     "Le Mali, qui a remporté ses cinq matchs au Qatar, attend en quarts le vainqueur de Sénégal-Grèce. Dans ce huitième de finale, coup d'envoi à 14 h GMT sur l'Aspire Zone, le Sénégal menait 1-0 à la pause : à la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye, selon Wiwsport et Foot Africa. Les Lionceaux sont privés du milieu Ibrahima Konté, suspendu, la FIFA ayant rejeté le recours de la fédération sénégalaise. Ils n'ont jamais atteint les quarts de finale d'un Mondial U17 ; la Grèce, qui découvre la compétition, était invaincue. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
+     "Vendredi 4 décembre à Doha, le Sénégal a battu la Grèce 1-0 en huitièmes de finale de la Coupe du monde U17. À la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye. La Grèce, qui découvrait la compétition et était invaincue, a joué une grande partie de la seconde période à dix après l'expulsion d'un attaquant pour un second carton jaune. Les Lionceaux, privés du milieu suspendu Ibrahima Konté, n'avaient jamais atteint les quarts de finale d'un Mondial U17.",
+     "Plus tôt dans la journée, le Mali avait battu le Venezuela 2-0 (Ismaïl Kamissoko 30e, Yaya Niang 42e), malgré l'expulsion d'un de ses joueurs à la 64e minute. Les deux sélections ouest-africaines s'affronteront donc en quarts de finale. Jeudi, le Brésil avait éliminé le Maroc (2-0)."
     ],
-    "src": "Wiwsport / Foot Africa / Senego",
-    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-devant-la-grece-a-la-pause-grace-a-sega-fall-mbodji-0-1/",
+    "src": "Foot Africa / Pollar / Wiwsport",
+    "url": "https://pollar.news/en/event/greece-u17-out-of-world-cup",
     "photo": "Aspire Zone Doha stadium",
-    "date": "2026-12-04T14:55Z"
+    "date": "2026-12-04T15:50Z"
    },
    {
     "id": "nvidia-10q",
@@ -1974,6 +2001,116 @@
     "url": "https://www.radiookapi.net/2026/12/04/actualite/sport/linafoot-ligue-2-le-joueur-shekinah-kakina-meurt-apres-un-malaise-en"
    },
    {
+    "id": "tchad-hilton",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "finance",
+    "photo": "N'Djamena Chad hotel",
+    "titre": "Tchad : l'ex-hôtel Hilton de N'Djamena revient officiellement dans le giron de l'État",
+    "chapo": "Le ministre du Développement touristique, Abakar Rozzi Teguil, a signé ce vendredi une convention avec plusieurs banques pour la reprise de l'établissement.",
+    "texte": [
+     "Ce vendredi 4 décembre 2026, dans un hôtel de N'Djamena, le ministre du Développement touristique, de la Culture et de l'Artisanat, Abakar Rozzi Teguil, a officiellement signé une convention avec plusieurs banques, qui consacre le retour de l'ex-hôtel Hilton dans le patrimoine de l'État tchadien, selon Tchadinfos."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/lex-hotel-hilton-revient-officiellement-dans-le-giron-de-letat-tchadien/"
+   },
+   {
+    "id": "tchad-monaco",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "Paris, France",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "img": "diplomatie",
+    "photo": "Monaco Prince Palace",
+    "titre": "Le Tchad et la principauté de Monaco établissent des relations diplomatiques",
+    "chapo": "L'accord a été officialisé jeudi 3 décembre à Paris, selon Tchadinfos.",
+    "texte": [
+     "Le Tchad et la principauté de Monaco ont officiellement établi, le jeudi 3 décembre 2026 à Paris, des relations diplomatiques, rapporte Tchadinfos dans un article publié vendredi."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/le-tchad-et-la-principaute-de-monaco-etablissent-des-relations-diplomatiques/"
+   },
+   {
+    "id": "tchad-cost",
+    "cat": "Sport",
+    "pays": "Tchad",
+    "zone": "Afrique centrale",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "football",
+    "photo": "Chad Olympic team flag",
+    "titre": "Le Comité olympique tchadien fait le bilan et prépare les Jeux de 2028",
+    "chapo": "Le COST a tenu ce vendredi son assemblée générale ordinaire pour évaluer l'action sportive.",
+    "texte": [
+     "Le Comité olympique et sportif tchadien (COST) a tenu, ce vendredi 4 décembre 2026, son assemblée générale ordinaire. Ses membres ont évalué l'action sportive menée et préparé la participation du Tchad aux Jeux olympiques de 2028 à Los Angeles, selon Tchadinfos."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/le-cost-reunit-ses-membres-pour-evaluer-laction-sportive-et-preparer-les-jeux-olympiques-de-2028/"
+   },
+   {
+    "id": "tchad-baume",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "sante",
+    "photo": "N'Djamena market Chad",
+    "titre": "N'Djamena interdit la vente ambulante des produits « Baume François »",
+    "chapo": "Selon le ministère de la Santé, ces produits sont d'origine inconnue et n'ont pas d'autorisation de mise sur le marché.",
+    "texte": [
+     "Les autorités de N'Djamena ont interdit la vente ambulante des produits « Baume François », que le ministère de la Santé publique présente comme d'origine inconnue et dépourvus d'autorisation de mise sur le marché, rapporte Tchadinfos ce vendredi 4 décembre."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/ndjamena-interdiction-de-la-vente-ambulante-des-produits-baume-francois/"
+   },
+   {
+    "id": "tchad-detenus",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "memoire",
+    "photo": "Chad Ministry of Justice",
+    "titre": "Tchad : un recensement biométrique des détenus lancé dans les maisons d'arrêt",
+    "chapo": "L'opération, annoncée par le ministère de la Justice, court du 2 décembre 2026 au 30 mai 2027.",
+    "texte": [
+     "Le ministère de la Justice a annoncé un recensement biométrique des détenus dans les maisons d'arrêt du pays, prévu du 2 décembre 2026 au 30 mai 2027, selon Tchadinfos."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/le-ministere-de-la-justice-annonce-un-recensement-biometrique-des-detenus-dans-les-maisons-darret/"
+   },
+   {
+    "id": "tchad-fonction-publique",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "route",
+    "photo": "University of N'Djamena",
+    "titre": "Tchad : 6 265 jeunes diplômés à recruter en 2027, les pharmaciens réclament un processus transparent",
+    "chapo": "Le recrutement passera surtout par des concours organisés par province ; les jeunes oscillent entre espoir et méfiance.",
+    "texte": [
+     "Le gouvernement tchadien prévoit de recruter 6 265 jeunes diplômés dans la fonction publique en 2027, principalement par des concours organisés par province, selon Tchadinfos.",
+     "Le Collectif des pharmaciens plaide pour un processus « équitable et transparent », tandis que de nombreux jeunes candidats disent leur espoir mais aussi leur méfiance."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
+   },
+   {
     "id": "mauritanie",
     "cat": "Afrique de l'Ouest",
     "lieu": "Bargny, Sénégal",
@@ -2075,10 +2212,39 @@
     ]
    },
    {
+    "id": "tchad-hilton-v",
+    "article": "tchad-hilton",
+    "cat": "Afrique centrale",
+    "titre": "L'ex-Hilton de N'Djamena revient à l'État",
+    "plans": [
+     {
+      "img": "finance",
+      "key": "vhil1",
+      "photo": "N'Djamena Chad",
+      "legende": "Convention signée à N'Djamena",
+      "texte": "Ce vendredi 4 décembre, à N'Djamena, le ministre tchadien du Développement touristique, Abakar Rozzi Teguil, a signé une convention avec plusieurs banques."
+     },
+     {
+      "img": "ville-nuit",
+      "key": "vhil2",
+      "photo": "Chari river N'Djamena",
+      "legende": "L'ex-Hilton dans le patrimoine public",
+      "texte": "Ce texte consacre le retour officiel de l'ex-hôtel Hilton dans le giron de l'État tchadien, selon Tchadinfos."
+     },
+     {
+      "img": "diplomatie",
+      "key": "vhil3",
+      "photo": "Monaco Prince Palace",
+      "legende": "Relations avec Monaco",
+      "texte": "La veille, à Paris, le Tchad et la principauté de Monaco avaient établi des relations diplomatiques. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
     "id": "u17",
     "article": "mondial-u17",
     "cat": "Sport",
-    "titre": "Mondial U17 : le Mali en quarts, le Sénégal en tête",
+    "titre": "Mondial U17 : Sénégal et Mali en quarts",
     "plans": [
      {
       "img": "but",
@@ -2096,10 +2262,10 @@
      },
      {
       "img": "but",
-      "key": "v17c",
+      "key": "v17d",
       "photo": "Senegal national football team",
-      "legende": "Le Sénégal mène la Grèce à la pause",
-      "texte": "Dans l'autre huitième, le Sénégal menait la Grèce 1-0 à la mi-temps, grâce à une tête de Séga Fall Mbodji à la 18e minute. Le vainqueur affrontera le Mali en quarts. Un reportage DTV Infos."
+      "legende": "Le Sénégal bat la Grèce 1-0",
+      "texte": "Dans l'autre huitième, le Sénégal a battu la Grèce 1-0, grâce à une tête de Séga Fall Mbodji à la 18e minute. Les Lionceaux, qui atteignent les quarts pour la première fois, y affronteront le Mali. Un reportage DTV Infos."
      }
     ]
    },
@@ -2160,35 +2326,6 @@
       "photo": "Kano Nigeria city"
      }
     ]
-   },
-   {
-    "id": "accra",
-    "article": "accra-reset",
-    "cat": "Afrique de l'Ouest",
-    "titre": "Sommet d'Accra : l'Afrique veut se financer seule",
-    "plans": [
-     {
-      "img": "diplomatie",
-      "key": "v15a",
-      "legende": "L'« Accra Reset » de John Mahama",
-      "texte": "Jeudi à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé plusieurs protocoles d'accord.",
-      "photo": "John Mahama"
-     },
-     {
-      "img": "finance",
-      "key": "v15b",
-      "legende": "Obasanjo et Dangote pour les ressources locales",
-      "texte": "L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États africains à mobiliser leurs ressources intérieures. Selon John Mahama, les intérêts de la dette absorbent des fonds urgents pour la santé et l'éducation.",
-      "photo": "Aliko Dangote"
-     },
-     {
-      "img": "conteneurs",
-      "key": "v15c",
-      "legende": "10 milliards de dollars de fonds propres",
-      "texte": "Le Ghana prévoit d'investir 10 milliards de dollars de ses propres ressources dans un programme économique à partir de 2027. Un reportage DTV Infos.",
-      "photo": "Accra Ghana port"
-     }
-    ]
    }
   ],
   "journaux": [
@@ -2216,9 +2353,15 @@
     {
      "comp": "Coupe du monde U17, huitièmes de finale",
      "date": "3 et 4 décembre",
-     "src": "Wiwsport / Foot Africa",
+     "src": "Foot Africa / Pollar / Wiwsport",
      "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
      "matchs": [
+      [
+       "Grèce",
+       0,
+       1,
+       "Sénégal"
+      ],
       [
        "Mali",
        2,
@@ -2603,9 +2746,9 @@
    ],
    "agenda": [
     {
-     "date": "Ven. 4 déc.",
-     "comp": "Coupe du monde U17, huitièmes",
-     "affiche": "Sénégal – Grèce (14 h GMT ; Sénégal 1-0 à la pause), vainqueur contre le Mali en quarts le 7 décembre",
+     "date": "Lun. 7 déc.",
+     "comp": "Coupe du monde U17, quarts de finale",
+     "affiche": "Mali – Sénégal",
      "ao": true
     },
     {
@@ -2653,6 +2796,14 @@
    ]
   },
   "direct": [
+   {
+    "t": "2026-12-04T16:17Z",
+    "cat": "Économie",
+    "texte": "Wall Street : vers 16 h 17 UTC, le Dow Jones gagne 0,3 %, le S&P 500 recule de 0,5 % et le Nasdaq de 1,1 %, entre craintes sur l'IA et recul surprise de l'emploi américain.",
+    "article": "emploi-us",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+   },
    {
     "t": "2026-12-04T14:55Z",
     "cat": "Sport",
