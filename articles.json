@@ -1,23 +1,23 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 13 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 14 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
    "v": "7 405,98",
-   "c": "+0,06 %",
+   "c": "+0,06 % (clôture jeudi)",
    "up": true
   },
   {
    "n": "Nasdaq 100",
    "v": "27 611,0",
-   "c": "+0,89 %",
+   "c": "+0,89 % (clôture jeudi)",
    "up": true
   },
   {
    "n": "Dow Jones",
    "v": "51 156,87",
-   "c": "−0,20 %",
+   "c": "−0,20 % (clôture jeudi)",
    "up": false
   },
   {
@@ -27,9 +27,9 @@
    "up": false
   },
   {
-   "n": "Pétrole WTI",
-   "v": "83,87 $",
-   "c": "−0,6 %",
+   "n": "Pétrole Brent",
+   "v": "≈ 90,6 – 91 $",
+   "c": "≈ −2 % (vendredi)",
    "up": false
   },
   {
@@ -40,12 +40,12 @@
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 51 500 $",
-   "c": "−1,7 % (vendredi matin)",
+   "v": "≈ 50 957 $",
+   "c": "≈ −5 % (mi-journée GMT)",
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 12 h 45 UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Avant-Bourse vendredi : contrats à terme sur le Nasdaq 100 −1,9 %, S&P 500 −0,7 %, Dow Jones −0,1 % à 5 h 42 (heure de New York), après un article du Wall Street Journal selon lequel OpenAI manque son objectif interne de chiffre d'affaires du 4e trimestre ; Arm −6,8 %, Marvell −6,3 %, Nvidia −3,9 % en préouverture (Stocktwits via TradingView). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : autour de 51 500 $, en baisse de 1,7 % vendredi matin (Investing.com), après environ 51 900 $ à 6 h 48 UTC. Emploi américain (novembre) attendu à 13 h 30 GMT : consensus autour de 86 000 à 90 000 créations et chômage à 4,1 %.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 14 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; l'ouverture de vendredi n'était pas encore confirmée par nos sources. Avant l'ouverture et après le rapport sur l'emploi (−6 000 postes en novembre, chômage à 4,0 %), CNBC faisait état de contrats à terme en baisse de 1,4 % sur le Nasdaq 100 et de 0,4 % sur le S&P 500, ceux du Dow Jones gagnant 0,3 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Tokyo : Nikkei 225 −2,70 % à 59 944,73 ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %), WTI entre 82,7 et 84 $ selon les relevés, qui divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 50 957 $ à la mi-journée GMT, en baisse d'environ 5 % ; d'autres relevés donnent 51 140 $ ou plus de 52 000 $ selon l'heure.",
  "articles": [
   {
    "id": "mauritanie",
@@ -154,21 +154,21 @@
    "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
   },
   {
-   "id": "riyad-houthis",
-   "cat": "Monde",
-   "lieu": "Riyad, Arabie saoudite",
-   "lat": 24.71,
-   "lon": 46.68,
-   "img": "missile",
-   "photo": "Riyadh skyline Kingdom Centre",
-   "titre": "Riyad : la coalition saoudienne dit avoir intercepté un missile de croisière houthi",
-   "chapo": "Selon le porte-parole de la coalition, le missile visait la région de Riyad ; des débris d'une précédente interception avaient blessé quatre personnes dans une tour de bureaux.",
+   "id": "emploi-us",
+   "cat": "Économie",
+   "lieu": "Washington, États-Unis",
+   "lat": 38.9,
+   "lon": -77.04,
+   "img": "finance",
+   "titre": "Surprise sur l'emploi américain : 6 000 postes détruits en novembre, chômage à 4,0 %",
+   "chapo": "Les économistes attendaient entre 80 000 et 92 000 créations d'emplois. Le rapport tombe quelques jours avant la réunion de la Fed des 8 et 9 décembre.",
    "texte": [
-    "La coalition menée par l'Arabie saoudite affirme que sa défense aérienne a intercepté et détruit un missile de croisière lancé par les Houthis du Yémen vers la région de Riyad. Son porte-parole, Turki al-Maliki, n'a pas précisé la cible et promet une « réponse ferme » aux attaques visant des civils.",
-    "Selon les autorités saoudiennes, quatre personnes avaient été blessées lors d'un précédent incident, quand des débris d'un missile intercepté sont tombés sur une tour de bureaux de la capitale. Un porte-parole houthi affirme que la première opération visait l'aéroport international King Khalid et un autre site « sensible ». Les sources divergent sur la chronologie exacte des deux interceptions."
+    "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi. Les prévisions tablaient sur une hausse comprise, selon les sources, entre 80 000 et 92 000 postes. Les chiffres des mois précédents ont été révisés en baisse, retirant au total 78 000 emplois sur deux mois.",
+    "Le taux de chômage a en revanche reculé à 4,0 %, contre 4,1 % en octobre et 4,1 % attendu, en lien avec un recul du taux de participation selon plusieurs analyses. La Réserve fédérale se réunit les 8 et 9 décembre ; avant la publication, les marchés anticipaient largement une hausse de taux d'un quart de point. Avant l'ouverture, les contrats à terme sur le Nasdaq 100 restaient en baisse, pénalisés par les doutes sur les revenus d'OpenAI."
    ],
-   "src": "Middle East Eye / Express Tribune",
-   "url": "https://tribune.com.pk/story/2643862/saudi-led-coalition-intercepts-houthi-cruise-missile-over-riyadh-vows-firm-response"
+   "src": "Unusual Whales / CNBC / Yahoo Finance",
+   "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+   "photo": "Bureau of Labor Statistics building Washington"
   },
   {
    "id": "fed",
@@ -394,11 +394,11 @@
    "lat": 25.29,
    "lon": 51.53,
    "img": "but",
-   "titre": "Mondial U17 : le Sénégal et le Mali en huitièmes ce vendredi, le Maroc éliminé par le Brésil",
-   "chapo": "Derniers représentants africains au Qatar, les Lionceaux affrontent la Grèce et les Aiglons le Venezuela. Le Maroc a chuté 2-0 face au Brésil jeudi.",
+   "titre": "Mondial U17 : le Mali face au Venezuela, le Sénégal défie la Grèce en huitièmes",
+   "chapo": "Derniers représentants africains au Qatar, les Aiglons ont entamé leur huitième de finale à 13 h GMT ; les Lionceaux affrontent ensuite la Grèce. Le Maroc a chuté 2-0 face au Brésil jeudi.",
    "texte": [
     "Jeudi 3 décembre à Doha, le Brésil a éliminé le Maroc (2-0) en huitièmes de finale de la Coupe du monde U17 : Caramico a ouvert le score à la 74e minute et Rodrigo Junior a doublé la mise à la 89e. Le Brésil affrontera l'Italie au tour suivant.",
-    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Sénégal, vainqueur de l'Australie (2-0) en seizièmes grâce à Sega Fall Mbodji et Ibrahima Dione, affronte la Grèce ; le Mali, qui a battu la République dominicaine (4-1), joue le Venezuela. Le match Sénégal-Grèce se joue à l'Aspire Zone de Doha, à 14 h GMT selon la plupart des sources (15 h selon d'autres) ; le Sénégal n'a jamais atteint les quarts de finale d'un Mondial U17."
+    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Mali, qui a gagné ses quatre matchs au Qatar dont la République dominicaine (4-1) en seizièmes, affronte le Venezuela, invaincu, à 13 h GMT sur l'Aspire Zone. Le Sénégal, vainqueur de l'Australie (2-0) grâce à Sega Fall Mbodji et Ibrahima Dione, joue ensuite la Grèce ; l'heure varie selon les sources (14 h ou 15 h GMT). Le vainqueur de Mali-Venezuela retrouvera celui de Grèce-Sénégal en quarts."
    ],
    "src": "Sport News Africa / Afrik.com / Wiwsport",
    "url": "https://sportnewsafrica.com/actualites/mondial-u17-battu-par-le-bresil-le-maroc-s-arrete-en-huitiemes/",
@@ -1168,7 +1168,7 @@
    {
     "date": "Ven. 4 déc.",
     "comp": "Coupe du monde U17, huitièmes",
-    "affiche": "Sénégal – Grèce · Mali – Venezuela",
+    "affiche": "Mali – Venezuela (13 h GMT, en cours) · Sénégal – Grèce",
     "ao": true
    },
    {
@@ -1216,6 +1216,30 @@
   ]
  },
  "direct": [
+  {
+   "t": "2026-12-04T13:30Z",
+   "cat": "Économie",
+   "texte": "États-Unis : l'économie a détruit 6 000 emplois non agricoles en novembre, contre 80 000 à 92 000 créations attendues. Le taux de chômage recule à 4,0 % (4,1 % attendu). Révisions : −78 000 emplois sur deux mois.",
+   "article": "emploi-us",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+  },
+  {
+   "t": "2026-12-04T13:30Z",
+   "cat": "Économie",
+   "texte": "Après le rapport sur l'emploi, les contrats à terme sur le Nasdaq 100 cèdent 1,4 % et ceux du S&P 500 0,4 %, tandis que ceux du Dow Jones gagnent 0,3 %, selon CNBC.",
+   "article": "emploi-us",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+  },
+  {
+   "t": "2026-12-04T13:00Z",
+   "cat": "Sport",
+   "texte": "Mondial U17 : coup d'envoi du huitième de finale Mali – Venezuela sur l'Aspire Zone, à Doha. Le Mali a gagné ses quatre matchs au Qatar, le Venezuela est invaincu.",
+   "article": "mondial-u17",
+   "src": "Foot Africa / FIFA",
+   "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-vs-venezuela-kick-off-time-tv-channels-and-predicted-line-ups-1439174/"
+  },
   {
    "t": "2026-12-04T10:42Z",
    "cat": "Économie",

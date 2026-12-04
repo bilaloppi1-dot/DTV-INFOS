@@ -16,6 +16,7 @@ UA = {'User-Agent': 'DTV-INFOS/1.0 (https://bilaloppi1-dot.github.io/DTV-INFOS/;
 OK_LIC = re.compile(r'^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?[ -]?\d)', re.I)
 BAD = re.compile(r'logo|map|carte|flag|drapeau|coat of arms|blason|diagram|chart|graph|icon|seal|signature|locator|svg|conference|meetup|wikimania|embassy|sleeping', re.I)
 WIDTH = 960
+BUDGET = int(os.environ.get('PHOTOS_BUDGET', '480'))  # secondes de téléchargement par exécution
 
 
 def get(url, raw=False):
@@ -78,8 +79,13 @@ def main():
                 continue
             q = (pl.get('photo') or a.get('photo') or a.get('lieu') or '').strip()
             items.append(('v:' + k, f'photos/v-{k}.jpg', q, [a.get('photo') or '', a.get('lieu') or ''], 'vidéo ' + k))
+    t0 = time.time()
     for key, f, q, alt, label in items:
         prev = old.get(key)
+        if time.time() - t0 > BUDGET:
+            if prev:
+                new[key] = prev  # pas le temps : on garde l'ancienne photo, la prochaine exécution reprendra
+            continue
         if prev and prev.get('q') == q and os.path.exists(f"{ROOT}/{prev['f']}"):
             new[key] = prev
             continue
@@ -118,6 +124,7 @@ def main():
                         'licence': lic, 'licUrl': md.get('LicenseUrl', {}).get('value', ''),
                         'page': ii.get('descriptionurl', '')}
         added.append(f)
+        json.dump({**old, **new}, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)  # progrès sauvegardé
     removed = []
     for fn in os.listdir(f'{ROOT}/photos'):
         f = 'photos/' + fn
