@@ -45,6 +45,8 @@ nav a{flex:none}
 @media(prefers-reduced-motion:reduce){.crawl div,.live i{animation:none}.crawl{overflow-x:auto}}
 .pic{position:relative;aspect-ratio:16/10;overflow:hidden;background:#1a1c22}
 .pic>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pic::after,.lay::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.16;mix-blend-mode:overlay}
+.pic .n,.pic .c,.pic .play-s{z-index:2}
 .pic .n{position:absolute;left:0;top:0;background:var(--red);color:#fff;font:800 13px/1 Archivo,sans-serif;padding:6px 8px}
 .pic .c{position:absolute;left:0;bottom:0;background:#0b0b0c;color:#fff;font:700 13px/1 Archivo,sans-serif;padding:6px 9px}
 .kick{font:700 14px Archivo,sans-serif;color:var(--red);margin:0 0 6px}
@@ -61,6 +63,23 @@ nav a{flex:none}
 .ess .pic .n{font-size:11px;padding:4px 6px}
 .ess h3{font:700 16px/1.22 Archivo,sans-serif;margin:0}
 .ess .kick{font-size:13px;margin:0 0 3px}
+.direct{padding-block:6px 30px}
+.direct .bh{border-bottom:3px solid var(--ink);padding-bottom:6px}
+.direct h2{display:flex;align-items:center;gap:10px}
+.direct h2 small{font:600 14px Archivo,sans-serif;color:var(--red);text-transform:uppercase;letter-spacing:.06em}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--red);flex:none;animation:pulse 1.2s infinite}
+.feed{list-style:none;margin:0;padding:0;columns:2 340px;column-gap:34px}
+.feed li{break-inside:avoid;display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.feed time{font:800 17px/1.25 Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--red)}
+.feed li.new time::after{content:"NOUVEAU";display:block;font:800 10px Archivo,sans-serif;letter-spacing:.06em;color:#fff;background:var(--red);padding:2px 4px;margin-top:4px;width:max-content}
+.feed .kick{font-size:12px;margin:0 0 2px}
+.feed p{margin:0;font-size:16px;line-height:1.45}
+.feed .fl{font:600 13px Archivo,sans-serif;color:var(--mute);margin-top:4px}
+.feed .fl a{color:var(--red);text-decoration:none;margin-right:12px}
+.more{margin-top:14px;font:700 14px Archivo,sans-serif;background:none;border:2px solid var(--ink);color:var(--ink);padding:9px 14px;cursor:pointer}
+.fresh{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:12px;background:#0b0b0c;color:#fff;font:600 14px Archivo,sans-serif;padding:10px 12px 10px 16px;box-shadow:0 6px 24px rgba(0,0,0,.35);max-width:calc(100vw - 32px)}
+.fresh button{font:800 13px Archivo,sans-serif;background:var(--red);color:#fff;border:0;padding:8px 12px;cursor:pointer;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
 .world{background:var(--panel);border-block:1px solid var(--line);padding-block:24px}
 .wgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}
 .bh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin:0 0 10px}
@@ -240,6 +259,12 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
     <aside class="ess" id="ess"></aside>
   </div></section>
 
+  <section class="g direct" id="directsec" hidden><div class="in">
+    <div class="bh"><h2><i class="dot"></i>Le direct <small>minute par minute</small></h2><span class="meta" id="dupd"></span></div>
+    <ol class="feed" id="feed"></ol>
+    <button class="more" id="dmore" hidden>Voir les informations précédentes</button>
+    <div class="fresh" id="fresh" hidden><span>Nouvelle édition publiée</span><button id="freshgo">Actualiser la page</button></div>
+  </div></section>
   <section class="vband" id="videoband"><div class="g"><div class="in">
     <div class="bh"><h2>Vidéo</h2><span>Reportages animés DTV, en voix off et sous-titrés</span></div>
     <div class="vgrid">
@@ -424,13 +449,26 @@ studio:(r,L,G)=>{const cols=["#1f6fd1","#d6001c","#f2b632","#1f8a4c","#7fb6dc"];
  return sky(L,"#9ccbe6","#e8f4fa")+`<rect y="90" width="400" height="160" fill="${L("#1b6d97","#062236")}"/>`+ray+`<path d="M0 90q10 -3 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0" stroke="#e8f4fa" stroke-width="2" fill="none"/>`
  +`<path d="M206 82L278 82L268 96L214 96Z" fill="#b23a2e"/><rect x="246" y="66" width="18" height="16" fill="#f4f4f0"/><path d="M226 82V50L258 66" stroke="#333" stroke-width="2" fill="none"/><path d="M214 96L150 150" stroke="#e8f4fa" stroke-width="1.5" stroke-dasharray="4 4"/>`+fs+dots(r,20,240,110,80,120,"#e8f4fa",2,.6)}
 };
+const GRADES=["#f6c27a","#7fa8d8","#e9e2d6","#f08a5a","#9fd0c0","#c9a0dc"];
+const NOFLIP={bourse:1,finance:1};
 function art(kind,key){
   const id="a"+(N++);let k=0;const defs=[];
   const L=(a,b,h)=>{const i=id+"_"+(k++);defs.push(`<linearGradient id="${i}" x1="0" y1="0" x2="${h?1:0}" y2="${h?0:1}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`);return `url(#${i})`};
   const G=(a,o=1)=>{const i=id+"_"+(k++);defs.push(`<radialGradient id="${i}"><stop offset="0" stop-color="${a}" stop-opacity="${o}"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>`);return `url(#${i})`};
   const C=p=>{const i=id+"_"+(k++);defs.push(`<clipPath id="${i}">${p}</clipPath>`);return `url(#${i})`};
+  const V=()=>{const i=id+"_"+(k++);defs.push(`<radialGradient id="${i}" cx=".5" cy=".46" r=".62"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>`);return `url(#${i})`};
+  const h=hash((key||kind)+"#v");
   let body;try{body=(S[kind]||S.diplomatie)(RND(hash(key||kind)),L,G,C)}catch(e){body=`<rect width="400" height="250" fill="#333"/>`}
-  return `<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>${defs.join("")}</defs>${body}</svg>`;
+  /* finition photo : chaque article a son propre cadrage, sa lumière et son étalonnage */
+  const flip=h%2===1&&!NOFLIP[kind];
+  const zoom=1.08+(h>>3)%5*.015,ox=((h>>6)%21-10)*1.2,oy=((h>>11)%11-5);
+  const tr=`translate(200 125) scale(${flip?-zoom:zoom} ${zoom}) translate(${-200+ox} ${-125+oy})`;
+  const grade=GRADES[(h>>9)%GRADES.length],lx=(h>>4)%2?70:330;
+  const fin=`<rect width="400" height="250" fill="${grade}" opacity=".28" style="mix-blend-mode:soft-light"/>`
+   +`<rect width="400" height="250" fill="${G("#fff4dc",.18)}" transform="translate(${lx-150} -150) scale(1.5)" style="mix-blend-mode:screen"/>`
+   +`<rect y="150" width="400" height="100" fill="${L("rgba(0,0,0,0)","rgba(0,0,0,.32)")}"/>`
+   +`<rect x="-90" y="-60" width="580" height="370" fill="${V()}"/>`;
+  return `<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true" shape-rendering="geometricPrecision" style="filter:contrast(1.08) saturate(1.12)"><defs>${defs.join("")}</defs><g transform="${tr}">${body}</g>${fin}</svg>`;
 }
 
 window.DTV_ART=art;
@@ -462,6 +500,7 @@ const vlink=a=>VMAP[a.id]?`<a class="vlink" href="#v-${esc(VMAP[a.id])}">${IC.tr
 const card=(a,cls="")=>`<article class="card ${cls}" id="a-${esc(a.id)}">${pic(a,1)}<div>${kick(a)}<h3>${esc(a.titre)}</h3><p>${esc(a.chapo)}</p>${vlink(a)}<details><summary>Lire l'article</summary>${body(a)}</details></div></article>`;
 
 function render(){
+  renderDirect();
   $("nav").innerHTML=CATS.map(c=>`<a href="#${c==="À la une"?"une":slug(c)}" class="${c===AO?"aonav":""}" aria-current="${c===cat}">${c==="Vidéo"?IC.tri:""}${esc(c)}</a>`).join("");
   const vid=cat==="Vidéo",homeV=cat==="À la une";
   $("topsec").hidden=vid;$("worldsec").hidden=vid;$("videoband").hidden=!(homeV||vid)||!VV().length;
@@ -618,6 +657,31 @@ $("bvoice").addEventListener("click",()=>{
   t.onLine(({id})=>{if(mode==="tts"&&id){const q=id.split(":");if(+q[0]===tok)showPlan(+q[1])}});
   voiceUI();if(D&&VV().length&&stage==="idle")loadVideo(VI);
 }).catch(()=>{});
+/* ---------- le direct ---------- */
+let DLIM=10,SEEN=null;
+const dtime=t=>{const d=new Date(t);return isNaN(d)?"":d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})};
+function renderDirect(){
+  const L=(D.direct||[]).filter(x=>x&&x.texte&&!isNaN(new Date(x.t))).sort((a,b)=>new Date(b.t)-new Date(a.t));
+  $("directsec").hidden=!L.length||cat!=="À la une";if(!L.length)return;
+  const ids=new Set(D.articles.map(a=>a.id)),last=new Date(L[0].t);
+  if(SEEN===null)SEEN=new Set(L.map(x=>x.t+x.texte));
+  $("feed").innerHTML=L.slice(0,DLIM).map(x=>{const nw=!SEEN.has(x.t+x.texte)||Date.now()-new Date(x.t)<20*60e3;
+    return `<li class="${nw?"new":""}"><time datetime="${esc(x.t)}">${dtime(x.t)}</time><div>${x.cat?`<p class="kick">${esc(x.cat)}</p>`:""}<p>${esc(x.texte)}</p><div class="fl">${x.article&&ids.has(x.article)?`<a href="#a-${esc(x.article)}">Lire l'article</a>`:""}${x.src?(x.url?`Source : <a href="${esc(safeUrl(x.url))}">${esc(x.src)}</a>`:`Source : ${esc(x.src)}`):""}</div></div></li>`}).join("");
+  $("dmore").hidden=L.length<=DLIM;
+  const ago=Math.max(0,Math.round((Date.now()-last)/60e3));
+  $("dupd").textContent=L.length+" informations · dernière "+(ago<1?"à l'instant":ago<60?"il y a "+ago+" min":"à "+dtime(L[0].t));
+}
+$("dmore").addEventListener("click",()=>{DLIM+=15;renderDirect()});
+$("freshgo").addEventListener("click",()=>location.reload());
+function poll(){
+  fetch("articles.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+    if(!D||d.maj===D.maj){if(D)renderDirect();return}
+    const old=new Set((D.direct||[]).map(x=>x.t+x.texte));SEEN=old;
+    D.direct=d.direct;renderDirect();$("fresh").hidden=false;
+  }).catch(()=>{});
+}
+setInterval(()=>{if(!document.hidden)poll()},120e3);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D)poll()});
 addEventListener("hashchange",route);
 fetch("articles.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;
