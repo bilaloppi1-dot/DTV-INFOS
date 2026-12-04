@@ -189,6 +189,15 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
 .pi .k{font:700 12px Archivo,sans-serif;color:#ff4a5e;margin:0 0 3px}
 .pi .d,.jcard .d{font:500 13px Archivo,sans-serif;color:#a9abb3}
 .play-s{position:absolute;inset:0;display:grid;place-items:center}
+.yt{position:absolute;inset:0;z-index:6;background:#000}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.realv{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0}
+.realv a,.realv button{display:inline-flex;align-items:center;gap:8px;font:700 14px Archivo,sans-serif;background:var(--red);color:#fff;border:0;padding:10px 14px;text-decoration:none;cursor:pointer;min-height:44px}
+.realv .ghost{background:transparent;border:1px solid #555;color:#f2f2f3}
+.realv svg{width:12px;height:12px;fill:#fff}
+.realv span{font:500 13px Archivo,sans-serif;color:#a9abb3}
+.vbadge{display:inline-block;background:var(--red);color:#fff;font:800 10px Archivo,sans-serif;letter-spacing:.05em;padding:2px 5px;margin-left:6px;vertical-align:2px}
+.ago{color:var(--mute);font-weight:500}
 .play-s i{width:34px;height:34px;border-radius:50%;background:#000a;display:grid;place-items:center}
 .play-s svg{width:14px;height:14px;margin-left:2px}
 .jh{margin-top:32px}
@@ -271,7 +280,7 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
     <div class="bh"><h2><i class="dot"></i>Le direct <small>minute par minute</small></h2><span class="meta" id="dupd"></span></div>
     <ol class="feed" id="feed"></ol>
     <button class="more" id="dmore" hidden>Voir les informations précédentes</button>
-    <div class="fresh" id="fresh" hidden><span>Nouvelle édition publiée</span><button id="freshgo">Actualiser la page</button></div>
+    <div class="fresh" id="fresh" hidden><span>Nouvelle édition publiée</span><button id="freshgo">Afficher</button></div>
   </div></section>
   <section class="vband" id="videoband"><div class="g"><div class="in">
     <div class="bh"><h2>Vidéo</h2><span>Reportages animés DTV, en voix off et sous-titrés</span></div>
@@ -295,6 +304,7 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
           <button class="voice" id="bvoice" aria-pressed="true" hidden></button>
         </div>
         <p class="subs" id="subs"></p>
+        <div class="realv" id="realv" hidden></div>
         <p class="vnote" id="vnote"></p>
       </div>
       <div class="plist" id="plist"></div>
@@ -509,7 +519,8 @@ const planArt=p=>{const x=planPhoto(p);return x?`<img src="${esc(x.f)}" alt="" d
 const credit=p=>`<a class="cr" href="${esc(safeUrl(p.page))}" title="${esc(p.titre)}">Photo d’illustration · ${esc(p.auteur)} · ${esc(p.licence)}</a>`;
 const pic=(a,cap)=>{const p=photo(a);return `<div class="pic${p?" ph":""}">${p?`<img src="${esc(p.f)}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('ph');this.outerHTML=DTV_ART('${esc(a.img||FALL[a.cat]||"diplomatie")}','${esc(a.id)}')">`:art(a.img||FALL[a.cat],a.id)}<span class="n">${num(a)}</span>${cap?`<span class="c">${esc(a.lieu)}</span>`:""}${p&&cap?credit(p):""}</div>`};
 const body=a=>a.texte.map(t=>`<p>${esc(t)}</p>`).join("")+`<p class="meta">Source : <a href="${esc(safeUrl(a.url))}">${esc(a.src)}</a></p>`;
-const kick=a=>`<p class="kick">${esc(a.zone&&a.cat!==AO?a.cat+" · "+a.zone:a.cat)}</p>`;
+const ago=t=>{const m=Math.round((Date.now()-new Date(t))/60e3);return isNaN(m)?"":m<1?"à l'instant":m<60?"il y a "+m+" min":m<24*60?"il y a "+Math.round(m/60)+" h":"le "+new Date(t).toLocaleDateString("fr-FR",{day:"numeric",month:"long"})};
+const kick=a=>`<p class="kick">${esc(a.zone&&a.cat!==AO?a.cat+" · "+a.zone:a.cat)}${a.date&&ago(a.date)?` <span class="ago">· ${esc(ago(a.date))}</span>`:""}</p>`;
 const vlink=a=>VMAP[a.id]?`<a class="vlink" href="#v-${esc(VMAP[a.id])}">${IC.tri}Regarder le reportage</a><br>`:"";
 const card=(a,cls="")=>`<article class="card ${cls}" id="a-${esc(a.id)}">${pic(a,1)}<div>${kick(a)}<h3>${esc(a.titre)}</h3><p>${esc(a.chapo)}</p>${vlink(a)}<details><summary>Lire l'article</summary>${body(a)}</details></div></article>`;
 
@@ -596,18 +607,28 @@ function showPlan(i){
   [...$("segs").children].forEach((s,j)=>{s.className="seg"+(j<i?" done":j===i?" cur":"");s.style.setProperty("--d",d/1000+"s");s.replaceChildren(document.createElement("i"))});
 }
 function halt(){clearTimeout(timer);if(mode==="tts"&&TTS){tok++;TTS.stop().catch(()=>{})}mode=null;playing=false}
+/* vidéo réelle d'une chaîne d'info (YouTube) : intégrée sur le site public, lien ailleurs */
+const EMBED=/(^|\.)github\.io$/.test(location.hostname);
+const ytOf=v=>{const y=v&&v.youtube;return y&&/^[A-Za-z0-9_-]{11}$/.test(y.id||"")?y:null};
+function closeYT(){const y=document.querySelector("#screen .yt");if(y)y.remove()}
+function openYT(){const y=ytOf(VV()[VI]);if(!y||!EMBED)return;halt();stage="idle";ui();closeYT();const d=document.createElement("div");d.className="yt";d.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${y.id}?autoplay=1&rel=0&playsinline=1" title="${esc(y.titre||"Vidéo")}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;$("screen").appendChild(d);realUI(true)}
+function realUI(open){const v=VV()[VI],y=ytOf(v),r=$("realv");r.hidden=!y;if(!y)return;
+  const src=`<span>Vidéo de ${esc(y.chaine||"la chaîne")}${y.titre?" : "+esc(y.titre):""}</span>`;
+  r.innerHTML=EMBED?(open?`<button class="ghost" id="ytback">Revenir au reportage animé</button>`+src:`<button id="ytgo">${IC.tri}Regarder la vidéo</button>`+src)
+    :`<a href="https://www.youtube.com/watch?v=${y.id}" target="_blank" rel="noopener">${IC.tri}Regarder la vidéo sur YouTube</a>`+src}
+$("realv").addEventListener("click",e=>{if(e.target.closest("#ytgo"))openYT();if(e.target.closest("#ytback")){closeYT();loadVideo(VI)}});
 function loadVideo(i){
-  halt();VI=i;PI=0;shown=-1;stage="idle";const v=VV()[i];if(!v)return;
+  halt();closeYT();VI=i;PI=0;shown=-1;stage="idle";const v=VV()[i];if(!v)return;realUI(false);
   $("segs").innerHTML=v.plans.map(()=>`<div class="seg"><i></i></div>`).join("");
   showPlan(0);
-  $("poster").innerHTML=`<span class="bigplay">${IC.playW}</span><h3>${esc(v.titre)}</h3><span class="m">${esc(v.cat)} · ${fmt(vdur(v))} · ${v.plans.length} plans · ${TTS?"voix off et sous-titres":"sous-titré"}</span>`;
+  $("poster").innerHTML=`<span class="bigplay">${IC.playW}</span><h3>${esc(v.titre)}</h3><span class="m">${EMBED&&ytOf(v)?"Vidéo "+esc(ytOf(v).chaine||"")+" · ou reportage animé ci-dessous":esc(v.cat)+" · "+fmt(vdur(v))+" · "+v.plans.length+" plans · "+(TTS?"voix off et sous-titres":"sous-titré")}</span>`;
   [...document.querySelectorAll(".pi")].forEach(b=>b.setAttribute("aria-current",String(+b.dataset.i===i)));
   vnote("");ui();
 }
 function schedule(ms){clearTimeout(timer);tLeft=ms;tEnd=Date.now()+ms;timer=setTimeout(()=>{const v=VV()[VI];if(PI<v.plans.length-1){showPlan(PI+1);schedule(est(v.plans[PI]))}else ended()},ms)}
 function runTimer(){mode="timer";stage="run";playing=true;showPlan(PI);ui();schedule(est(VV()[VI].plans[PI]))}
 function play(){
-  const v=VV()[VI];if(!v)return;
+  const v=VV()[VI];if(!v)return;closeYT();realUI(false);
   halt();const my=++tok;stage="run";playing=true;
   if(TTS&&voiceOn){
     mode="tts";showPlan(PI);ui();
@@ -649,13 +670,13 @@ $("chips").addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("chips").scr
 function initVideo(){
   const all=VV();if(!all.length)return;
   $("bug").innerHTML=MARK+"<b>DTV INFOS</b>";
-  $("plist").innerHTML=`<h3>Les reportages du jour</h3>`+all.map((v,i)=>`<button class="pi" data-i="${i}"><div class="pic${planPhoto(v.plans[0])?" ph":""}">${planArt(v.plans[0])}<span class="play-s"><i>${IC.playW}</i></span></div><div><p class="k">${esc(v.cat)}</p><h4>${esc(v.titre)}</h4><span class="d">${fmt(vdur(v))} · ${v.plans.length} plans</span></div></button>`).join("");
+  $("plist").innerHTML=`<h3>Les reportages du jour</h3>`+all.map((v,i)=>`<button class="pi" data-i="${i}"><div class="pic${planPhoto(v.plans[0])?" ph":""}">${planArt(v.plans[0])}<span class="play-s"><i>${IC.playW}</i></span></div><div><p class="k">${esc(v.cat)}${ytOf(v)?`<span class="vbadge">VIDÉO</span>`:""}</p><h4>${esc(v.titre)}</h4><span class="d">${fmt(vdur(v))} · ${v.plans.length} plans</span></div></button>`).join("");
   const J=D.journaux||[];$("jhead").hidden=!J.length;
   $("jgrid").innerHTML=J.map(j=>`<a class="jcard" href="${esc(safeUrl(j.url))}"><div class="pic">${art(j.img||"studio",j.titre)}<span class="play-s"><i>${IC.playW}</i></span><span class="c">${esc(j.chaine)}</span></div><h4>${esc(j.titre)}</h4><span class="d">Regarder sur le site de ${esc(j.chaine)}</span></a>`).join("");
   voiceUI();loadVideo(0);
 }
 $("plist").addEventListener("click",e=>{const b=e.target.closest(".pi");if(b){loadVideo(+b.dataset.i);play()}});
-$("poster").addEventListener("click",()=>play());
+$("poster").addEventListener("click",()=>{if(EMBED&&ytOf(VV()[VI]))openYT();else play()});
 $("bplay").addEventListener("click",toggle);
 $("bprev").addEventListener("click",()=>jump(-1));
 $("bnext").addEventListener("click",()=>jump(1));
@@ -687,19 +708,24 @@ function renderDirect(){
   $("dupd").textContent=L.length+" informations · dernière "+(ago<1?"à l'instant":ago<60?"il y a "+ago+" min":"à "+dtime(L[0].t));
 }
 $("dmore").addEventListener("click",()=>{DLIM+=15;renderDirect()});
-$("freshgo").addEventListener("click",()=>location.reload());
+$("freshgo").addEventListener("click",()=>{if(PEND){apply(PEND[0],PEND[1],false);PEND=null;$("fresh").hidden=true}else location.reload()});
+let PEND=null;
 function poll(){
-  fetch("articles.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-    if(!D||d.maj===D.maj){if(D)renderDirect();return}
-    const old=new Set((D.direct||[]).map(x=>x.t+x.texte));SEEN=old;
-    D.direct=d.direct;renderDirect();$("fresh").hidden=false;
+  load().then(([d,ph])=>{
+    if(!D||d.maj===D.maj){if(D){renderDirect();if(stage==="idle")render()}return}
+    SEEN=new Set((D.direct||[]).map(x=>x.t+x.texte));
+    if(stage==="run"||document.querySelector("#screen .yt")){PEND=[d,ph];D.direct=d.direct;renderDirect();$("fresh").hidden=false;return}
+    apply(d,ph,false);$("fresh").hidden=true;
   }).catch(()=>{});
 }
-setInterval(()=>{if(!document.hidden)poll()},120e3);
+setInterval(()=>{if(!document.hidden)poll()},60e3);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D)poll()});
 addEventListener("hashchange",route);
-Promise.all([fetch("articles.json",{cache:"no-store"}).then(r=>r.json()),fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,ph])=>{
-  D=d;PH=ph&&typeof ph==="object"?ph:{};
+const load=()=>Promise.all([fetch("articles.json",{cache:"no-store"}).then(r=>r.json()),fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]);
+/* fraîcheur : un article daté de plus de 30 h est retiré (s'il en reste au moins 10) */
+function freshen(d){const ok=d.articles.filter(a=>!a.date||isNaN(new Date(a.date))||Date.now()-new Date(a.date)<30*3600e3);if(ok.length>=10&&ok.length<d.articles.length){if(!ok.some(a=>a.une))ok[0]={...ok[0],une:true};d.articles=ok}return d}
+function apply(d,ph,first){
+  D=freshen(d);PH=ph&&typeof ph==="object"?ph:{};
   const pl=D.articles.map(a=>[a,photo(a)]).filter(x=>x[1]).concat(VV().flatMap(v=>v.plans.map(p=>[{titre:"Reportage « "+v.titre+" » : "+p.legende},planPhoto(p)])).filter(x=>x[1]));
   $("pcred").hidden=!pl.length;
   $("pcred").innerHTML=`<summary>Crédits photos (${pl.length})</summary>`+pl.map(([a,p])=>`<div>${esc(a.titre)} : <a href="${esc(safeUrl(p.page))}">${esc(p.auteur)}</a>, licence ${p.licUrl?`<a href="${esc(safeUrl(p.licUrl))}">${esc(p.licence)}</a>`:esc(p.licence)}, via Wikimedia Commons</div>`).join("");
@@ -713,9 +739,11 @@ Promise.all([fetch("articles.json",{cache:"no-store"}).then(r=>r.json()),fetch("
   $("mnote").textContent=d.marchesNote;
   VMAP={};VV().forEach(v=>{VMAP[v.article]=v.id});
   initVideo();renderSport();
-  const h=location.hash.slice(1);cat=CATS.find(c=>slug(c)===decodeURIComponent(h))||"À la une";
+  const h=location.hash.slice(1);if(first)cat=CATS.find(c=>slug(c)===decodeURIComponent(h))||"À la une";
+  if(!first){render();return}
   render();
   if(h.startsWith("a-")||h.startsWith("v-"))route();
-}).catch(()=>{document.querySelector(".lead").innerHTML=`<p class="meta">L'édition n'a pas pu être chargée. Rechargez la page.</p>`});
+}
+load().then(([d,ph])=>apply(d,ph,true)).catch(()=>{document.querySelector(".lead").innerHTML=`<p class="meta">L'édition n'a pas pu être chargée. Rechargez la page.</p>`});
 }
 </script>
