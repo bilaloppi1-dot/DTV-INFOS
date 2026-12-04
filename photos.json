@@ -251,6 +251,24 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Nu_Femen%C3%AD_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg"
 },
+"rdc-m23-sud-kivu": {
+"f": "photos/rdc-m23-sud-kivu.jpg",
+"q": "South Kivu Congo",
+"titre": "File:Luvungi, Uvira Territory, South Kivu Province, DR congo 2016.jpg",
+"auteur": "EdwinAlden.1995",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Luvungi,_Uvira_Territory,_South_Kivu_Province,_DR_congo_2016.jpg"
+},
+"tchad-mankana-incendie": {
+"f": "photos/tchad-mankana-incendie.jpg",
+"q": "Mayo-Kebbi Chad village",
+"titre": "File:Village Mar.jpg",
+"auteur": "Legeekdunord",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Village_Mar.jpg"
+},
 "mauritanie": {
 "f": "photos/mauritanie.jpg",
 "q": "Senegal fishing pirogue",
@@ -295,6 +313,33 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
+},
+"v:rdc-m23-1": {
+"f": "photos/v-rdc-m23-1.jpg",
+"q": "Kinshasa Congo",
+"titre": "File:A view of Congo River from Kinshasa, Democratic Republic of the Congo (DRC).jpg",
+"auteur": "EdwinAlden.1995",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg"
+},
+"v:rdc-m23-2": {
+"f": "photos/v-rdc-m23-2.jpg",
+"q": "South Kivu Congo",
+"titre": "File:Women of Luvungi, Uvira Territory, South Kivu Province, 2016.jpg",
+"auteur": "EdwinAlden.1995",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Women_of_Luvungi,_Uvira_Territory,_South_Kivu_Province,_2016.jpg"
+},
+"v:rdc-m23-3": {
+"f": "photos/v-rdc-m23-3.jpg",
+"q": "Kalehe South Kivu",
+"titre": "File:Kalehe floods 2023 A07I7369 (52905650882).jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
 },
 "v:tchad-douanes-1": {
 "f": "photos/v-tchad-douanes-1.jpg",
@@ -397,21 +442,12 @@
 },
 "v:v14c": {
 "f": "photos/v-v14c.jpg",
-"q": "Bank of Ghana Accra",
-"titre": "File:EcoBank, University of Ghana 2.jpg",
-"auteur": "Pre-inz",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:EcoBank,_University_of_Ghana_2.jpg"
-},
-"v:v13a": {
-"f": "photos/v-v13a.jpg",
-"q": "Olusegun Obasanjo",
-"titre": "File:Christopher Murray, Jens Stoltenberg, Bill Gates, Gordon Brown, Olusegun Obasanjo, Fareed Zakaria, Giulio Tremonti - World Economic Forum Annual Meeting Davos 2006.jpg",
-"auteur": "Copyright World Economic Forum (www.weforum.org), swiss-image.ch/Photo by Peter ",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Christopher_Murray,_Jens_Stoltenberg,_Bill_Gates,_Gordon_Brown,_Olusegun_Obasanjo,_Fareed_Zakaria,_Giulio_Tremonti_-_World_Economic_Forum_Annual_Meeting_Davos_2006.jpg"
+"q": "Accra Ghana skyline",
+"titre": "File:Accra Skyline - Ghana.jpg",
+"auteur": "Synth85",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
 },
 "v:v13c": {
 "f": "photos/v-v13c.jpg",
@@ -421,5 +457,14 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Kano_Eitoku_-_Cypress_Trees.jpg"
+},
+"v:v13a": {
+"f": "photos/v-v13a.jpg",
+"q": "Olusegun Obasanjo",
+"titre": "File:Christopher Murray, Jens Stoltenberg, Bill Gates, Gordon Brown, Olusegun Obasanjo, Fareed Zakaria, Giulio Tremonti - World Economic Forum Annual Meeting Davos 2006.jpg",
+"auteur": "Copyright World Economic Forum (www.weforum.org), swiss-image.ch/Photo by Peter ",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Christopher_Murray,_Jens_Stoltenberg,_Bill_Gates,_Gordon_Brown,_Olusegun_Obasanjo,_Fareed_Zakaria,_Giulio_Tremonti_-_World_Economic_Forum_Annual_Meeting_Davos_2006.jpg"
 }
 }
