@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 11 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 12 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 11 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters), après −0,25 % à 654,91 points à 8 h GMT ; FTSE 100 +0,5 %. Changes : euro vers 1,080 dollar, livre vers 1,2934 dollar (plus bas depuis avril 2025). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (contrats de février, Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 900 $ à 6 h 48 UTC, en baisse de 8,8 % sur 24 h (Crypto Times). Chiffres de l'emploi américain (novembre) attendus à 13 h 30 GMT.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 12 h UTC (aucun relevé plus récent trouvé). Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters), après −0,25 % à 654,91 points à 8 h GMT ; une autre dépêche le donne stable à 656,44 points ; FTSE 100 +0,5 %. Changes : euro vers 1,080 dollar, livre vers 1,2934 dollar (plus bas depuis avril 2025). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (contrats de février, Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 900 $ à 6 h 48 UTC, en baisse de 8,8 % sur 24 h (Crypto Times). Chiffres de l'emploi américain (novembre) attendus à 13 h 30 GMT.",
  "articles": [
   {
    "id": "mauritanie",
@@ -167,9 +167,10 @@
     "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. À Tokyo, le Nikkei 225 a clôturé en recul de 2,70 % à 59 944,73 points, et SoftBank, grand investisseur d'OpenAI, a perdu de 6 à 7 % selon les relevés ; à Taïwan, le Taiex a cédé 2,57 %. Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive.",
     "En Europe, l'indice STOXX 600 reculait de 0,25 % à 654,91 points vers 8 h GMT, lesté par une baisse de 1,24 % du secteur technologique, selon Reuters ; il reste en passe de terminer la semaine en hausse. Le néerlandais ASML perdait 4,4 % après avoir annoncé revoir un plan de restructuration et le réassureur Swiss Re 5,3 % après des prévisions de bénéfice 2027 jugées décevantes. Le DAX reculait de 0,5 %, le CAC 40 de 0,1 %, tandis que le FTSE 100 gagnait 0,2 %.",
     "Le bitcoin restait vendredi matin autour de 51 000 dollars, après être passé près des 50 000 dollars selon FXStreet, son niveau le plus faible depuis 2024. Le dollar s'échangeait autour de 161 yens, près de son plus haut de cinq mois (161,48), la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen. L'euro glissait vers 1,08 dollar. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre.",
-    "Vers 9 h 53 GMT, selon Reuters, le STOXX 600 ne cédait plus que moins de 0,1 % et restait en route pour un gain hebdomadaire d'environ 2 %, tandis que le FTSE 100 londonien prenait 0,5 %. Le dollar évolue près d'un plus haut de 21 mois, l'euro teste 1,08 dollar et la livre sterling est tombée vers 1,2934 dollar, au plus bas depuis avril 2025, avant le rapport sur l'emploi américain de novembre (13 h 30 GMT), pour lequel les prévisions tournent autour de 80 000 à 92 000 créations de postes."
+    "Vers 9 h 53 GMT, selon Reuters, le STOXX 600 ne cédait plus que moins de 0,1 % et restait en route pour un gain hebdomadaire d'environ 2 %, tandis que le FTSE 100 londonien prenait 0,5 %. Le dollar évolue près d'un plus haut de 21 mois, l'euro teste 1,08 dollar et la livre sterling est tombée vers 1,2934 dollar, au plus bas depuis avril 2025, avant le rapport sur l'emploi américain de novembre (13 h 30 GMT), pour lequel les prévisions tournent autour de 80 000 à 92 000 créations de postes.",
+    "Selon une autre dépêche de la matinée, le STOXX 600 était stable à 656,44 points. Les relevés divergent sur la baisse d'ASML, de 2,3 % à 4,4 % selon l'heure. D'après le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI se situe environ 20 % sous ses prévisions internes du quatrième trimestre. Le chiffre de l'emploi américain de novembre n'était pas encore publié vers 12 h UTC."
    ],
-   "src": "Reuters / PiQ / MLQ / FXStreet",
+   "src": "Reuters / PiQ / MLQ / FXStreet / Finimize",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
    "photo": "Tokyo Stock Exchange"
   },
