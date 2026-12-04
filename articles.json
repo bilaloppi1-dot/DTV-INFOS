@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 7 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 8 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -22,24 +22,24 @@
   },
   {
    "n": "Pétrole WTI",
-   "v": "83,85 $",
-   "c": "−0,6 %",
+   "v": "≈ 84 $",
+   "c": "séance asiatique",
    "up": false
   },
   {
    "n": "Dollar / Yen",
-   "v": "≈ 161",
-   "c": "séance asiatique",
-   "up": true
+   "v": "≈ 160,8",
+   "c": "après 161,5",
+   "up": false
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 51 835 $",
-   "c": "−3,5 %",
+   "v": "≈ 51 550 $",
+   "c": "−3,7 %",
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 7 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; vendredi en Asie, les contrats à terme reculaient d'environ 0,8 % (S&P 500) et 1,6 % (Nasdaq) selon investingLive, jusqu'à −2,5 % pour le Nasdaq selon CNBC. Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi selon Reuters. Dollar/yen : entre 160,8 et 161,1 vendredi en Asie (Bloomberg). Séoul : Kospi en clôture à 5 241,55 (−5,1 %) selon PiQ. Tokyo : Nikkei −2,12 % sous 60 320 en cours de séance ; les relevés divergent selon l'heure.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 8 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; vendredi matin, les contrats à terme sur le Nasdaq reculaient après l'article du WSJ sur les revenus d'OpenAI (FXStreet). Pétrole : WTI autour de 84 $ (83,85 à 83,96 $ selon les relevés), Brent entre 90 et 92,5 $ selon les sources. Dollar/yen : vers 160,8 après un pic proche de 161,5 (FXStreet). Bitcoin : environ 51 550 $ (−3,7 %), plus bas proche de 50 800 $, le plus faible depuis 2024. Europe : contrats à terme en baisse d'environ 0,5 % avant l'ouverture. Nikkei : les relevés divergent (jusqu'à −2,7 %).",
  "articles": [
   {
    "id": "mauritanie",
@@ -70,7 +70,7 @@
    "titre": "Frappes russes sur l'Ukraine : 24 morts selon Kyiv, Berlin convoque l'ambassadeur russe",
    "chapo": "Le ministre ukrainien de l'Intérieur fait état de 24 morts et 90 blessés. Moscou rejette toute responsabilité dans les dégâts à l'ambassade d'Allemagne.",
    "texte": [
-    "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, selon Reuters, une frappe sur un centre commercial de Kyiv a fait quatre morts ; le maire Vitali Klitschko a indiqué qu'un missile avait touché le toit du bâtiment.",
+    "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, selon Reuters, une frappe sur un centre commercial de Kyiv a fait quatre morts ; le maire Vitali Klitschko a indiqué qu'un missile avait touché le toit du bâtiment. France 24 fait état, pour jeudi, de cinq morts et d'une trentaine de blessés dans les nouvelles frappes sur Kyiv, tandis que l'Ukraine a lancé des centaines de drones vers la Russie.",
     "Jeudi, le ministre allemand des Affaires étrangères Johann Wadephul a fait convoquer l'ambassadeur de Russie à Berlin, qualifiant d'« inacceptable » la frappe qui a soufflé les vitres de l'ambassade d'Allemagne à Kyiv ; le personnel, réfugié dans un abri, est indemne. La porte-parole de la diplomatie russe, Maria Zakharova, affirme que la Russie « n'est pas responsable » des conséquences des opérations de la défense antiaérienne ukrainienne. Le Royaume-Uni a lui aussi convoqué l'ambassadeur russe cette semaine.",
     "Sur l'ensemble de la journée, le Kyiv Independent fait état de 33 morts et 124 blessés à travers l'Ukraine. Dans la nuit du 2 au 3 décembre, l'armée de l'air ukrainienne avait recensé 88 drones russes, dont 76 abattus ou neutralisés. De son côté, Moscou affirme avoir abattu un très grand nombre de drones ukrainiens ; les chiffres cités divergent (852 ou 918). L'Allemagne a annoncé l'envoi de missiles de défense aérienne IRIS-T SLM supplémentaires."
    ],
@@ -108,9 +108,9 @@
    "texte": [
     "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI s'établissait à environ 50 milliards de dollars fin novembre, quasiment inchangé en deux mois, en deçà des objectifs internes du quatrième trimestre. L'information a ravivé les doutes sur la capacité des revenus de l'IA à suivre les dépenses d'infrastructure.",
     "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. Le Nikkei cédait 2,12 %, sous 60 320 points, en cours de séance ; les relevés divergent selon l'heure (de −1,7 % à −3 %). Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive, CNBC faisant état d'une chute allant jusqu'à 2,5 % pour le Nasdaq.",
-    "Le bitcoin restait autour de 51 835 dollars après sa chute de la veille. Le Brent reculait de 0,5 % à 92,47 dollars et le WTI de 0,6 % à 83,85 dollars. Les investisseurs attendent les chiffres de l'emploi américain publiés dans la journée, avant la réunion de la Fed des 8 et 9 décembre."
+    "Vendredi matin, le bitcoin reculait encore d'environ 3,7 %, autour de 51 550 dollars, après un plus bas proche de 50 800 dollars, son niveau le plus faible depuis 2024. Le dollar s'est replié vers 160,8 yens après avoir approché 161,5, la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen après des échanges avec Washington. Les contrats à terme européens indiquaient une ouverture en baisse d'environ 0,5 %. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre."
    ],
-   "src": "PiQ / MoneyToday / Newsquawk / investingLive",
+   "src": "PiQ / MoneyToday / FXStreet / Yahoo Finance",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
    "photo": "Tokyo Stock Exchange"
   },
@@ -277,16 +277,34 @@
    "lon": -16.58,
    "img": "diplomatie",
    "titre": "Gambie : les électeurs aux urnes samedi, Adama Barrow brigue un troisième mandat",
-   "chapo": "Campagne close, plus de 1,1 million d'électeurs votent ce samedi 5 décembre, en un seul tour ; les résultats sont attendus dès le lendemain.",
+   "chapo": "Campagne close jeudi, plus de 1,1 million d'électeurs votent ce samedi 5 décembre, de 8 h à 17 h, en un seul tour ; les résultats sont attendus dès le lendemain.",
    "texte": [
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
     "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
-    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent.",
+    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent. Dans les derniers jours, des échauffourées ont éclaté dans le sud de Banjul lorsque des cortèges rivaux se sont croisés ; les deux principaux partis ont appelé leurs partisans au calme et les forces de sécurité ont renforcé leur présence dans la capitale.",
     "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin."
    ],
    "src": "Africa Center / AP / allAfrica",
    "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/",
    "photo": "Banjul Arch 22"
+  },
+  {
+   "id": "mondial-u17",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Doha, Qatar",
+   "lat": 25.29,
+   "lon": 51.53,
+   "img": "but",
+   "titre": "Mondial U17 : le Sénégal et le Mali en huitièmes ce vendredi, le Maroc éliminé par le Brésil",
+   "chapo": "Derniers représentants africains au Qatar, les Lionceaux affrontent la Grèce et les Aiglons le Venezuela. Le Maroc a chuté 2-0 face au Brésil jeudi.",
+   "texte": [
+    "Jeudi 3 décembre à Doha, le Brésil a éliminé le Maroc (2-0) en huitièmes de finale de la Coupe du monde U17 : Caramico a ouvert le score à la 74e minute et Rodrigo Junior a doublé la mise à la 89e. Le Brésil affrontera l'Italie au tour suivant.",
+    "Le Sénégal et le Mali restent les deux seuls représentants africains. Ce vendredi 4 décembre, le Sénégal, vainqueur de l'Australie (2-0) en seizièmes grâce à Sega Fall Mbodji et Ibrahima Dione, affronte la Grèce ; le Mali, qui a battu la République dominicaine (4-1), joue le Venezuela. Les horaires annoncés diffèrent selon les sources."
+   ],
+   "src": "Sport News Africa / Afrik.com / Wiwsport",
+   "url": "https://sportnewsafrica.com/actualites/mondial-u17-battu-par-le-bresil-le-maroc-s-arrete-en-huitiemes/",
+   "photo": "Aspire Zone Doha stadium"
   },
   {
    "id": "caf",
@@ -371,22 +389,6 @@
    "src": "Afrik.com",
    "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une",
    "photo": "International Monetary Fund headquarters"
-  },
-  {
-   "id": "haute-mer",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Lomé, Togo",
-   "lat": 6.17,
-   "lon": 1.25,
-   "img": "haute-mer",
-   "titre": "Haute mer : treize pays ouest-africains préparent une position commune à Lomé",
-   "chapo": "Objectif : peser à la première COP de l'accord sur la biodiversité en haute mer (BBNJ).",
-   "texte": [
-    "Le Bénin et douze autres pays côtiers participent à Lomé à un atelier régional pour préparer leur position avant la COP1 de l'accord BBNJ. Selon l'ONU, les instruments de ratification doivent être déposés au plus tard le 12 décembre 2026."
-   ],
-   "src": "Bénin Web TV",
-   "url": "https://beninwebtv.com/haute-mer-13-pays-ouest-africains-cop1-lome-bbnj/",
-   "photo": "Lome port Togo"
   },
   {
    "id": "premier-league",
@@ -568,28 +570,28 @@
    ]
   },
   {
-   "id": "caf-awards",
-   "article": "caf",
+   "id": "u17",
+   "article": "mondial-u17",
    "cat": "Sport",
-   "titre": "CAF Awards : la nuit marocaine de Lagos",
+   "titre": "Mondial U17 : le Sénégal et le Mali pour l'Afrique",
    "plans": [
     {
-     "img": "football",
-     "key": "v8a",
-     "legende": "Lagos accueille les CAF Awards",
-     "texte": "Mercredi soir, Lagos accueillait la cérémonie des CAF Awards 2026. Le Marocain Achraf Hakimi est élu joueur africain de l'année pour la deuxième fois de suite."
+     "img": "but",
+     "key": "v12a",
+     "legende": "Le Maroc éliminé par le Brésil",
+     "texte": "Jeudi à Doha, le Brésil a battu le Maroc 2-0 en huitièmes de finale de la Coupe du monde U17. Caramico a ouvert le score à la 74e minute, Rodrigo Junior a doublé la mise à la 89e."
     },
     {
      "img": "football",
-     "key": "v8b",
-     "legende": "Temwa Chawinga, une première pour le Malawi",
-     "texte": "Chez les femmes, Temwa Chawinga devient la première Malawite sacrée joueuse africaine de l'année."
+     "key": "v12b",
+     "legende": "Les Lionceaux face à la Grèce",
+     "texte": "Ce vendredi, le Sénégal affronte la Grèce. En seizièmes, les Lionceaux avaient battu l'Australie 2-0, grâce à Sega Fall Mbodji et Ibrahima Dione."
     },
     {
      "img": "but",
-     "key": "v8c",
-     "legende": "L'Ivoirien Yan Diomande meilleur jeune",
-     "texte": "L'Ivoirien Yan Diomande est élu meilleur jeune joueur. Le Maroc remporte aussi les prix du gardien, de l'entraîneur et de la sélection de l'année. Un reportage DTV Infos."
+     "key": "v12c",
+     "legende": "Les Aiglons face au Venezuela",
+     "texte": "Le Mali, vainqueur de la République dominicaine 4-1, joue lui aussi ses huitièmes ce vendredi, contre le Venezuela. Ce sont les deux derniers représentants africains. Un reportage DTV Infos."
     }
    ]
   },
@@ -689,17 +691,43 @@
  "sport": {
   "resultats": [
    {
+    "comp": "Coupe du monde U17, huitièmes de finale",
+    "date": "Jeudi 3 décembre",
+    "src": "Foot Mercato",
+    "url": "https://www.footmercato.net/live/5295214452864472550-bresil-u-17-vs-maroc-17",
+    "matchs": [
+     [
+      "Brésil",
+      2,
+      0,
+      "Maroc"
+     ]
+    ]
+   },
+   {
     "comp": "NBA",
     "date": "Nuit du 3 au 4 décembre",
     "basket": true,
-    "src": "NBA.com",
-    "url": "https://www.nba.com/game/was-vs-mia-0022600337",
+    "src": "NBA.com / CBS Sports",
+    "url": "https://www.nba.com/game/cle-vs-chi-0022600338",
     "matchs": [
      [
       "Miami Heat",
       125,
       121,
       "Washington Wizards"
+     ],
+     [
+      "Chicago Bulls",
+      104,
+      116,
+      "Cleveland Cavaliers"
+     ],
+     [
+      "Portland Trail Blazers",
+      118,
+      109,
+      "Utah Jazz"
      ]
     ]
    },
@@ -1103,6 +1131,12 @@
   "agenda": [
    {
     "date": "Ven. 4 déc.",
+    "comp": "Coupe du monde U17, huitièmes",
+    "affiche": "Sénégal – Grèce · Mali – Venezuela",
+    "ao": true
+   },
+   {
+    "date": "Ven. 4 déc.",
     "comp": "Ligue des champions CAF, 2e journée",
     "affiche": "MC Alger – Zamalek"
    },
@@ -1122,6 +1156,11 @@
     "affiche": "Orlando Pirates – Renaissance Berkane · Club Africain – Young Africans"
    },
    {
+    "date": "Sam. 5 déc.",
+    "comp": "Ligue 1",
+    "affiche": "Lille – Auxerre (17 h 15, heure de Paris), puis Monaco – Angers, Lens – Le Havre…"
+   },
+   {
     "date": "Dim. 6 déc.",
     "comp": "Ligue des champions CAF, 2e journée",
     "affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
@@ -1135,6 +1174,14 @@
   ]
  },
  "direct": [
+  {
+   "t": "2026-12-04T06:45Z",
+   "cat": "Économie",
+   "texte": "Les contrats à terme sur le Nasdaq reculent après l'article prudent du Wall Street Journal sur les performances financières d'OpenAI.",
+   "article": "tokyo-yen",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/nasdaq-futs-decline-on-cautious-wsj-report-regarding-openais-financial-performance-202612040645"
+  },
   {
    "t": "2026-12-04T06:30Z",
    "cat": "Économie",
@@ -1150,6 +1197,22 @@
    "article": "tokyo-yen",
    "src": "MoneyToday",
    "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
+  },
+  {
+   "t": "2026-12-04T03:42Z",
+   "cat": "Économie",
+   "texte": "Dollar/yen : la hausse marque une pause près de 161,50, les marchés redoutant une intervention japonaise.",
+   "article": "tokyo-yen",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/16150-usd-jpys-rally-pauses-near-this-level-amid-japan-intervention-risks-202612040342"
+  },
+  {
+   "t": "2026-12-04T01:39Z",
+   "cat": "Économie",
+   "texte": "La ministre japonaise des Finances Satsuki Katayama promet d'agir contre les mouvements excessifs du yen après des échanges avec les États-Unis.",
+   "article": "tokyo-yen",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japans-katayama-vows-action-against-excessive-yen-moves-after-us-talks-202612040139"
   },
   {
    "t": "2026-12-03T21:00Z",
@@ -1174,6 +1237,14 @@
    "article": "huang-senat",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  },
+  {
+   "t": "2026-12-03T14:49Z",
+   "cat": "Économie",
+   "texte": "Le dollar/yen revient dans la « zone de danger » d'une intervention japonaise, au-dessus de 160.",
+   "article": "tokyo-yen",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/16000-usd-jpy-is-back-in-the-intervention-danger-zone-202612031449"
   }
  ]
 }

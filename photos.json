@@ -125,6 +125,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"mondial-u17": {
+"f": "photos/mondial-u17.jpg",
+"q": "Aspire Zone Doha stadium",
+"titre": "File:AspireAcademyGraduates2012.jpg",
+"auteur": "Mohan of Doha Stadium Plus Qatar",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
+},
 "caf": {
 "f": "photos/caf.jpg",
 "q": "Achraf Hakimi",
@@ -169,15 +178,6 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg"
-},
-"haute-mer": {
-"f": "photos/haute-mer.jpg",
-"q": "Lome port Togo",
-"titre": "File:New Port in Lomé Togo 1968.jpg",
-"auteur": "Reinhard Lindner",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:New_Port_in_Lom%C3%A9_Togo_1968.jpg"
 },
 "premier-league": {
 "f": "photos/premier-league.jpg",
