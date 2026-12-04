@@ -8,6 +8,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
 },
+"toulouse-psg": {
+"f": "photos/toulouse-psg.jpg",
+"q": "Stadium de Toulouse",
+"titre": "File:StadiumToulouse3.JPG",
+"auteur": "Luc-Éric Manneville Lucio fr",
+"licence": "CC BY-SA 3.0",
+"licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG"
+},
 "mondial-u17": {
 "f": "photos/mondial-u17.jpg",
 "q": "Aspire Zone Doha stadium",
@@ -34,15 +43,6 @@
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Female_Bread_Vendors_-_Bobo-Dioulasso_-_Burkina_Faso.jpg"
-},
-"toulouse-psg": {
-"f": "photos/toulouse-psg.jpg",
-"q": "Stadium de Toulouse",
-"titre": "File:StadiumToulouse3.JPG",
-"auteur": "Luc-Éric Manneville Lucio fr",
-"licence": "CC BY-SA 3.0",
-"licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG"
 },
 "sarov": {
 "f": "photos/sarov.jpg",
@@ -278,14 +278,14 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Abiy_Ahmed_-_2019.jpg"
 },
-"mauritanie": {
-"f": "photos/mauritanie.jpg",
-"q": "Senegal fishing pirogue",
-"titre": "File:Fishing Fleet, Saint Louis, Senegal.jpg",
-"auteur": "Nsoderblom",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg"
+"mali-goundam-explosion": {
+"f": "photos/mali-goundam-explosion.jpg",
+"q": "Goundam Mali",
+"titre": "File:Goundam Ortsschild.jpg",
+"auteur": "selbst fotografiert",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Goundam_Ortsschild.jpg"
 },
 "v:v18a": {
 "f": "photos/v-v18a.jpg",
@@ -449,31 +449,13 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
 },
-"nvidia-10q": {
-"f": "photos/nvidia-10q.jpg",
-"q": "Nvidia headquarters Santa Clara",
-"titre": "File:NVIDIA Headquarters.jpg",
-"auteur": "Coolcaesar",
+"mauritanie": {
+"f": "photos/mauritanie.jpg",
+"q": "Senegal fishing pirogue",
+"titre": "File:Fishing Fleet, Saint Louis, Senegal.jpg",
+"auteur": "Nsoderblom",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
-},
-"tchad-youyi": {
-"f": "photos/tchad-youyi.jpg",
-"q": "N'Djamena stadium Chad",
-"titre": "File:Chadian gendarmes in front of the municipal stadium of the 7th district of N'Djamena, 2016.jpg",
-"auteur": "André Kodmadjingar (VOA)",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Chadian_gendarmes_in_front_of_the_municipal_stadium_of_the_7th_district_of_N%27Djamena,_2016.jpg"
-},
-"tokyo-yen": {
-"f": "photos/tokyo-yen.jpg",
-"q": "Tokyo Stock Exchange",
-"titre": "File:Artefacts at Tokyo Stock Exchange (96849).jpg",
-"auteur": "Syced",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(96849).jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg"
 }
 }
