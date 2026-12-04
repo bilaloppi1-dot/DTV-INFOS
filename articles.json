@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 3 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 4 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -22,8 +22,8 @@
   },
   {
    "n": "Pétrole WTI",
-   "v": "84,36 $",
-   "c": "−2,63 $",
+   "v": "83,85 $",
+   "c": "−0,6 %",
    "up": false
   },
   {
@@ -34,12 +34,12 @@
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 53 540 $",
-   "c": "−0,29 %",
+   "v": "≈ 51 835 $",
+   "c": "−3,5 %",
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 3 h UTC (pas de nouveau cours confirmé depuis 2 h). Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk) ; les relevés asiatiques de vendredi divergent et ne sont pas retenus. Dollar/yen : environ 160,90 en début de séance asiatique vendredi (FXStreet). Bitcoin : environ 53 541 $ vendredi matin (ABC News). Tokyo : Nikkei +1,8 % vendredi en séance (investingLive).",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 4 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; les contrats à terme reculaient vendredi en Asie. Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) vendredi en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi (Reuters). Dollar/yen : environ 160,90 en début de séance asiatique (FXStreet), pas de cours plus récent confirmé ; indice du dollar à 105,11, plus haut depuis mars 2025 (Reuters). Tokyo : le Nikkei, en hausse à l'ouverture, cédait 0,6 % ; les sources divergent selon l'heure du relevé.",
  "articles": [
   {
    "id": "mauritanie",
@@ -98,16 +98,16 @@
    "lieu": "Tokyo, Japon",
    "lat": 35.68,
    "lon": 139.69,
-   "img": "finance",
-   "titre": "Asie : Tokyo et Séoul rebondissent, le yen sous la menace d'une intervention",
-   "chapo": "Vendredi matin, le Nikkei gagne 1,8 % et le Kospi 3,5 % malgré le repli des valeurs technologiques à Wall Street ; le dollar s'échange autour de 160,90 yens.",
+   "img": "ia",
+   "titre": "Asie : les Bourses se retournent, le doute sur l'IA ravivé par OpenAI",
+   "chapo": "Après une ouverture en hausse, le Nikkei recule de 0,6 % ; le bitcoin perd encore 3,5 % à 51 835 dollars et le dollar atteint un plus haut depuis mars 2025.",
    "texte": [
-    "Les Bourses asiatiques ont ouvert la séance de vendredi en hausse : le Nikkei prenait 1,8 % à Tokyo et le Kospi sud-coréen bondissait de 3,5 %, selon le point de séance d'investingLive, malgré les ventes sur la technologie la veille à New York.",
-    "Le dollar évoluait autour de 160,90 yens en début de séance asiatique. Les opérateurs surveillent le risque d'une intervention des autorités japonaises sur le marché des changes, alors que Katayama, à la tête des Finances japonaises, et le secrétaire américain au Trésor, Scott Bessent, doivent s'entretenir. Les marchés attendent désormais les chiffres de l'emploi américain de novembre.",
-    "Le bitcoin restait sous pression, autour de 53 500 dollars selon ABC News, à son plus bas niveau depuis plus de deux ans."
+    "Les marchés asiatiques ont fait volte-face vendredi, selon Reuters : le Nikkei, qui avait touché un plus haut d'un mois en début de séance, cédait 0,6 %, et l'indice MSCI Asie-Pacifique hors Japon, monté jusqu'à un plus haut de trois semaines, est repassé dans le rouge. Les contrats à terme sur le Nasdaq et le S&P 500 reculaient.",
+    "Pour Charu Chanana, stratège chez Saxo, ce retournement semble lié au manque à gagner d'OpenAI : selon le Wall Street Journal, cité par Reuters, l'entreprise n'a pas atteint ses objectifs internes de chiffre d'affaires pour le quatrième trimestre.",
+    "Le bitcoin a encore perdu 3,5 % à 51 835 dollars, après sa chute de 9 % la veille. Le Brent reculait de 0,5 % à 92,47 dollars et le WTI de 0,6 % à 83,85 dollars. L'indice du dollar gagnait 0,1 % à 105,11, au plus haut depuis mars 2025, avant les chiffres de l'emploi américain attendus dans la journée, qui pourraient renforcer les paris sur une hausse des taux de la Fed les 8 et 9 décembre."
    ],
-   "src": "investingLive / FXStreet / ABC News",
-   "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/"
+   "src": "Reuters via Devdiscourse",
+   "url": "https://www.devdiscourse.com/article/international/4016279-global-markets-stocks-reverse-gain-on-ai-jitters-bitcoin-extends-fall-on-encryption-fear"
   },
   {
    "id": "huang-senat",
@@ -204,6 +204,23 @@
    ],
    "src": "Reuters via ThePrint / CBS News",
    "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/"
+  },
+  {
+   "id": "burkina-usa",
+   "cat": "Afrique de l'Ouest",
+   "zone": "Afrique de l'Ouest",
+   "lieu": "Ouagadougou, Burkina Faso",
+   "lat": 12.37,
+   "lon": -1.52,
+   "img": "diplomatie",
+   "titre": "Burkina Faso : une consultation bilatérale avec les États-Unis prévue mi-décembre",
+   "chapo": "Le ministère burkinabè des Affaires étrangères annonce une nouvelle consultation avec Washington ; le directeur général de la FAO est par ailleurs attendu à Ouagadougou.",
+   "texte": [
+    "Le Burkina Faso et les États-Unis préparent une nouvelle consultation bilatérale, prévue vers la mi-décembre 2026, a annoncé le ministère burkinabè des Affaires étrangères, selon l'agence APA.",
+    "Toujours selon APA, le directeur général de l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) est attendu à Ouagadougou. Au Mali voisin, la rentrée judiciaire 2026-2027 s'est tenue jeudi à Bamako, centrée sur le rôle de la justice face au terrorisme dans l'espace AES, rapporte Studio Tamani."
+   ],
+   "src": "APA News / Studio Tamani",
+   "url": "https://fr.apanews.net/burkina-faso/burkina-usa-une-consultation-bilaterale-prevue-en-decembre/"
   },
   {
    "id": "gambie",
@@ -330,21 +347,6 @@
    ],
    "src": "Afrik.com",
    "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
-  },
-  {
-   "id": "vih",
-   "cat": "Afrique",
-   "lieu": "Afrique",
-   "lat": -1,
-   "lon": 22,
-   "img": "sante",
-   "titre": "VIH : les pays africains puisent dans leurs budgets face aux coupes américaines",
-   "chapo": "À l'occasion de la Journée mondiale du sida, plusieurs gouvernements augmentent leurs dépenses de santé.",
-   "texte": [
-    "Après d'importantes réductions des financements américains, des États africains relèvent leurs propres budgets de lutte contre le VIH. Dans plusieurs pays, les infections repartent à la hausse à mesure que les fonds pour la prévention diminuent."
-   ],
-   "src": "OkayAfrica",
-   "url": "https://www.okayafrica.com/today-in-africa-december-1-2026-african-nations-turn-to-domestic-budgets-to-counter-us-hiv-aid-cuts-at-least-224-killed-in-atlantic-migrant-boat-tragedy-off-mauritania/1442449"
   },
   {
    "id": "haute-mer",
@@ -634,28 +636,28 @@
    ]
   },
   {
-   "id": "bitcoin",
-   "article": "fed",
+   "id": "asie-ia",
+   "article": "tokyo-yen",
    "cat": "Économie",
-   "titre": "Bitcoin au plus bas depuis deux ans, Wall Street partagée",
+   "titre": "Asie : les Bourses se retournent, l'IA inquiète",
    "plans": [
     {
      "img": "finance",
-     "key": "v9f",
-     "legende": "Le bitcoin au plus bas depuis deux ans",
-     "texte": "Jeudi, le bitcoin est tombé jusqu'à 50 785 dollars, son plus bas niveau depuis deux ans, avant de revenir vers 52 400 dollars."
+     "key": "v10a",
+     "legende": "Volte-face sur les marchés asiatiques",
+     "texte": "Vendredi, le Nikkei avait touché un plus haut d'un mois en début de séance, avant de céder 0,6 %. L'indice MSCI Asie-Pacifique hors Japon est lui aussi repassé dans le rouge."
     },
     {
      "img": "ia",
-     "key": "v9b",
-     "legende": "Alerte sur le chiffrement",
-     "texte": "En cause : un appel d'agences fédérales américaines et de grands groupes technologiques à passer plus vite à un chiffrement résistant aux ordinateurs quantiques. Plus de 2 milliards de dollars de positions ont été liquidées."
+     "key": "v10b",
+     "legende": "Le doute sur l'IA ravivé par OpenAI",
+     "texte": "Selon une stratège de Saxo, ce retournement semble lié au manque à gagner d'OpenAI : d'après le Wall Street Journal, l'entreprise n'a pas atteint ses objectifs internes de chiffre d'affaires du quatrième trimestre."
     },
     {
      "img": "bourse",
-     "key": "v9g",
-     "legende": "Wall Street termine en ordre dispersé",
-     "texte": "À la clôture, le Dow Jones a cédé 0,20 %, le S&P 500 a pris 0,06 % et le Nasdaq 100 0,89 %. Les valeurs de cybersécurité ont bondi de 13 à 14 %, Strategy a chuté de 16 % et Coinbase de 10 %. Un reportage DTV Infos."
+     "key": "v10c",
+     "legende": "Le bitcoin poursuit sa chute",
+     "texte": "Le bitcoin a encore perdu 3,5 % à 51 835 dollars, après une chute de 9 % la veille. Le dollar est au plus haut depuis mars 2025, avant les chiffres de l'emploi américain. Un reportage DTV Infos."
     }
    ]
   }
@@ -676,6 +678,21 @@
  ],
  "sport": {
   "resultats": [
+   {
+    "comp": "NBA",
+    "date": "Nuit du 3 au 4 décembre",
+    "basket": true,
+    "src": "NBA.com",
+    "url": "https://www.nba.com/game/was-vs-mia-0022600337",
+    "matchs": [
+     [
+      "Miami Heat",
+      125,
+      121,
+      "Washington Wizards"
+     ]
+    ]
+   },
    {
     "comp": "Premier League",
     "date": "Mercredi 2 décembre",
