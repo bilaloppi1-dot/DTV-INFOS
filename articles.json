@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 5 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 6 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -39,7 +39,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 5 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) vendredi en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi selon Reuters ; une autre dépêche Reuters le situe vers 52 358 $ (−2,5 %), après une chute de 9 % jeudi à son plus bas depuis deux ans. Dollar/yen : entre 160,8 et 161,1 vendredi en Asie (Bloomberg), pas de cours plus récent confirmé. Asie : Reuters fait état d'une hausse du Kospi d'environ 2,7 % et de l'indice MSCI Asie-Pacifique hors Japon (+1,1 %), tandis que d'autres relevés montrent un Nikkei en repli après un rapport sur OpenAI ; les sources divergent selon l'heure du relevé.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 6 h UTC (pas de nouveau relevé confirmé depuis 5 h). Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) vendredi en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi selon Reuters, après une chute de 9 % jeudi à son plus bas depuis deux ans. Dollar/yen : entre 160,8 et 161,1 vendredi en Asie (Bloomberg). Asie : Reuters donne le Nikkei en baisse de 0,6 % après un plus haut d'un mois en début de séance ; Tokenpost fait état d'un repli plus marqué (−2,1 % pour le Nikkei, −3,5 % pour le Kospi) à un autre moment de la séance ; Bloomberg situe l'indice MSCI Asie-Pacifique en baisse de 0,3 %. Les sources divergent selon l'heure du relevé.",
  "articles": [
   {
    "id": "mauritanie",
@@ -174,6 +174,22 @@
    "url": "https://allafrica.com/stories/202612030122.html"
   },
   {
+   "id": "nigeria-cpi",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "La Haye, Pays-Bas",
+   "lat": 52.08,
+   "lon": 4.3,
+   "img": "capitole",
+   "titre": "CPI : le Nigeria s'oppose aux pressions extérieures contre la Cour",
+   "chapo": "À l'Assemblée des États parties au Statut de Rome, le ministre nigérian de la Justice Lateef Fagbemi a mis en garde contre les pressions poussant des États à se retourner contre la CPI.",
+   "texte": [
+    "Le ministre nigérian de la Justice, Lateef Fagbemi, s'est exprimé mercredi à La Haye lors de la 25e session de l'Assemblée des États parties au Statut de Rome. Selon allAfrica, il s'est opposé aux pressions extérieures exercées sur les États pour qu'ils se retournent contre la Cour pénale internationale.",
+    "La session se tient dans un contexte tendu pour la Cour : selon Human Rights Watch, les États-Unis ont sanctionné la CPI en octobre, et sept pays ont décidé de la quitter depuis juin."
+   ],
+   "src": "allAfrica / Human Rights Watch",
+   "url": "https://allafrica.com/stories/202612030179.html"
+  },
+  {
    "id": "cedeao-arrieres",
    "cat": "Afrique de l'Ouest",
    "lieu": "Abuja, Nigeria",
@@ -229,7 +245,7 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : fin de campagne, Adama Barrow brigue un troisième mandat samedi",
+   "titre": "Gambie : les électeurs aux urnes samedi, Adama Barrow brigue un troisième mandat",
    "chapo": "La campagne s'est achevée le 3 décembre ; plus de 1,1 million d'électeurs votent le 5 décembre, en un seul tour.",
    "texte": [
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
@@ -410,22 +426,6 @@
    ],
    "src": "CBS Sports",
    "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/"
-  },
-  {
-   "id": "doncic",
-   "cat": "Sport",
-   "lieu": "La Nouvelle-Orléans, États-Unis",
-   "lat": 29.95,
-   "lon": -90.07,
-   "img": "basket",
-   "titre": "NBA : triple-double historique de Luka Dončić (45 points) à La Nouvelle-Orléans",
-   "chapo": "Les Lakers ont renversé les Pelicans 129-123 grâce à 16 points de leur meneur dans les neuf dernières minutes.",
-   "texte": [
-    "Luka Dončić a compilé 45 points, 12 rebonds, 11 passes décisives et 5 interceptions (13 sur 25 aux tirs, 7 sur 16 à trois points) lors de la victoire des Lakers 129-123 chez les Pelicans. Menés 101-97 avant le dernier quart-temps, les Californiens ont fait la différence quand il est revenu en jeu à 9 min 22 de la fin.",
-    "Selon la NBA, il devient le premier joueur à réussir plus d'un match à au moins 45 points, 10 rebonds, 10 passes et 5 interceptions. C'est son deuxième triple-double à 45 points avec Los Angeles, autant qu'Elgin Baylor, le record du club. Il tourne à 36,3 points de moyenne cette saison."
-   ],
-   "src": "NBA.com / ESPN",
-   "url": "https://www.nba.com/news/luka-doncic-continues-historic-hot-start-to-2026-27-season"
   },
   {
    "id": "caf-ldc",
