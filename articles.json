@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 4 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 5 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -28,7 +28,7 @@
   },
   {
    "n": "Dollar / Yen",
-   "v": "≈ 160,90",
+   "v": "≈ 161",
    "c": "séance asiatique",
    "up": true
   },
@@ -39,7 +39,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 4 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; les contrats à terme reculaient vendredi en Asie. Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) vendredi en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi (Reuters). Dollar/yen : environ 160,90 en début de séance asiatique (FXStreet), pas de cours plus récent confirmé ; indice du dollar à 105,11, plus haut depuis mars 2025 (Reuters). Tokyo : le Nikkei, en hausse à l'ouverture, cédait 0,6 % ; les sources divergent selon l'heure du relevé.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 5 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) vendredi en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi selon Reuters ; une autre dépêche Reuters le situe vers 52 358 $ (−2,5 %), après une chute de 9 % jeudi à son plus bas depuis deux ans. Dollar/yen : entre 160,8 et 161,1 vendredi en Asie (Bloomberg), pas de cours plus récent confirmé. Asie : Reuters fait état d'une hausse du Kospi d'environ 2,7 % et de l'indice MSCI Asie-Pacifique hors Japon (+1,1 %), tandis que d'autres relevés montrent un Nikkei en repli après un rapport sur OpenAI ; les sources divergent selon l'heure du relevé.",
  "articles": [
   {
    "id": "mauritanie",
