@@ -44,6 +44,13 @@ nav a{flex:none}
 @keyframes pulse{50%{opacity:.25}}
 @media(prefers-reduced-motion:reduce){.crawl div,.live i{animation:none}.crawl{overflow-x:auto}}
 .pic{position:relative;aspect-ratio:16/10;overflow:hidden;background:#1a1c22}
+.pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pic.ph::after{display:none}
+.pic .cr{position:absolute;right:0;bottom:0;z-index:2;max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#000a;color:#e6e6e8;font:500 11px/1.2 Archivo,sans-serif;padding:4px 7px;text-decoration:none}
+.pic .cr:hover{text-decoration:underline}
+.credits{margin-top:14px;font:500 12px/1.5 Archivo,sans-serif;color:#9a9ca4}
+.credits summary{color:#c9cad0!important;font:600 13px Archivo,sans-serif}
+.credits a{color:#c9cad0}
 .pic>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .pic::after,.lay::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.16;mix-blend-mode:overlay}
 .pic .n,.pic .c,.pic .play-s{z-index:2}
@@ -336,7 +343,7 @@ nav a svg{width:10px;height:10px;fill:#ff2a40;margin-right:6px}
 
 <footer class="g"><div class="in">
   <a class="logo" href="#une" id="flogo"></a>
-  <div>L'actualité mondiale, mise à jour chaque jour. Articles rédigés à partir des sources citées sous chacun d'eux ; illustrations DTV.</div>
+  <div>L'actualité mondiale, mise à jour chaque jour. Articles rédigés à partir des sources citées sous chacun d'eux ; photos d'illustration libres de droits (Wikimedia Commons) et illustrations DTV.<details class="credits" id="pcred" hidden></details></div>
 </div></footer>
 
 <script>
@@ -493,7 +500,10 @@ function webTTS(){
 /* ---------- page ---------- */
 let D=null,cat="À la une";
 const num=a=>D.articles.indexOf(a)+1;
-const pic=(a,cap)=>`<div class="pic">${art(a.img||FALL[a.cat],a.id)}<span class="n">${num(a)}</span>${cap?`<span class="c">${esc(a.lieu)}</span>`:""}</div>`;
+let PH={};
+const photo=a=>{const p=PH[a.id];return p&&/^photos\/[a-z0-9-]+\.jpg$/.test(p.f)?p:null};
+const credit=p=>`<a class="cr" href="${esc(safeUrl(p.page))}" title="${esc(p.titre)}">Photo d’illustration · ${esc(p.auteur)} · ${esc(p.licence)}</a>`;
+const pic=(a,cap)=>{const p=photo(a);return `<div class="pic${p?" ph":""}">${p?`<img src="${esc(p.f)}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('ph');this.outerHTML=DTV_ART('${esc(a.img||FALL[a.cat]||"diplomatie")}','${esc(a.id)}')">`:art(a.img||FALL[a.cat],a.id)}<span class="n">${num(a)}</span>${cap?`<span class="c">${esc(a.lieu)}</span>`:""}${p&&cap?credit(p):""}</div>`};
 const body=a=>a.texte.map(t=>`<p>${esc(t)}</p>`).join("")+`<p class="meta">Source : <a href="${esc(safeUrl(a.url))}">${esc(a.src)}</a></p>`;
 const kick=a=>`<p class="kick">${esc(a.zone&&a.cat!==AO?a.cat+" · "+a.zone:a.cat)}</p>`;
 const vlink=a=>VMAP[a.id]?`<a class="vlink" href="#v-${esc(VMAP[a.id])}">${IC.tri}Regarder le reportage</a><br>`:"";
@@ -683,8 +693,11 @@ function poll(){
 setInterval(()=>{if(!document.hidden)poll()},120e3);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D)poll()});
 addEventListener("hashchange",route);
-fetch("articles.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  D=d;
+Promise.all([fetch("articles.json",{cache:"no-store"}).then(r=>r.json()),fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,ph])=>{
+  D=d;PH=ph&&typeof ph==="object"?ph:{};
+  const pl=D.articles.map(a=>[a,photo(a)]).filter(x=>x[1]);
+  $("pcred").hidden=!pl.length;
+  $("pcred").innerHTML=`<summary>Crédits photos (${pl.length})</summary>`+pl.map(([a,p])=>`<div>${esc(a.titre)} : <a href="${esc(safeUrl(p.page))}">${esc(p.auteur)}</a>, licence ${p.licUrl?`<a href="${esc(safeUrl(p.licUrl))}">${esc(p.licence)}</a>`:esc(p.licence)}, via Wikimedia Commons</div>`).join("");
   {const sl=document.getElementById("seo-list");if(sl)sl.remove();}
   const d0=new Date(d.edition+"T12:00:00Z");
   $("when").textContent="Édition du "+d0.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})+" · mise à jour : "+d.maj;

@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 6 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 7 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -39,7 +39,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 6 h UTC (pas de nouveau relevé confirmé depuis 5 h). Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) vendredi en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi selon Reuters, après une chute de 9 % jeudi à son plus bas depuis deux ans. Dollar/yen : entre 160,8 et 161,1 vendredi en Asie (Bloomberg). Asie : Reuters donne le Nikkei en baisse de 0,6 % après un plus haut d'un mois en début de séance ; Tokenpost fait état d'un repli plus marqué (−2,1 % pour le Nikkei, −3,5 % pour le Kospi) à un autre moment de la séance ; Bloomberg situe l'indice MSCI Asie-Pacifique en baisse de 0,3 %. Les sources divergent selon l'heure du relevé.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 7 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama) ; vendredi en Asie, les contrats à terme reculaient d'environ 0,8 % (S&P 500) et 1,6 % (Nasdaq) selon investingLive, jusqu'à −2,5 % pour le Nasdaq selon CNBC. Pétrole : WTI 83,85 $ (−0,6 %) et Brent 92,47 $ (−0,5 %) en séance asiatique (Reuters). Bitcoin : 51 835 $ (−3,5 %) vendredi selon Reuters. Dollar/yen : entre 160,8 et 161,1 vendredi en Asie (Bloomberg). Séoul : Kospi en clôture à 5 241,55 (−5,1 %) selon PiQ. Tokyo : Nikkei −2,12 % sous 60 320 en cours de séance ; les relevés divergent selon l'heure.",
  "articles": [
   {
    "id": "mauritanie",
@@ -57,7 +57,8 @@
    ],
    "src": "Senego",
    "url": "https://senego.com/rapatriement-des-migrants-de-dakhla-268-senegalais-deja-arrives-a-dakar-399-attendus-ce-jeudi-et-3-deces-signales_2031155.html",
-   "une": true
+   "une": true,
+   "photo": "Senegal fishing pirogue"
   },
   {
    "id": "kyiv",
@@ -70,10 +71,12 @@
    "chapo": "Le ministre ukrainien de l'Intérieur fait état de 24 morts et 90 blessés. Moscou rejette toute responsabilité dans les dégâts à l'ambassade d'Allemagne.",
    "texte": [
     "Les frappes russes de mercredi ont tué 24 personnes et en ont blessé 90 à travers l'Ukraine, selon le ministre ukrainien de l'Intérieur, dont 10 à Kyiv et 6 à Kharkiv. D'autres sources donnent des bilans un peu inférieurs (au moins 19 à 21 morts). Jeudi, selon Reuters, une frappe sur un centre commercial de Kyiv a fait quatre morts ; le maire Vitali Klitschko a indiqué qu'un missile avait touché le toit du bâtiment.",
-    "Jeudi, le ministre allemand des Affaires étrangères Johann Wadephul a fait convoquer l'ambassadeur de Russie à Berlin, qualifiant d'« inacceptable » la frappe qui a soufflé les vitres de l'ambassade d'Allemagne à Kyiv ; le personnel, réfugié dans un abri, est indemne. La porte-parole de la diplomatie russe, Maria Zakharova, affirme que la Russie « n'est pas responsable » des conséquences des opérations de la défense antiaérienne ukrainienne. Le Royaume-Uni a lui aussi convoqué l'ambassadeur russe cette semaine."
+    "Jeudi, le ministre allemand des Affaires étrangères Johann Wadephul a fait convoquer l'ambassadeur de Russie à Berlin, qualifiant d'« inacceptable » la frappe qui a soufflé les vitres de l'ambassade d'Allemagne à Kyiv ; le personnel, réfugié dans un abri, est indemne. La porte-parole de la diplomatie russe, Maria Zakharova, affirme que la Russie « n'est pas responsable » des conséquences des opérations de la défense antiaérienne ukrainienne. Le Royaume-Uni a lui aussi convoqué l'ambassadeur russe cette semaine.",
+    "Sur l'ensemble de la journée, le Kyiv Independent fait état de 33 morts et 124 blessés à travers l'Ukraine. Dans la nuit du 2 au 3 décembre, l'armée de l'air ukrainienne avait recensé 88 drones russes, dont 76 abattus ou neutralisés. De son côté, Moscou affirme avoir abattu un très grand nombre de drones ukrainiens ; les chiffres cités divergent (852 ou 918). L'Allemagne a annoncé l'envoi de missiles de défense aérienne IRIS-T SLM supplémentaires."
    ],
-   "src": "Kyiv Post",
-   "url": "https://www.kyivpost.com/post/91961"
+   "src": "Kyiv Post / Kyiv Independent / LB.ua",
+   "url": "https://www.kyivpost.com/post/91961",
+   "photo": "Kyiv Maidan Nezalezhnosti"
   },
   {
    "id": "fed",
@@ -90,24 +93,26 @@
     "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
    ],
    "src": "Boursorama (Reuters) / Bitcoin Magazine / Newsquawk",
-   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
+   "photo": "New York Stock Exchange"
   },
   {
    "id": "tokyo-yen",
    "cat": "Économie",
-   "lieu": "Tokyo, Japon",
-   "lat": 35.68,
-   "lon": 139.69,
+   "lieu": "Séoul et Tokyo",
+   "lat": 37.57,
+   "lon": 126.98,
    "img": "ia",
-   "titre": "Asie : les Bourses se retournent, le doute sur l'IA ravivé par OpenAI",
-   "chapo": "Après une ouverture en hausse, le Nikkei recule de 0,6 % ; le bitcoin perd encore 3,5 % à 51 835 dollars et le dollar atteint un plus haut depuis mars 2025.",
+   "titre": "Asie : le Kospi chute de 5 %, le rapport sur les revenus d'OpenAI ravive les doutes sur l'IA",
+   "chapo": "Le Kospi met fin à six séances de hausse, le Nikkei recule de plus de 2 % et les contrats à terme sur le Nasdaq plongent, avant les chiffres de l'emploi américain.",
    "texte": [
-    "Les marchés asiatiques ont fait volte-face vendredi, selon Reuters : le Nikkei, qui avait touché un plus haut d'un mois en début de séance, cédait 0,6 %, et l'indice MSCI Asie-Pacifique hors Japon, monté jusqu'à un plus haut de trois semaines, est repassé dans le rouge. Les contrats à terme sur le Nasdaq et le S&P 500 reculaient.",
-    "Pour Charu Chanana, stratège chez Saxo, ce retournement semble lié au manque à gagner d'OpenAI : selon le Wall Street Journal, cité par Reuters, l'entreprise n'a pas atteint ses objectifs internes de chiffre d'affaires pour le quatrième trimestre.",
-    "Le bitcoin a encore perdu 3,5 % à 51 835 dollars, après sa chute de 9 % la veille. Le Brent reculait de 0,5 % à 92,47 dollars et le WTI de 0,6 % à 83,85 dollars. L'indice du dollar gagnait 0,1 % à 105,11, au plus haut depuis mars 2025, avant les chiffres de l'emploi américain attendus dans la journée, qui pourraient renforcer les paris sur une hausse des taux de la Fed les 8 et 9 décembre."
+    "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI s'établissait à environ 50 milliards de dollars fin novembre, quasiment inchangé en deux mois, en deçà des objectifs internes du quatrième trimestre. L'information a ravivé les doutes sur la capacité des revenus de l'IA à suivre les dépenses d'infrastructure.",
+    "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. Le Nikkei cédait 2,12 %, sous 60 320 points, en cours de séance ; les relevés divergent selon l'heure (de −1,7 % à −3 %). Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive, CNBC faisant état d'une chute allant jusqu'à 2,5 % pour le Nasdaq.",
+    "Le bitcoin restait autour de 51 835 dollars après sa chute de la veille. Le Brent reculait de 0,5 % à 92,47 dollars et le WTI de 0,6 % à 83,85 dollars. Les investisseurs attendent les chiffres de l'emploi américain publiés dans la journée, avant la réunion de la Fed des 8 et 9 décembre."
    ],
-   "src": "Reuters via Devdiscourse",
-   "url": "https://www.devdiscourse.com/article/international/4016279-global-markets-stocks-reverse-gain-on-ai-jitters-bitcoin-extends-fall-on-encryption-fear"
+   "src": "PiQ / MoneyToday / Newsquawk / investingLive",
+   "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
+   "photo": "Tokyo Stock Exchange"
   },
   {
    "id": "huang-senat",
@@ -120,10 +125,12 @@
    "chapo": "Le patron de Nvidia nie toutefois que la société Megaspeed ait détourné ses puces vers la Chine.",
    "texte": [
     "Entendu jeudi par la commission bancaire du Sénat américain, Jensen Huang a déclaré que « des ordinateurs sont passés en contrebande avec nos puces à l'intérieur », tout en répétant ne pas croire que Megaspeed ait détourné des puces vers la Chine. Nvidia a placé cette société sur sa liste d'interdiction de vente.",
-    "L'audience a largement porté sur sa relation passée avec Alice Huang, ex-dirigeante de Megaspeed soupçonnée de liens avec le renseignement chinois ; il a reconnu des « erreurs » personnelles mais nié lui avoir transmis des informations sensibles. Le président de la commission, Tim Scott, veut « claquer la porte » aux exportations de puces vers la Chine ; la sénatrice Elizabeth Warren évoque un possible volet pénal. Accusé de mensonge par Elizabeth Warren pour avoir nié par le passé tout détournement, il a répondu : « Ce n'était pas un mensonge »."
+    "L'audience a largement porté sur sa relation passée avec Alice Huang, ex-dirigeante de Megaspeed soupçonnée de liens avec le renseignement chinois ; il a reconnu des « erreurs » personnelles mais nié lui avoir transmis des informations sensibles. Le président de la commission, Tim Scott, veut « claquer la porte » aux exportations de puces vers la Chine ; la sénatrice Elizabeth Warren évoque un possible volet pénal. Accusé de mensonge par Elizabeth Warren pour avoir nié par le passé tout détournement, il a répondu : « Ce n'était pas un mensonge ».",
+    "L'audience a duré plus de trois heures, selon ABC News. Selon CNBC, Jensen Huang a exprimé des regrets sur sa liaison avec Alice Huang tout en défendant son entreprise et son maintien à la tête de Nvidia ; Elizabeth Warren l'a accusé d'avoir trompé le public et les investisseurs."
    ],
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+   "src": "CNBC / ABC News",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "photo": "Jensen Huang"
   },
   {
    "id": "post-quantique",
@@ -139,7 +146,8 @@
     "Jeudi, l'action Anthropic a atteint un record en séance, à environ 123 dollars, au-dessus de son plus haut du jour de son introduction en Bourse (115,10 dollars). Les valeurs de cybersécurité ont bondi, tandis que le bitcoin tombait à son plus bas depuis août 2024."
    ],
    "src": "Benzinga / StockAnalysis",
-   "url": "https://stockanalysis.com/news/anthropic-stock-record-high-cybersecurity-rally/"
+   "url": "https://stockanalysis.com/news/anthropic-stock-record-high-cybersecurity-rally/",
+   "photo": "data center server racks"
   },
   {
    "id": "senegal-fuite",
@@ -155,7 +163,8 @@
     "Selon le communiqué, ces documents proviendraient de l'ambassade de France à Dakar et seraient destinés à l'état-major ; rien n'établit à ce stade l'implication d'un militaire sénégalais. RFI évoque aussi la publication d'une correspondance présentée comme venant de l'état-major sénégalais et adressée à un responsable de la sécurité de l'ambassade des États-Unis."
    ],
    "src": "APA News",
-   "url": "https://fr.apanews.net/security/senegal-france-larmee-ouvre-une-enquete-sur-une-presumee-fuite-de-documents-militaires/"
+   "url": "https://fr.apanews.net/security/senegal-france-larmee-ouvre-une-enquete-sur-une-presumee-fuite-de-documents-militaires/",
+   "photo": "Senegalese Armed Forces"
   },
   {
    "id": "niger-state",
@@ -171,7 +180,8 @@
     "Des habitants dénoncent l'absence d'intervention des forces de sécurité. Des sources sécuritaires attribuent les tueries à des représailles d'éleveurs peuls ayant recours à des bandits."
    ],
    "src": "allAfrica",
-   "url": "https://allafrica.com/stories/202612030122.html"
+   "url": "https://allafrica.com/stories/202612030122.html",
+   "photo": "Minna Niger State"
   },
   {
    "id": "nigeria-cpi",
@@ -187,7 +197,8 @@
     "La session se tient dans un contexte tendu pour la Cour : selon Human Rights Watch, les États-Unis ont sanctionné la CPI en octobre, et sept pays ont décidé de la quitter depuis juin."
    ],
    "src": "allAfrica / Human Rights Watch",
-   "url": "https://allafrica.com/stories/202612030179.html"
+   "url": "https://allafrica.com/stories/202612030179.html",
+   "photo": "International Criminal Court The Hague"
   },
   {
    "id": "cedeao-arrieres",
@@ -203,7 +214,25 @@
     "Le président de la Commission, le général Birame Diop, veut explorer le financement par le secteur privé, les partenariats public-privé, la diaspora et la finance verte ; des plans de recouvrement propres à chaque pays pourraient être exigés. Le Nigeria a réglé une partie de ses arriérés ces derniers mois."
    ],
    "src": "AIP / Africanews",
-   "url": "https://www.aip.ci/cote-divoire-aip-inter-cedeao-un-plan-de-redressement-financier-annonce-face-a-873-millions-de-dollars-darrieres/"
+   "url": "https://www.aip.ci/cote-divoire-aip-inter-cedeao-un-plan-de-redressement-financier-annonce-face-a-873-millions-de-dollars-darrieres/",
+   "photo": "ECOWAS Commission Abuja"
+  },
+  {
+   "id": "gaza-isf",
+   "cat": "Monde",
+   "lieu": "Gaza",
+   "lat": 31.5,
+   "lon": 34.47,
+   "img": "diplomatie",
+   "titre": "Gaza : la force internationale de stabilisation veut déployer 500 soldats d'ici 60 jours",
+   "chapo": "Le général américain Jasper Jeffers annonce un premier contingent, notamment marocain, kosovar et albanais ; aucun soldat américain ne sera déployé à Gaza, selon Washington.",
+   "texte": [
+    "Le commandant de la Force internationale de stabilisation (ISF), le général de division américain Jasper Jeffers, a indiqué jeudi que la force déploierait jusqu'à 500 personnels dans les 60 jours, dans une zone de Gaza contrôlée par l'armée israélienne. Le Maroc, le Kosovo et l'Albanie figurent parmi les contributeurs ; Arab News cite aussi l'Égypte et la Jordanie. Le général a donné peu de détails sur la composition du premier contingent.",
+    "Washington précise que, bien que l'ISF soit sous commandement américain, aucune force américaine ne sera déployée à Gaza. Le même jour, à Riyad, des débris d'un missile de croisière intercepté, attribué par les autorités saoudiennes aux Houthis du Yémen, ont touché une tour de bureaux et blessé quatre personnes, selon AP."
+   ],
+   "src": "Al Jazeera / AP / Military Times",
+   "url": "https://aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+   "photo": "Gaza City"
   },
   {
    "id": "ormuz",
@@ -219,7 +248,8 @@
     "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre. Le chef des forces armées iraniennes, Ali Abdollahi, a menacé de détruire « toutes les infrastructures de la région » si les installations énergétiques iraniennes étaient visées. Mardi, Donald Trump a déclaré que les États-Unis ne jugeaient plus un accord nécessaire."
    ],
    "src": "Reuters via ThePrint / CBS News",
-   "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/"
+   "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/",
+   "photo": "Strait of Hormuz"
   },
   {
    "id": "burkina-usa",
@@ -236,7 +266,8 @@
     "Toujours selon APA, le directeur général de l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) est attendu à Ouagadougou. Au Mali voisin, la rentrée judiciaire 2026-2027 s'est tenue jeudi à Bamako, centrée sur le rôle de la justice face au terrorisme dans l'espace AES, rapporte Studio Tamani."
    ],
    "src": "APA News / Studio Tamani",
-   "url": "https://fr.apanews.net/burkina-faso/burkina-usa-une-consultation-bilaterale-prevue-en-decembre/"
+   "url": "https://fr.apanews.net/burkina-faso/burkina-usa-une-consultation-bilaterale-prevue-en-decembre/",
+   "photo": "Ouagadougou"
   },
   {
    "id": "gambie",
@@ -246,14 +277,16 @@
    "lon": -16.58,
    "img": "diplomatie",
    "titre": "Gambie : les électeurs aux urnes samedi, Adama Barrow brigue un troisième mandat",
-   "chapo": "La campagne s'est achevée le 3 décembre ; plus de 1,1 million d'électeurs votent le 5 décembre, en un seul tour.",
+   "chapo": "Campagne close, plus de 1,1 million d'électeurs votent ce samedi 5 décembre, en un seul tour ; les résultats sont attendus dès le lendemain.",
    "texte": [
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
     "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
-    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent."
+    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent.",
+    "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin."
    ],
-   "src": "Africa Center / Al Jazeera / TRT Afrika",
-   "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/"
+   "src": "Africa Center / AP / allAfrica",
+   "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/",
+   "photo": "Banjul Arch 22"
   },
   {
    "id": "caf",
@@ -270,7 +303,8 @@
     "Le Maroc rafle aussi les prix du gardien (Yassine Bounou), de l'entraîneur (Mohamed Ouahbi) et de la sélection masculine de l'année ; le Cameroun est sacré chez les femmes. Le Sud-Africain Teboho Mokoena est joueur interclubs de l'année, Mamelodi Sundowns club de l'année."
    ],
    "src": "ESPN",
-   "url": "https://www.espn.com/espn/story/_/id/50665752/full-list-caf-award-winners-2026-morocco-mokoena-more"
+   "url": "https://www.espn.com/espn/story/_/id/50665752/full-list-caf-award-winners-2026-morocco-mokoena-more",
+   "photo": "Achraf Hakimi"
   },
   {
    "id": "thiaroye",
@@ -286,37 +320,8 @@
     "Le chef de l'État a demandé à la France d'ouvrir ses archives sur cet épisode."
    ],
    "src": "Afrik.com",
-   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
-  },
-  {
-   "id": "xikim",
-   "cat": "Monde",
-   "lieu": "Pékin, Chine",
-   "lat": 39.9,
-   "lon": 116.4,
-   "img": "diplomatie",
-   "titre": "Xi Jinping reçoit Kim Jong-un à Pékin pour une visite d'État",
-   "chapo": "Les deux dirigeants veulent renforcer leur coopération, sur fond de tensions entre la Chine et le Japon.",
-   "texte": [
-    "Le dirigeant nord-coréen est accueilli à Pékin. Parallèlement, la Chine mène des patrouilles aériennes alors que les tensions montent avec Tokyo."
-   ],
-   "src": "Euronews",
-   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee"
-  },
-  {
-   "id": "ue-taxes",
-   "cat": "Économie",
-   "lieu": "Bruxelles, Belgique",
-   "lat": 50.85,
-   "lon": 4.35,
-   "img": "conteneurs",
-   "titre": "Les États-Unis envisagent une surtaxe de 15 % sur les produits européens",
-   "chapo": "L'acier européen est déjà taxé jusqu'à 50 %. Le chômage de la zone euro atteint son plus haut niveau depuis trois ans.",
-   "texte": [
-    "Washington voudrait surtaxer de 15 % les produits de l'Union européenne. Côté européen, le taux de chômage de la zone euro grimpe à son plus haut depuis trois ans, et un membre de la BCE, Yannis Stournaras, juge une hausse des taux en décembre « hautement probable »."
-   ],
-   "src": "Euronews",
-   "url": "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-matin"
+   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une",
+   "photo": "Thiaroye"
   },
   {
    "id": "gaz-abidjan",
@@ -331,7 +336,8 @@
     "Le protocole d'accord, signé dans le cadre du programme Clean Gas de la Banque mondiale, prévoit l'étude d'un approvisionnement commun en GNL et d'échanges de gaz entre les trois voisins."
    ],
    "src": "Mediacongo",
-   "url": "https://www.mediacongo.net/article-actualite-170167_le_benin_la_cote_d_ivoire_et_le_togo_passent_a_du_tres_concret_autour_du_gaz.html"
+   "url": "https://www.mediacongo.net/article-actualite-170167_le_benin_la_cote_d_ivoire_et_le_togo_passent_a_du_tres_concret_autour_du_gaz.html",
+   "photo": "Abidjan Plateau skyline"
   },
   {
    "id": "refugies",
@@ -346,7 +352,8 @@
     "Le Mali, le Niger et le Haut-Commissariat des Nations unies pour les réfugiés ont repris à Niamey les travaux de leur commission tripartite consacrée au retour des réfugiés, interrompus depuis sept ans."
    ],
    "src": "APA News",
-   "url": "https://fr.apanews.net/community/mali-niger-reprise-des-concertations-sur-le-retour-des-refugies-apres-sept-ans-dinterruption/"
+   "url": "https://fr.apanews.net/community/mali-niger-reprise-des-concertations-sur-le-retour-des-refugies-apres-sept-ans-dinterruption/",
+   "photo": "UNHCR refugee camp Niger"
   },
   {
    "id": "senegal-fmi",
@@ -362,7 +369,8 @@
     "Les créanciers officiels du Sénégal ont formé un comité la semaine dernière, selon Reuters, cité par la presse sénégalaise. C'est une étape clé vers l'obtention d'un nouveau programme de prêt du Fonds monétaire international."
    ],
    "src": "Afrik.com",
-   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une"
+   "url": "https://www.afrik.com/revue-de-presse-senegal-du-mercredi-2-decembre-2026-l-hecatombe-de-bargny-et-la-memoire-de-thiaroye-a-la-une",
+   "photo": "International Monetary Fund headquarters"
   },
   {
    "id": "haute-mer",
@@ -377,7 +385,8 @@
     "Le Bénin et douze autres pays côtiers participent à Lomé à un atelier régional pour préparer leur position avant la COP1 de l'accord BBNJ. Selon l'ONU, les instruments de ratification doivent être déposés au plus tard le 12 décembre 2026."
    ],
    "src": "Bénin Web TV",
-   "url": "https://beninwebtv.com/haute-mer-13-pays-ouest-africains-cop1-lome-bbnj/"
+   "url": "https://beninwebtv.com/haute-mer-13-pays-ouest-africains-cop1-lome-bbnj/",
+   "photo": "Lome port Togo"
   },
   {
    "id": "premier-league",
@@ -393,7 +402,8 @@
     "Chelsea a dominé Crystal Palace 2-1, Aston Villa a battu Everton sur le même score, tandis que Bournemouth et Brighton se sont quittés sur un 0-0."
    ],
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/premier-league-table"
+   "url": "https://www.skysports.com/premier-league-table",
+   "photo": "Emirates Stadium Arsenal"
   },
   {
    "id": "liga",
@@ -409,7 +419,8 @@
     "Le FC Barcelone a battu l'Atlético de Madrid 2-1, avec des buts de Raphinha et Lamine Yamal."
    ],
    "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/live/2026-12-02"
+   "url": "https://www.footmercato.net/live/2026-12-02",
+   "photo": "Santiago Bernabeu stadium"
   },
   {
    "id": "wembanyama",
@@ -425,7 +436,8 @@
     "Dans les autres matchs de la nuit, Philadelphie a battu Denver 119-103, Boston a dominé Charlotte 105-99 et Orlando, mené de 17 points, s'est imposé 104-96 à Dallas."
    ],
    "src": "CBS Sports",
-   "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/"
+   "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_TOR@SA/",
+   "photo": "Victor Wembanyama"
   },
   {
    "id": "caf-ldc",
@@ -442,7 +454,8 @@
     "Dimanche 6 décembre, Nouadhibou reçoit l'Espérance de Tunis, victorieuse 3-0 de Wiliete, et le Horoya accueille Pyramids FC."
    ],
    "src": "Sport News Africa",
-   "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/"
+   "url": "https://sportnewsafrica.com/en/fixtures/caf-champions-league/",
+   "photo": "Nouadhibou"
   },
   {
    "id": "f1-abu-dhabi",
@@ -458,7 +471,8 @@
     "La lutte pour la troisième place du championnat pilotes est serrée : George Russell compte 282 points, Lewis Hamilton 275 et Lando Norris 274. La course a lieu dimanche 6 décembre."
    ],
    "src": "ESPN",
-   "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+   "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+   "photo": "Yas Marina Circuit"
   },
   {
    "id": "chirurgie",
@@ -474,7 +488,8 @@
     "Une opération chirurgicale pilotée à distance par robot a été menée au Nigeria, une première en Afrique de l'Ouest."
    ],
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/africa/"
+   "url": "https://www.aljazeera.com/africa/",
+   "photo": "surgical robot"
   },
   {
    "id": "elnino",
@@ -489,7 +504,8 @@
     "L'agence météo de l'ONU prévoit que l'épisode El Niño se prolonge jusqu'en mars. Le secrétaire général des Nations unies met en garde contre un risque de famine dans la Corne de l'Afrique."
    ],
    "src": "US News",
-   "url": "https://www.usnews.com/news/world"
+   "url": "https://www.usnews.com/news/world",
+   "photo": "Somalia drought"
   }
  ],
  "videos": [
@@ -526,34 +542,28 @@
    ]
   },
   {
-   "id": "kyiv",
-   "article": "kyiv",
+   "id": "gaza-isf",
+   "article": "gaza-isf",
    "cat": "Monde",
-   "titre": "Kyiv, une nuit sous les frappes russes",
+   "titre": "Gaza : 500 soldats internationaux attendus",
    "plans": [
     {
-     "img": "ville-nuit",
-     "key": "v2a",
-     "legende": "Kyiv, nuit de mercredi",
-     "texte": "Dans la nuit de mercredi, la Russie a lancé une nouvelle vague de frappes sur l'Ukraine. La capitale, Kyiv, a été la cible principale."
-    },
-    {
-     "img": "ville-nuit",
-     "key": "v2b",
-     "legende": "Au moins 21 morts en Ukraine",
-     "texte": "Au moins 21 personnes ont été tuées à travers le pays, dont 9 à Kyiv, où une soixantaine de personnes ont été blessées. Une frappe sur un centre commercial a fait quatre autres morts. Certaines sources parlent d'au moins 24 morts."
-    },
-    {
      "img": "diplomatie",
-     "key": "v2c",
-     "legende": "Berlin convoque l'ambassadeur de Russie",
-     "texte": "Un drone a frappé près de l'ambassade d'Allemagne. Berlin a convoqué l'ambassadeur de Russie et assure que son soutien à Kyiv ne faiblira pas."
+     "key": "v11a",
+     "legende": "Une force internationale pour Gaza",
+     "texte": "Le commandant de la Force internationale de stabilisation, le général américain Jasper Jeffers, annonce le déploiement de jusqu'à 500 personnels à Gaza dans les 60 jours."
     },
     {
-     "img": "capitole",
-     "key": "v2d",
-     "legende": "Washington craint une extension du conflit",
-     "texte": "À Washington, le secrétaire d'État Marco Rubio avertit que la guerre risque de plus en plus de s'étendre à d'autres pays. Un reportage DTV Infos."
+     "img": "helico",
+     "key": "v11b",
+     "legende": "Maroc, Kosovo, Albanie parmi les contributeurs",
+     "texte": "Le Maroc, le Kosovo et l'Albanie figurent parmi les pays contributeurs. Les soldats seront déployés dans une zone de Gaza contrôlée par l'armée israélienne."
+    },
+    {
+     "img": "missile",
+     "key": "v11c",
+     "legende": "Pas de soldats américains à Gaza",
+     "texte": "Washington assure qu'aucune force américaine ne sera déployée à Gaza. À Riyad, des débris d'un missile intercepté ont blessé quatre personnes. Un reportage DTV Infos."
     }
    ]
   },
@@ -1098,8 +1108,8 @@
    },
    {
     "date": "Ven. 4 déc.",
-    "comp": "Ligue 1",
-    "affiche": "Début de la prochaine journée"
+    "comp": "Ligue 1, 13e journée",
+    "affiche": "Toulouse – Paris Saint-Germain (20 h 45, heure de Paris)"
    },
    {
     "date": "4 au 6 déc.",
@@ -1123,5 +1133,47 @@
     "affiche": "Phase de ligue"
    }
   ]
- }
+ },
+ "direct": [
+  {
+   "t": "2026-12-04T06:30Z",
+   "cat": "Économie",
+   "texte": "Séoul : le Kospi termine en chute de 5,1 % à 5 241,55 points, mettant fin à six séances de hausse, après un article sur des revenus d'OpenAI inférieurs à ses objectifs.",
+   "article": "tokyo-yen",
+   "src": "PiQ",
+   "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally"
+  },
+  {
+   "t": "2026-12-04T04:38Z",
+   "cat": "Économie",
+   "texte": "Les investisseurs étrangers redeviennent vendeurs nets à Séoul après six séances ; le « choc OpenAI » fait passer le Kospi sous les 5 400 points.",
+   "article": "tokyo-yen",
+   "src": "MoneyToday",
+   "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
+  },
+  {
+   "t": "2026-12-03T21:00Z",
+   "cat": "Économie",
+   "texte": "Clôture à New York : S&P 500 +0,06 % à 7 405,98, Nasdaq 100 +0,89 %, Dow Jones −0,20 % à 51 156,87.",
+   "article": "fed",
+   "src": "Boursorama (Reuters)",
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299"
+  },
+  {
+   "t": "2026-12-03T19:15Z",
+   "cat": "Économie",
+   "texte": "Le bitcoin chute de 13,7 % en séance, à son plus bas depuis août 2024, après l'appel de la NSA à accélérer le passage au chiffrement post-quantique.",
+   "article": "fed",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+  },
+  {
+   "t": "2026-12-03T15:00Z",
+   "cat": "Tech & Science",
+   "texte": "Début de l'audience publique de Jensen Huang, patron de Nvidia, devant la commission bancaire du Sénat américain, consacrée aux contrôles des exportations de puces.",
+   "article": "huang-senat",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  }
+ ]
 }
