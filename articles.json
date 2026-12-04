@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 2 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 3 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -39,7 +39,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 2 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk) ; les relevés asiatiques de vendredi divergent et ne sont pas retenus. Dollar/yen : environ 160,90 en début de séance asiatique vendredi (FXStreet). Bitcoin : environ 53 541 $ vendredi matin (ABC News). Tokyo : Nikkei +1,8 % vendredi en séance (investingLive).",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, 3 h UTC (pas de nouveau cours confirmé depuis 2 h). Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Pétrole : prix de règlement du 3 décembre (WTI 84,36 $, −2,63 $ ; Brent 92,94 $, −2,39 $, selon Newsquawk) ; les relevés asiatiques de vendredi divergent et ne sont pas retenus. Dollar/yen : environ 160,90 en début de séance asiatique vendredi (FXStreet). Bitcoin : environ 53 541 $ vendredi matin (ABC News). Tokyo : Nikkei +1,8 % vendredi en séance (investingLive).",
  "articles": [
   {
    "id": "mauritanie",
@@ -212,14 +212,14 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : présidentielle samedi, Adama Barrow brigue un troisième mandat",
-   "chapo": "Plus de 1,1 million d'électeurs sont appelés aux urnes le 5 décembre.",
+   "titre": "Gambie : fin de campagne, Adama Barrow brigue un troisième mandat samedi",
+   "chapo": "La campagne s'est achevée le 3 décembre ; plus de 1,1 million d'électeurs votent le 5 décembre, en un seul tour.",
    "texte": [
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
-    "Neuf candidats sont en lice. Face à lui : Ousainou Darboe (UDP, premier parti du pays), Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
-    "À deux jours du scrutin, Ousainou Darboe a achevé dimanche 29 novembre une tournée des zones rurales en promettant des réformes constitutionnelles, économiques et du secteur de la sécurité. Adama Barrow, en meeting, a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Les sondages publiés divergent fortement. Pour l'emporter au premier tour, un candidat doit dépasser 50 % des voix ; sinon, les deux premiers s'affronteront au second tour."
+    "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
+    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent."
    ],
-   "src": "Africa Center / Rio Times / Koaci",
+   "src": "Africa Center / Al Jazeera / TRT Afrika",
    "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/"
   },
   {
