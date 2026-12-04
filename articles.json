@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 10 h (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 11 h (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -22,8 +22,8 @@
   },
   {
    "n": "STOXX 600",
-   "v": "654,91",
-   "c": "−0,25 %",
+   "v": "≈ 655",
+   "c": "−0,1 % (9 h 53 GMT)",
    "up": false
   },
   {
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 10 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Europe : STOXX 600 −0,25 % à 654,91 points à 8 h GMT (Reuters) ; DAX −0,5 %, CAC 40 −0,1 %, FTSE 100 +0,2 % en matinée. Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (contrats de février, Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 900 $ à 6 h 48 UTC, en baisse de 8,8 % sur 24 h (Crypto Times). Chiffres de l'emploi américain (novembre) attendus à 13 h 30 GMT.",
+ "marchesNote": "Derniers cours disponibles au vendredi 4 décembre, vers 11 h UTC. Indices américains : clôture du jeudi 3 décembre à New York (Reuters via Boursorama). Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters), après −0,25 % à 654,91 points à 8 h GMT ; FTSE 100 +0,5 %. Changes : euro vers 1,080 dollar, livre vers 1,2934 dollar (plus bas depuis avril 2025). Tokyo : Nikkei 225 −2,70 % à 59 944,73 en clôture ; Séoul : Kospi −5,1 % à 5 241,55. Pétrole : WTI −0,6 % à 83,87 $, Brent −0,6 % à 92,43 $ (contrats de février, Reuters via The National) ; d'autres relevés divergent. Dollar/yen : autour de 161 après un plus haut de cinq mois à 161,48. Bitcoin : environ 51 900 $ à 6 h 48 UTC, en baisse de 8,8 % sur 24 h (Crypto Times). Chiffres de l'emploi américain (novembre) attendus à 13 h 30 GMT.",
  "articles": [
   {
    "id": "mauritanie",
@@ -84,6 +84,23 @@
    "url": "https://tribuneonlineng.com/breaking-obasanjo-endorses-peter-obi-south-east-presidency-in-2027/"
   },
   {
+   "id": "ghana-cyberattaque",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Accra, Ghana",
+   "lat": 5.56,
+   "lon": -0.2,
+   "img": "finance",
+   "photo": "Bank of Ghana Accra",
+   "titre": "Ghana : huit banques toujours hors ligne après les cyberattaques, Interpol associé à l'enquête",
+   "chapo": "La Banque du Ghana ne fixe aucune date pour lever les plafonds de transactions ; selon elle, l'argent volé sort du pays via des vendeurs de stablecoins non agréés.",
+   "texte": [
+    "Les cyberattaques visant des banques et des services de mobile money ghanéens ont commencé vers le 27 novembre. Jeudi 3 décembre, huit banques commerciales restaient hors ligne, selon le ministre des Communications devant le Parlement, qui ne les a pas nommées. La Banque du Ghana, qui a abaissé les plafonds quotidiens de transactions, n'a donné aucune date pour les lever ; un de ses responsables évoque une échéance allant de vendredi à une semaine, sans engagement.",
+    "Elhanan Owureku Asare, chef du département fintech et innovation de la banque centrale, affirme que les fonds volés quittent le pays par l'intermédiaire de vendeurs de stablecoins non agréés et qu'Interpol participe à la traque. Ni la police ghanéenne ni Interpol ne l'avaient confirmé publiquement vendredi matin. Six arrestations ont été annoncées ; selon la Banque du Ghana, ses propres systèmes n'ont pas été pénétrés. Elle évoque des « pertes opérationnelles » sans en donner le montant."
+   ],
+   "src": "3News / News Ghana",
+   "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline"
+  },
+  {
    "id": "kyiv",
    "cat": "Monde",
    "lieu": "Kyiv, Ukraine",
@@ -100,6 +117,23 @@
    "src": "Kyiv Post / Kyiv Independent / LB.ua",
    "url": "https://www.kyivpost.com/post/91961",
    "photo": "Kyiv Maidan Nezalezhnosti"
+  },
+  {
+   "id": "ue-visas-russes",
+   "cat": "Monde",
+   "lieu": "Bruxelles, Belgique",
+   "lat": 50.84,
+   "lon": 4.38,
+   "img": "diplomatie",
+   "photo": "Justus Lipsius building Brussels",
+   "titre": "L'UE s'engage à réduire « au minimum » les visas touristiques pour les Russes",
+   "chapo": "Les ministres de l'Intérieur des Vingt-Sept ont adopté jeudi un engagement non contraignant, sans objectif chiffré : chaque État reste maître de ses visas.",
+   "texte": [
+    "Réunis jeudi 3 décembre, les ministres de l'Intérieur de l'Union européenne sont convenus de réduire les visas accordés aux Russes, les visas touristiques devant être ramenés « au minimum ». L'engagement n'est pas contraignant et ne fixe ni quotas ni calendrier : sa mise en œuvre revient aux États membres, qui délivrent les visas. Les ministres ont aussi décidé d'activer des interdictions de visa pour les soldats et anciens combattants russes et de restreindre davantage la reconnaissance des passeports russes non biométriques.",
+    "Les pays du nord et de l'est de l'Europe réclamaient des restrictions plus dures ; la plupart des visas touristiques passent par la France, l'Italie et l'Espagne. Une interdiction d'entrée distincte visant les combattants russes reste en discussion, la France et l'Italie y ayant objecté. Selon le commissaire européen Magnus Brunner, environ 450 000 visas Schengen ont été accordés à des Russes en 2026, en baisse de 10 %."
+   ],
+   "src": "Euronews / The Moscow Times",
+   "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
   },
   {
    "id": "fed",
@@ -132,7 +166,8 @@
     "Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI s'établissait à environ 50 milliards de dollars fin novembre, quasiment inchangé en deux mois, en deçà des objectifs internes du quatrième trimestre. L'information a ravivé les doutes sur la capacité des revenus de l'IA à suivre les dépenses d'infrastructure.",
     "À Séoul, le Kospi a terminé en baisse de 276,72 points (−5,1 %) à 5 241,55, mettant fin à six séances de hausse, selon PiQ ; les investisseurs étrangers sont redevenus vendeurs nets, note MoneyToday. À Tokyo, le Nikkei 225 a clôturé en recul de 2,70 % à 59 944,73 points, et SoftBank, grand investisseur d'OpenAI, a perdu de 6 à 7 % selon les relevés ; à Taïwan, le Taiex a cédé 2,57 %. Les contrats à terme reculaient d'environ 0,8 % sur le S&P 500 et de 1,6 % sur le Nasdaq selon investingLive.",
     "En Europe, l'indice STOXX 600 reculait de 0,25 % à 654,91 points vers 8 h GMT, lesté par une baisse de 1,24 % du secteur technologique, selon Reuters ; il reste en passe de terminer la semaine en hausse. Le néerlandais ASML perdait 4,4 % après avoir annoncé revoir un plan de restructuration et le réassureur Swiss Re 5,3 % après des prévisions de bénéfice 2027 jugées décevantes. Le DAX reculait de 0,5 %, le CAC 40 de 0,1 %, tandis que le FTSE 100 gagnait 0,2 %.",
-    "Le bitcoin restait vendredi matin autour de 51 000 dollars, après être passé près des 50 000 dollars selon FXStreet, son niveau le plus faible depuis 2024. Le dollar s'échangeait autour de 161 yens, près de son plus haut de cinq mois (161,48), la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen. L'euro glissait vers 1,08 dollar. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre."
+    "Le bitcoin restait vendredi matin autour de 51 000 dollars, après être passé près des 50 000 dollars selon FXStreet, son niveau le plus faible depuis 2024. Le dollar s'échangeait autour de 161 yens, près de son plus haut de cinq mois (161,48), la ministre japonaise des Finances Satsuki Katayama ayant promis d'agir contre les mouvements excessifs du yen. L'euro glissait vers 1,08 dollar. Les investisseurs attendent les chiffres de l'emploi américain de novembre, avant la réunion de la Fed des 8 et 9 décembre.",
+    "Vers 9 h 53 GMT, selon Reuters, le STOXX 600 ne cédait plus que moins de 0,1 % et restait en route pour un gain hebdomadaire d'environ 2 %, tandis que le FTSE 100 londonien prenait 0,5 %. Le dollar évolue près d'un plus haut de 21 mois, l'euro teste 1,08 dollar et la livre sterling est tombée vers 1,2934 dollar, au plus bas depuis avril 2025, avant le rapport sur l'emploi américain de novembre (13 h 30 GMT), pour lequel les prévisions tournent autour de 80 000 à 92 000 créations de postes."
    ],
    "src": "Reuters / PiQ / MLQ / FXStreet",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally",
@@ -209,23 +244,6 @@
    "photo": "Minna Niger State"
   },
   {
-   "id": "nigeria-cpi",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "La Haye, Pays-Bas",
-   "lat": 52.08,
-   "lon": 4.3,
-   "img": "capitole",
-   "titre": "CPI : le Nigeria s'oppose aux pressions extérieures contre la Cour",
-   "chapo": "À l'Assemblée des États parties au Statut de Rome, le ministre nigérian de la Justice Lateef Fagbemi a mis en garde contre les pressions poussant des États à se retourner contre la CPI.",
-   "texte": [
-    "Le ministre nigérian de la Justice, Lateef Fagbemi, s'est exprimé mercredi à La Haye lors de la 25e session de l'Assemblée des États parties au Statut de Rome. Selon allAfrica, il s'est opposé aux pressions extérieures exercées sur les États pour qu'ils se retournent contre la Cour pénale internationale.",
-    "La session se tient dans un contexte tendu pour la Cour : selon Human Rights Watch, les États-Unis ont sanctionné la CPI en octobre, et sept pays ont décidé de la quitter depuis juin."
-   ],
-   "src": "allAfrica / Human Rights Watch",
-   "url": "https://allafrica.com/stories/202612030179.html",
-   "photo": "International Criminal Court The Hague"
-  },
-  {
    "id": "cedeao-arrieres",
    "cat": "Afrique de l'Ouest",
    "lieu": "Abuja, Nigeria",
@@ -241,6 +259,23 @@
    "src": "AIP / Africanews",
    "url": "https://www.aip.ci/cote-divoire-aip-inter-cedeao-un-plan-de-redressement-financier-annonce-face-a-873-millions-de-dollars-darrieres/",
    "photo": "ECOWAS Commission Abuja"
+  },
+  {
+   "id": "niger-budget",
+   "cat": "Afrique de l'Ouest",
+   "lieu": "Niamey, Niger",
+   "lat": 13.51,
+   "lon": 2.11,
+   "img": "finance",
+   "photo": "Niamey Niger",
+   "titre": "Niger : un budget 2027 record de 3 429 milliards de FCFA, en hausse de 15 %",
+   "chapo": "Le Conseil des ministres a adopté le projet de loi de finances ; Niamey compte sur les exportations de pétrole brut et la production agricole.",
+   "texte": [
+    "Le Conseil des ministres du Niger a adopté mardi 1er décembre le projet de loi de finances 2027, arrêté en recettes et en dépenses à 3 429,21 milliards de FCFA. C'est 448,66 milliards (+15,05 %) de plus que le budget 2026 rectifié en août et plus de 17 % au-dessus du budget initial 2026, selon le communiqué relayé par l'Agence nigérienne de presse. Le texte s'inscrit dans le Programme de refondation de la République 2025-2029.",
+    "Les autorités misent sur la poursuite des exportations de pétrole brut et sur la production agricole, soutenue par l'irrigation, tout en préservant les dépenses de sécurité et sociales. La répartition par ministère n'a pas encore été publiée. Le même Conseil a adopté une ordonnance habilitant le Génie militaire à réaliser des infrastructures stratégiques."
+   ],
+   "src": "Bénin Web TV / Sika Finance",
+   "url": "https://beninwebtv.bj/niger-budget-2027-hausse-3429-milliards-fcfa/"
   },
   {
    "id": "gaza-isf",
@@ -296,24 +331,6 @@
    "photo": "Burkina Faso gold mine"
   },
   {
-   "id": "burkina-usa",
-   "cat": "Afrique de l'Ouest",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Ouagadougou, Burkina Faso",
-   "lat": 12.37,
-   "lon": -1.52,
-   "img": "diplomatie",
-   "titre": "Burkina Faso : une consultation bilatérale avec les États-Unis prévue mi-décembre",
-   "chapo": "Le ministère burkinabè des Affaires étrangères annonce une nouvelle consultation avec Washington ; le directeur général de la FAO est par ailleurs attendu à Ouagadougou.",
-   "texte": [
-    "Le Burkina Faso et les États-Unis préparent une nouvelle consultation bilatérale, prévue vers la mi-décembre 2026, a annoncé le ministère burkinabè des Affaires étrangères, selon l'agence APA.",
-    "Toujours selon APA, le directeur général de l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) est attendu à Ouagadougou. Au Mali voisin, la rentrée judiciaire 2026-2027 s'est tenue jeudi à Bamako, centrée sur le rôle de la justice face au terrorisme dans l'espace AES, rapporte Studio Tamani."
-   ],
-   "src": "APA News / Studio Tamani",
-   "url": "https://fr.apanews.net/burkina-faso/burkina-usa-une-consultation-bilaterale-prevue-en-decembre/",
-   "photo": "Ouagadougou"
-  },
-  {
    "id": "gambie",
    "cat": "Afrique de l'Ouest",
    "lieu": "Banjul, Gambie",
@@ -326,7 +343,8 @@
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
     "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
     "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent. Dans les derniers jours, des échauffourées ont éclaté dans le sud de Banjul lorsque des cortèges rivaux se sont croisés ; les deux principaux partis ont appelé leurs partisans au calme et les forces de sécurité ont renforcé leur présence dans la capitale.",
-    "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin."
+    "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin.",
+    "La CEDEAO a déployé une mission d'observation de 66 membres, dirigée par l'ancien Premier ministre cap-verdien José Ulisses Correia e Silva, qui a appelé candidats et militants à respecter le pacte de paix ; elle a aussi remis 480 000 dollars à la Commission électorale indépendante et à d'autres institutions. L'Union africaine envoie 40 observateurs, conduits par l'ancienne présidente du Malawi Joyce Banda."
    ],
    "src": "Africa Center / AP / allAfrica",
    "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/",
@@ -349,24 +367,6 @@
    "src": "Sport News Africa / Afrik.com / Wiwsport",
    "url": "https://sportnewsafrica.com/actualites/mondial-u17-battu-par-le-bresil-le-maroc-s-arrete-en-huitiemes/",
    "photo": "Aspire Zone Doha stadium"
-  },
-  {
-   "id": "caf",
-   "cat": "Sport",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Lagos, Nigeria",
-   "lat": 6.5,
-   "lon": 3.4,
-   "img": "football",
-   "titre": "CAF Awards : Hakimi conserve son titre, l'Ivoirien Yan Diomande meilleur jeune joueur",
-   "chapo": "À Lagos, le Maroc a dominé le palmarès ; la Malawite Temwa Chawinga est sacrée chez les femmes.",
-   "texte": [
-    "Le Marocain Achraf Hakimi (PSG) a été élu joueur africain de l'année pour la deuxième année de suite, mercredi soir à Lagos. Temwa Chawinga devient la première Malawite à remporter le trophée féminin. L'Ivoirien Yan Diomande est élu meilleur jeune joueur.",
-    "Le Maroc rafle aussi les prix du gardien (Yassine Bounou), de l'entraîneur (Mohamed Ouahbi) et de la sélection masculine de l'année ; le Cameroun est sacré chez les femmes. Le Sud-Africain Teboho Mokoena est joueur interclubs de l'année, Mamelodi Sundowns club de l'année."
-   ],
-   "src": "ESPN",
-   "url": "https://www.espn.com/espn/story/_/id/50665752/full-list-caf-award-winners-2026-morocco-mokoena-more",
-   "photo": "Achraf Hakimi"
   },
   {
    "id": "thiaroye",
@@ -505,23 +505,6 @@
    "photo": "Yas Marina Circuit"
   },
   {
-   "id": "chirurgie",
-   "cat": "Tech & Science",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Nigeria",
-   "lat": 9.07,
-   "lon": 7.4,
-   "img": "robot",
-   "titre": "Le Nigeria réalise la première chirurgie télérobotique d'Afrique de l'Ouest",
-   "chapo": "Une première pour la région.",
-   "texte": [
-    "Une opération chirurgicale pilotée à distance par robot a été menée au Nigeria, une première en Afrique de l'Ouest."
-   ],
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/africa/",
-   "photo": "surgical robot"
-  },
-  {
    "id": "elnino",
    "cat": "Climat",
    "lieu": "Genève, Suisse",
@@ -536,6 +519,23 @@
    "src": "US News",
    "url": "https://www.usnews.com/news/world",
    "photo": "Somalia drought"
+  },
+  {
+   "id": "france-record-chaleur",
+   "cat": "Climat",
+   "lieu": "Paris, France",
+   "lat": 48.86,
+   "lon": 2.35,
+   "img": "secheresse",
+   "photo": "France forest fire Gironde",
+   "titre": "2026, année la plus chaude jamais mesurée en France, confirme Météo-France",
+   "chapo": "Température moyenne de 15 °C, près de 8 000 morts liés aux canicules et environ 100 000 hectares de forêt brûlés, selon le bilan publié jeudi.",
+   "texte": [
+    "Selon le bilan climatique annuel de Météo-France publié jeudi 3 décembre, 2026 est l'année la plus chaude en France depuis le début des relevés nationaux en 1900, avec une température moyenne de 15 °C, soit 3,3 °C au-dessus de l'ère préindustrielle ; 1,9 °C est directement attribuable au changement climatique, selon l'agence.",
+    "Les canicules ont causé près de 8 000 décès cette année et environ 100 000 hectares de forêt ont brûlé, un autre record, rapporte Reuters. Une trentaine de départements du centre, du sud-ouest et d'Île-de-France ont passé plus de dix jours en vigilance rouge. Au niveau mondial, selon Copernicus, les températures ont dépassé en novembre de plus de 2 °C les niveaux préindustriels, une première."
+   ],
+   "src": "France 24 (Reuters)",
+   "url": "https://www.france24.com/en/live-news/20261203-france-logs-its-hottest-year-on-record-in-2026"
   }
  ],
  "videos": [
@@ -598,6 +598,32 @@
    ]
   },
   {
+   "id": "ghana-cyber",
+   "article": "ghana-cyberattaque",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Ghana : les banques face aux cyberattaques",
+   "plans": [
+    {
+     "img": "finance",
+     "key": "v14a",
+     "legende": "Huit banques toujours hors ligne",
+     "texte": "Au Ghana, les cyberattaques contre des banques et des services de mobile money ont commencé vers le 27 novembre. Jeudi, huit banques commerciales restaient hors ligne, selon le ministre des Communications."
+    },
+    {
+     "img": "conteneurs",
+     "key": "v14b",
+     "legende": "Des plafonds sans date de levée",
+     "texte": "La Banque du Ghana a abaissé les plafonds quotidiens de transactions et ne donne aucune date pour les lever. Elle assure que ses propres systèmes n'ont pas été pénétrés."
+    },
+    {
+     "img": "ville-nuit",
+     "key": "v14c",
+     "legende": "Interpol associé à la traque",
+     "texte": "Selon un responsable de la banque centrale, l'argent volé sort du pays via des vendeurs de stablecoins non agréés, et Interpol participe à l'enquête. Six arrestations ont été annoncées. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
    "id": "u17",
    "article": "mondial-u17",
    "cat": "Sport",
@@ -620,32 +646,6 @@
      "key": "v12c",
      "legende": "Les Aiglons face au Venezuela",
      "texte": "Le Mali, vainqueur de la République dominicaine 4-1, joue lui aussi ses huitièmes ce vendredi, contre le Venezuela. Ce sont les deux derniers représentants africains. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "thiaroye",
-   "article": "thiaroye",
-   "cat": "Afrique de l'Ouest",
-   "titre": "Thiaroye, 82 ans après : la mémoire et les archives",
-   "plans": [
-    {
-     "img": "memoire",
-     "key": "v3a",
-     "legende": "Thiaroye, Sénégal",
-     "texte": "Quatre-vingt-deux ans après, le Sénégal se souvient. En 1944, à Thiaroye, des tirailleurs africains ont été tués par l'armée coloniale française."
-    },
-    {
-     "img": "diplomatie",
-     "key": "v3b",
-     "legende": "Le président Faye préside la commémoration",
-     "texte": "Le président Bassirou Diomaye Faye a présidé la cérémonie marquant le 82e anniversaire du massacre."
-    },
-    {
-     "img": "memoire",
-     "key": "v3c",
-     "legende": "Dakar demande l'ouverture des archives",
-     "texte": "Il a demandé à la France d'ouvrir ses archives sur cet épisode. Un reportage DTV Infos."
     }
    ]
   },
@@ -703,6 +703,12 @@
   }
  ],
  "journaux": [
+  {
+   "titre": "Latest news bulletin, 4 décembre, édition du matin",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
+   "img": "studio"
+  },
   {
    "titre": "CEDEAO Report, édition du 4 décembre",
    "chaine": "Africa24",
@@ -1165,6 +1171,12 @@
    },
    {
     "date": "Ven. 4 déc.",
+    "comp": "CAN de beach soccer, demi-finales (Saly)",
+    "affiche": "Maroc – Mozambique (17 h GMT) · Sénégal – Angola (18 h 30 GMT)",
+    "ao": true
+   },
+   {
+    "date": "Ven. 4 déc.",
     "comp": "Ligue des champions CAF, 2e journée",
     "affiche": "MC Alger – Zamalek"
    },
@@ -1203,6 +1215,37 @@
  },
  "direct": [
   {
+   "t": "2026-12-04T09:53Z",
+   "cat": "Économie",
+   "texte": "Europe : le STOXX 600 réduit ses pertes et ne recule plus que de moins de 0,1 % ; il reste en route pour un gain hebdomadaire d'environ 2 %. Le FTSE 100 prend 0,5 %.",
+   "article": "tokyo-yen",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+  },
+  {
+   "t": "2026-12-04T08:51Z",
+   "cat": "Économie",
+   "texte": "Changes : l'euro teste 1,08 dollar ; selon ING, la vague d'aversion au risque liée aux doutes sur OpenAI pourrait peser davantage que le rapport sur l'emploi américain.",
+   "article": "tokyo-yen",
+   "src": "FXStreet (ING)",
+   "url": "https://www.fxstreet.com/analysis/fx-daily-risk-off-wave-can-overshadow-payrolls-202612040851"
+  },
+  {
+   "t": "2026-12-04T08:29Z",
+   "cat": "Économie",
+   "texte": "Le yen recule face au dollar, qui poursuit sa hausse avant la publication des chiffres de l'emploi américain de novembre.",
+   "article": "tokyo-yen",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-weakens-against-us-dollar-as-latter-rallies-further-ahead-of-nfp-release-202612040829"
+  },
+  {
+   "t": "2026-12-04T08:01Z",
+   "cat": "Économie",
+   "texte": "Le dollar évolue près d'un plus haut de 21 mois ; les marchés intègrent pleinement une hausse de 25 points de base des taux de la Fed la semaine prochaine.",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/risk-off-market-ahead-of-us-payrolls-202612040801"
+  },
+  {
    "t": "2026-12-04T08:00Z",
    "cat": "Économie",
    "texte": "Europe : le STOXX 600 recule de 0,25 % à 654,91 points à 8 h GMT, plombé par la tech (−1,24 %). ASML perd 4,4 %, Swiss Re 5,3 %.",
@@ -1225,14 +1268,6 @@
    "article": "fed",
    "src": "Crypto Times",
    "url": "https://www.cryptotimes.io/2026/12/04/bitcoin-price-crash-btc-hits-2-year-low-near-51k-after-ai-warning/"
-  },
-  {
-   "t": "2026-12-04T08:29Z",
-   "cat": "Économie",
-   "texte": "Le yen recule face au dollar, qui poursuit sa hausse avant la publication des chiffres de l'emploi américain de novembre.",
-   "article": "tokyo-yen",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-weakens-against-us-dollar-as-latter-rallies-further-ahead-of-nfp-release-202612040829"
   },
   {
    "t": "2026-12-04T06:45Z",

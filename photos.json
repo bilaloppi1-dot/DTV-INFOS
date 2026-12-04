@@ -17,6 +17,15 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:John_Kerry_%26_Olusegun_Obasanjo_2014.jpg"
 },
+"ghana-cyberattaque": {
+"f": "photos/ghana-cyberattaque.jpg",
+"q": "Bank of Ghana Accra",
+"titre": "File:Bank of Ghana High Street.jpg",
+"auteur": "Natsubee",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bank_of_Ghana_High_Street.jpg"
+},
 "kyiv": {
 "f": "photos/kyiv.jpg",
 "q": "Kyiv Maidan Nezalezhnosti",
@@ -25,6 +34,15 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
+},
+"ue-visas-russes": {
+"f": "photos/ue-visas-russes.jpg",
+"q": "Justus Lipsius building Brussels",
+"titre": "File:Justus Lipsius building, 2010, Brussels - panoramio.jpg",
+"auteur": "Aulo Aasmaa",
+"licence": "CC BY 3.0",
+"licUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Justus_Lipsius_building,_2010,_Brussels_-_panoramio.jpg"
 },
 "fed": {
 "f": "photos/fed.jpg",
@@ -80,15 +98,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Murtala_Park_Minna_Niger_state_04.jpg"
 },
-"nigeria-cpi": {
-"f": "photos/nigeria-cpi.jpg",
-"q": "International Criminal Court The Hague",
-"titre": "File:International Criminal Court building (2019) in The Hague 01 (cropped).jpg",
-"auteur": "OSeveno",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01_(cropped).jpg"
-},
 "cedeao-arrieres": {
 "f": "photos/cedeao-arrieres.jpg",
 "q": "ECOWAS Commission Abuja",
@@ -97,6 +106,15 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:The_UN_Security_Council_attends_a_UN_ECOWAS_meeting_(33304594306).jpg"
+},
+"niger-budget": {
+"f": "photos/niger-budget.jpg",
+"q": "Niamey Niger",
+"titre": "File:Niamey, Niger 8.jpg",
+"auteur": "Lars Rosendahl Appelquist",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Niamey,_Niger_8.jpg"
 },
 "gaza-isf": {
 "f": "photos/gaza-isf.jpg",
@@ -125,15 +143,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Dust_storm_@_Inata_Gold_Mine_-_panoramio.jpg"
 },
-"burkina-usa": {
-"f": "photos/burkina-usa.jpg",
-"q": "Ouagadougou",
-"titre": "File:Ouagadougou street in 2004.jpg",
-"auteur": "Syced",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Ouagadougou_street_in_2004.jpg"
-},
 "gambie": {
 "f": "photos/gambie.jpg",
 "q": "Banjul Arch 22",
@@ -151,15 +160,6 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
-},
-"caf": {
-"f": "photos/caf.jpg",
-"q": "Achraf Hakimi",
-"titre": "File:Achraf Hakimi France v Morocco 9 July 2026-145.jpg",
-"auteur": "Bryan Berlin",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_France_v_Morocco_9_July_2026-145.jpg"
 },
 "thiaroye": {
 "f": "photos/thiaroye.jpg",
@@ -233,15 +233,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg"
 },
-"chirurgie": {
-"f": "photos/chirurgie.jpg",
-"q": "surgical robot",
-"titre": "File:Columbia Hernia Center.jpg",
-"auteur": "Surgeryizer",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Columbia_Hernia_Center.jpg"
-},
 "elnino": {
 "f": "photos/elnino.jpg",
 "q": "Somalia drought",
@@ -250,5 +241,14 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Somalia-_WASH_programme_(P-040782-00-09).jpg"
+},
+"france-record-chaleur": {
+"f": "photos/france-record-chaleur.jpg",
+"q": "France forest fire Gironde",
+"titre": "File:Monument incendie 1949.jpg",
+"auteur": "TitLimo",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Monument_incendie_1949.jpg"
 }
 }
