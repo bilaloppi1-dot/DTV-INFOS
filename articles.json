@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 23 h 00 (UTC)",
+ "edition": "2026-12-05",
+ "maj": "Samedi 5 décembre 2026, 0 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -1545,10 +1545,10 @@
    "url": "https://www.fxstreet.com/news/wti-flatlines-above-8350-as-supply-surplus-counters-geopolitical-risks-202612040153"
   }
  ],
- "heure": "2026-12-04T23:00Z",
+ "heure": "2026-12-05T00:00Z",
  "avant": {
   "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 22 h 00 (UTC)",
+  "maj": "Vendredi 4 décembre 2026, 23 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
