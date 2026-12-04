@@ -125,6 +125,14 @@ def main():
                         'page': ii.get('descriptionurl', '')}
         added.append(f)
         json.dump({**old, **new}, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)  # progrès sauvegardé
+    # édition précédente ("avant") encore affichée jusqu'à l'heure pile : on garde ses photos
+    av = d.get('avant') or {}
+    keep = {a.get('id') for a in av.get('articles', [])}
+    keep |= {'v:' + re.sub(r'[^a-z0-9-]', '-', str(pl.get('key', '')).lower()).strip('-')
+             for v in av.get('videos', []) for pl in v.get('plans', [])}
+    for k in keep:
+        if k in old and k not in new and os.path.exists(f"{ROOT}/{old[k]['f']}"):
+            new[k] = old[k]
     removed = []
     for fn in os.listdir(f'{ROOT}/photos'):
         f = 'photos/' + fn
