@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "maj": "Vendredi 4 décembre 2026, 22 h 00 (UTC)",
+ "maj": "Vendredi 4 décembre 2026, 23 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -1545,27 +1545,27 @@
    "url": "https://www.fxstreet.com/news/wti-flatlines-above-8350-as-supply-surplus-counters-geopolitical-risks-202612040153"
   }
  ],
- "heure": "2026-12-04T22:00Z",
+ "heure": "2026-12-04T23:00Z",
  "avant": {
   "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 21 h 00 (UTC)",
+  "maj": "Vendredi 4 décembre 2026, 22 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
-    "v": "7 405,98",
-    "c": "−1,16 % (vendredi, 16 h 45 UTC)",
+    "v": "7 297,07",
+    "c": "−1,47 % (clôture vendredi, CNBC)",
     "up": false
    },
    {
     "n": "Nasdaq",
-    "v": "27 611,0 (NDX jeudi)",
-    "c": "Composite −2,11 % (vendredi, 16 h 45 UTC)",
+    "v": "24 186,78 (Composite)",
+    "c": "−2,37 % (clôture vendredi, CNBC)",
     "up": false
    },
    {
     "n": "Dow Jones",
-    "v": "51 156,87",
-    "c": "−0,24 % (vendredi, 16 h 45 UTC)",
+    "v": "51 156,87 (jeudi)",
+    "c": "en baisse vendredi, clôture non confirmée",
     "up": false
    },
    {
@@ -1588,12 +1588,12 @@
    },
    {
     "n": "Bitcoin",
-    "v": "≈ 50 957 $",
-    "c": "≈ −5 % (mi-journée GMT)",
+    "v": "< 50 000 $",
+    "c": "sous 50 000 $ vendredi (Yahoo Finance)",
     "up": false
    }
   ],
-  "marchesNote": "Derniers cours chiffrés disponibles au vendredi 4 décembre, vers 16 h 45 UTC (Yahoo Finance) ; clôture de Wall Street pas encore connue. Indices américains : niveaux de clôture du jeudi 3 décembre (S&P 500 7 405,98, Nasdaq 100 27 611, Dow Jones 51 156,87) ; vers 16 h 45 UTC vendredi, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 % ; une dépêche AP plus tardive donnait S&P 500 −1,1 % et Nasdaq −2,1 %, Nvidia −8,3 %. Europe : STOXX 600 en baisse de moins de 0,1 % vers 9 h 53 GMT (Reuters). Pétrole : Brent autour de 90,6 à 91 $ (≈ −2 %). Dollar/yen : autour de 161. Bitcoin : environ 51 000 $ vendredi (CoinDesk via CMG) ; les relevés divergent selon l'heure. Benzinga donnait par ailleurs, en séance, un S&P 500 en baisse d'environ 1 % vers 7 335 points et un Dow Jones en recul d'environ 0,1 % vers 51 104 points.",
+  "marchesNote": "Clôture de Wall Street du vendredi 4 décembre (21 h UTC) selon CNBC : S&P 500 7 297,07 (−1,47 %), Nasdaq Composite 24 186,78 (−2,37 %) ; d'autres relevés donnent un S&P 500 à 7 300,66 (−1,42 %). Clôture du Dow Jones non confirmée (51 156,87 jeudi ; il reculait vendredi après-midi). Nvidia ≈ −7,5 % (Reuters). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
   "articles": [
    {
     "id": "emploi-us",
@@ -1602,18 +1602,36 @@
     "lat": 38.9,
     "lon": -77.04,
     "img": "finance",
-    "titre": "Wall Street : Nvidia chute de plus de 8 %, le Nasdaq perd plus de 2 % entre doutes sur l'IA et choc sur l'emploi",
-    "chapo": "Les valeurs de l'IA plongent après un article du Wall Street Journal sur des revenus d'OpenAI stagnants, sur fond de rapport sur l'emploi américain bien plus faible que prévu. En milieu de séance, le S&P 500 cédait environ 1,1 % et le Nasdaq 2,1 %.",
+    "titre": "Wall Street termine en net recul : Nvidia perd environ 7,5 %, le Nasdaq cède plus de 2 %",
+    "chapo": "Plombée par Nvidia, menacée d'un retard dans le dépôt de son rapport trimestriel, et par les doutes sur les revenus d'OpenAI, la Bourse de New York a fini vendredi dans le rouge, malgré un rapport sur l'emploi qui fait reculer les taux. Le S&P 500 a perdu autour de 1,4 à 1,5 % et le Nasdaq Composite environ 2,4 %.",
     "texte": [
      "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
      "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
-     "Vers 16 h 45 UTC, le Dow Jones reculait de 0,24 %, le S&P 500 de 1,16 % et le Nasdaq Composite de 2,11 %, selon Yahoo Finance. Une dépêche ultérieure de l'AP faisait état d'un S&P 500 en baisse de 1,1 % et d'un Nasdaq en recul de 2,1 %, alors même que la majorité des actions américaines progressaient. La clôture définitive n'était pas encore connue à l'heure de cette édition."
+     "En fin de séance, le S&P 500 reculait de 1,47 % à 7 297,07 points et le Nasdaq Composite de 2,37 % à 24 186,78 points, selon CNBC ; d'autres relevés donnent un S&P 500 en baisse de 1,42 % à 7 300,66 points. Nvidia a perdu environ 7,5 %, soit quelque 270 milliards de dollars de capitalisation effacés, selon Reuters. Selon l'agence, les trois grands indices restaient toutefois en voie d'aligner une deuxième semaine de hausse, le S&P 500 affichant encore un gain de près de 7 % depuis le début de 2026."
     ],
-    "src": "BLS / Yahoo Finance / AP / Benzinga / Boursorama (Reuters)",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-nvidia-getting-142017660.html",
+    "src": "BLS / CNBC / Reuters / Yahoo Finance / Benzinga",
+    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
     "photo": "Bureau of Labor Statistics building Washington",
-    "date": "2026-12-04T17:13Z",
+    "date": "2026-12-04T21:05Z",
     "une": true
+   },
+   {
+    "id": "toulouse-psg",
+    "cat": "Sport",
+    "lieu": "Toulouse, France",
+    "lat": 43.58,
+    "lon": 1.43,
+    "img": "but",
+    "photo": "Stadium de Toulouse",
+    "date": "2026-12-04T21:35Z",
+    "titre": "Ligue 1 : le PSG s'impose 2-0 à Toulouse malgré un carton rouge",
+    "chapo": "Un but contre son camp de Mark McKenzie et une réalisation de Ferran Torres ont suffi aux Parisiens, réduits à dix en seconde période, pour lancer la 13e journée par une victoire.",
+    "texte": [
+     "Le Paris Saint-Germain a battu Toulouse 2-0 vendredi soir au Stadium, en ouverture de la 13e journée de Ligue 1. Le défenseur toulousain Mark McKenzie a marqué contre son camp à la 15e minute, puis Ferran Torres a doublé la mise à la 30e, au bout d'une action lancée par Mika Godts et Nuno Mendes. Les Parisiens menaient 2-0 à la pause avec 70 % de possession.",
+     "Le PSG a terminé la rencontre à dix après une expulsion en seconde période ; les sources divergent sur le joueur exclu (Lucas Beraldo selon certaines, Senny Mayulu selon d'autres). Privé de Kvaratskhelia et Doué, Luis Enrique avait remanié son équipe avant la réception d'Aston Villa en Ligue des champions. La 13e journée se poursuit samedi avec notamment Lille-Auxerre."
+    ],
+    "src": "Foot Mercato / Ouest-France / Sportsdunia",
+    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
    },
    {
     "id": "mondial-u17",
@@ -1669,24 +1687,6 @@
     ],
     "src": "APA News / Ouest Info / Minute.bf",
     "url": "https://www.ouestinfo.bf/burkina-affaire-sitraf-lionel-bilgo-et-ses-co-prevenus-relaxes/"
-   },
-   {
-    "id": "toulouse-psg",
-    "cat": "Sport",
-    "lieu": "Toulouse, France",
-    "lat": 43.58,
-    "lon": 1.43,
-    "img": "but",
-    "photo": "Stadium de Toulouse",
-    "date": "2026-12-04T10:00Z",
-    "titre": "Ligue 1 : le PSG ouvre la 13e journée à Toulouse, avec une équipe remaniée",
-    "chapo": "Coup d'envoi à 20 h 45 (heure de Paris). Privé de Kvaratskhelia, Doué et Fabián Ruiz, Luis Enrique pourrait faire tourner avant la Ligue des champions.",
-    "texte": [
-     "Le Paris Saint-Germain se déplace vendredi soir au Stadium de Toulouse. Khvicha Kvaratskhelia et Désiré Doué, touchés au genou, ainsi que Fabián Ruiz sont absents. Selon la presse, Luis Enrique pourrait ménager plusieurs cadres avant le match de Ligue des champions contre Aston Villa, quatre jours plus tard ; les compositions probables divergent selon les journaux.",
-     "Côté toulousain, Rafik Messali et Nicolaisen sont blessés. La 13e journée se poursuit samedi avec notamment Lille-Auxerre."
-    ],
-    "src": "VIPSG / Kickfootball",
-    "url": "https://www.vipsg.fr/ligue1-psg/toulouse-psg-les-compositions-probables-ce-soir-selon-la-presse-300965/"
    },
    {
     "id": "sarov",
@@ -2176,25 +2176,23 @@
     "url": "https://africa.dailynewsegypt.com/africa-news-today-abiy-drc/"
    },
    {
-    "id": "mauritanie",
+    "id": "mali-goundam-explosion",
     "cat": "Afrique de l'Ouest",
-    "lieu": "Bargny, Sénégal",
-    "lat": 14.7,
-    "lon": -17.23,
-    "img": "pirogue",
-    "titre": "Drame de Bargny : un dernier convoi de 399 rescapés rapatrié de Mauritanie",
-    "chapo": "Le troisième et dernier convoi depuis la Mauritanie devait arriver dans la nuit de jeudi à vendredi ; Dakar prépare aussi le retour d'environ 2 800 Sénégalais bloqués à Dakhla.",
+    "pays": "Mali",
+    "lieu": "Goundam, Mali",
+    "lat": 16.41,
+    "lon": -3.67,
+    "img": "route",
+    "photo": "Goundam Mali",
+    "date": "2026-12-04T00:00Z",
+    "titre": "Mali : huit morts, dont deux enfants, dans l'explosion d'un engin entre Tonka et Goundam",
+    "chapo": "Deux femmes et deux enfants figurent parmi les victimes de l'explosion survenue jeudi dans la région de Tombouctou, selon Studio Tamani.",
     "texte": [
-     "Selon Ndarinfo, un troisième et dernier convoi devait ramener de Mauritanie 399 rescapés, dont 125 originaires de Bargny, dans la nuit de jeudi à vendredi. Au total, 667 personnes auront été rapatriées, dont 233 de Bargny. Pour les Sénégalais bloqués à Dakhla, au Maroc, un fonds d'urgence a été créé et un retour par bus est en préparation, selon le ministère des Affaires étrangères ; aucune date de départ n'a été communiquée.",
-     "En visite à Bargny mercredi, le Premier ministre Ahmadou Al Aminou Lô a annoncé le rapatriement d'environ 2 800 Sénégalais bloqués à Dakhla, au Maroc, répartis dans trois centres d'hébergement. Les malades, les mineurs non accompagnés et les personnes dont les familles sont sans nouvelles passent en priorité. Il a aussi promis un durcissement des poursuites contre les réseaux de passeurs.",
-     "Selon le maire de Bargny, 125 migrants ont été rapatriés mardi et 143 autres sont arrivés à Dakar mercredi ; 399 sont attendus ce jeudi. Trois Sénégalais hospitalisés à Dakhla sont décédés.",
-     "La pirogue, partie de Bargny vers les Canaries avec près de 400 personnes à bord, a échoué sur les côtes mauritaniennes ; les autorités parlent de 224 disparus. La presse sénégalaise décrit une population en colère.",
-     "Selon un rapport du consul général daté du 2 décembre, environ 2 800 Sénégalais, majoritairement originaires de Bargny, sont hébergés dans trois centres d'accueil de la région de Dakhla, et 35 blessés sont soignés à l'hôpital régional. En raison du drame, le président Bassirou Diomaye Faye a annulé son déplacement à Doha ; son voyage à Abou Dhabi, du 7 au 10 décembre, est maintenu. Les chiffres de rescapés et de disparus varient selon les sources."
+     "Huit personnes, dont deux femmes et deux enfants, ont péri jeudi 3 décembre dans l'explosion d'un engin explosif entre Tonka et Goundam, dans la région de Tombouctou, dans le nord du Mali, rapporte Studio Tamani dans ses titres du 4 décembre.",
+     "Les engins explosifs posés sur les routes du centre et du nord du pays font régulièrement des victimes civiles. Aucune revendication n'était signalée dans les informations disponibles."
     ],
-    "src": "Ndarinfo / Senego",
-    "url": "https://www.ndarinfo.com/Bargny-un-dernier-convoi-de-399-rescapes-rapatrie-de-Mauritanie_a47426.html",
-    "photo": "Senegal fishing pirogue",
-    "date": "2026-12-03T22:00Z"
+    "src": "Studio Tamani",
+    "url": "https://www.studiotamani.org/211125-les-titres-du-4-decembre-2026"
    }
   ],
   "videos": [
@@ -2423,6 +2421,20 @@
      "ao": true
     },
     {
+     "comp": "Ligue 1, 13e journée",
+     "date": "Vendredi 4 décembre",
+     "src": "Foot Mercato",
+     "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain",
+     "matchs": [
+      [
+       "Toulouse",
+       0,
+       2,
+       "Paris SG"
+      ]
+     ]
+    },
+    {
      "comp": "NBA",
      "date": "Nuit du 3 au 4 décembre",
      "basket": true,
@@ -2516,57 +2528,6 @@
        2,
        1,
        "Atlético de Madrid"
-      ]
-     ]
-    },
-    {
-     "comp": "NBA",
-     "date": "Nuit du 2 au 3 décembre",
-     "basket": true,
-     "src": "NBA.com / CBS Sports",
-     "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/",
-     "matchs": [
-      [
-       "New Orleans Pelicans",
-       123,
-       129,
-       "Los Angeles Lakers"
-      ],
-      [
-       "San Antonio Spurs",
-       120,
-       109,
-       "Toronto Raptors"
-      ],
-      [
-       "Philadelphia 76ers",
-       119,
-       103,
-       "Denver Nuggets"
-      ],
-      [
-       "Boston Celtics",
-       105,
-       99,
-       "Charlotte Hornets"
-      ],
-      [
-       "Dallas Mavericks",
-       96,
-       104,
-       "Orlando Magic"
-      ],
-      [
-       "Atlanta Hawks",
-       119,
-       127,
-       "Indiana Pacers"
-      ],
-      [
-       "LA Clippers",
-       122,
-       124,
-       "Minnesota Timberwolves"
       ]
      ]
     }
@@ -2826,6 +2787,54 @@
   },
   "direct": [
    {
+    "t": "2026-12-04T21:35Z",
+    "cat": "Sport",
+    "texte": "Ligue 1, coup de sifflet final au Stadium : le PSG bat Toulouse 2-0 (McKenzie c.s.c. 15e, Torres 30e) et termine à dix après une expulsion en seconde période.",
+    "article": "toulouse-psg",
+    "src": "Foot Mercato",
+    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
+   },
+   {
+    "t": "2026-12-04T21:00Z",
+    "cat": "Économie",
+    "texte": "Clôture de Wall Street : le S&P 500 recule d'environ 1,47 % à 7 297 points et le Nasdaq Composite de 2,37 % à 24 187 points, selon CNBC ; Nvidia perd environ 7,5 %.",
+    "article": "emploi-us",
+    "src": "CNBC / Reuters",
+    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+   },
+   {
+    "t": "2026-12-04T20:32Z",
+    "cat": "Sport",
+    "texte": "Ligue 1, mi-temps à Toulouse : le PSG mène 2-0 avec 70 % de possession.",
+    "article": "toulouse-psg",
+    "src": "Vavel",
+    "url": "https://www.vavel.com/en-us/soccer/2026/12/04/1282047-toulouse-vs-psg-live-score-ligue-1.html"
+   },
+   {
+    "t": "2026-12-04T20:15Z",
+    "cat": "Sport",
+    "texte": "Ligue 1 : Ferran Torres double la mise pour le PSG à Toulouse (30e), servi après une action de Mika Godts et Nuno Mendes. 0-2.",
+    "article": "toulouse-psg",
+    "src": "Ouest-France",
+    "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
+   },
+   {
+    "t": "2026-12-04T20:00Z",
+    "cat": "Sport",
+    "texte": "Ligue 1 : le PSG ouvre le score à Toulouse sur un but contre son camp de Mark McKenzie (15e).",
+    "article": "toulouse-psg",
+    "src": "Ouest-France",
+    "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
+   },
+   {
+    "t": "2026-12-04T19:45Z",
+    "cat": "Sport",
+    "texte": "Coup d'envoi de Toulouse-PSG au Stadium, en ouverture de la 13e journée de Ligue 1, sans Kvaratskhelia ni Doué côté parisien.",
+    "article": "toulouse-psg",
+    "src": "Foot Mercato",
+    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
+   },
+   {
     "t": "2026-12-04T17:13Z",
     "cat": "Économie",
     "texte": "Wall Street recule toujours : Nvidia, en chute de plus de 7 % à l'ouverture après l'annonce d'un possible report de ses résultats, et les doutes sur les revenus d'OpenAI pèsent sur les valeurs de l'IA (Reuters).",
@@ -3082,28 +3091,6 @@
     "texte": "Pétrole : le WTI se stabilise au-dessus de 83,50 dollars après une baisse de plus de 3,5 % la veille.",
     "src": "FXStreet",
     "url": "https://www.fxstreet.com/news/wti-flatlines-above-8350-as-supply-surplus-counters-geopolitical-risks-202612040153"
-   },
-   {
-    "t": "2026-12-04T01:39Z",
-    "cat": "Économie",
-    "texte": "La ministre japonaise des Finances Satsuki Katayama promet d'agir contre les mouvements excessifs du yen après des échanges avec les États-Unis.",
-    "src": "FXStreet",
-    "url": "https://www.fxstreet.com/news/japans-katayama-vows-action-against-excessive-yen-moves-after-us-talks-202612040139"
-   },
-   {
-    "t": "2026-12-04T01:16Z",
-    "cat": "Économie",
-    "texte": "L'euro peine près de 1,08 dollar, son plus bas depuis avril 2025, face à un dollar soutenu avant les chiffres de l'emploi américain.",
-    "src": "FXStreet",
-    "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
-   },
-   {
-    "t": "2026-12-04T01:00Z",
-    "cat": "Afrique centrale",
-    "texte": "Tchad : vers 2 h (heure locale), un cambriolage nocturne dans le quartier Al-Kessé d'Am-Timan (Salamat) s'est terminé en bagarre au couteau entre l'intrus et le propriétaire.",
-    "article": "tchad-am-timan",
-    "src": "Alwihda Info",
-    "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
    }
   ]
  }
