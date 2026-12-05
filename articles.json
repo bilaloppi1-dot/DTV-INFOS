@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 23 h 00 (UTC)",
+ "edition": "2026-12-06",
+ "maj": "Dimanche 6 décembre 2026, 0 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -1435,10 +1435,10 @@
    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term"
   }
  ],
- "heure": "2026-12-05T23:00Z",
+ "heure": "2026-12-06T00:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 22 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 23 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1492,9 +1492,10 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : la commission électorale appelle à la patience, les résultats attendus dimanche",
-    "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main. Aucun résultat provisoire n'a encore été communiqué samedi soir : la commission électorale (IEC) a demandé à la population de patienter et a reconnu des plaintes d'électeurs absents des listes. Adama Barrow brigue un troisième mandat.",
+    "titre": "Gambie : premiers résultats partiels, Ousainou Darboe en tête à Janjanbureh",
+    "chapo": "Le premier résultat de circonscription publié par la commission électorale (IEC) place l'opposant Ousainou Darboe (UDP) devant le président sortant Adama Barrow (NPP) à Janjanbureh. Des résultats très partiels : la proclamation officielle est attendue dimanche.",
     "texte": [
+     "Dans la nuit de samedi, la Commission électorale indépendante (IEC) a publié un premier résultat de circonscription : à Janjanbureh, Ousainou Darboe (UDP) arrive en tête avec 550 voix, devant Adama Barrow (NPP, 379 voix) et Talib Ahmed Bensouda (UNITE, 110 voix), rapportent les sites sénégalais Leral, Exclusif.net et Sunugal24. Des analystes divergent sur la portée de ce résultat, l'un des 53 que compte le pays ; seule l'IEC proclamera les résultats officiels, attendus dimanche.",
      "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP).",
      "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
      "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
@@ -1511,29 +1512,11 @@
      "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
      "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
     ],
-    "src": "AFP / Al Jazeera / France 24 / Reuters / AP / Madar",
-    "url": "https://www.dakaractu.com/Presidentielle-en-Gambie-les-bureaux-de-vote-commencent-a-fermer-apres-un-vote-dispute_a278894.html",
+    "src": "IEC / Leral / Exclusif.net / AFP / Al Jazeera / France 24 / Reuters / AP",
+    "url": "https://www.exclusif.net/Presidentielle-en-Gambie-Ousainou-Darboe-remporte-la-circonscription-de-Janjanbureh-IEC_a67428.html",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T17:49Z",
     "une": true
-   },
-   {
-    "id": "bundesliga-j13",
-    "cat": "Sport",
-    "lieu": "Leverkusen, Allemagne",
-    "lat": 51.04,
-    "lon": 7.0,
-    "img": "but",
-    "photo": "BayArena Leverkusen",
-    "date": "2026-12-05T16:20Z",
-    "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
-    "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
-    "texte": [
-     "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
-     "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
-    ],
-    "src": "Sky Sports / Flashscore",
-    "url": "https://www.skysports.com/football-scores-fixtures"
    },
    {
     "id": "pl-villa-palace",
@@ -1553,6 +1536,24 @@
     ],
     "src": "Sky Sports / beIN Sports / NBC Sports",
     "url": "https://www.skysports.com/football/news/13619628/aston-villa-3-3-crystal-palace-ibrahim-mbaye-rescues-stunning-point-as-villa-mount-16-minute-three-goal-comeback"
+   },
+   {
+    "id": "bundesliga-j13",
+    "cat": "Sport",
+    "lieu": "Leverkusen, Allemagne",
+    "lat": 51.04,
+    "lon": 7.0,
+    "img": "but",
+    "photo": "BayArena Leverkusen",
+    "date": "2026-12-05T16:20Z",
+    "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
+    "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
+    "texte": [
+     "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
+     "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
+    ],
+    "src": "Sky Sports / Flashscore",
+    "url": "https://www.skysports.com/football-scores-fixtures"
    },
    {
     "id": "f1-abu-dhabi-pole-hadjar",
@@ -1679,6 +1680,42 @@
     ],
     "src": "NBA.com / Fox Sports",
     "url": "https://www.nba.com/game/phi-vs-atl-0022601202"
+   },
+   {
+    "id": "tchad-oapi-boukar-michel",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Abidjan, Côte d'Ivoire",
+    "lat": 5.35,
+    "lon": -4.01,
+    "img": "diplomatie",
+    "photo": "Abidjan Plateau Ivory Coast",
+    "titre": "OAPI : le Tchadien Boukar Michel élu directeur général",
+    "chapo": "Le candidat du Tchad a été désigné à la tête de l'Organisation africaine de la propriété intellectuelle lors du conseil d'administration réuni à Abidjan.",
+    "texte": [
+     "Le candidat tchadien Boukar Michel a été élu directeur général de l'Organisation africaine de la propriété intellectuelle (OAPI), rapporte Alwihda Info, lors de la 66e session du conseil d'administration de l'organisation, tenue le 3 décembre à Abidjan. Les 17 États membres devaient y désigner le successeur de l'Ivoirien Denis L. Bohoussou, à la tête de l'OAPI depuis 2017, selon Benin Web TV."
+    ],
+    "src": "Alwihda Info / Benin Web TV",
+    "url": "https://www.alwihdainfo.com/le-tchad-prend-les-commandes-de-lorganisation-africaine-de-la-propriete-intellectuelle/"
+   },
+   {
+    "id": "tchad-mongo-vbg",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Mongo, Guéra, Tchad",
+    "lat": 12.18,
+    "lon": 18.69,
+    "img": "sante",
+    "photo": "Mongo Chad Guera",
+    "titre": "Guéra : Mongo lance la campagne des 16 jours d'activisme contre les violences basées sur le genre",
+    "chapo": "La province du Guéra s'associe à la campagne mondiale contre les violences faites aux femmes et aux filles.",
+    "texte": [
+     "La campagne des 16 jours d'activisme contre les violences basées sur le genre a été lancée à Mongo, chef-lieu de la province du Guéra, rapporte Tchadinfos ce 5 décembre. Cette campagne internationale vise à prévenir et à combattre les violences faites aux femmes et aux filles."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/05/mongo-lancement-de-la-campagne-des-16-jours-dactivisme-contre-les-violences-basees-sur-le-genre/"
    },
    {
     "id": "ormuz",
@@ -1983,41 +2020,6 @@
     ],
     "src": "allAfrica",
     "url": "https://fr.allafrica.com/stories/202612050028.html"
-   },
-   {
-    "id": "chine-tunnel-incendie",
-    "cat": "Monde",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Chine",
-    "lat": 35.0,
-    "lon": 105.0,
-    "img": "route",
-    "photo": "China highway tunnel",
-    "titre": "Chine : 26 morts dans l'incendie d'un tunnel",
-    "chapo": "Un incendie dans un tunnel a fait 26 morts en Chine, l'un des plus meurtriers de ce type depuis des années, selon le résumé matinal de l'agence Anadolu.",
-    "texte": [
-     "Un incendie survenu dans un tunnel en Chine a fait 26 morts, rapporte l'agence turque Anadolu dans son point matinal du 5 décembre, qui le présente comme l'un des feux de tunnel les plus meurtriers au monde depuis des années. Les circonstances précises n'étaient pas détaillées dans les éléments consultés."
-    ],
-    "src": "Anadolu",
-    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-   },
-   {
-    "id": "bolton-prison",
-    "cat": "Monde",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Washington, États-Unis",
-    "lat": 38.9,
-    "lon": -77.04,
-    "img": "capitole",
-    "photo": "John Bolton",
-    "titre": "États-Unis : John Bolton condamné à six mois de prison",
-    "chapo": "L'ancien conseiller à la sécurité nationale a été condamné pour avoir conservé des renseignements classifiés ; le juge a estimé qu'une mise à l'épreuve ne suffisait pas.",
-    "texte": [
-     "Un juge fédéral a condamné l'ancien conseiller à la sécurité nationale John Bolton à six mois de prison pour avoir conservé des informations classifiées, rapporte l'agence Anadolu. Le juge a estimé qu'une simple mise à l'épreuve ne serait pas une sanction suffisante.",
-     "Selon la même source, la Cour suprême des États-Unis a par ailleurs ouvert la voie à la première exécution militaire dans le pays depuis 65 ans, et Mike Waltz, ambassadeur à l'ONU, doit devenir le prochain porte-parole de la Maison Blanche."
-    ],
-    "src": "Anadolu",
-    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
    },
    {
     "id": "tchad-amboukna-solaire",
