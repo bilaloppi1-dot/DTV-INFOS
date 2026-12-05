@@ -26,6 +26,15 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
 },
+"tchad-circaf-maison-presse": {
+"f": "photos/tchad-circaf-maison-presse.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Enroute Kome to N'Djamena (10665391945).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Enroute_Kome_to_N%27Djamena_(10665391945).jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -233,15 +242,6 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
 },
-"tchad-circaf-maison-presse": {
-"f": "photos/tchad-circaf-maison-presse.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Enroute Kome to N'Djamena (10665391945).jpg",
-"auteur": "Ken Doerr from Chester, UK",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Enroute_Kome_to_N%27Djamena_(10665391945).jpg"
-},
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
 "q": "Adama Barrow",
@@ -376,14 +376,5 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
-},
-"sarov": {
-"f": "photos/sarov.jpg",
-"q": "Sarov Russia nuclear center",
-"titre": "File:Rustam Minnikhanov in Sarov Nuclear Center (2017-04-06) 07.jpg",
-"auteur": "tatarstan.ru",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Rustam_Minnikhanov_in_Sarov_Nuclear_Center_(2017-04-06)_07.jpg"
 }
 }
