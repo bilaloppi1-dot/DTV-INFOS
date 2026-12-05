@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 21 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 22 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -54,9 +54,10 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : le dépouillement a commencé, Barrow attend son verdict",
-   "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
+   "titre": "Gambie : la commission électorale appelle à la patience, les résultats attendus dimanche",
+   "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main. Aucun résultat provisoire n'a encore été communiqué samedi soir : la commission électorale (IEC) a demandé à la population de patienter et a reconnu des plaintes d'électeurs absents des listes. Adama Barrow brigue un troisième mandat.",
    "texte": [
+    "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP).",
     "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
     "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
     "Selon France 24, les Gambiens attendent désormais les résultats du scrutin. Le journal The Standard a ouvert une page de suivi des 53 circonscriptions ; il précise que ses chiffres provisoires peuvent évoluer et que seule la Commission électorale indépendante proclame les résultats officiels, attendus dimanche soir.",
@@ -72,11 +73,29 @@
     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
     "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
    ],
-   "src": "Al Jazeera / France 24 / Reuters / AFP / AP",
-   "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term",
+   "src": "AFP / Al Jazeera / France 24 / Reuters / AP / Madar",
+   "url": "https://www.dakaractu.com/Presidentielle-en-Gambie-les-bureaux-de-vote-commencent-a-fermer-apres-un-vote-dispute_a278894.html",
    "photo": "Banjul Arch 22",
-   "date": "2026-12-05T17:00Z",
+   "date": "2026-12-05T17:49Z",
    "une": true
+  },
+  {
+   "id": "bundesliga-j13",
+   "cat": "Sport",
+   "lieu": "Leverkusen, Allemagne",
+   "lat": 51.04,
+   "lon": 7.0,
+   "img": "but",
+   "photo": "BayArena Leverkusen",
+   "date": "2026-12-05T16:20Z",
+   "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
+   "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
+   "texte": [
+    "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
+    "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
+   ],
+   "src": "Sky Sports / Flashscore",
+   "url": "https://www.skysports.com/football-scores-fixtures"
   },
   {
    "id": "pl-villa-palace",
@@ -581,25 +600,6 @@
    "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
   },
   {
-   "id": "emploi-us",
-   "cat": "Économie",
-   "lieu": "Washington, États-Unis",
-   "lat": 38.9,
-   "lon": -77.04,
-   "img": "finance",
-   "titre": "Wall Street termine en net recul : Nvidia chute de près de 8 %, le Nasdaq cède 2,4 %, le Dow Jones perd 0,8 %",
-   "chapo": "Plombée par Nvidia, menacée d'un retard dans le dépôt de son rapport trimestriel, et par les doutes sur les revenus d'OpenAI, la Bourse de New York a fini vendredi dans le rouge malgré un rapport sur l'emploi qui fait reculer les taux : S&P 500 −1,47 %, Nasdaq Composite −2,37 %, Dow Jones −0,78 %.",
-   "texte": [
-    "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
-    "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
-    "En clôture, le S&P 500 a reculé de 1,47 % à 7 297,07 points et le Nasdaq Composite de 2,37 % à 24 186,78 points, selon CNBC ; le Dow Jones a cédé 0,78 %, autour de 50 761 points, selon Investing.com. Nvidia a fini à 138,81 dollars, en baisse d'environ 7,8 %, dans un volume d'échanges très élevé, selon The Motley Fool ; Reuters chiffrait à quelque 270 milliards de dollars la capitalisation effacée. Le Russell 2000 des petites valeurs n'a perdu que 0,2 %. Selon Reuters, les trois grands indices restaient toutefois en voie d'aligner une deuxième semaine de hausse."
-   ],
-   "src": "BLS / CNBC / Reuters / Investing.com / The Motley Fool",
-   "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
-   "photo": "Bureau of Labor Statistics building Washington",
-   "date": "2026-12-04T21:05Z"
-  },
-  {
    "id": "tchad-farcha-saisies",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -714,35 +714,6 @@
      "photo": "Kyiv Maidan Nezalezhnosti",
      "legende": "La capitale ukrainienne de nouveau visée",
      "texte": "La capitale ukrainienne est de nouveau visée par une frappe meurtrière. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "emploi",
-   "article": "emploi-us",
-   "cat": "Économie",
-   "titre": "États-Unis : l'emploi recule, Wall Street vacille",
-   "plans": [
-    {
-     "img": "capitole",
-     "key": "v18a",
-     "photo": "Bureau of Labor Statistics building Washington",
-     "legende": "6 000 emplois détruits en novembre",
-     "texte": "Selon le Bureau des statistiques du travail, l'économie américaine a perdu 6 000 emplois non agricoles en novembre, alors que les économistes attendaient jusqu'à 90 000 créations. Les mois précédents ont été révisés en baisse."
-    },
-    {
-     "img": "finance",
-     "key": "v18b",
-     "photo": "Marriner S. Eccles Federal Reserve Board Building",
-     "legende": "Le chômage recule à 4,0 %",
-     "texte": "Le taux de chômage a reculé à 4,0 %, contre 4,1 % en octobre. La Réserve fédérale se réunit les 8 et 9 décembre ; les marchés anticipaient une hausse de taux d'un quart de point."
-    },
-    {
-     "img": "bourse",
-     "key": "v18c",
-     "photo": "New York Stock Exchange facade",
-     "legende": "La tech plonge à Wall Street",
-     "texte": "À l'ouverture, le Nasdaq Composite perdait 1,48 % et le S&P 500 0,77 %, tandis que le Dow Jones gagnait 0,22 %. Les valeurs des semi-conducteurs chutaient de près de 6 %. Un reportage DTV Infos."
     }
    ]
   },
@@ -937,6 +908,32 @@
     ]
    },
    {
+    "comp": "Bundesliga",
+    "date": "Samedi 5 décembre",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/football-scores-fixtures",
+    "matchs": [
+     [
+      "Union Berlin",
+      1,
+      2,
+      "Hambourg"
+     ],
+     [
+      "Leverkusen",
+      3,
+      1,
+      "Mönchengladbach"
+     ],
+     [
+      "Francfort",
+      2,
+      1,
+      "Werder Brême"
+     ]
+    ]
+   },
+   {
     "comp": "Serie A",
     "date": "Samedi 5 décembre",
     "src": "Livescore",
@@ -979,27 +976,6 @@
       1,
       2,
       "Deportivo La Corogne"
-     ]
-    ]
-   },
-   {
-    "comp": "NBA Cup, quarts de finale",
-    "date": "Nuit du 4 au 5 décembre",
-    "basket": true,
-    "src": "NBA.com",
-    "url": "https://www.nba.com/game/phi-vs-atl-0022601202",
-    "matchs": [
-     [
-      "Atlanta Hawks",
-      107,
-      98,
-      "Philadelphia 76ers"
-     ],
-     [
-      "Dallas Mavericks",
-      122,
-      129,
-      "San Antonio Spurs"
      ]
     ]
    }
@@ -1249,6 +1225,14 @@
  },
  "direct": [
   {
+   "t": "2026-12-05T17:49Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : aucun résultat provisoire n'a encore été communiqué ; la commission électorale appelle à la patience, les premiers résultats sont attendus dimanche (AFP).",
+   "article": "gambie",
+   "src": "AFP / Dakaractu",
+   "url": "https://www.dakaractu.com/Presidentielle-en-Gambie-les-bureaux-de-vote-commencent-a-fermer-apres-un-vote-dispute_a278894.html"
+  },
+  {
    "t": "2026-12-05T17:00Z",
    "cat": "Afrique de l'Ouest",
    "texte": "Gambie : le dépouillement a commencé dans chaque bureau dès la fermeture ; les résultats doivent remonter aux centres de collecte avant la proclamation officielle par l'IEC, attendue dimanche.",
@@ -1287,6 +1271,14 @@
    "article": "gambie",
    "src": "France 24",
    "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+  },
+  {
+   "t": "2026-12-05T16:20Z",
+   "cat": "Sport",
+   "texte": "Bundesliga : Leverkusen bat Gladbach 3-1, Union Berlin 1-2 Hambourg, Francfort 2-1 Werder Brême (résultats Sky Sports).",
+   "article": "bundesliga-j13",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football-scores-fixtures"
   },
   {
    "t": "2026-12-05T15:00Z",
@@ -1439,35 +1431,12 @@
    "article": "gambie",
    "src": "Free Malaysia Today / Reuters",
    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term"
-  },
-  {
-   "t": "2026-12-04T21:35Z",
-   "cat": "Sport",
-   "texte": "Ligue 1, coup de sifflet final au Stadium : le PSG bat Toulouse 2-0 (McKenzie c.s.c. 15e, Torres 30e) et termine à dix après une expulsion en seconde période.",
-   "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
-  },
-  {
-   "t": "2026-12-04T21:00Z",
-   "cat": "Économie",
-   "texte": "Clôture à Wall Street : le Dow Jones cède 0,78 %, le S&P 500 1,47 % et le Nasdaq 2,37 % ; Nvidia termine à 138,81 $, en recul d'environ 7,8 %.",
-   "article": "emploi-us",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5068080"
-  },
-  {
-   "t": "2026-12-04T21:00Z",
-   "cat": "Économie",
-   "texte": "Clôture de Wall Street : le S&P 500 recule d'environ 1,47 % à 7 297 points et le Nasdaq Composite de 2,37 % à 24 187 points, selon CNBC ; Nvidia perd environ 7,5 %.",
-   "article": "emploi-us",
-   "src": "CNBC / Reuters",
-   "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
   }
  ],
- "heure": "2026-12-05T21:00Z",
+ "heure": "2026-12-05T22:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 20 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 21 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1521,9 +1490,10 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : les bureaux sont fermés, les premiers résultats attendus ce soir",
-    "chapo": "Le vote s'est achevé à 17 h (UTC) et les billes sont comptées dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
+    "titre": "Gambie : le dépouillement a commencé, Barrow attend son verdict",
+    "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
     "texte": [
+     "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
      "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
      "Selon France 24, les Gambiens attendent désormais les résultats du scrutin. Le journal The Standard a ouvert une page de suivi des 53 circonscriptions ; il précise que ses chiffres provisoires peuvent évoluer et que seule la Commission électorale indépendante proclame les résultats officiels, attendus dimanche soir.",
      "Selon la commission électorale indépendante, citée par France 24 et l'agence AP, le vote s'achève à 17 h (UTC) dans les 1 773 bureaux de vote du pays. Les agents ouvrent alors les bidons de chaque candidat et comptent les billes sur des plateaux, sous les yeux des représentants des candidats ; les résultats de chaque bureau sont ensuite transmis pour centralisation. Les résultats sont attendus dimanche 6 décembre.",
@@ -1539,7 +1509,7 @@
      "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
     ],
     "src": "Al Jazeera / France 24 / Reuters / AFP / AP",
-    "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
+    "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T17:00Z",
     "une": true
@@ -1562,6 +1532,24 @@
     ],
     "src": "Sky Sports / beIN Sports / NBC Sports",
     "url": "https://www.skysports.com/football/news/13619628/aston-villa-3-3-crystal-palace-ibrahim-mbaye-rescues-stunning-point-as-villa-mount-16-minute-three-goal-comeback"
+   },
+   {
+    "id": "f1-abu-dhabi-pole-hadjar",
+    "cat": "Sport",
+    "date": "2026-12-05T15:00Z",
+    "lieu": "Yas Marina, Abou Dhabi",
+    "lat": 24.47,
+    "lon": 54.6,
+    "img": "formule1",
+    "photo": "Yas Marina Circuit",
+    "titre": "F1 : Isack Hadjar signe sa première pole position à Abou Dhabi",
+    "chapo": "Le pilote Red Bull a dominé les qualifications du dernier Grand Prix de la saison en 1 min 23 s 956, devant Kimi Antonelli et George Russell. Max Verstappen, son coéquipier, partira quatrième.",
+    "texte": [
+     "Isack Hadjar a décroché ce samedi sa première pole position en Formule 1, lors des qualifications du Grand Prix d'Abou Dhabi, dernière manche de la saison, rapportent Sky Sports et The Race. Le Français a bouclé le tour en 1 min 23 s 956 en Q3, 117 millièmes devant le champion du monde Kimi Antonelli (Mercedes) ; George Russell est troisième.",
+     "Max Verstappen, battu par son coéquipier dans les trois phases de la séance, s'élancera quatrième, devant Oscar Piastri, Lewis Hamilton, Lando Norris, Charles Leclerc et Arvid Lindblad. La course a lieu dimanche 6 décembre."
+    ],
+    "src": "Sky Sports / The Race",
+    "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
    },
    {
     "id": "chelsea-liverpool",
@@ -1976,22 +1964,57 @@
     "url": "https://fr.allafrica.com/stories/202612050028.html"
    },
    {
-    "id": "toulouse-psg",
-    "cat": "Sport",
-    "lieu": "Toulouse, France",
-    "lat": 43.58,
-    "lon": 1.43,
-    "img": "but",
-    "photo": "Stadium de Toulouse",
-    "date": "2026-12-04T21:35Z",
-    "titre": "Ligue 1 : le PSG s'impose 2-0 à Toulouse malgré un carton rouge",
-    "chapo": "Un but contre son camp de Mark McKenzie et une réalisation de Ferran Torres ont suffi aux Parisiens, réduits à dix en seconde période, pour lancer la 13e journée par une victoire.",
+    "id": "chine-tunnel-incendie",
+    "cat": "Monde",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Chine",
+    "lat": 35.0,
+    "lon": 105.0,
+    "img": "route",
+    "photo": "China highway tunnel",
+    "titre": "Chine : 26 morts dans l'incendie d'un tunnel",
+    "chapo": "Un incendie dans un tunnel a fait 26 morts en Chine, l'un des plus meurtriers de ce type depuis des années, selon le résumé matinal de l'agence Anadolu.",
     "texte": [
-     "Le Paris Saint-Germain a battu Toulouse 2-0 vendredi soir au Stadium, en ouverture de la 13e journée de Ligue 1. Le défenseur toulousain Mark McKenzie a marqué contre son camp à la 15e minute, puis Ferran Torres a doublé la mise à la 30e, au bout d'une action lancée par Mika Godts et Nuno Mendes. Les Parisiens menaient 2-0 à la pause avec 70 % de possession.",
-     "Le PSG a terminé la rencontre à dix après une expulsion en seconde période ; les sources divergent sur le joueur exclu (Lucas Beraldo selon certaines, Senny Mayulu selon d'autres). Privé de Kvaratskhelia et Doué, Luis Enrique avait remanié son équipe avant la réception d'Aston Villa en Ligue des champions. La 13e journée se poursuit samedi avec notamment Lille-Auxerre."
+     "Un incendie survenu dans un tunnel en Chine a fait 26 morts, rapporte l'agence turque Anadolu dans son point matinal du 5 décembre, qui le présente comme l'un des feux de tunnel les plus meurtriers au monde depuis des années. Les circonstances précises n'étaient pas détaillées dans les éléments consultés."
     ],
-    "src": "Foot Mercato / Ouest-France / Sportsdunia",
-    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
+    "src": "Anadolu",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+   },
+   {
+    "id": "bolton-prison",
+    "cat": "Monde",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Washington, États-Unis",
+    "lat": 38.9,
+    "lon": -77.04,
+    "img": "capitole",
+    "photo": "John Bolton",
+    "titre": "États-Unis : John Bolton condamné à six mois de prison",
+    "chapo": "L'ancien conseiller à la sécurité nationale a été condamné pour avoir conservé des renseignements classifiés ; le juge a estimé qu'une mise à l'épreuve ne suffisait pas.",
+    "texte": [
+     "Un juge fédéral a condamné l'ancien conseiller à la sécurité nationale John Bolton à six mois de prison pour avoir conservé des informations classifiées, rapporte l'agence Anadolu. Le juge a estimé qu'une simple mise à l'épreuve ne serait pas une sanction suffisante.",
+     "Selon la même source, la Cour suprême des États-Unis a par ailleurs ouvert la voie à la première exécution militaire dans le pays depuis 65 ans, et Mike Waltz, ambassadeur à l'ONU, doit devenir le prochain porte-parole de la Maison Blanche."
+    ],
+    "src": "Anadolu",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+   },
+   {
+    "id": "tchad-amboukna-solaire",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Amboukna, N'Djamena, Tchad",
+    "lat": 12.13,
+    "lon": 15.1,
+    "img": "secheresse",
+    "photo": "solar power plant Africa",
+    "titre": "Énergie : la centrale solaire d'Amboukna achevée à 97 %, en phase d'essai",
+    "chapo": "Le ministre de l'Eau et de l'Énergie a visité la centrale solaire de 35 MW d'Amboukna, près de N'Djamena, dont les travaux sont exécutés à 97 % selon APA.",
+    "texte": [
+     "Le ministre tchadien de l'Eau et de l'Énergie a supervisé le chantier de la centrale solaire d'Amboukna, d'une capacité de 35 mégawatts, rapporte l'agence APA. Le taux d'exécution des travaux est estimé à 97 % et l'installation est actuellement en phase d'essai, en prélude à sa mise en service."
+    ],
+    "src": "APA news",
+    "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
    },
    {
     "id": "emploi-us",
@@ -2069,62 +2092,6 @@
     ],
     "src": "Tchadinfos",
     "url": "https://tchadinfos.com/2026/12/04/lex-hotel-hilton-revient-officiellement-dans-le-giron-de-letat-tchadien/"
-   },
-   {
-    "id": "tchad-monaco",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "Paris, France",
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "img": "diplomatie",
-    "photo": "Monaco Prince Palace",
-    "titre": "Le Tchad et la principauté de Monaco établissent des relations diplomatiques",
-    "chapo": "L'accord a été officialisé jeudi 3 décembre à Paris, selon Tchadinfos.",
-    "texte": [
-     "Le Tchad et la principauté de Monaco ont officiellement établi, le jeudi 3 décembre 2026 à Paris, des relations diplomatiques, rapporte Tchadinfos dans un article publié vendredi."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/04/le-tchad-et-la-principaute-de-monaco-etablissent-des-relations-diplomatiques/"
-   },
-   {
-    "id": "tchad-cost",
-    "cat": "Sport",
-    "pays": "Tchad",
-    "zone": "Afrique centrale",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "football",
-    "photo": "Chad Olympic team flag",
-    "titre": "Le Comité olympique tchadien fait le bilan et prépare les Jeux de 2028",
-    "chapo": "Le COST a tenu ce vendredi son assemblée générale ordinaire pour évaluer l'action sportive.",
-    "texte": [
-     "Le Comité olympique et sportif tchadien (COST) a tenu, ce vendredi 4 décembre 2026, son assemblée générale ordinaire. Ses membres ont évalué l'action sportive menée et préparé la participation du Tchad aux Jeux olympiques de 2028 à Los Angeles, selon Tchadinfos."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/04/le-cost-reunit-ses-membres-pour-evaluer-laction-sportive-et-preparer-les-jeux-olympiques-de-2028/"
-   },
-   {
-    "id": "tchad-fonction-publique",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "route",
-    "photo": "University of N'Djamena",
-    "titre": "Tchad : 6 265 jeunes diplômés à recruter en 2027, les pharmaciens réclament un processus transparent",
-    "chapo": "Le recrutement passera surtout par des concours organisés par province ; les jeunes oscillent entre espoir et méfiance.",
-    "texte": [
-     "Le gouvernement tchadien prévoit de recruter 6 265 jeunes diplômés dans la fonction publique en 2027, principalement par des concours organisés par province, selon Tchadinfos.",
-     "Le Collectif des pharmaciens plaide pour un processus « équitable et transparent », tandis que de nombreux jeunes candidats disent leur espoir mais aussi leur méfiance."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
    }
   ],
   "videos": [
@@ -2406,6 +2373,52 @@
      ]
     },
     {
+     "comp": "Serie A",
+     "date": "Samedi 5 décembre",
+     "src": "Livescore",
+     "url": "https://www.livescore.com/en/football/italy/serie-a/",
+     "matchs": [
+      [
+       "Frosinone",
+       4,
+       4,
+       "Inter"
+      ],
+      [
+       "Monza",
+       2,
+       0,
+       "Como"
+      ]
+     ]
+    },
+    {
+     "comp": "LaLiga",
+     "date": "Samedi 5 décembre",
+     "src": "Livescore",
+     "url": "https://www.livescore.com/en/football/spain/laliga/",
+     "matchs": [
+      [
+       "Villarreal",
+       3,
+       1,
+       "Real Sociedad"
+      ],
+      [
+       "Rayo Vallecano",
+       2,
+       1,
+       "Levante"
+      ],
+      [
+       "Racing Santander",
+       1,
+       2,
+       "Deportivo La Corogne"
+      ]
+     ]
+    },
+    {
      "comp": "NBA Cup, quarts de finale",
      "date": "Nuit du 4 au 5 décembre",
      "basket": true,
@@ -2423,20 +2436,6 @@
        122,
        129,
        "San Antonio Spurs"
-      ]
-     ]
-    },
-    {
-     "comp": "Ligue 1, 13e journée",
-     "date": "Vendredi 4 décembre",
-     "src": "Foot Mercato",
-     "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain",
-     "matchs": [
-      [
-       "Toulouse",
-       0,
-       2,
-       "Paris SG"
       ]
      ]
     }
@@ -2472,7 +2471,7 @@
     },
     {
      "titre": "Formule 1, pilotes",
-     "note": "Avant le GP d'Abu Dhabi. 2e place : non précisée par nos sources.",
+     "note": "Avant la course d'Abou Dhabi (dim. 6 déc.) ; Hadjar en pole. 2e place : non précisée par nos sources.",
      "src": "ESPN",
      "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
      "cols": [
@@ -2669,7 +2668,7 @@
     {
      "date": "Dim. 6 déc.",
      "comp": "Formule 1",
-     "affiche": "Grand Prix d'Abu Dhabi : la course"
+     "affiche": "Grand Prix d'Abou Dhabi : la course (Hadjar en pole)"
     },
     {
      "date": "Dim. 6 déc.",
@@ -2685,6 +2684,14 @@
    ]
   },
   "direct": [
+   {
+    "t": "2026-12-05T17:00Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Gambie : le dépouillement a commencé dans chaque bureau dès la fermeture ; les résultats doivent remonter aux centres de collecte avant la proclamation officielle par l'IEC, attendue dimanche.",
+    "article": "gambie",
+    "src": "France 24",
+    "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term"
+   },
    {
     "t": "2026-12-05T17:00Z",
     "cat": "Afrique de l'Ouest",
@@ -2716,6 +2723,14 @@
     "article": "gambie",
     "src": "France 24",
     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+   },
+   {
+    "t": "2026-12-05T15:00Z",
+    "cat": "Sport",
+    "texte": "F1, GP d'Abou Dhabi : Isack Hadjar (Red Bull) signe sa première pole en 1 min 23 s 956, devant Antonelli et Russell ; Verstappen 4e.",
+    "article": "f1-abu-dhabi-pole-hadjar",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
    },
    {
     "t": "2026-12-05T14:25Z",
@@ -2865,7 +2880,6 @@
     "t": "2026-12-04T21:35Z",
     "cat": "Sport",
     "texte": "Ligue 1, coup de sifflet final au Stadium : le PSG bat Toulouse 2-0 (McKenzie c.s.c. 15e, Torres 30e) et termine à dix après une expulsion en seconde période.",
-    "article": "toulouse-psg",
     "src": "Foot Mercato",
     "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
    },
@@ -2884,22 +2898,6 @@
     "article": "emploi-us",
     "src": "CNBC / Reuters",
     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
-   },
-   {
-    "t": "2026-12-04T20:32Z",
-    "cat": "Sport",
-    "texte": "Ligue 1, mi-temps à Toulouse : le PSG mène 2-0 avec 70 % de possession.",
-    "article": "toulouse-psg",
-    "src": "Vavel",
-    "url": "https://www.vavel.com/en-us/soccer/2026/12/04/1282047-toulouse-vs-psg-live-score-ligue-1.html"
-   },
-   {
-    "t": "2026-12-04T20:15Z",
-    "cat": "Sport",
-    "texte": "Ligue 1 : Ferran Torres double la mise pour le PSG à Toulouse (30e), servi après une action de Mika Godts et Nuno Mendes. 0-2.",
-    "article": "toulouse-psg",
-    "src": "Ouest-France",
-    "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
    }
   ]
  }

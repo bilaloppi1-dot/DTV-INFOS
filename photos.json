@@ -8,6 +8,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"bundesliga-j13": {
+"f": "photos/bundesliga-j13.jpg",
+"q": "BayArena Leverkusen",
+"titre": "File:Bayarena Leverkusen 2020.jpg",
+"auteur": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
+},
 "pl-villa-palace": {
 "f": "photos/pl-villa-palace.jpg",
 "q": "Villa Park stadium Birmingham",
@@ -251,15 +260,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Khi_Solar_One,_50_megawatt_solar_power_tower.jpg"
 },
-"emploi-us": {
-"f": "photos/emploi-us.jpg",
-"q": "Bureau of Labor Statistics building Washington",
-"titre": "File:Vista de Seattle, Washington, Estados Unidos, 2017-09-02, DD 07-08 HDR.jpg",
-"auteur": "Diego Delso",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
-},
 "tchad-farcha-saisies": {
 "f": "photos/tchad-farcha-saisies.jpg",
 "q": "N'Djamena Chad police",
@@ -340,33 +340,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
-},
-"v:v18a": {
-"f": "photos/v-v18a.jpg",
-"q": "Bureau of Labor Statistics building Washington",
-"titre": "File:Washington Dulles International Airport at Dusk.jpg",
-"auteur": "Joe Ravi (Shutterstock iStock Dreamstime)",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg"
-},
-"v:v18b": {
-"f": "photos/v-v18b.jpg",
-"q": "Marriner S. Eccles Federal Reserve Board Building",
-"titre": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
-"auteur": "AgnosticPreachersKid",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
-},
-"v:v18c": {
-"f": "photos/v-v18c.jpg",
-"q": "New York Stock Exchange facade",
-"titre": "File:New York City (New York, USA), Wall Street -- 2012 -- 6614.jpg",
-"auteur": "Dietmar Rabich",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
 },
 "v:tchad-douanes-1": {
 "f": "photos/v-tchad-douanes-1.jpg",
@@ -449,40 +422,40 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
 },
-"tchad-fonction-publique": {
-"f": "photos/tchad-fonction-publique.jpg",
-"q": "University of N'Djamena",
-"titre": "File:(Barcelona) Nu Femení - Ramon Casas - Museu Nacional d'Art de Catalunya.jpg",
-"auteur": "Didier Descouens",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Nu_Femen%C3%AD_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg"
+"v:v18c": {
+"f": "photos/v-v18c.jpg",
+"q": "New York Stock Exchange facade",
+"titre": "File:New York City (New York, USA), Wall Street -- 2012 -- 6614.jpg",
+"auteur": "Dietmar Rabich",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
 },
-"tchad-monaco": {
-"f": "photos/tchad-monaco.jpg",
-"q": "Monaco Prince Palace",
-"titre": "File:Princely Palace of Monaco.JPG",
-"auteur": "Niels Mickers",
-"licence": "CC BY 3.0 nl",
-"licUrl": "https://creativecommons.org/licenses/by/3.0/nl/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Princely_Palace_of_Monaco.JPG"
+"emploi-us": {
+"f": "photos/emploi-us.jpg",
+"q": "Bureau of Labor Statistics building Washington",
+"titre": "File:Vista de Seattle, Washington, Estados Unidos, 2017-09-02, DD 07-08 HDR.jpg",
+"auteur": "Diego Delso",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
 },
-"tchad-cost": {
-"f": "photos/tchad-cost.jpg",
-"q": "Chad Olympic team flag",
-"titre": "File:ShesaidTchad.jpg",
-"auteur": "Korom10",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:ShesaidTchad.jpg"
-},
-"toulouse-psg": {
-"f": "photos/toulouse-psg.jpg",
-"q": "Stadium de Toulouse",
-"titre": "File:StadiumToulouse3.JPG",
-"auteur": "Luc-Éric Manneville Lucio fr",
+"v:v18a": {
+"f": "photos/v-v18a.jpg",
+"q": "Bureau of Labor Statistics building Washington",
+"titre": "File:Washington Dulles International Airport at Dusk.jpg",
+"auteur": "Joe Ravi (Shutterstock iStock Dreamstime)",
 "licence": "CC BY-SA 3.0",
-"licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG"
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg"
+},
+"v:v18b": {
+"f": "photos/v-v18b.jpg",
+"q": "Marriner S. Eccles Federal Reserve Board Building",
+"titre": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
+"auteur": "AgnosticPreachersKid",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
 }
 }
