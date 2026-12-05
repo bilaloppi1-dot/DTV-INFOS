@@ -116,24 +116,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 },
-"ghana-cyberattaque": {
-"f": "photos/ghana-cyberattaque.jpg",
-"q": "Bank of Ghana Accra",
-"titre": "File:Bank of Ghana High Street.jpg",
-"auteur": "Natsubee",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Bank_of_Ghana_High_Street.jpg"
-},
-"accra-reset": {
-"f": "photos/accra-reset.jpg",
-"q": "John Mahama",
-"titre": "File:President John Dramani Mahama at Aliu Mahama funeral.jpg",
-"auteur": "U.S. Embassy Ghana",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:President_John_Dramani_Mahama_at_Aliu_Mahama_funeral.jpg"
-},
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
 "q": "Am Timan Chad",
@@ -269,6 +251,33 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
 },
+"v:v19a": {
+"f": "photos/v-v19a.jpg",
+"q": "Adama Barrow",
+"titre": "File:52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow President of the Republic of The Gambia Saturday 18th February 2017.jpg",
+"auteur": "Chrisroberts-192",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:52nd_Independence_Anniversary_Celebrations_and_Inauguration_of_His_Excellency_Mr._Adama_Barrow_President_of_the_Republic_of_The_Gambia_Saturday_18th_February_2017.jpg"
+},
+"v:v19b": {
+"f": "photos/v-v19b.jpg",
+"q": "Ousainou Darboe",
+"titre": "File:Ilham Aliyev and Ousainou Darboe, 2018.jpg",
+"auteur": "Auteur inconnu",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_and_Ousainou_Darboe,_2018.jpg"
+},
+"v:v19c": {
+"f": "photos/v-v19c.jpg",
+"q": "Gambia election marble ballot drum",
+"titre": "File:Gambia banjul arch22.JPG",
+"auteur": "Atamari",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gambia_banjul_arch22.JPG"
+},
 "v:v18a": {
 "f": "photos/v-v18a.jpg",
 "q": "Bureau of Labor Statistics building Washington",
@@ -377,6 +386,15 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
+"ghana-cyberattaque": {
+"f": "photos/ghana-cyberattaque.jpg",
+"q": "Bank of Ghana Accra",
+"titre": "File:Bank of Ghana High Street.jpg",
+"auteur": "Natsubee",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bank_of_Ghana_High_Street.jpg"
+},
 "v:v14a": {
 "f": "photos/v-v14a.jpg",
 "q": "Bank of Ghana Accra",
@@ -385,15 +403,6 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:GCB,_Accra_Street.jpg"
-},
-"v:v14b": {
-"f": "photos/v-v14b.jpg",
-"q": "Ghana mobile money kiosk",
-"titre": "File:Ghanaian Mobile Money Kiosk.jpg",
-"auteur": "Fanti Salms",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Mobile_Money_Kiosk.jpg"
 },
 "v:v14c": {
 "f": "photos/v-v14c.jpg",
@@ -404,22 +413,22 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
 },
-"nba-heat": {
-"f": "photos/nba-heat.jpg",
-"q": "Kaseya Center Miami",
-"titre": "File:Kaseya Center Downtown Miami FL, 5 April 2024.jpg",
-"auteur": "Phillip Pessar",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Kaseya_Center_Downtown_Miami_FL,_5_April_2024.jpg"
-},
-"nigeria-borno": {
-"f": "photos/nigeria-borno.jpg",
-"q": "Maiduguri Borno State",
-"titre": "File:Maiduguri City Gate Borno State Nigeria.jpg",
-"auteur": "Ifeatu Nnaobi",
+"v:v14b": {
+"f": "photos/v-v14b.jpg",
+"q": "Ghana mobile money kiosk",
+"titre": "File:Ghanaian Mobile Money Kiosk.jpg",
+"auteur": "Fanti Salms",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Maiduguri_City_Gate_Borno_State_Nigeria.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Mobile_Money_Kiosk.jpg"
+},
+"accra-reset": {
+"f": "photos/accra-reset.jpg",
+"q": "John Mahama",
+"titre": "File:President John Dramani Mahama at Aliu Mahama funeral.jpg",
+"auteur": "U.S. Embassy Ghana",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:President_John_Dramani_Mahama_at_Aliu_Mahama_funeral.jpg"
 }
 }
