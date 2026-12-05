@@ -35,6 +35,42 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Enroute_Kome_to_N%27Djamena_(10665391945).jpg"
 },
+"chine-tunnel-fujian": {
+"f": "photos/chine-tunnel-fujian.jpg",
+"q": "Fujian expressway tunnel",
+"titre": "File:Chieng-seng-gio1.jpg",
+"auteur": "LuHungnguong",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chieng-seng-gio1.jpg"
+},
+"rdc-ebola-oicha": {
+"f": "photos/rdc-ebola-oicha.jpg",
+"q": "Ebola treatment centre Congo",
+"titre": "File:SECRETARY-GENERAL’S VISIT TO THE DEMOCRATIC REPUBLIC OF THE CONGO (48710353961).jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:SECRETARY-GENERAL%E2%80%99S_VISIT_TO_THE_DEMOCRATIC_REPUBLIC_OF_THE_CONGO_(48710353961).jpg"
+},
+"rdc-lac-albert": {
+"f": "photos/rdc-lac-albert.jpg",
+"q": "Lake Albert Congo boats",
+"titre": "File:Des pirogues sur la plage du Lac Albert.jpg",
+"auteur": "Alfani Franck",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Des_pirogues_sur_la_plage_du_Lac_Albert.jpg"
+},
+"nigeria-plateau": {
+"f": "photos/nigeria-plateau.jpg",
+"q": "Jos Plateau Nigeria",
+"titre": "File:Sunrise over Jos Plateau 02.jpg",
+"auteur": "Shadygaz",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -88,15 +124,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg"
-},
-"rdc-kalehe": {
-"f": "photos/rdc-kalehe.jpg",
-"q": "Kalehe South Kivu",
-"titre": "File:Kalehe floods 2023 A07I7369 (52905650882).jpg",
-"auteur": "MONUSCO Photos",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
 },
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
@@ -376,5 +403,14 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
+},
+"rdc-kalehe": {
+"f": "photos/rdc-kalehe.jpg",
+"q": "Kalehe South Kivu",
+"titre": "File:Kalehe floods 2023 A07I7369 (52905650882).jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
 }
 }

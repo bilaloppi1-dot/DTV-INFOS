@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 11 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 12 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -55,9 +55,10 @@
    "lon": -16.58,
    "img": "diplomatie",
    "titre": "Gambie : le vote se poursuit, Adama Barrow brigue un troisième mandat",
-   "chapo": "Le vote a commencé ce samedi à 8 h (UTC) et doit s'achever à 17 h pour plus de 1,1 million d'électeurs inscrits ; selon Reuters, la commission électorale devrait annoncer les résultats dimanche soir.",
+   "chapo": "Le vote se poursuit jusqu'à 17 h (UTC) pour plus de 1,1 million d'électeurs inscrits ; observateurs de l'Union européenne et de la CEDEAO sont déployés et les résultats sont attendus dimanche soir, selon Reuters.",
    "texte": [
     "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
+    "L'Union européenne et la CEDEAO ont dépêché des observateurs ; la CEDEAO a décrit un climat électoral relativement apaisé, rapporte Reuters, tandis que des observateurs redoutent que certains bastions du NPP de Barrow et de l'UDP de Darboe ne contestent les résultats.",
     "Sur place, un correspondant d'Al Jazeera rapporte que le nombre de votants semble « bien » plus élevé qu'il y a cinq ans. La commission électorale fait état de plus de 1,1 million d'inscrits et de plus de 1 700 bureaux de vote ; le candidat qui obtient le plus de voix l'emporte, même sans majorité absolue. La participation de 2021 avait atteint 89 %.",
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats. Lors de la présidentielle de 2021, il avait été réélu avec 53,2 % des voix, devant Ousainou Darboe (27,7 %) et Mama Kandeh (12,3 %), selon les chiffres de la commission électorale.",
     "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires (sept candidats au total), dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
@@ -127,6 +128,81 @@
    "url": "https://tchadinfos.com/2026/12/05/regulation-des-medias-halime-assadya-ali-prend-la-presidence-du-riarc-pour-deux-ans/"
   },
   {
+   "id": "chine-tunnel-fujian",
+   "cat": "Monde",
+   "lieu": "Ningde, Fujian, Chine",
+   "lat": 27.33,
+   "lon": 120.21,
+   "img": "route",
+   "photo": "Fujian expressway tunnel",
+   "titre": "Chine : 26 morts dans l'incendie d'un camion dans un tunnel autoroutier du Fujian",
+   "chapo": "Un semi-remorque a pris feu vers minuit dans le tunnel de Jikeng, sur l'autoroute Shenyang-Haikou, piégeant véhicules et passagers ; c'est l'incendie de tunnel routier le plus meurtrier depuis 1999, selon CBS News.",
+   "texte": [
+    "Selon la télévision d'État CCTV, un poids lourd semi-remorque s'est embrasé tard dans la nuit de vendredi à samedi dans le tunnel de Jikeng, à Fuding (ville de Ningde, province du Fujian). Vingt-deux personnes sont mortes sur place et quatre autres à l'hôpital ; dix blessés sont soignés, surtout pour des intoxications aux fumées. Xinhua avait d'abord fait état de 22 morts.",
+    "Selon Reuters, la plupart des victimes se trouvaient à bord d'un autocar et le chauffeur du camion a été placé en détention. Les premières constatations de CCTV évoquent les pneus de la remorque. L'incendie a été éteint et le comité de sécurité au travail du Conseil des affaires d'État supervise l'enquête."
+   ],
+   "src": "Reuters / CCTV / CBS News",
+   "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+   "date": "2026-12-05T00:00Z"
+  },
+  {
+   "id": "rdc-ebola-oicha",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "lieu": "Oïcha, Nord-Kivu, RD Congo",
+   "lat": 0.7,
+   "lon": 29.52,
+   "img": "sante",
+   "photo": "Ebola treatment centre Congo",
+   "titre": "RD Congo : huit nouveaux guéris d'Ebola à Oïcha, 58 au total",
+   "chapo": "La zone de santé d'Oïcha, dans le territoire de Beni, compte désormais 58 guérisons sur 200 cas confirmés, dont 86 décès, rapporte Radio Okapi.",
+   "texte": [
+    "Huit nouveaux patients atteints de la maladie à virus Ebola sont sortis guéris dans la zone de santé d'Oïcha (Nord-Kivu), portant le nombre de guérisons à 58, selon Radio Okapi. La zone a enregistré 200 cas confirmés, dont 86 décès.",
+    "Dans la même région de Beni, la Brigade d'intervention de la MONUSCO annonce un renforcement de son dispositif dans plusieurs zones de l'ouest du territoire face aux attaques des ADF, selon la radio onusienne."
+   ],
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/2026/12/05/actualite/sante/beni-huit-nouveaux-patients-gueris-debola-oicha-le-bilan-passe-58",
+   "date": "2026-12-05T00:00Z"
+  },
+  {
+   "id": "rdc-lac-albert",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "lieu": "Lac Albert, Ituri, RD Congo",
+   "lat": 1.7,
+   "lon": 30.9,
+   "img": "pirogue",
+   "photo": "Lake Albert Congo boats",
+   "titre": "Ituri : plus de 40 passagers rescapés d'un naufrage sur le lac Albert",
+   "chapo": "Une pirogue a sombré dans la nuit du 3 au 4 décembre près du village de Bukuku ; aucun mort n'est signalé, mais les marchandises ont été perdues, selon Radio Okapi.",
+   "texte": [
+    "Plus de 40 passagers ont échappé à la mort lors du naufrage d'une pirogue sur le lac Albert, près de Bukuku, en Ituri, dans la nuit du 3 au 4 décembre, rapporte Radio Okapi. La pirogue et sa cargaison ont été perdues.",
+    "Selon la société civile locale citée par la radio, de violents vents ont aussi causé d'importants dégâts matériels dans plusieurs localités riveraines du lac."
+   ],
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/2026/12/05/actualite/societe/plus-de-40-passagers-echappent-la-mort-lors-dun-naufrage-sur-le-lac",
+   "date": "2026-12-05T00:00Z"
+  },
+  {
+   "id": "nigeria-plateau",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Nigeria",
+   "lieu": "Bokkos, Plateau, Nigeria",
+   "lat": 9.3,
+   "lon": 8.99,
+   "img": "refugies",
+   "photo": "Jos Plateau Nigeria",
+   "titre": "Nigeria : plus de 40 morts dans des attaques dans l'État du Plateau, selon des habitants",
+   "chapo": "Des hommes armés ont tué plus de 40 personnes et incendié plus de 1 000 habitations vendredi dans les districts de Barkin Ladi et Bokkos, selon des habitants cités par le quotidien Punch ; le bilan reste à confirmer.",
+   "texte": [
+    "Selon des habitants cités par Punch et repris par Afreeque, des assaillants armés ont attaqué vendredi plusieurs localités des zones de Barkin Ladi et Bokkos, dans l'État du Plateau, au centre du Nigeria. Au moins 30 victimes ont été recensées dans la seule localité d'Exland et plusieurs personnes sont portées disparues.",
+    "Ces chiffres n'ont pas été confirmés par les autorités. L'État du Plateau est régulièrement le théâtre de violences meurtrières entre communautés et d'attaques de groupes armés."
+   ],
+   "src": "Punch / Afreeque",
+   "url": "https://afreeque.com/en/news/attacks-in-nigeria-s-plateau-state-kill-40-burn-1-000-homes",
+   "date": "2026-12-05T00:00Z"
+  },
+  {
    "id": "toulouse-psg",
    "cat": "Sport",
    "lieu": "Toulouse, France",
@@ -162,6 +238,25 @@
    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
    "photo": "Bureau of Labor Statistics building Washington",
    "date": "2026-12-04T21:05Z"
+  },
+  {
+   "id": "tunisie-chebba",
+   "cat": "Afrique",
+   "pays": "Tunisie",
+   "lieu": "Chebba, Mahdia, Tunisie",
+   "lat": 35.24,
+   "lon": 11.11,
+   "img": "pirogue",
+   "photo": "Mahdia Tunisia coast",
+   "titre": "Tunisie : 23 migrants morts dans un naufrage au large de Chebba",
+   "chapo": "Les garde-côtes ont repêché 23 corps, dont ceux de quatre enfants, tous originaires d'Afrique subsaharienne ; 14 personnes ont été secourues selon le parquet de Mahdia, 15 selon Reuters.",
+   "texte": [
+    "L'embarcation, qui tentait de rejoindre l'Italie, a fait naufrage vendredi 4 décembre au large de Chebba, dans le gouvernorat de Mahdia. « Parmi les 23 victimes originaires d'Afrique subsaharienne, on compte quatre enfants », a indiqué Walid Chatbri, porte-parole du parquet de Mahdia. Le premier bilan faisait état de six corps avant d'être relevé dans la soirée.",
+    "Les recherches de disparus se poursuivaient. Les côtes orientales de la Tunisie, entre Sfax et Mahdia, sont un point de départ fréquent vers l'île italienne de Lampedusa."
+   ],
+   "src": "Kapitalis / Reuters / Madar",
+   "url": "https://kapitalis.com/tunisie/2026/12/04/drame-au-large-de-chebba-plusieurs-migrants-perissent-dans-un-naufrage/",
+   "date": "2026-12-04T20:00Z"
   },
   {
    "id": "mondial-u17",
@@ -236,25 +331,6 @@
    ],
    "src": "allAfrica / Radio Okapi",
    "url": "https://www.radiookapi.net/2026/12/04/emissions/regard-sur-lactualite-de-la-semaine/qui-sont-les-gagnants-et-les-perdants-une"
-  },
-  {
-   "id": "rdc-kalehe",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-04T12:00Z",
-   "lieu": "Kalehe, Sud-Kivu, RD Congo",
-   "lat": -2.1,
-   "lon": 28.9,
-   "img": "helico",
-   "photo": "Kalehe South Kivu",
-   "titre": "RD Congo : nouveaux affrontements entre le FRN et les FARDC à Kalehe, au moins six civils tués",
-   "chapo": "Des combats opposent le FRN aux FARDC, appuyées par les Wazalendo, dans le groupement de Bitale, au Sud-Kivu, selon la société civile locale.",
-   "texte": [
-    "De nouveaux affrontements ont opposé vendredi 4 décembre le FRN aux Forces armées de la RDC (FARDC), appuyées par les miliciens Wazalendo, dans le groupement de Bitale, en territoire de Kalehe (Sud-Kivu), rapporte allAfrica.",
-    "Selon la société civile locale, au moins six civils ont été tués au cours de ces combats. Dans l'Ituri voisin, la MONUSCO dit renforcer ses patrouilles autour de Komanda face à la menace persistante des ADF."
-   ],
-   "src": "allAfrica / Radio Okapi",
-   "url": "https://fr.allafrica.com/stories/202612040502.html"
   },
   {
    "id": "tchad-am-timan",
@@ -706,6 +782,12 @@
  ],
  "journaux": [
   {
+   "titre": "Latest news bulletin, 5 décembre 2026 (midi)",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday",
+   "img": "studio"
+  },
+  {
    "titre": "Latest news bulletin, 5 décembre 2026 (matin)",
    "chaine": "Euronews",
    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning",
@@ -1067,6 +1149,14 @@
   {
    "t": "2026-12-05T08:01Z",
    "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : le vote se poursuit ; l'UE et la CEDEAO ont déployé des observateurs, la CEDEAO décrivant un climat relativement apaisé. Résultats attendus dimanche soir.",
+   "article": "gambie",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+  },
+  {
+   "t": "2026-12-05T08:01Z",
+   "cat": "Afrique de l'Ouest",
    "texte": "Gambie : selon un correspondant d'Al Jazeera, le nombre de votants semble bien plus élevé qu'il y a cinq ans. Plus de 1,1 million d'inscrits et plus de 1 700 bureaux de vote.",
    "article": "gambie",
    "src": "Al Jazeera",
@@ -1087,6 +1177,38 @@
    "article": "nba-cup-quarts",
    "src": "NBA.com",
    "url": "https://www.nba.com/game/0022601203-spurs-vs-mavericks-dallas-tx-12-04-2026"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Monde",
+   "texte": "Chine : le bilan de l'incendie du tunnel de Jikeng (Fujian) atteint 26 morts et 10 blessés, selon CCTV ; le chauffeur du camion a été placé en détention, selon Reuters.",
+   "article": "chine-tunnel-fujian",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Afrique centrale",
+   "texte": "RD Congo : huit nouveaux guéris d'Ebola à Oïcha (Beni), 58 au total sur 200 cas confirmés, dont 86 décès.",
+   "article": "rdc-ebola-oicha",
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/2026/12/05/actualite/sante/beni-huit-nouveaux-patients-gueris-debola-oicha-le-bilan-passe-58"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Ituri : plus de 40 passagers rescapés du naufrage d'une pirogue sur le lac Albert, près de Bukuku.",
+   "article": "rdc-lac-albert",
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/2026/12/05/actualite/societe/plus-de-40-passagers-echappent-la-mort-lors-dun-naufrage-sur-le-lac"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Nigeria : plus de 40 morts et plus de 1 000 maisons incendiées dans des attaques à Barkin Ladi et Bokkos (Plateau), selon des habitants cités par Punch ; bilan non confirmé.",
+   "article": "nigeria-plateau",
+   "src": "Afreeque",
+   "url": "https://afreeque.com/en/news/attacks-in-nigeria-s-plateau-state-kill-40-burn-1-000-homes"
   },
   {
    "t": "2026-12-05T00:00Z",
@@ -1135,6 +1257,14 @@
    "article": "toulouse-psg",
    "src": "Ouest-France",
    "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
+  },
+  {
+   "t": "2026-12-04T20:00Z",
+   "cat": "Afrique",
+   "texte": "Tunisie : le bilan du naufrage au large de Chebba est porté à 23 morts, dont quatre enfants ; 14 rescapés selon le parquet de Mahdia.",
+   "article": "tunisie-chebba",
+   "src": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/04/drame-au-large-de-chebba-plusieurs-migrants-perissent-dans-un-naufrage/"
   },
   {
    "t": "2026-12-04T20:00Z",
@@ -1272,10 +1402,10 @@
    "url": "https://fr.apanews.net/burkina-faso/burkina-lex-ministre-lionel-bilgo-relaxe/"
   }
  ],
- "heure": "2026-12-05T11:00Z",
+ "heure": "2026-12-05T12:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 10 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 11 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1329,17 +1459,18 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : les bureaux de vote ont ouvert, Adama Barrow brigue un troisième mandat",
+    "titre": "Gambie : le vote se poursuit, Adama Barrow brigue un troisième mandat",
     "chapo": "Le vote a commencé ce samedi à 8 h (UTC) et doit s'achever à 17 h pour plus de 1,1 million d'électeurs inscrits ; selon Reuters, la commission électorale devrait annoncer les résultats dimanche soir.",
     "texte": [
      "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
+     "Sur place, un correspondant d'Al Jazeera rapporte que le nombre de votants semble « bien » plus élevé qu'il y a cinq ans. La commission électorale fait état de plus de 1,1 million d'inscrits et de plus de 1 700 bureaux de vote ; le candidat qui obtient le plus de voix l'emporte, même sans majorité absolue. La participation de 2021 avait atteint 89 %.",
      "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats. Lors de la présidentielle de 2021, il avait été réélu avec 53,2 % des voix, devant Ousainou Darboe (27,7 %) et Mama Kandeh (12,3 %), selon les chiffres de la commission électorale.",
      "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires (sept candidats au total), dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
      "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels.",
      "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays."
     ],
-    "src": "Reuters / AP / Yahoo News / France 24 / The Rio Times",
-    "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html",
+    "src": "Reuters / AP / Al Jazeera / France 24",
+    "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T08:01Z",
     "une": true
@@ -1380,6 +1511,25 @@
     "url": "https://www.aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
     "photo": "Strait of Hormuz",
     "date": "2026-12-05T00:00Z"
+   },
+   {
+    "id": "tchad-circaf-maison-presse",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "diplomatie",
+    "photo": "N'Djamena Chad",
+    "titre": "Régulation des médias : la Tchadienne Halimé Assadya Ali prend la présidence du RIARC pour deux ans",
+    "chapo": "La présidente de la HAMA succède à l'Ivoirien Pascal Brou Aka à la tête du Réseau des instances africaines de régulation de la communication, lors des rencontres organisées à N'Djamena.",
+    "texte": [
+     "La passation de pouvoir a eu lieu vendredi 4 décembre à N'Djamena, rapporte Tchadinfos : Halimé Assadya Ali, présidente de la Haute autorité des médias et de l'audiovisuel (HAMA), succède à Pascal Brou Aka à la présidence du Réseau des instances africaines de régulation de la communication (RIARC), pour un mandat de deux ans. Créé en 1998 à Libreville, le RIARC regroupe 37 instances de régulation africaines.",
+     "Cette passation s'est déroulée en marge de la 12e Conférence des instances de régulation de la communication d'Afrique (CIRCAF) et du 2e forum REFRAM/RIARC, organisés par la HAMA dans la capitale tchadienne. Selon Alwihda Info, la première pierre de la future Maison de la presse du Tchad doit être posée ce samedi 5 décembre à Gassi, en clôture de ces rencontres ; la tenue de la cérémonie n'était pas encore confirmée au moment de cette édition."
+    ],
+    "src": "Tchadinfos / Alwihda Info",
+    "url": "https://tchadinfos.com/2026/12/05/regulation-des-medias-halime-assadya-ali-prend-la-presidence-du-riarc-pour-deux-ans/"
    },
    {
     "id": "toulouse-psg",
@@ -1810,25 +1960,6 @@
     ],
     "src": "Alwihda Info",
     "url": "https://www.alwihdainfo.com/tchad-le-ministre-des-finances-denonce-les-abus-lies-aux-departs-en-formation-des-fonctionnaires/"
-   },
-   {
-    "id": "tchad-circaf-maison-presse",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "diplomatie",
-    "photo": "N'Djamena Chad",
-    "titre": "N'Djamena accueille les régulateurs africains des médias, première pierre de la Maison de la presse attendue à Gassi",
-    "chapo": "La HAMA organise la 12e CIRCAF et le 2e forum REFRAM/RIARC ; la première pierre de la future Maison de la presse doit être posée ce samedi 5 décembre, selon Alwihda Info.",
-    "texte": [
-     "N'Djamena abrite la 12e Conférence des instances de régulation de la communication d'Afrique (CIRCAF) et le 2e forum REFRAM/RIARC, organisés par la Haute autorité des médias et de l'audiovisuel (HAMA). Alwihda Info situe ces rencontres du 2 au 5 décembre, Tchadinfos du 2 au 4 décembre.",
-     "Selon Alwihda Info, la première pierre de la future Maison de la presse du Tchad doit être posée le 5 décembre à Gassi, dans le 7e arrondissement de N'Djamena, en clôture de ces rencontres. Le déroulement de la cérémonie n'était pas encore confirmé au moment de cette édition."
-    ],
-    "src": "Alwihda Info / Tchadinfos",
-    "url": "https://www.alwihdainfo.com/ndjamena-hote-de-la-regulation-des-medias-africains-en-2026/"
    }
   ],
   "videos": [
@@ -2341,6 +2472,14 @@
    {
     "t": "2026-12-05T08:01Z",
     "cat": "Afrique de l'Ouest",
+    "texte": "Gambie : selon un correspondant d'Al Jazeera, le nombre de votants semble bien plus élevé qu'il y a cinq ans. Plus de 1,1 million d'inscrits et plus de 1 700 bureaux de vote.",
+    "article": "gambie",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+   },
+   {
+    "t": "2026-12-05T08:01Z",
+    "cat": "Afrique de l'Ouest",
     "texte": "Gambie : les bureaux de vote ont ouvert à 8 h (UTC) pour l'élection présidentielle ; ils fermeront à 17 h. Adama Barrow brigue un troisième mandat face à six adversaires.",
     "article": "gambie",
     "src": "Yahoo News / Reuters",
@@ -2536,21 +2675,6 @@
     "article": "burkina-bilgo",
     "src": "APA News",
     "url": "https://fr.apanews.net/burkina-faso/burkina-lex-ministre-lionel-bilgo-relaxe/"
-   },
-   {
-    "t": "2026-12-04T10:42Z",
-    "cat": "Économie",
-    "texte": "Avant-Bourse à New York : les contrats à terme sur le Nasdaq 100 cèdent 1,9 %, le S&P 500 0,7 % et le Dow Jones 0,1 %, après l'article du WSJ sur les revenus d'OpenAI. Arm perd 6,8 % et Marvell 6,3 % en préouverture.",
-    "src": "Stocktwits / TradingView",
-    "url": "https://www.tradingview.com/news/stocktwits:e307ab1b6094b:0-stock-futures-slide-as-ai-fears-rattle-tech-nvda-s-amzn-in-focus-while-jobs-data-looms/"
-   },
-   {
-    "t": "2026-12-04T10:30Z",
-    "cat": "Sport",
-    "texte": "F1, Abu Dhabi : Max Verstappen (Red Bull) domine les premiers essais libres en 1 min 26 s 381, devant les Ferrari de Charles Leclerc et Lewis Hamilton ; Antonelli 6e.",
-    "article": "f1-abu-dhabi",
-    "src": "Sky Sports",
-    "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
    }
   ]
  }
