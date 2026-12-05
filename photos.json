@@ -8,6 +8,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"nba-cup-quarts": {
+"f": "photos/nba-cup-quarts.jpg",
+"q": "State Farm Arena Atlanta",
+"titre": "File:2013.01.26.110133 Philips Arena Atlanta Georgia.jpg",
+"auteur": "Hermann Luyken",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:2013.01.26.110133_Philips_Arena_Atlanta_Georgia.jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -106,15 +115,6 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:John_Kerry_%26_Olusegun_Obasanjo_2014.jpg"
-},
-"fed": {
-"f": "photos/fed.jpg",
-"q": "New York Stock Exchange",
-"titre": "File:New York Stock Exchange August 2017 02.jpg",
-"auteur": "Arild Vågen",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 },
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
@@ -251,6 +251,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
 },
+"tchad-finances-reformes": {
+"f": "photos/tchad-finances-reformes.jpg",
+"q": "Ministry of Finance N'Djamena Chad",
+"titre": "File:Shesaid Wikimedia Tchad.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
+},
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
 "q": "Adama Barrow",
@@ -386,49 +395,13 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
-"ghana-cyberattaque": {
-"f": "photos/ghana-cyberattaque.jpg",
-"q": "Bank of Ghana Accra",
-"titre": "File:Bank of Ghana High Street.jpg",
-"auteur": "Natsubee",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Bank_of_Ghana_High_Street.jpg"
-},
-"v:v14a": {
-"f": "photos/v-v14a.jpg",
-"q": "Bank of Ghana Accra",
-"titre": "File:GCB, Accra Street.jpg",
-"auteur": "jbdodane",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:GCB,_Accra_Street.jpg"
-},
-"v:v14c": {
-"f": "photos/v-v14c.jpg",
-"q": "Accra Ghana skyline",
-"titre": "File:Accra Skyline - Ghana.jpg",
-"auteur": "Synth85",
+"fed": {
+"f": "photos/fed.jpg",
+"q": "New York Stock Exchange",
+"titre": "File:New York Stock Exchange August 2017 02.jpg",
+"auteur": "Arild Vågen",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
-},
-"v:v14b": {
-"f": "photos/v-v14b.jpg",
-"q": "Ghana mobile money kiosk",
-"titre": "File:Ghanaian Mobile Money Kiosk.jpg",
-"auteur": "Fanti Salms",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Mobile_Money_Kiosk.jpg"
-},
-"accra-reset": {
-"f": "photos/accra-reset.jpg",
-"q": "John Mahama",
-"titre": "File:President John Dramani Mahama at Aliu Mahama funeral.jpg",
-"auteur": "U.S. Embassy Ghana",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:President_John_Dramani_Mahama_at_Aliu_Mahama_funeral.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 }
 }

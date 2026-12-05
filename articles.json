@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 6 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 7 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -67,6 +67,24 @@
    "photo": "Banjul Arch 22",
    "date": "2026-12-05T00:00Z",
    "une": true
+  },
+  {
+   "id": "nba-cup-quarts",
+   "cat": "Sport",
+   "date": "2026-12-05T03:00Z",
+   "lieu": "Atlanta, États-Unis",
+   "lat": 33.757,
+   "lon": -84.396,
+   "img": "basket",
+   "photo": "State Farm Arena Atlanta",
+   "titre": "NBA Cup : Atlanta et San Antonio filent en demi-finales",
+   "chapo": "Les Hawks ont battu les 76ers 107-98 et les Spurs se sont imposés 129-122 à Dallas, en quarts de finale de la NBA Cup, dans la nuit de vendredi à samedi.",
+   "texte": [
+    "À Atlanta, les Hawks sont revenus d'un retard de 13 points au troisième quart-temps pour battre Philadelphie 107-98. Aaron Wiggins a inscrit 18 points dans le dernier quart-temps ; LeBron James a terminé meilleur marqueur des 76ers avec 28 points.",
+    "À Dallas, les San Antonio Spurs ont battu les Mavericks 129-122 et rejoignent eux aussi le dernier carré de la NBA Cup, selon NBA.com."
+   ],
+   "src": "NBA.com / Fox Sports",
+   "url": "https://www.nba.com/game/phi-vs-atl-0022601202"
   },
   {
    "id": "toulouse-psg",
@@ -273,26 +291,6 @@
    "date": "2026-12-04T07:22Z"
   },
   {
-   "id": "fed",
-   "cat": "Économie",
-   "lieu": "New York, États-Unis",
-   "lat": 40.7,
-   "lon": -74.0,
-   "img": "bourse",
-   "titre": "Bitcoin au plus bas depuis deux ans, Wall Street termine en ordre dispersé",
-   "chapo": "La crainte pour le chiffrement fait plonger les cryptomonnaies ; le Dow Jones cède 0,20 %, le Nasdaq 100 gagne 0,89 %, porté par les puces et la cybersécurité.",
-   "texte": [
-    "Le bitcoin est tombé jeudi à son plus bas depuis deux ans, avec un plus bas en séance de 50 785 dollars avant de revenir vers 52 400 dollars. En cause : l'appel de la NSA, le 2 décembre, à accélérer le passage au chiffrement post-quantique, et la crainte que l'IA et l'informatique quantique affaiblissent un jour la cryptographie du bitcoin. Le Centre national de cybersécurité britannique et Coinbase estiment toutefois qu'il n'y a aucune menace immédiate.",
-    "Les agences américaines ont précisé que ces découvertes ne représentent pas une menace « immédiate et généralisée » et que l'avertissement vise les systèmes liés à la sécurité nationale, pas le bitcoin ni les autres cryptomonnaies. La baisse a été amplifiée par des ventes de grands détenteurs et le projet de Metaplanet de céder une partie de ses avoirs ; vendredi matin, le bitcoin s'échangeait vers 51 500 dollars (−2,7 %, CoinDesk), selon AP.",
-    "À la clôture, selon Reuters, le Dow Jones a cédé 0,20 % à 51 156,87 points, tandis que le S&P 500 a pris 0,06 % à 7 405,98 points et le Nasdaq 100 0,89 % à 27 611 points, avant les chiffres de l'emploi américain de novembre. AMD (+7,1 %) et Micron (+5,8 %) ont mené les puces ; Palo Alto Networks, Zscaler et CrowdStrike ont pris 14 % et Cloudflare 13 %. Strategy a chuté de 16 % et Coinbase de 10 %.",
-    "Le pétrole a reculé : le WTI a terminé à 84,36 dollars (−2,63 $) et le Brent à 92,94 dollars (−2,39 $), après une hausse des stocks américains de brut."
-   ],
-   "src": "Boursorama (Reuters) / Al Jazeera / BNN Bloomberg (AP)",
-   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
-   "photo": "New York Stock Exchange",
-   "date": "2026-12-04T06:48Z"
-  },
-  {
    "id": "tchad-am-timan",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -345,10 +343,11 @@
    "texte": [
     "Par décret du 2 décembre 2026, Neldji Ismael Kondol a été nommé directeur général des douanes du Tchad, avec Ousmane Mahamadine Kessou comme directeur général adjoint, selon Alwihda Info.",
     "Installé ce vendredi 4 décembre, le nouveau patron des douanes a présenté une feuille de route axée sur la rigueur et la performance, et s'est engagé à réformer l'administration douanière « sans complaisance ». Il en était jusqu'ici le directeur général adjoint et avait notamment pris part, à la mi-octobre, à un atelier sur le plan de modernisation des douanes.",
-    "Selon Tchadinfos, les recettes douanières atteignaient 305,997 milliards de FCFA au 3 décembre, pour un objectif annuel de 315,786 milliards de FCFA, et le nouveau directeur général a annoncé une lutte renforcée contre la fraude."
+    "Selon Tchadinfos, les recettes douanières atteignaient 305,997 milliards de FCFA au 3 décembre, pour un objectif annuel de 315,786 milliards de FCFA, et le nouveau directeur général a annoncé une lutte renforcée contre la fraude.",
+    "Lors de la passation, son prédécesseur, le général Ousman Brahim Djouma, a dressé le bilan de son action et lui a transmis trois dossiers prioritaires ; selon ce bilan, le taux de réalisation des recettes douanières de l'exercice 2026 atteignait 96,72 % au 3 décembre, rapporte Alwihda Info."
    ],
    "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-sengage-a-reformer-les-douanes-sans-complaisance/"
+   "url": "https://www.alwihdainfo.com/tchad-le-directeur-general-sortant-des-douanes-transmet-trois-dossiers-prioritaires-a-son-successeur/"
   },
   {
    "id": "tchad-hilton",
@@ -571,6 +570,25 @@
    ],
    "src": "Alwihda Info / APA News",
    "url": "https://www.alwihdainfo.com/depart-precipite-du-tchad-pour-lancien-directeur-de-cabinet-idriss-youssouf-boy/"
+  },
+  {
+   "id": "tchad-finances-reformes",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "finance",
+   "photo": "Ministry of Finance N'Djamena Chad",
+   "titre": "Tchad : le ministre des Finances dénonce les abus liés aux départs en formation et mise sur les virements électroniques",
+   "chapo": "Tahir Hamid Nguilin s'en prend aux départs en formation de fonctionnaires qui privent les services publics de personnel, et présente une réforme de l'approvisionnement des provinces.",
+   "texte": [
+    "Le ministre des Finances, Tahir Hamid Nguilin, a dénoncé les abus liés aux départs en formation de fonctionnaires, qui privent selon lui les services publics de personnel, rapporte Alwihda Info.",
+    "Le ministre a également présenté une réforme qui doit permettre un approvisionnement régulier des provinces grâce aux virements électroniques, afin de renforcer la traçabilité des dépenses et le contrôle des budgets provinciaux."
+   ],
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/tchad-le-ministre-des-finances-denonce-les-abus-lies-aux-departs-en-formation-des-fonctionnaires/"
   }
  ],
  "videos": [
@@ -758,6 +776,27 @@
     "ao": true
    },
    {
+    "comp": "NBA Cup, quarts de finale",
+    "date": "Nuit du 4 au 5 décembre",
+    "basket": true,
+    "src": "NBA.com",
+    "url": "https://www.nba.com/game/phi-vs-atl-0022601202",
+    "matchs": [
+     [
+      "Atlanta Hawks",
+      107,
+      98,
+      "Philadelphia 76ers"
+     ],
+     [
+      "Dallas Mavericks",
+      122,
+      129,
+      "San Antonio Spurs"
+     ]
+    ]
+   },
+   {
     "comp": "Ligue 1, 13e journée",
     "date": "Vendredi 4 décembre",
     "src": "Foot Mercato",
@@ -795,76 +834,6 @@
       118,
       109,
       "Utah Jazz"
-     ]
-    ]
-   },
-   {
-    "comp": "Premier League",
-    "date": "Mercredi 2 décembre",
-    "src": "LiveScore",
-    "url": "https://www.livescores.com/football/2026-12-02/",
-    "matchs": [
-     [
-      "Liverpool",
-      2,
-      1,
-      "Sunderland"
-     ],
-     [
-      "Manchester City",
-      2,
-      0,
-      "Leeds United"
-     ],
-     [
-      "Chelsea",
-      2,
-      1,
-      "Crystal Palace"
-     ],
-     [
-      "Aston Villa",
-      2,
-      1,
-      "Everton"
-     ],
-     [
-      "Brentford",
-      1,
-      1,
-      "Arsenal"
-     ],
-     [
-      "Hull City",
-      1,
-      1,
-      "Nottingham Forest"
-     ],
-     [
-      "Bournemouth",
-      0,
-      0,
-      "Brighton"
-     ]
-    ]
-   },
-   {
-    "comp": "Liga",
-    "date": "Mercredi 2 décembre",
-    "src": "Foot Mercato",
-    "url": "https://www.footmercato.net/live/2026-12-02",
-    "matchs": [
-     [
-      "Real Sociedad",
-      0,
-      4,
-      "Real Madrid"
-     ],
-     [
-      "FC Barcelone",
-      2,
-      1,
-      "Atlético de Madrid"
      ]
     ]
    }
@@ -1124,6 +1093,22 @@
  },
  "direct": [
   {
+   "t": "2026-12-05T03:00Z",
+   "cat": "Sport",
+   "texte": "NBA Cup, quarts de finale : les Hawks battent les 76ers 107-98 malgré 28 points de LeBron James, les Spurs s'imposent 129-122 à Dallas. Atlanta et San Antonio en demi-finales.",
+   "article": "nba-cup-quarts",
+   "src": "NBA.com",
+   "url": "https://www.nba.com/game/0022601203-spurs-vs-mavericks-dallas-tx-12-04-2026"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : jour de présidentielle. Les bureaux de vote sont ouverts de 8 h à 17 h ; les résultats provisoires sont d'ordinaire annoncés le lendemain par la commission électorale.",
+   "article": "gambie",
+   "src": "Free Malaysia Today / Reuters",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term"
+  },
+  {
    "t": "2026-12-04T21:35Z",
    "cat": "Sport",
    "texte": "Ligue 1, coup de sifflet final au Stadium : le PSG bat Toulouse 2-0 (McKenzie c.s.c. 15e, Torres 30e) et termine à dix après une expulsion en seconde période.",
@@ -1363,41 +1348,12 @@
    "article": "obasanjo",
    "src": "Naija News",
    "url": "https://www.naijanews.com/2026/12/04/obasanjo-endorses-peter-obi-kwankwaso-for-2027-presidency/"
-  },
-  {
-   "t": "2026-12-04T06:48Z",
-   "cat": "Économie",
-   "texte": "Le bitcoin s'échange autour de 51 896 dollars, en baisse de 8,77 % sur 24 heures, à son plus bas niveau depuis deux ans.",
-   "article": "fed",
-   "src": "Crypto Times",
-   "url": "https://www.cryptotimes.io/2026/12/04/bitcoin-price-crash-btc-hits-2-year-low-near-51k-after-ai-warning/"
-  },
-  {
-   "t": "2026-12-04T06:45Z",
-   "cat": "Économie",
-   "texte": "Les contrats à terme sur le Nasdaq reculent après l'article prudent du Wall Street Journal sur les performances financières d'OpenAI.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/analysis/nasdaq-futs-decline-on-cautious-wsj-report-regarding-openais-financial-performance-202612040645"
-  },
-  {
-   "t": "2026-12-04T06:30Z",
-   "cat": "Économie",
-   "texte": "Tokyo : le Nikkei 225 clôture en baisse de 2,70 % à 59 944,73 points ; SoftBank, investisseur d'OpenAI, perd de 6 à 7 %.",
-   "src": "MLQ",
-   "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
-  },
-  {
-   "t": "2026-12-04T06:30Z",
-   "cat": "Économie",
-   "texte": "Séoul : le Kospi termine en chute de 5,1 % à 5 241,55 points, mettant fin à six séances de hausse, après un article sur des revenus d'OpenAI inférieurs à ses objectifs.",
-   "src": "PiQ",
-   "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally"
   }
  ],
- "heure": "2026-12-05T06:00Z",
+ "heure": "2026-12-05T07:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 5 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 6 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1451,18 +1407,18 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : jour de vote, Adama Barrow brigue un troisième mandat face à six adversaires",
-    "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour 1 146 474 électeurs inscrits, selon la commission électorale indépendante (IEC).",
+    "titre": "Gambie : les électeurs aux urnes ce samedi, Adama Barrow favori pour un troisième mandat",
+    "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour 1 146 474 électeurs inscrits ; selon Reuters, la commission électorale devrait annoncer les résultats dimanche soir.",
     "texte": [
-     "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
+     "Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la hausse des prix et au manque d'emplois ; l'opposition s'est divisée en coalitions rivales, ce qui constitue son principal atout dans un scrutin à un tour, selon le cabinet Control Risks. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe, avec 11,6 % d'indécis ; l'institut précise qu'il ne s'agit pas d'une prévision.",
      "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
      "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires, dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
      "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels."
     ],
-    "src": "AP / Reuters / APA News / allAfrica",
-    "url": "https://www.lanacion.com.ar/usa/gambians-are-voting-with-marbles-for-the-next-president-with-incumbent-barrow-seeking-a-3rd-term-nid05122026/",
+    "src": "Reuters / AP / APA News / allAfrica",
+    "url": "https://1027wbow.com/2026/12/05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/",
     "photo": "Banjul Arch 22",
-    "date": "2026-12-04T09:00Z",
+    "date": "2026-12-05T00:00Z",
     "une": true
    },
    {
@@ -1688,42 +1644,6 @@
     "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-cb6273001a6967579ed7b7cbab3ca299",
     "photo": "New York Stock Exchange",
     "date": "2026-12-04T06:48Z"
-   },
-   {
-    "id": "ghana-cyberattaque",
-    "cat": "Afrique de l'Ouest",
-    "lieu": "Accra, Ghana",
-    "lat": 5.56,
-    "lon": -0.2,
-    "img": "finance",
-    "photo": "Bank of Ghana Accra",
-    "titre": "Ghana : huit banques toujours hors ligne après les cyberattaques, Interpol associé à l'enquête",
-    "chapo": "La Banque du Ghana ne fixe aucune date pour lever les plafonds de transactions ; selon elle, l'argent volé sort du pays via des vendeurs de stablecoins non agréés.",
-    "texte": [
-     "Les cyberattaques visant des banques et des services de mobile money ghanéens ont commencé vers le 27 novembre. Jeudi 3 décembre, huit banques commerciales restaient hors ligne, selon le ministre des Communications devant le Parlement, qui ne les a pas nommées. La Banque du Ghana, qui a abaissé les plafonds quotidiens de transactions, n'a donné aucune date pour les lever ; un de ses responsables évoque une échéance allant de vendredi à une semaine, sans engagement.",
-     "Elhanan Owureku Asare, chef du département fintech et innovation de la banque centrale, affirme que les fonds volés quittent le pays par l'intermédiaire de vendeurs de stablecoins non agréés et qu'Interpol participe à la traque. Ni la police ghanéenne ni Interpol ne l'avaient confirmé publiquement vendredi matin, et le site de la Banque du Ghana ne publiait rien de nouveau sur les plafonds. Six personnes ont été interpellées ; selon la banque centrale, les établissements financiers ont perdu de l'argent mais aucun client ne perdra ses fonds, et certains acteurs ont subi plus de 200 000 tentatives d'intrusion en une journée."
-    ],
-    "src": "3News / News Ghana",
-    "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline",
-    "date": "2026-12-04T06:00Z"
-   },
-   {
-    "id": "accra-reset",
-    "cat": "Afrique de l'Ouest",
-    "lieu": "Accra, Ghana",
-    "lat": 5.6,
-    "lon": -0.19,
-    "img": "finance",
-    "photo": "John Mahama",
-    "titre": "Sommet d'Accra : Mahama, Obasanjo et Dangote plaident pour une Afrique qui se finance elle-même",
-    "chapo": "Le président ghanéen promeut son initiative « Accra Reset » ; le Ghana prévoit de mobiliser 10 milliards de dollars de ressources propres à partir de 2027.",
-    "texte": [
-     "Réunis jeudi 3 décembre à Accra, des dirigeants africains ont appelé le continent à réduire sa dépendance aux financements extérieurs. Le président ghanéen John Mahama y a promu son initiative « Accra Reset » et signé une série de protocoles d'accord dans ce cadre. L'ancien président nigérian Olusegun Obasanjo et l'homme d'affaires Aliko Dangote ont exhorté les États à mobiliser leurs ressources intérieures.",
-     "« Dans trop de pays, les paiements d'intérêts absorbent des ressources dont la santé et l'éducation ont besoin de toute urgence », a déclaré John Mahama. Le Ghana prévoit d'investir 10 milliards de dollars de fonds propres dans un programme économique à partir de 2027 ; la durée du programme varie selon les sources (quatre ou cinq ans)."
-    ],
-    "src": "allAfrica / 3News",
-    "url": "https://allafrica.com/stories/202612040128.html",
-    "date": "2026-12-04T06:00Z"
    },
    {
     "id": "tchad-am-timan",
@@ -2008,6 +1928,35 @@
   ],
   "videos": [
    {
+    "id": "gambie-vote",
+    "article": "gambie",
+    "cat": "Afrique de l'Ouest",
+    "titre": "Gambie : jour d'élection présidentielle",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "v19a",
+      "photo": "Adama Barrow",
+      "legende": "Barrow brigue un troisième mandat",
+      "texte": "Les Gambiens élisent leur président ce samedi 5 décembre. Le sortant Adama Barrow, 61 ans, sollicite un troisième mandat ; la Constitution de 1997 ne limite pas le nombre de mandats. Selon Reuters, il part favori."
+     },
+     {
+      "img": "ville-nuit",
+      "key": "v19b",
+      "photo": "Ousainou Darboe",
+      "legende": "Six adversaires, dont Ousainou Darboe",
+      "texte": "Il affronte six adversaires, dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP. Un sondage CepRass donnait 37,9 % à Barrow et 24,2 % à Darboe, sans valeur de prévision."
+     },
+     {
+      "img": "route",
+      "key": "v19c",
+      "photo": "Gambia election marble ballot drum",
+      "legende": "Un vote à la bille, en un seul tour",
+      "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
     "id": "emploi",
     "article": "emploi-us",
     "cat": "Économie",
@@ -2120,35 +2069,6 @@
       "photo": "Senegal national football team",
       "legende": "Le Sénégal bat la Grèce 1-0",
       "texte": "Dans l'autre huitième, le Sénégal a battu la Grèce 1-0, grâce à une tête de Séga Fall Mbodji à la 18e minute. Les Lionceaux, qui atteignent les quarts pour la première fois, y affronteront le Mali. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
-    "id": "ghana-cyber",
-    "article": "ghana-cyberattaque",
-    "cat": "Afrique de l'Ouest",
-    "titre": "Ghana : les banques face aux cyberattaques",
-    "plans": [
-     {
-      "img": "finance",
-      "key": "v14a",
-      "legende": "Huit banques toujours hors ligne",
-      "texte": "Au Ghana, les cyberattaques contre des banques et des services de mobile money ont commencé vers le 27 novembre. Jeudi, huit banques commerciales restaient hors ligne, selon le ministre des Communications.",
-      "photo": "Bank of Ghana Accra"
-     },
-     {
-      "img": "conteneurs",
-      "key": "v14b",
-      "legende": "Des plafonds sans date de levée",
-      "texte": "La Banque du Ghana a abaissé les plafonds quotidiens de transactions et ne donne aucune date pour les lever. Elle assure que ses propres systèmes n'ont pas été pénétrés.",
-      "photo": "Ghana mobile money kiosk"
-     },
-     {
-      "img": "ville-nuit",
-      "key": "v14c",
-      "legende": "Interpol associé à la traque",
-      "texte": "Selon un responsable de la banque centrale, l'argent volé sort du pays via des vendeurs de stablecoins non agréés, et Interpol participe à l'enquête. Six arrestations ont été annoncées. Un reportage DTV Infos.",
-      "photo": "Accra Ghana skyline"
      }
     ]
    }
