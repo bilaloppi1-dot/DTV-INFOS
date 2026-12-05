@@ -44,6 +44,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Female_Bread_Vendors_-_Bobo-Dioulasso_-_Burkina_Faso.jpg"
 },
+"rdc-washington-bilan": {
+"f": "photos/rdc-washington-bilan.jpg",
+"q": "Kinshasa Democratic Republic of the Congo",
+"titre": "File:Congo River from Kinshasa in Democratic Republic of the Congo (DRC).jpg",
+"auteur": "EdwinAlden.1995",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg"
+},
 "sarov": {
 "f": "photos/sarov.jpg",
 "q": "Sarov Russia nuclear center",
@@ -403,68 +412,5 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
-},
-"mali-goundam-explosion": {
-"f": "photos/mali-goundam-explosion.jpg",
-"q": "Goundam Mali",
-"titre": "File:Goundam Ortsschild.jpg",
-"auteur": "selbst fotografiert",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Goundam_Ortsschild.jpg"
-},
-"ethiopie-abiy": {
-"f": "photos/ethiopie-abiy.jpg",
-"q": "Abiy Ahmed",
-"titre": "File:Abiy Ahmed - 2019.jpg",
-"auteur": "The Kremlin, Moscow",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Abiy_Ahmed_-_2019.jpg"
-},
-"rdc-m23-sud-kivu": {
-"f": "photos/rdc-m23-sud-kivu.jpg",
-"q": "South Kivu Congo",
-"titre": "File:Luvungi, Uvira Territory, South Kivu Province, DR congo 2016.jpg",
-"auteur": "EdwinAlden.1995",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Luvungi,_Uvira_Territory,_South_Kivu_Province,_DR_congo_2016.jpg"
-},
-"rdc-kakina": {
-"f": "photos/rdc-kakina.jpg",
-"q": "Kisangani Congo",
-"titre": "File:DR Congo Kisangani forest loss oli 2024 lrg.jpg",
-"auteur": "NASA Earth Observatory images by Wanmei Liang, using forest change data from the",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:DR_Congo_Kisangani_forest_loss_oli_2024_lrg.jpg"
-},
-"v:rdc-m23-3": {
-"f": "photos/v-rdc-m23-3.jpg",
-"q": "Kalehe South Kivu",
-"titre": "File:Kalehe floods 2023 A07I7369 (52905650882).jpg",
-"auteur": "MONUSCO Photos",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
-},
-"v:rdc-m23-2": {
-"f": "photos/v-rdc-m23-2.jpg",
-"q": "South Kivu Congo",
-"titre": "File:Women of Luvungi, Uvira Territory, South Kivu Province, 2016.jpg",
-"auteur": "EdwinAlden.1995",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Women_of_Luvungi,_Uvira_Territory,_South_Kivu_Province,_2016.jpg"
-},
-"v:rdc-m23-1": {
-"f": "photos/v-rdc-m23-1.jpg",
-"q": "Kinshasa Congo",
-"titre": "File:A view of Congo River from Kinshasa, Democratic Republic of the Congo (DRC).jpg",
-"auteur": "EdwinAlden.1995",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg"
 }
 }
