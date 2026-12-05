@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 20 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 21 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -54,9 +54,10 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : les bureaux sont fermés, les premiers résultats attendus ce soir",
-   "chapo": "Le vote s'est achevé à 17 h (UTC) et les billes sont comptées dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
+   "titre": "Gambie : le dépouillement a commencé, Barrow attend son verdict",
+   "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
    "texte": [
+    "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
     "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
     "Selon France 24, les Gambiens attendent désormais les résultats du scrutin. Le journal The Standard a ouvert une page de suivi des 53 circonscriptions ; il précise que ses chiffres provisoires peuvent évoluer et que seule la Commission électorale indépendante proclame les résultats officiels, attendus dimanche soir.",
     "Selon la commission électorale indépendante, citée par France 24 et l'agence AP, le vote s'achève à 17 h (UTC) dans les 1 773 bureaux de vote du pays. Les agents ouvrent alors les bidons de chaque candidat et comptent les billes sur des plateaux, sous les yeux des représentants des candidats ; les résultats de chaque bureau sont ensuite transmis pour centralisation. Les résultats sont attendus dimanche 6 décembre.",
@@ -72,7 +73,7 @@
     "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
    ],
    "src": "Al Jazeera / France 24 / Reuters / AFP / AP",
-   "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
+   "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term",
    "photo": "Banjul Arch 22",
    "date": "2026-12-05T17:00Z",
    "une": true
@@ -95,6 +96,24 @@
    ],
    "src": "Sky Sports / beIN Sports / NBC Sports",
    "url": "https://www.skysports.com/football/news/13619628/aston-villa-3-3-crystal-palace-ibrahim-mbaye-rescues-stunning-point-as-villa-mount-16-minute-three-goal-comeback"
+  },
+  {
+   "id": "f1-abu-dhabi-pole-hadjar",
+   "cat": "Sport",
+   "date": "2026-12-05T15:00Z",
+   "lieu": "Yas Marina, Abou Dhabi",
+   "lat": 24.47,
+   "lon": 54.6,
+   "img": "formule1",
+   "photo": "Yas Marina Circuit",
+   "titre": "F1 : Isack Hadjar signe sa première pole position à Abou Dhabi",
+   "chapo": "Le pilote Red Bull a dominé les qualifications du dernier Grand Prix de la saison en 1 min 23 s 956, devant Kimi Antonelli et George Russell. Max Verstappen, son coéquipier, partira quatrième.",
+   "texte": [
+    "Isack Hadjar a décroché ce samedi sa première pole position en Formule 1, lors des qualifications du Grand Prix d'Abou Dhabi, dernière manche de la saison, rapportent Sky Sports et The Race. Le Français a bouclé le tour en 1 min 23 s 956 en Q3, 117 millièmes devant le champion du monde Kimi Antonelli (Mercedes) ; George Russell est troisième.",
+    "Max Verstappen, battu par son coéquipier dans les trois phases de la séance, s'élancera quatrième, devant Oscar Piastri, Lewis Hamilton, Lando Norris, Charles Leclerc et Arvid Lindblad. La course a lieu dimanche 6 décembre."
+   ],
+   "src": "Sky Sports / The Race",
+   "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
   },
   {
    "id": "chelsea-liverpool",
@@ -509,22 +528,57 @@
    "url": "https://fr.allafrica.com/stories/202612050028.html"
   },
   {
-   "id": "toulouse-psg",
-   "cat": "Sport",
-   "lieu": "Toulouse, France",
-   "lat": 43.58,
-   "lon": 1.43,
-   "img": "but",
-   "photo": "Stadium de Toulouse",
-   "date": "2026-12-04T21:35Z",
-   "titre": "Ligue 1 : le PSG s'impose 2-0 à Toulouse malgré un carton rouge",
-   "chapo": "Un but contre son camp de Mark McKenzie et une réalisation de Ferran Torres ont suffi aux Parisiens, réduits à dix en seconde période, pour lancer la 13e journée par une victoire.",
+   "id": "chine-tunnel-incendie",
+   "cat": "Monde",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Chine",
+   "lat": 35.0,
+   "lon": 105.0,
+   "img": "route",
+   "photo": "China highway tunnel",
+   "titre": "Chine : 26 morts dans l'incendie d'un tunnel",
+   "chapo": "Un incendie dans un tunnel a fait 26 morts en Chine, l'un des plus meurtriers de ce type depuis des années, selon le résumé matinal de l'agence Anadolu.",
    "texte": [
-    "Le Paris Saint-Germain a battu Toulouse 2-0 vendredi soir au Stadium, en ouverture de la 13e journée de Ligue 1. Le défenseur toulousain Mark McKenzie a marqué contre son camp à la 15e minute, puis Ferran Torres a doublé la mise à la 30e, au bout d'une action lancée par Mika Godts et Nuno Mendes. Les Parisiens menaient 2-0 à la pause avec 70 % de possession.",
-    "Le PSG a terminé la rencontre à dix après une expulsion en seconde période ; les sources divergent sur le joueur exclu (Lucas Beraldo selon certaines, Senny Mayulu selon d'autres). Privé de Kvaratskhelia et Doué, Luis Enrique avait remanié son équipe avant la réception d'Aston Villa en Ligue des champions. La 13e journée se poursuit samedi avec notamment Lille-Auxerre."
+    "Un incendie survenu dans un tunnel en Chine a fait 26 morts, rapporte l'agence turque Anadolu dans son point matinal du 5 décembre, qui le présente comme l'un des feux de tunnel les plus meurtriers au monde depuis des années. Les circonstances précises n'étaient pas détaillées dans les éléments consultés."
    ],
-   "src": "Foot Mercato / Ouest-France / Sportsdunia",
-   "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
+   "src": "Anadolu",
+   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+  },
+  {
+   "id": "bolton-prison",
+   "cat": "Monde",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Washington, États-Unis",
+   "lat": 38.9,
+   "lon": -77.04,
+   "img": "capitole",
+   "photo": "John Bolton",
+   "titre": "États-Unis : John Bolton condamné à six mois de prison",
+   "chapo": "L'ancien conseiller à la sécurité nationale a été condamné pour avoir conservé des renseignements classifiés ; le juge a estimé qu'une mise à l'épreuve ne suffisait pas.",
+   "texte": [
+    "Un juge fédéral a condamné l'ancien conseiller à la sécurité nationale John Bolton à six mois de prison pour avoir conservé des informations classifiées, rapporte l'agence Anadolu. Le juge a estimé qu'une simple mise à l'épreuve ne serait pas une sanction suffisante.",
+    "Selon la même source, la Cour suprême des États-Unis a par ailleurs ouvert la voie à la première exécution militaire dans le pays depuis 65 ans, et Mike Waltz, ambassadeur à l'ONU, doit devenir le prochain porte-parole de la Maison Blanche."
+   ],
+   "src": "Anadolu",
+   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+  },
+  {
+   "id": "tchad-amboukna-solaire",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Amboukna, N'Djamena, Tchad",
+   "lat": 12.13,
+   "lon": 15.1,
+   "img": "secheresse",
+   "photo": "solar power plant Africa",
+   "titre": "Énergie : la centrale solaire d'Amboukna achevée à 97 %, en phase d'essai",
+   "chapo": "Le ministre de l'Eau et de l'Énergie a visité la centrale solaire de 35 MW d'Amboukna, près de N'Djamena, dont les travaux sont exécutés à 97 % selon APA.",
+   "texte": [
+    "Le ministre tchadien de l'Eau et de l'Énergie a supervisé le chantier de la centrale solaire d'Amboukna, d'une capacité de 35 mégawatts, rapporte l'agence APA. Le taux d'exécution des travaux est estimé à 97 % et l'installation est actuellement en phase d'essai, en prélude à sa mise en service."
+   ],
+   "src": "APA news",
+   "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
   },
   {
    "id": "emploi-us",
@@ -602,62 +656,6 @@
    ],
    "src": "Tchadinfos",
    "url": "https://tchadinfos.com/2026/12/04/lex-hotel-hilton-revient-officiellement-dans-le-giron-de-letat-tchadien/"
-  },
-  {
-   "id": "tchad-monaco",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "Paris, France",
-   "lat": 48.8566,
-   "lon": 2.3522,
-   "img": "diplomatie",
-   "photo": "Monaco Prince Palace",
-   "titre": "Le Tchad et la principauté de Monaco établissent des relations diplomatiques",
-   "chapo": "L'accord a été officialisé jeudi 3 décembre à Paris, selon Tchadinfos.",
-   "texte": [
-    "Le Tchad et la principauté de Monaco ont officiellement établi, le jeudi 3 décembre 2026 à Paris, des relations diplomatiques, rapporte Tchadinfos dans un article publié vendredi."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/04/le-tchad-et-la-principaute-de-monaco-etablissent-des-relations-diplomatiques/"
-  },
-  {
-   "id": "tchad-cost",
-   "cat": "Sport",
-   "pays": "Tchad",
-   "zone": "Afrique centrale",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.1348,
-   "lon": 15.0557,
-   "img": "football",
-   "photo": "Chad Olympic team flag",
-   "titre": "Le Comité olympique tchadien fait le bilan et prépare les Jeux de 2028",
-   "chapo": "Le COST a tenu ce vendredi son assemblée générale ordinaire pour évaluer l'action sportive.",
-   "texte": [
-    "Le Comité olympique et sportif tchadien (COST) a tenu, ce vendredi 4 décembre 2026, son assemblée générale ordinaire. Ses membres ont évalué l'action sportive menée et préparé la participation du Tchad aux Jeux olympiques de 2028 à Los Angeles, selon Tchadinfos."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/04/le-cost-reunit-ses-membres-pour-evaluer-laction-sportive-et-preparer-les-jeux-olympiques-de-2028/"
-  },
-  {
-   "id": "tchad-fonction-publique",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.1348,
-   "lon": 15.0557,
-   "img": "route",
-   "photo": "University of N'Djamena",
-   "titre": "Tchad : 6 265 jeunes diplômés à recruter en 2027, les pharmaciens réclament un processus transparent",
-   "chapo": "Le recrutement passera surtout par des concours organisés par province ; les jeunes oscillent entre espoir et méfiance.",
-   "texte": [
-    "Le gouvernement tchadien prévoit de recruter 6 265 jeunes diplômés dans la fonction publique en 2027, principalement par des concours organisés par province, selon Tchadinfos.",
-    "Le Collectif des pharmaciens plaide pour un processus « équitable et transparent », tandis que de nombreux jeunes candidats disent leur espoir mais aussi leur méfiance."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
   }
  ],
  "videos": [
@@ -939,6 +937,52 @@
     ]
    },
    {
+    "comp": "Serie A",
+    "date": "Samedi 5 décembre",
+    "src": "Livescore",
+    "url": "https://www.livescore.com/en/football/italy/serie-a/",
+    "matchs": [
+     [
+      "Frosinone",
+      4,
+      4,
+      "Inter"
+     ],
+     [
+      "Monza",
+      2,
+      0,
+      "Como"
+     ]
+    ]
+   },
+   {
+    "comp": "LaLiga",
+    "date": "Samedi 5 décembre",
+    "src": "Livescore",
+    "url": "https://www.livescore.com/en/football/spain/laliga/",
+    "matchs": [
+     [
+      "Villarreal",
+      3,
+      1,
+      "Real Sociedad"
+     ],
+     [
+      "Rayo Vallecano",
+      2,
+      1,
+      "Levante"
+     ],
+     [
+      "Racing Santander",
+      1,
+      2,
+      "Deportivo La Corogne"
+     ]
+    ]
+   },
+   {
     "comp": "NBA Cup, quarts de finale",
     "date": "Nuit du 4 au 5 décembre",
     "basket": true,
@@ -956,20 +1000,6 @@
       122,
       129,
       "San Antonio Spurs"
-     ]
-    ]
-   },
-   {
-    "comp": "Ligue 1, 13e journée",
-    "date": "Vendredi 4 décembre",
-    "src": "Foot Mercato",
-    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain",
-    "matchs": [
-     [
-      "Toulouse",
-      0,
-      2,
-      "Paris SG"
      ]
     ]
    }
@@ -1005,7 +1035,7 @@
    },
    {
     "titre": "Formule 1, pilotes",
-    "note": "Avant le GP d'Abu Dhabi. 2e place : non précisée par nos sources.",
+    "note": "Avant la course d'Abou Dhabi (dim. 6 déc.) ; Hadjar en pole. 2e place : non précisée par nos sources.",
     "src": "ESPN",
     "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
     "cols": [
@@ -1202,7 +1232,7 @@
    {
     "date": "Dim. 6 déc.",
     "comp": "Formule 1",
-    "affiche": "Grand Prix d'Abu Dhabi : la course"
+    "affiche": "Grand Prix d'Abou Dhabi : la course (Hadjar en pole)"
    },
    {
     "date": "Dim. 6 déc.",
@@ -1218,6 +1248,14 @@
   ]
  },
  "direct": [
+  {
+   "t": "2026-12-05T17:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : le dépouillement a commencé dans chaque bureau dès la fermeture ; les résultats doivent remonter aux centres de collecte avant la proclamation officielle par l'IEC, attendue dimanche.",
+   "article": "gambie",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term"
+  },
   {
    "t": "2026-12-05T17:00Z",
    "cat": "Afrique de l'Ouest",
@@ -1249,6 +1287,14 @@
    "article": "gambie",
    "src": "France 24",
    "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+  },
+  {
+   "t": "2026-12-05T15:00Z",
+   "cat": "Sport",
+   "texte": "F1, GP d'Abou Dhabi : Isack Hadjar (Red Bull) signe sa première pole en 1 min 23 s 956, devant Antonelli et Russell ; Verstappen 4e.",
+   "article": "f1-abu-dhabi-pole-hadjar",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
   },
   {
    "t": "2026-12-05T14:25Z",
@@ -1398,7 +1444,6 @@
    "t": "2026-12-04T21:35Z",
    "cat": "Sport",
    "texte": "Ligue 1, coup de sifflet final au Stadium : le PSG bat Toulouse 2-0 (McKenzie c.s.c. 15e, Torres 30e) et termine à dix après une expulsion en seconde période.",
-   "article": "toulouse-psg",
    "src": "Foot Mercato",
    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
   },
@@ -1417,28 +1462,12 @@
    "article": "emploi-us",
    "src": "CNBC / Reuters",
    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
-  },
-  {
-   "t": "2026-12-04T20:32Z",
-   "cat": "Sport",
-   "texte": "Ligue 1, mi-temps à Toulouse : le PSG mène 2-0 avec 70 % de possession.",
-   "article": "toulouse-psg",
-   "src": "Vavel",
-   "url": "https://www.vavel.com/en-us/soccer/2026/12/04/1282047-toulouse-vs-psg-live-score-ligue-1.html"
-  },
-  {
-   "t": "2026-12-04T20:15Z",
-   "cat": "Sport",
-   "texte": "Ligue 1 : Ferran Torres double la mise pour le PSG à Toulouse (30e), servi après une action de Mika Godts et Nuno Mendes. 0-2.",
-   "article": "toulouse-psg",
-   "src": "Ouest-France",
-   "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
   }
  ],
- "heure": "2026-12-05T20:00Z",
+ "heure": "2026-12-05T21:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 19 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 20 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1496,6 +1525,7 @@
     "chapo": "Le vote s'est achevé à 17 h (UTC) et les billes sont comptées dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
     "texte": [
      "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
+     "Selon France 24, les Gambiens attendent désormais les résultats du scrutin. Le journal The Standard a ouvert une page de suivi des 53 circonscriptions ; il précise que ses chiffres provisoires peuvent évoluer et que seule la Commission électorale indépendante proclame les résultats officiels, attendus dimanche soir.",
      "Selon la commission électorale indépendante, citée par France 24 et l'agence AP, le vote s'achève à 17 h (UTC) dans les 1 773 bureaux de vote du pays. Les agents ouvrent alors les bidons de chaque candidat et comptent les billes sur des plateaux, sous les yeux des représentants des candidats ; les résultats de chaque bureau sont ensuite transmis pour centralisation. Les résultats sont attendus dimanche 6 décembre.",
      "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
      "Des journalistes de l'AFP ont observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs avant même l'ouverture, juste après 8 h, notamment à Brusubi. En début de semaine, des heurts entre le cortège d'Adama Barrow et des partisans de l'UDP avaient fait plusieurs blessés, selon l'AFP.",
@@ -1890,6 +1920,62 @@
     "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-5-2026/"
    },
    {
+    "id": "tchad-salamat-attaque",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Am Timan, Salamat, Tchad",
+    "lat": 10.98,
+    "lon": 20.28,
+    "img": "route",
+    "photo": "Salamat Chad cattle",
+    "titre": "Salamat : un commerçant de bétail repousse ses agresseurs",
+    "chapo": "Visé par une tentative de vol à main armée, le commerçant, frappé et pris pour cible par des tirs, s'est défendu à la machette et a blessé l'un des assaillants.",
+    "texte": [
+     "Une attaque à main armée contre un commerçant de bétail a été signalée dans la province du Salamat, rapporte Tchadinfos. La victime a été frappée et visée par des tirs, mais elle a riposté avec une machette et blessé l'un des agresseurs, qui a abandonné son arme en prenant la fuite."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/05/salamat-une-attaque-contre-un-commercant-de-betail-tourne-mal-pour-les-assaillants/"
+   },
+   {
+    "id": "tchad-moundou-15km",
+    "cat": "Sport",
+    "pays": "Tchad",
+    "zone": "Afrique centrale",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Moundou, Tchad",
+    "lat": 8.57,
+    "lon": 16.08,
+    "img": "route",
+    "photo": "Moundou Chad",
+    "titre": "Moundou : Koulemadji Maxime et Mounoua Dénise remportent les 15 km",
+    "chapo": "La 20e édition de la course s'est tenue place de l'Indépendance ; Koulemadji Maxime établit un nouveau record de l'épreuve.",
+    "texte": [
+     "La 20e édition des 15 km de Moundou s'est déroulée sur la place de l'Indépendance de la ville, rapporte Tchadinfos. Koulemadji Maxime s'est imposé chez les hommes en battant le record de l'épreuve, et Mounoua Dénise a remporté la course féminine."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/05/moundou-koulemadji-maxime-et-mounoua-denise-sacres-champions-de-la-20e-edition-des-15km/"
+   },
+   {
+    "id": "congo-electricite",
+    "cat": "Afrique centrale",
+    "pays": "Congo",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Brazzaville, Congo",
+    "lat": -4.27,
+    "lon": 15.28,
+    "img": "finance",
+    "photo": "Brazzaville Congo",
+    "titre": "Congo : 60 milliards FCFA pour réhabiliter le réseau électrique de Brazzaville",
+    "chapo": "Le ministre de l'Énergie a présenté un programme financé par un accord signé avec cinq banques, qui prévoit un poste de 220 kV à Mpila et 42 000 compteurs prépayés intelligents.",
+    "texte": [
+     "Le 3 décembre, le ministre congolais de l'Énergie a détaillé un programme de réhabilitation du réseau électrique, appuyé par un accord de financement de 60 milliards de francs CFA signé avec cinq banques, rapporte allAfrica le 5 décembre.",
+     "Le programme prévoit notamment la construction d'un poste de 220 kV à Mpila et l'installation de 42 000 compteurs intelligents prépayés à Brazzaville."
+    ],
+    "src": "allAfrica",
+    "url": "https://fr.allafrica.com/stories/202612050028.html"
+   },
+   {
     "id": "toulouse-psg",
     "cat": "Sport",
     "lieu": "Toulouse, France",
@@ -1925,25 +2011,6 @@
     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
     "photo": "Bureau of Labor Statistics building Washington",
     "date": "2026-12-04T21:05Z"
-   },
-   {
-    "id": "tunisie-chebba",
-    "cat": "Afrique",
-    "pays": "Tunisie",
-    "lieu": "Chebba, Mahdia, Tunisie",
-    "lat": 35.24,
-    "lon": 11.11,
-    "img": "pirogue",
-    "photo": "Mahdia Tunisia coast",
-    "titre": "Tunisie : 23 migrants morts dans un naufrage au large de Chebba",
-    "chapo": "Les garde-côtes ont repêché 23 corps, dont ceux de quatre enfants, tous originaires d'Afrique subsaharienne ; 14 personnes ont été secourues selon le parquet de Mahdia, 15 selon Reuters.",
-    "texte": [
-     "L'embarcation, qui tentait de rejoindre l'Italie, a fait naufrage vendredi 4 décembre au large de Chebba, dans le gouvernorat de Mahdia. « Parmi les 23 victimes originaires d'Afrique subsaharienne, on compte quatre enfants », a indiqué Walid Chatbri, porte-parole du parquet de Mahdia. Le premier bilan faisait état de six corps avant d'être relevé dans la soirée.",
-     "Les recherches de disparus se poursuivaient. Les côtes orientales de la Tunisie, entre Sfax et Mahdia, sont un point de départ fréquent vers l'île italienne de Lampedusa."
-    ],
-    "src": "Kapitalis / Reuters / Madar",
-    "url": "https://kapitalis.com/tunisie/2026/12/04/drame-au-large-de-chebba-plusieurs-migrants-perissent-dans-un-naufrage/",
-    "date": "2026-12-04T20:00Z"
    },
    {
     "id": "tchad-farcha-saisies",
@@ -2041,24 +2108,6 @@
     "url": "https://tchadinfos.com/2026/12/04/le-cost-reunit-ses-membres-pour-evaluer-laction-sportive-et-preparer-les-jeux-olympiques-de-2028/"
    },
    {
-    "id": "tchad-detenus",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "memoire",
-    "photo": "Chad Ministry of Justice",
-    "titre": "Tchad : un recensement biométrique des détenus lancé dans les maisons d'arrêt",
-    "chapo": "L'opération, annoncée par le ministère de la Justice, court du 2 décembre 2026 au 30 mai 2027.",
-    "texte": [
-     "Le ministère de la Justice a annoncé un recensement biométrique des détenus dans les maisons d'arrêt du pays, prévu du 2 décembre 2026 au 30 mai 2027, selon Tchadinfos."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/04/le-ministere-de-la-justice-annonce-un-recensement-biometrique-des-detenus-dans-les-maisons-darret/"
-   },
-   {
     "id": "tchad-fonction-publique",
     "cat": "Afrique centrale",
     "pays": "Tchad",
@@ -2076,24 +2125,6 @@
     ],
     "src": "Tchadinfos",
     "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
-   },
-   {
-    "id": "tchad-transport-loi",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "route",
-    "photo": "N'Djamena Chad road traffic",
-    "titre": "Tchad : l'Assemblée nationale adopte la nouvelle loi sur le transport routier",
-    "chapo": "Les députés ont validé le texte portant régime des transports routiers au Tchad par 137 voix pour, 4 contre et aucune abstention.",
-    "texte": [
-     "L'Assemblée nationale tchadienne a approuvé le projet de loi relatif au régime des transports routiers au Tchad, par 137 voix pour, 4 contre et aucune abstention, rapporte Tchadinfos ce vendredi 4 décembre 2026."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/04/transport-routier-lassemblee-nationale-valide-la-nouvelle-loi/"
    }
   ],
   "videos": [
@@ -2869,30 +2900,6 @@
     "article": "toulouse-psg",
     "src": "Ouest-France",
     "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
-   },
-   {
-    "t": "2026-12-04T20:00Z",
-    "cat": "Afrique",
-    "texte": "Tunisie : le bilan du naufrage au large de Chebba est porté à 23 morts, dont quatre enfants ; 14 rescapés selon le parquet de Mahdia.",
-    "article": "tunisie-chebba",
-    "src": "Kapitalis",
-    "url": "https://kapitalis.com/tunisie/2026/12/04/drame-au-large-de-chebba-plusieurs-migrants-perissent-dans-un-naufrage/"
-   },
-   {
-    "t": "2026-12-04T20:00Z",
-    "cat": "Sport",
-    "texte": "Ligue 1 : le PSG ouvre le score à Toulouse sur un but contre son camp de Mark McKenzie (15e).",
-    "article": "toulouse-psg",
-    "src": "Ouest-France",
-    "url": "https://ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63"
-   },
-   {
-    "t": "2026-12-04T19:45Z",
-    "cat": "Sport",
-    "texte": "Coup d'envoi de Toulouse-PSG au Stadium, en ouverture de la 13e journée de Ligue 1, sans Kvaratskhelia ni Doué côté parisien.",
-    "article": "toulouse-psg",
-    "src": "Foot Mercato",
-    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
    }
   ]
  }
