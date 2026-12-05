@@ -71,6 +71,24 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
 },
+"tchad-azumeina-bilan": {
+"f": "photos/tchad-azumeina-bilan.jpg",
+"q": "N'Djamena Chad traditional dance",
+"titre": "File:Monument siege Cap-sur à N'Djamena au Tchad.jpg",
+"auteur": "Horason",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Monument_siege_Cap-sur_%C3%A0_N%27Djamena_au_Tchad.jpg"
+},
+"cameroun-lionnes-turquie": {
+"f": "photos/cameroun-lionnes-turquie.jpg",
+"q": "Cameroon women national football team",
+"titre": "File:Cameroun Women's World Cup 2019.jpg",
+"auteur": "Liondartois",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cameroun_Women%27s_World_Cup_2019.jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -89,6 +107,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
 },
+"tunisie-chebba": {
+"f": "photos/tunisie-chebba.jpg",
+"q": "Mahdia Tunisia coast",
+"titre": "File:Coast of Mahdia, Tunisia 1.jpg",
+"auteur": "Fatma Hamdi",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Coast_of_Mahdia,_Tunisia_1.jpg"
+},
 "mondial-u17": {
 "f": "photos/mondial-u17.jpg",
 "q": "Aspire Zone Doha stadium",
@@ -106,24 +133,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg"
-},
-"burkina-bilgo": {
-"f": "photos/burkina-bilgo.jpg",
-"q": "Bobo-Dioulasso Burkina Faso",
-"titre": "File:Female Bread Vendors - Bobo-Dioulasso - Burkina Faso.jpg",
-"auteur": "Adam Jones, Ph.D.",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Female_Bread_Vendors_-_Bobo-Dioulasso_-_Burkina_Faso.jpg"
-},
-"rdc-washington-bilan": {
-"f": "photos/rdc-washington-bilan.jpg",
-"q": "Kinshasa Democratic Republic of the Congo",
-"titre": "File:Congo River from Kinshasa in Democratic Republic of the Congo (DRC).jpg",
-"auteur": "EdwinAlden.1995",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg"
 },
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
@@ -404,13 +413,22 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
-"rdc-kalehe": {
-"f": "photos/rdc-kalehe.jpg",
-"q": "Kalehe South Kivu",
-"titre": "File:Kalehe floods 2023 A07I7369 (52905650882).jpg",
-"auteur": "MONUSCO Photos",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
+"burkina-bilgo": {
+"f": "photos/burkina-bilgo.jpg",
+"q": "Bobo-Dioulasso Burkina Faso",
+"titre": "File:Female Bread Vendors - Bobo-Dioulasso - Burkina Faso.jpg",
+"auteur": "Adam Jones, Ph.D.",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Female_Bread_Vendors_-_Bobo-Dioulasso_-_Burkina_Faso.jpg"
+},
+"rdc-washington-bilan": {
+"f": "photos/rdc-washington-bilan.jpg",
+"q": "Kinshasa Democratic Republic of the Congo",
+"titre": "File:Congo River from Kinshasa in Democratic Republic of the Congo (DRC).jpg",
+"auteur": "EdwinAlden.1995",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg"
 }
 }
