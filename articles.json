@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 8 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 9 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -54,19 +54,19 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : les électeurs aux urnes ce samedi, Adama Barrow favori pour un troisième mandat",
-   "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour 1 146 474 électeurs inscrits ; selon Reuters, la commission électorale devrait annoncer les résultats dimanche soir.",
+   "titre": "Gambie : les bureaux de vote ont ouvert, Adama Barrow brigue un troisième mandat",
+   "chapo": "Le vote a commencé ce samedi à 8 h (UTC) et doit s'achever à 17 h pour plus de 1,1 million d'électeurs inscrits ; selon Reuters, la commission électorale devrait annoncer les résultats dimanche soir.",
    "texte": [
-    "Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la hausse des prix et au manque d'emplois ; l'opposition s'est divisée en coalitions rivales, ce qui constitue son principal atout dans un scrutin à un tour, selon le cabinet Control Risks. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe, avec 11,6 % d'indécis ; l'institut précise qu'il ne s'agit pas d'une prévision.",
+    "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
     "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires, dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
     "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels.",
     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays."
    ],
-   "src": "Reuters / AP / France 24 / APA News",
-   "url": "https://1027wbow.com/2026/12/05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/",
+   "src": "Reuters / AP / Yahoo News / France 24",
+   "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html",
    "photo": "Banjul Arch 22",
-   "date": "2026-12-05T00:00Z",
+   "date": "2026-12-05T08:01Z",
    "une": true
   },
   {
@@ -86,6 +86,25 @@
    ],
    "src": "NBA.com / Fox Sports",
    "url": "https://www.nba.com/game/phi-vs-atl-0022601202"
+  },
+  {
+   "id": "ormuz",
+   "cat": "Monde",
+   "lieu": "Détroit d'Ormuz",
+   "lat": 26.6,
+   "lon": 56.3,
+   "img": "helico",
+   "titre": "Ormuz : un F-16 américain s'abîme près du détroit, son pilote secouru",
+   "chapo": "Donald Trump a annoncé vendredi la perte de l'appareil ; le commandement américain enquête sur la cause, que Téhéran revendique ou attribue à un tir ami selon les versions.",
+   "texte": [
+    "Le président américain Donald Trump a déclaré vendredi qu'un avion de chasse F-16 américain s'était abîmé près du détroit d'Ormuz et que son pilote avait été secouru et était en bonne santé, rapporte l'agence Anadolu. Selon le Wall Street Journal, cité par Anadolu, le pilote a été récupéré par un navire-drone américain. Le commandement central américain (CENTCOM) indique que « la cause exacte de l'incident fait l'objet d'une enquête ».",
+    "Les versions iraniennes divergent : l'agence semi-officielle Mehr affirme que l'avion a été visé par le système de défense aérienne iranien Khordad 15, tandis que le commandement militaire iranien affirme qu'il a été touché par un missile tiré par un autre avion américain. Aucune de ces affirmations n'a été confirmée de source indépendante.",
+    "Jeudi, la marine des Gardiens de la révolution, citée par l'agence Tasnim, avait affirmé qu'un pétrolier avait explosé et pris feu après avoir heurté une mine sur la route sud du détroit. Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre."
+   ],
+   "src": "Anadolu / Reuters",
+   "url": "https://www.aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
+   "photo": "Strait of Hormuz",
+   "date": "2026-12-05T00:00Z"
   },
   {
    "id": "toulouse-psg",
@@ -234,44 +253,6 @@
    "src": "AP / CBS News / RFE/RL",
    "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
    "date": "2026-12-04T09:14Z"
-  },
-  {
-   "id": "ormuz",
-   "cat": "Monde",
-   "lieu": "Détroit d'Ormuz",
-   "lat": 26.6,
-   "lon": 56.3,
-   "img": "petrolier",
-   "titre": "Ormuz : les Gardiens de la révolution revendiquent un nouveau pétrolier touché par une mine",
-   "chapo": "Téhéran affirme aussi avoir abattu un drone américain ; Donald Trump juge qu'un accord avec l'Iran n'est « plus nécessaire ».",
-   "texte": [
-    "Selon la marine des Gardiens de la révolution, citée par l'agence Fars, un pétrolier a explosé et pris feu jeudi après avoir heurté une mine en quittant le détroit d'Ormuz par une route méridionale non autorisée par l'Iran, sous couverture aérienne américaine selon eux. Le navire n'a pas été nommé et ces affirmations n'ont pas été confirmées de source indépendante. Les médias d'État iraniens affirment aussi qu'un drone de reconnaissance américain a été abattu à l'ouest du détroit.",
-    "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre. Le chef des forces armées iraniennes, Ali Abdollahi, a menacé de détruire « toutes les infrastructures de la région » si les installations énergétiques iraniennes étaient visées. Mardi, Donald Trump a déclaré que les États-Unis ne jugeaient plus un accord nécessaire.",
-    "Vendredi, la marine des Gardiens de la révolution affirme que trois pétroliers ont été touchés par des mines dans le détroit depuis jeudi soir, deux au nord du port omanais de Khasab et un au large du Musandam, et que deux autres ont rebroussé chemin ; ces affirmations n'ont pas été confirmées de source indépendante. Mohsen Rezaei a répété que le détroit resterait fermé tant que les sept conditions de l'Iran ne seraient pas remplies. Le commandement américain CENTCOM dit avoir fait rebrousser chemin à 163 navires commerciaux dans le cadre de son blocus."
-   ],
-   "src": "Reuters via ThePrint / CBS News",
-   "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/",
-   "photo": "Strait of Hormuz",
-   "date": "2026-12-04T09:00Z"
-  },
-  {
-   "id": "beach-soccer-can",
-   "cat": "Sport",
-   "zone": "Afrique de l'Ouest",
-   "lieu": "Saly, Sénégal",
-   "lat": 14.45,
-   "lon": -17.02,
-   "img": "football",
-   "photo": "Saly Senegal beach",
-   "date": "2026-12-04T09:00Z",
-   "titre": "CAN de beach soccer : le Sénégal, tenant du titre, défie l'Angola en demi-finale à Saly",
-   "chapo": "Les deux finalistes seront qualifiés pour la Coupe du monde 2027. Le Maroc affronte le Mozambique dans l'autre demi-finale.",
-   "texte": [
-    "Pays hôte et tenant du titre, le Sénégal a remporté ses trois matchs du groupe A, dont une victoire 2-1 sur le Mozambique, avec 14 buts marqués et 5 encaissés. Il affronte ce vendredi l'Angola, qui dispute sa première CAN et s'est qualifié dans le groupe B en battant notamment la Mauritanie (5-4) et le Malawi. Une victoire offrirait aux Lions une sixième finale consécutive et un billet pour le Mondial.",
-    "Le sélectionneur Ngalla Sylla et le capitaine Al Seyni Ndiaye appellent à la prudence face à l'Angola. L'autre demi-finale oppose le Maroc au Mozambique ; la Mauritanie et le Ghana se disputent la 5e place."
-   ],
-   "src": "Senego / Sport News Africa / Madar",
-   "url": "https://senego.com/can-de-beach-soccer-les-lions-affrontent-langola-en-demi-finale-ce-vendredi_2031444.html"
   },
   {
    "id": "tchad-am-timan",
@@ -572,6 +553,25 @@
    ],
    "src": "Alwihda Info",
    "url": "https://www.alwihdainfo.com/tchad-le-ministre-des-finances-denonce-les-abus-lies-aux-departs-en-formation-des-fonctionnaires/"
+  },
+  {
+   "id": "tchad-circaf-maison-presse",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-04T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "diplomatie",
+   "photo": "N'Djamena Chad",
+   "titre": "N'Djamena accueille les régulateurs africains des médias, première pierre de la Maison de la presse attendue à Gassi",
+   "chapo": "La HAMA organise la 12e CIRCAF et le 2e forum REFRAM/RIARC ; la première pierre de la future Maison de la presse doit être posée ce samedi 5 décembre, selon Alwihda Info.",
+   "texte": [
+    "N'Djamena abrite la 12e Conférence des instances de régulation de la communication d'Afrique (CIRCAF) et le 2e forum REFRAM/RIARC, organisés par la Haute autorité des médias et de l'audiovisuel (HAMA). Alwihda Info situe ces rencontres du 2 au 5 décembre, Tchadinfos du 2 au 4 décembre.",
+    "Selon Alwihda Info, la première pierre de la future Maison de la presse du Tchad doit être posée le 5 décembre à Gassi, dans le 7e arrondissement de N'Djamena, en clôture de ces rencontres. Le déroulement de la cérémonie n'était pas encore confirmé au moment de cette édition."
+   ],
+   "src": "Alwihda Info / Tchadinfos",
+   "url": "https://www.alwihdainfo.com/ndjamena-hote-de-la-regulation-des-medias-africains-en-2026/"
   }
  ],
  "videos": [
@@ -586,7 +586,7 @@
      "key": "v19a",
      "photo": "Adama Barrow",
      "legende": "Barrow brigue un troisième mandat",
-     "texte": "Les Gambiens élisent leur président ce samedi 5 décembre. Le sortant Adama Barrow, 61 ans, sollicite un troisième mandat ; la Constitution de 1997 ne limite pas le nombre de mandats. Selon Reuters, il part favori."
+     "texte": "Les bureaux de vote ont ouvert ce samedi à 8 h en Gambie. Le sortant Adama Barrow, 61 ans, sollicite un troisième mandat ; la Constitution de 1997 ne limite pas le nombre de mandats. Selon Reuters, il part favori."
     },
     {
      "img": "ville-nuit",
@@ -1076,6 +1076,14 @@
  },
  "direct": [
   {
+   "t": "2026-12-05T08:01Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : les bureaux de vote ont ouvert à 8 h (UTC) pour l'élection présidentielle ; ils fermeront à 17 h. Adama Barrow brigue un troisième mandat face à six adversaires.",
+   "article": "gambie",
+   "src": "Yahoo News / Reuters",
+   "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html"
+  },
+  {
    "t": "2026-12-05T03:00Z",
    "cat": "Sport",
    "texte": "NBA Cup, quarts de finale : les Hawks battent les 76ers 107-98 malgré 28 points de LeBron James, les Spurs s'imposent 129-122 à Dallas. Atlanta et San Antonio en demi-finales.",
@@ -1295,40 +1303,12 @@
    "article": "sarov",
    "src": "AP via Yahoo",
    "url": "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html"
-  },
-  {
-   "t": "2026-12-04T08:51Z",
-   "cat": "Économie",
-   "texte": "Changes : l'euro teste 1,08 dollar ; selon ING, la vague d'aversion au risque liée aux doutes sur OpenAI pourrait peser davantage que le rapport sur l'emploi américain.",
-   "src": "FXStreet (ING)",
-   "url": "https://www.fxstreet.com/analysis/fx-daily-risk-off-wave-can-overshadow-payrolls-202612040851"
-  },
-  {
-   "t": "2026-12-04T08:29Z",
-   "cat": "Économie",
-   "texte": "Le yen recule face au dollar, qui poursuit sa hausse avant la publication des chiffres de l'emploi américain de novembre.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-weakens-against-us-dollar-as-latter-rallies-further-ahead-of-nfp-release-202612040829"
-  },
-  {
-   "t": "2026-12-04T08:01Z",
-   "cat": "Économie",
-   "texte": "Le dollar évolue près d'un plus haut de 21 mois ; les marchés intègrent pleinement une hausse de 25 points de base des taux de la Fed la semaine prochaine.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/analysis/risk-off-market-ahead-of-us-payrolls-202612040801"
-  },
-  {
-   "t": "2026-12-04T08:00Z",
-   "cat": "Économie",
-   "texte": "Europe : le STOXX 600 recule de 0,25 % à 654,91 points à 8 h GMT, plombé par la tech (−1,24 %). ASML perd 4,4 %, Swiss Re 5,3 %.",
-   "src": "Reuters",
-   "url": "https://wkzo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/"
   }
  ],
- "heure": "2026-12-05T08:00Z",
+ "heure": "2026-12-05T09:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 7 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 8 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1388,9 +1368,10 @@
      "Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la hausse des prix et au manque d'emplois ; l'opposition s'est divisée en coalitions rivales, ce qui constitue son principal atout dans un scrutin à un tour, selon le cabinet Control Risks. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe, avec 11,6 % d'indécis ; l'institut précise qu'il ne s'agit pas d'une prévision.",
      "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
      "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires, dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
-     "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels."
+     "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels.",
+     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays."
     ],
-    "src": "Reuters / AP / APA News / allAfrica",
+    "src": "Reuters / AP / France 24 / APA News",
     "url": "https://1027wbow.com/2026/12/05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T00:00Z",
@@ -1599,24 +1580,6 @@
     ],
     "src": "Senego / Sport News Africa / Madar",
     "url": "https://senego.com/can-de-beach-soccer-les-lions-affrontent-langola-en-demi-finale-ce-vendredi_2031444.html"
-   },
-   {
-    "id": "obasanjo",
-    "cat": "Afrique de l'Ouest",
-    "lieu": "Kano, Nigeria",
-    "lat": 12.0,
-    "lon": 8.52,
-    "img": "diplomatie",
-    "photo": "Olusegun Obasanjo",
-    "titre": "Nigeria : Obasanjo soutient le ticket Obi-Kwankwaso et appelle Tinubu et Atiku à se retirer",
-    "chapo": "L'ancien président apporte son appui à Peter Obi et Rabiu Musa Kwankwaso, sous la bannière du Nigeria Democratic Congress, en vue de la présidentielle de 2027.",
-    "texte": [
-     "L'ancien président nigérian Olusegun Obasanjo a annoncé vendredi 4 décembre son soutien à Peter Obi, candidat du Nigeria Democratic Congress (NDC), avec Rabiu Musa Kwankwaso comme colistier, pour l'élection présidentielle de 2027. Il a appelé les Nigérians à juger les deux hommes sur leurs mérites plutôt que sur leur origine et plaidé pour une meilleure inclusion politique du Sud-Est.",
-     "Olusegun Obasanjo a également exhorté le président Bola Tinubu et l'ancien vice-président Atiku Abubakar à renoncer à leurs ambitions présidentielles. Les médias nigérians divergent sur la forme de l'annonce : vidéo diffusée dans l'émission matinale d'Arise TV, déclaration à la presse ou lettre ouverte. La veille, il avait été reçu à Kano par Rabiu Musa Kwankwaso, qui l'a conduit vendredi matin au palais de l'émir."
-    ],
-    "src": "Tribune / Naija News / New Telegraph",
-    "url": "https://tribuneonlineng.com/breaking-obasanjo-endorses-peter-obi-south-east-presidency-in-2027/",
-    "date": "2026-12-04T07:22Z"
    },
    {
     "id": "tchad-am-timan",
@@ -2668,14 +2631,6 @@
     "texte": "Europe : le STOXX 600 recule de 0,25 % à 654,91 points à 8 h GMT, plombé par la tech (−1,24 %). ASML perd 4,4 %, Swiss Re 5,3 %.",
     "src": "Reuters",
     "url": "https://wkzo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/"
-   },
-   {
-    "t": "2026-12-04T07:22Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Nigeria : l'ancien président Olusegun Obasanjo soutient le ticket Peter Obi-Rabiu Kwankwaso pour 2027 et appelle Bola Tinubu et Atiku Abubakar à se retirer.",
-    "article": "obasanjo",
-    "src": "Naija News",
-    "url": "https://www.naijanews.com/2026/12/04/obasanjo-endorses-peter-obi-kwankwaso-for-2027-presidency/"
    }
   ]
  }
