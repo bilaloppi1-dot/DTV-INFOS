@@ -1,4 +1,31 @@
 {
+"kiev-centre-commercial": {
+"f": "photos/kiev-centre-commercial.jpg",
+"q": "Kyiv Ukraine city",
+"titre": "File:Видубицький монастир-3.JPG",
+"auteur": "Nick Grapsy",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG"
+},
+"chelsea-liverpool": {
+"f": "photos/chelsea-liverpool.jpg",
+"q": "Stamford Bridge stadium Chelsea",
+"titre": "File:Chelsea Football Club, Stamford Bridge (Ank kumar) 06.jpg",
+"auteur": "Ank kumar",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_(Ank_kumar)_06.jpg"
+},
+"rdc-dialogue-mokonda": {
+"f": "photos/rdc-dialogue-mokonda.jpg",
+"q": "Palais de la Nation Kinshasa",
+"titre": "File:Palace of the Nation Brussels.jpg",
+"auteur": "Senate of Belgium",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Nation_Brussels.jpg"
+},
 "gambie": {
 "f": "photos/gambie.jpg",
 "q": "Banjul Arch 22",
@@ -7,6 +34,24 @@
 "licence": "CC BY-SA 3.0",
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
+},
+"pakistan-balouchistan": {
+"f": "photos/pakistan-balouchistan.jpg",
+"q": "Balochistan Pakistan",
+"titre": "File:Sunset - Balochistan (Pakistan).jpg",
+"auteur": "Umer Ghazanfar Malik (UGM). PE, FCIArb",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sunset_-_Balochistan_(Pakistan).jpg"
+},
+"russie-sarov": {
+"f": "photos/russie-sarov.jpg",
+"q": "Sarov Russia",
+"titre": "File:Shopping mall in Sarov, Russia.jpg",
+"auteur": "Merkushev Vladimir",
+"licence": "CC BY 3.0",
+"licUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shopping_mall_in_Sarov,_Russia.jpg"
 },
 "nba-cup-quarts": {
 "f": "photos/nba-cup-quarts.jpg",
@@ -143,24 +188,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Coast_of_Mahdia,_Tunisia_1.jpg"
 },
-"mondial-u17": {
-"f": "photos/mondial-u17.jpg",
-"q": "Aspire Zone Doha stadium",
-"titre": "File:AspireAcademyGraduates2012.jpg",
-"auteur": "Mohan of Doha Stadium Plus Qatar",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
-},
-"tchad-am-timan": {
-"f": "photos/tchad-am-timan.jpg",
-"q": "Am Timan Chad",
-"titre": "File:Marche du dimanche à AM-TIMAN.jpg",
-"auteur": "Chrisrosenk",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Marche_du_dimanche_%C3%A0_AM-TIMAN.jpg"
-},
 "tchad-farcha-saisies": {
 "f": "photos/tchad-farcha-saisies.jpg",
 "q": "N'Djamena Chad police",
@@ -224,15 +251,6 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Nu_Femen%C3%AD_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg"
 },
-"tchad-mankana-incendie": {
-"f": "photos/tchad-mankana-incendie.jpg",
-"q": "Mayo-Kebbi Chad village",
-"titre": "File:Village Mar.jpg",
-"auteur": "Legeekdunord",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Village_Mar.jpg"
-},
 "tchad-transport-loi": {
 "f": "photos/tchad-transport-loi.jpg",
 "q": "N'Djamena Chad road traffic",
@@ -251,24 +269,6 @@
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:NSA_Naples_Fire_Department_Performs_Maintenance_on_Fire_Truck_(5953949).jpg"
 },
-"tchad-magistrats": {
-"f": "photos/tchad-magistrats.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:National Museum and National Library of Chad in N'Djamena - 2014-10-01 a.jpg",
-"auteur": "Ken Doerr from Chester, UK",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:National_Museum_and_National_Library_of_Chad_in_N%27Djamena_-_2014-10-01_a.jpg"
-},
-"tchad-assongha-legislative": {
-"f": "photos/tchad-assongha-legislative.jpg",
-"q": "Ouaddai Chad",
-"titre": "File:Ancienne ville d'Ouara, Ouaddaï, Chad.jpg",
-"auteur": "Robertgrafl",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Ancienne_ville_d%27Ouara,_Ouadda%C3%AF,_Chad.jpg"
-},
 "tchad-youssouf-boy": {
 "f": "photos/tchad-youssouf-boy.jpg",
 "q": "N'Djamena Chad",
@@ -286,6 +286,33 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
+},
+"v:v20a": {
+"f": "photos/v-v20a.jpg",
+"q": "Kyiv Ukraine city",
+"titre": "File:2017 - Київ - Світанок над Дніпром.jpg",
+"auteur": "Moahim",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%A1%D0%B2%D1%96%D1%82%D0%B0%D0%BD%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B4_%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BC.jpg"
+},
+"v:v20b": {
+"f": "photos/v-v20b.jpg",
+"q": "Quai d Orsay Paris",
+"titre": "File:Paris Nouveau Vue prise du quai d'Orsay 28 Vista tomada desde el Muelle de Orsay, Paris Musées 20230618140054.jpg",
+"auteur": "Deroy, Auguste Victor (Paris, en 1825 - Paris, 12–02–1906), dessinateur-lithogra",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Paris_Nouveau_Vue_prise_du_quai_d%27Orsay_28_Vista_tomada_desde_el_Muelle_de_Orsay,_Paris_Mus%C3%A9es_20230618140054.jpg"
+},
+"v:v20c": {
+"f": "photos/v-v20c.jpg",
+"q": "Kyiv Maidan Nezalezhnosti",
+"titre": "File:Maidan Nezalezhnosti 20190505-2.jpg",
+"auteur": "Suicasmo",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
 },
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
@@ -395,6 +422,51 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:PrincePalace_of_Monaco.jpg"
 },
+"v:v20d": {
+"f": "photos/v-v20d.jpg",
+"q": "Stamford Bridge stadium Chelsea",
+"titre": "File:Chelsea Football Club, Stamford Bridge 11.jpg",
+"auteur": "Ank kumar",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_11.jpg"
+},
+"v:v20e": {
+"f": "photos/v-v20e.jpg",
+"q": "Moises Caicedo",
+"titre": "File:Willian Pacho Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-167.jpg",
+"auteur": "Bryan Berlin",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Willian_Pacho_Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-167.jpg"
+},
+"v:v20f": {
+"f": "photos/v-v20f.jpg",
+"q": "Bradley Barcola",
+"titre": "File:Bradley Barcola France v Sweden 6.30.26-163.jpg",
+"auteur": "Bryan Berlin",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
+},
+"tchad-magistrats": {
+"f": "photos/tchad-magistrats.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:National Museum and National Library of Chad in N'Djamena - 2014-10-01 a.jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:National_Museum_and_National_Library_of_Chad_in_N%27Djamena_-_2014-10-01_a.jpg"
+},
+"tchad-mankana-incendie": {
+"f": "photos/tchad-mankana-incendie.jpg",
+"q": "Mayo-Kebbi Chad village",
+"titre": "File:Village Mar.jpg",
+"auteur": "Legeekdunord",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Village_Mar.jpg"
+},
 "v:v17a": {
 "f": "photos/v-v17a.jpg",
 "q": "Aspire Zone Doha stadium",
@@ -404,6 +476,24 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_107.JPG"
 },
+"mondial-u17": {
+"f": "photos/mondial-u17.jpg",
+"q": "Aspire Zone Doha stadium",
+"titre": "File:AspireAcademyGraduates2012.jpg",
+"auteur": "Mohan of Doha Stadium Plus Qatar",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
+},
+"tchad-assongha-legislative": {
+"f": "photos/tchad-assongha-legislative.jpg",
+"q": "Ouaddai Chad",
+"titre": "File:Ancienne ville d'Ouara, Ouaddaï, Chad.jpg",
+"auteur": "Robertgrafl",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ancienne_ville_d%27Ouara,_Ouadda%C3%AF,_Chad.jpg"
+},
 "v:v17b": {
 "f": "photos/v-v17b.jpg",
 "q": "Mali national football team",
@@ -412,6 +502,15 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2018_IBSA_Blind_Football_Madrid_Iran_v_Mali_(June_16).JPG"
+},
+"tchad-am-timan": {
+"f": "photos/tchad-am-timan.jpg",
+"q": "Am Timan Chad",
+"titre": "File:Marche du dimanche à AM-TIMAN.jpg",
+"auteur": "Chrisrosenk",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Marche_du_dimanche_%C3%A0_AM-TIMAN.jpg"
 },
 "v:v17d": {
 "f": "photos/v-v17d.jpg",
