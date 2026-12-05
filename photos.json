@@ -89,15 +89,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
 },
-"sarov": {
-"f": "photos/sarov.jpg",
-"q": "Sarov Russia nuclear center",
-"titre": "File:Rustam Minnikhanov in Sarov Nuclear Center (2017-04-06) 07.jpg",
-"auteur": "tatarstan.ru",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Rustam_Minnikhanov_in_Sarov_Nuclear_Center_(2017-04-06)_07.jpg"
-},
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
 "q": "Am Timan Chad",
@@ -242,6 +233,15 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
 },
+"tchad-circaf-maison-presse": {
+"f": "photos/tchad-circaf-maison-presse.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Enroute Kome to N'Djamena (10665391945).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Enroute_Kome_to_N%27Djamena_(10665391945).jpg"
+},
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
 "q": "Adama Barrow",
@@ -377,13 +377,13 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
-"beach-soccer-can": {
-"f": "photos/beach-soccer-can.jpg",
-"q": "Saly Senegal beach",
-"titre": "File:Nature mer climat a saly au senegal.jpg",
-"auteur": "Princesssenegal",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Nature_mer_climat_a_saly_au_senegal.jpg"
+"sarov": {
+"f": "photos/sarov.jpg",
+"q": "Sarov Russia nuclear center",
+"titre": "File:Rustam Minnikhanov in Sarov Nuclear Center (2017-04-06) 07.jpg",
+"auteur": "tatarstan.ru",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Rustam_Minnikhanov_in_Sarov_Nuclear_Center_(2017-04-06)_07.jpg"
 }
 }
