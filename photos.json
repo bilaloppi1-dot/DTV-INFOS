@@ -1,12 +1,12 @@
 {
-"emploi-us": {
-"f": "photos/emploi-us.jpg",
-"q": "Bureau of Labor Statistics building Washington",
-"titre": "File:Vista de Seattle, Washington, Estados Unidos, 2017-09-02, DD 07-08 HDR.jpg",
-"auteur": "Diego Delso",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
+"gambie": {
+"f": "photos/gambie.jpg",
+"q": "Banjul Arch 22",
+"titre": "File:Banjul Arch 22.jpg",
+"auteur": "Ikiwaner",
+"licence": "CC BY-SA 3.0",
+"licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
@@ -16,6 +16,15 @@
 "licence": "CC BY-SA 3.0",
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG"
+},
+"emploi-us": {
+"f": "photos/emploi-us.jpg",
+"q": "Bureau of Labor Statistics building Washington",
+"titre": "File:Vista de Seattle, Washington, Estados Unidos, 2017-09-02, DD 07-08 HDR.jpg",
+"auteur": "Diego Delso",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
 },
 "mondial-u17": {
 "f": "photos/mondial-u17.jpg",
@@ -53,6 +62,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg"
 },
+"rdc-kalehe": {
+"f": "photos/rdc-kalehe.jpg",
+"q": "Kalehe South Kivu",
+"titre": "File:Kalehe floods 2023 A07I7369 (52905650882).jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kalehe_floods_2023_A07I7369_(52905650882).jpg"
+},
 "sarov": {
 "f": "photos/sarov.jpg",
 "q": "Sarov Russia nuclear center",
@@ -70,15 +88,6 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
-},
-"gambie": {
-"f": "photos/gambie.jpg",
-"q": "Banjul Arch 22",
-"titre": "File:Banjul Arch 22.jpg",
-"auteur": "Ikiwaner",
-"licence": "CC BY-SA 3.0",
-"licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
 "beach-soccer-can": {
 "f": "photos/beach-soccer-can.jpg",
@@ -142,15 +151,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maiduguri_City_Gate_Borno_State_Nigeria.jpg"
-},
-"burkina-itie": {
-"f": "photos/burkina-itie.jpg",
-"q": "Burkina Faso gold mine",
-"titre": "File:Dust storm @ Inata Gold Mine - panoramio.jpg",
-"auteur": "darrylkeith",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Dust_storm_@_Inata_Gold_Mine_-_panoramio.jpg"
 },
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
@@ -277,6 +277,15 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Ancienne_ville_d%27Ouara,_Ouadda%C3%AF,_Chad.jpg"
+},
+"tchad-youssouf-boy": {
+"f": "photos/tchad-youssouf-boy.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Çad N'Djamena Hediyelik Eşya Dükkanı.jpg",
+"auteur": "Mehmettorun",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
 },
 "v:v18a": {
 "f": "photos/v-v18a.jpg",
@@ -412,5 +421,14 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
+},
+"burkina-itie": {
+"f": "photos/burkina-itie.jpg",
+"q": "Burkina Faso gold mine",
+"titre": "File:Dust storm @ Inata Gold Mine - panoramio.jpg",
+"auteur": "darrylkeith",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dust_storm_@_Inata_Gold_Mine_-_panoramio.jpg"
 }
 }
