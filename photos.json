@@ -8,6 +8,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"pl-villa-palace": {
+"f": "photos/pl-villa-palace.jpg",
+"q": "Villa Park stadium Birmingham",
+"titre": "File:Birmingham aston villa park stadium.jpg",
+"auteur": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
+},
 "chelsea-liverpool": {
 "f": "photos/chelsea-liverpool.jpg",
 "q": "Stamford Bridge stadium Chelsea",
@@ -161,6 +170,24 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
 },
+"tchad-est-notre-avenir-jeune": {
+"f": "photos/tchad-est-notre-avenir-jeune.jpg",
+"q": "Ennedi Plateau Chad",
+"titre": "File:Camels in the Labyrinthe (Maze) sandstone area of the Ennedi, Chad (42405451704).jpg",
+"auteur": "Valerian Guillot from Cambridge, United Kingdom",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Camels_in_the_Labyrinthe_(Maze)_sandstone_area_of_the_Ennedi,_Chad_(42405451704).jpg"
+},
+"rdc-ebola-vaccin-bunia": {
+"f": "photos/rdc-ebola-vaccin-bunia.jpg",
+"q": "Bunia Ituri Congo",
+"titre": "File:Bunia, Ituri Province, DR Congo- MONUSCO Guatemala and Bangladesh Contingents ready to confront illegal armed groups.jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bunia,_Ituri_Province,_DR_Congo-_MONUSCO_Guatemala_and_Bangladesh_Contingents_ready_to_confront_illegal_armed_groups.jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -259,33 +286,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Place_de_la_nation2_(Tchad).jpg"
-},
-"tchad-kousseri-pompiers": {
-"f": "photos/tchad-kousseri-pompiers.jpg",
-"q": "firefighters fire truck Africa",
-"titre": "File:NSA Naples Fire Department Performs Maintenance on Fire Truck (5953949).jpg",
-"auteur": "U.S. Navy photo by Lt. Jamie Moroney",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:NSA_Naples_Fire_Department_Performs_Maintenance_on_Fire_Truck_(5953949).jpg"
-},
-"tchad-youssouf-boy": {
-"f": "photos/tchad-youssouf-boy.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Çad N'Djamena Hediyelik Eşya Dükkanı.jpg",
-"auteur": "Mehmettorun",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
-},
-"tchad-finances-reformes": {
-"f": "photos/tchad-finances-reformes.jpg",
-"q": "Ministry of Finance N'Djamena Chad",
-"titre": "File:Shesaid Wikimedia Tchad.jpg",
-"auteur": "Korom10",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
 },
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
@@ -448,5 +448,32 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
+},
+"tchad-finances-reformes": {
+"f": "photos/tchad-finances-reformes.jpg",
+"q": "Ministry of Finance N'Djamena Chad",
+"titre": "File:Shesaid Wikimedia Tchad.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
+},
+"tchad-youssouf-boy": {
+"f": "photos/tchad-youssouf-boy.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Çad N'Djamena Hediyelik Eşya Dükkanı.jpg",
+"auteur": "Mehmettorun",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+},
+"tchad-kousseri-pompiers": {
+"f": "photos/tchad-kousseri-pompiers.jpg",
+"q": "firefighters fire truck Africa",
+"titre": "File:NSA Naples Fire Department Performs Maintenance on Fire Truck (5953949).jpg",
+"auteur": "U.S. Navy photo by Lt. Jamie Moroney",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:NSA_Naples_Fire_Department_Performs_Maintenance_on_Fire_Truck_(5953949).jpg"
 }
 }
