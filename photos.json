@@ -80,15 +80,6 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Enroute_Kome_to_N%27Djamena_(10665391945).jpg"
 },
-"chine-tunnel-fujian": {
-"f": "photos/chine-tunnel-fujian.jpg",
-"q": "Fujian expressway tunnel",
-"titre": "File:Chieng-seng-gio1.jpg",
-"auteur": "LuHungnguong",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chieng-seng-gio1.jpg"
-},
 "rdc-ebola-oicha": {
 "f": "photos/rdc-ebola-oicha.jpg",
 "q": "Ebola treatment centre Congo",
@@ -160,6 +151,15 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Andry_Rajoelina_(P054585-469320).jpg"
+},
+"tchad-maison-presse-premiere-pierre": {
+"f": "photos/tchad-maison-presse-premiere-pierre.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Marché central de N'djamena.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
 },
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
@@ -449,76 +449,13 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
 },
-"tchad-magistrats": {
-"f": "photos/tchad-magistrats.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:National Museum and National Library of Chad in N'Djamena - 2014-10-01 a.jpg",
-"auteur": "Ken Doerr from Chester, UK",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:National_Museum_and_National_Library_of_Chad_in_N%27Djamena_-_2014-10-01_a.jpg"
-},
-"tchad-mankana-incendie": {
-"f": "photos/tchad-mankana-incendie.jpg",
-"q": "Mayo-Kebbi Chad village",
-"titre": "File:Village Mar.jpg",
-"auteur": "Legeekdunord",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Village_Mar.jpg"
-},
-"v:v17a": {
-"f": "photos/v-v17a.jpg",
-"q": "Aspire Zone Doha stadium",
-"titre": "File:Souq Waqif, Doha, Catar, 2013-08-05, DD 107.JPG",
-"auteur": "Diego Delso",
+"chine-tunnel-fujian": {
+"f": "photos/chine-tunnel-fujian.jpg",
+"q": "Fujian expressway tunnel",
+"titre": "File:Chieng-seng-gio1.jpg",
+"auteur": "LuHungnguong",
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_107.JPG"
-},
-"mondial-u17": {
-"f": "photos/mondial-u17.jpg",
-"q": "Aspire Zone Doha stadium",
-"titre": "File:AspireAcademyGraduates2012.jpg",
-"auteur": "Mohan of Doha Stadium Plus Qatar",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
-},
-"tchad-assongha-legislative": {
-"f": "photos/tchad-assongha-legislative.jpg",
-"q": "Ouaddai Chad",
-"titre": "File:Ancienne ville d'Ouara, Ouaddaï, Chad.jpg",
-"auteur": "Robertgrafl",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Ancienne_ville_d%27Ouara,_Ouadda%C3%AF,_Chad.jpg"
-},
-"v:v17b": {
-"f": "photos/v-v17b.jpg",
-"q": "Mali national football team",
-"titre": "File:2018 IBSA Blind Football Madrid Iran v Mali (June 16).JPG",
-"auteur": "Laura Hale",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2018_IBSA_Blind_Football_Madrid_Iran_v_Mali_(June_16).JPG"
-},
-"tchad-am-timan": {
-"f": "photos/tchad-am-timan.jpg",
-"q": "Am Timan Chad",
-"titre": "File:Marche du dimanche à AM-TIMAN.jpg",
-"auteur": "Chrisrosenk",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Marche_du_dimanche_%C3%A0_AM-TIMAN.jpg"
-},
-"v:v17d": {
-"f": "photos/v-v17d.jpg",
-"q": "Senegal national football team",
-"titre": "File:FC Semenivka v Senegal under-21 football team (2016-05-20) 17.jpg",
-"auteur": "У джерелі не вказаний автор",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Chieng-seng-gio1.jpg"
 }
 }

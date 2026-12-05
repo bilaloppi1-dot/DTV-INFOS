@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 16 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 17 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -78,7 +78,7 @@
    "titre": "Premier League : Chelsea étrille Liverpool (3-0), Barcola expulsé",
    "chapo": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi ; réduits à dix après l'expulsion de Bradley Barcola, les Reds voient s'arrêter leur série de quatre matchs sans défaite en championnat.",
    "texte": [
-    "Moisés Caicedo a ouvert le score de la tête, avant qu'Emmanuel Emegha et Estevão Willian ne corsent l'addition en fin de match, rapporte Yahoo Sports.",
+    "Moisés Caicedo a ouvert le score de la tête, avant qu'Emmanuel Emegha (82e ou 83e minute selon les sources) et Estevão ne corsent l'addition en fin de match, rapportent Yahoo Sports, TNT Sports et Al Jazeera, dans ce match de la 14e journée.",
     "Bradley Barcola a été exclu après deux cartons jaunes reçus coup sur coup. Liverpool reste troisième avec 25 points."
    ],
    "src": "Yahoo Sports",
@@ -110,9 +110,10 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : le vote se poursuit, Adama Barrow brigue un troisième mandat",
-   "chapo": "Le vote se poursuit jusqu'à 17 h (UTC) pour plus de 1,1 million d'électeurs inscrits, sous le regard d'observateurs de la CEDEAO, de l'Union européenne, du Commonwealth et de l'Union africaine ; les résultats sont attendus dimanche soir, selon Reuters.",
+   "titre": "Gambie : fermeture des bureaux de vote, le dépouillement des billes commence",
+   "chapo": "Les bureaux de vote ferment à 17 h (UTC) ce samedi ; les billes sont comptées dans chacun des 1 773 bureaux avant la centralisation, et les résultats sont attendus dimanche. Adama Barrow, favori, brigue un troisième mandat face à six adversaires.",
    "texte": [
+    "Selon la commission électorale indépendante, citée par France 24 et l'agence AP, le vote s'achève à 17 h (UTC) dans les 1 773 bureaux de vote du pays. Les agents ouvrent alors les bidons de chaque candidat et comptent les billes sur des plateaux, sous les yeux des représentants des candidats ; les résultats de chaque bureau sont ensuite transmis pour centralisation. Les résultats sont attendus dimanche 6 décembre.",
     "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
     "Des journalistes de l'AFP ont observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs avant même l'ouverture, juste après 8 h, notamment à Brusubi. En début de semaine, des heurts entre le cortège d'Adama Barrow et des partisans de l'UDP avaient fait plusieurs blessés, selon l'AFP.",
     "L'Union européenne et la CEDEAO ont dépêché des observateurs ; la CEDEAO a décrit un climat électoral relativement apaisé, rapporte Reuters, tandis que des observateurs redoutent que certains bastions du NPP de Barrow et de l'UDP de Darboe ne contestent les résultats.",
@@ -124,8 +125,8 @@
     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
     "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
    ],
-   "src": "Reuters / AFP / AP / Al Jazeera / France 24 / Voice of Nigeria",
-   "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+   "src": "France 24 / Reuters / AFP / AP / Al Jazeera",
+   "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
    "photo": "Banjul Arch 22",
    "date": "2026-12-05T08:01Z"
   },
@@ -215,28 +216,10 @@
    "chapo": "La présidente de la HAMA succède à l'Ivoirien Pascal Brou Aka à la tête du Réseau des instances africaines de régulation de la communication, lors des rencontres organisées à N'Djamena.",
    "texte": [
     "La passation de pouvoir a eu lieu vendredi 4 décembre à N'Djamena, rapporte Tchadinfos : Halimé Assadya Ali, présidente de la Haute autorité des médias et de l'audiovisuel (HAMA), succède à Pascal Brou Aka à la présidence du Réseau des instances africaines de régulation de la communication (RIARC), pour un mandat de deux ans. Créé en 1998 à Libreville, le RIARC regroupe 37 instances de régulation africaines.",
-    "Cette passation s'est déroulée en marge de la 12e Conférence des instances de régulation de la communication d'Afrique (CIRCAF) et du 2e forum REFRAM/RIARC, organisés par la HAMA dans la capitale tchadienne. Selon Alwihda Info, la première pierre de la future Maison de la presse du Tchad doit être posée ce samedi 5 décembre à Gassi, en clôture de ces rencontres ; la tenue de la cérémonie n'était pas encore confirmée au moment de cette édition."
+    "Cette passation s'est déroulée en marge de la 12e Conférence des instances de régulation de la communication d'Afrique (CIRCAF) et du 2e forum REFRAM/RIARC, organisés par la HAMA dans la capitale tchadienne du 2 au 5 décembre. Ces rencontres se sont achevées samedi par la pose de la première pierre de la future Maison de la presse, à Gassi (lire par ailleurs)."
    ],
    "src": "Tchadinfos / Alwihda Info",
    "url": "https://tchadinfos.com/2026/12/05/regulation-des-medias-halime-assadya-ali-prend-la-presidence-du-riarc-pour-deux-ans/"
-  },
-  {
-   "id": "chine-tunnel-fujian",
-   "cat": "Monde",
-   "lieu": "Ningde, Fujian, Chine",
-   "lat": 27.33,
-   "lon": 120.21,
-   "img": "route",
-   "photo": "Fujian expressway tunnel",
-   "titre": "Chine : 26 morts dans l'incendie d'un camion dans un tunnel autoroutier du Fujian",
-   "chapo": "Un semi-remorque a pris feu vers minuit dans le tunnel de Jikeng, sur l'autoroute Shenyang-Haikou, piégeant véhicules et passagers ; c'est l'incendie de tunnel routier le plus meurtrier depuis 1999, selon CBS News.",
-   "texte": [
-    "Selon la télévision d'État CCTV, un poids lourd semi-remorque s'est embrasé tard dans la nuit de vendredi à samedi dans le tunnel de Jikeng, à Fuding (ville de Ningde, province du Fujian). Vingt-deux personnes sont mortes sur place et quatre autres à l'hôpital ; dix blessés sont soignés, surtout pour des intoxications aux fumées. Xinhua avait d'abord fait état de 22 morts.",
-    "Selon Reuters, la plupart des victimes se trouvaient à bord d'un autocar et le chauffeur du camion a été placé en détention. Les premières constatations de CCTV évoquent les pneus de la remorque. L'incendie a été éteint et le comité de sécurité au travail du Conseil des affaires d'État supervise l'enquête."
-   ],
-   "src": "Reuters / CCTV / CBS News",
-   "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
-   "date": "2026-12-05T00:00Z"
   },
   {
    "id": "rdc-ebola-oicha",
@@ -390,6 +373,25 @@
    ],
    "src": "Tchadinfos / Africanews / Koaci",
    "url": "https://tchadinfos.com/2026/12/05/madagascar-des-mandats-darret-internationaux-emis-contre-lancien-president-rajoelina-et-son-premier-ministre-ntsay/"
+  },
+  {
+   "id": "tchad-maison-presse-premiere-pierre",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Gassi, N'Djamena, Tchad",
+   "lat": 12.08,
+   "lon": 15.06,
+   "img": "ville-nuit",
+   "photo": "N'Djamena Chad",
+   "titre": "N'Djamena : la première pierre du siège de la Maison de la presse posée à Gassi",
+   "chapo": "La Haute autorité des médias et de l'audiovisuel (HAMA) a lancé samedi la construction du futur siège de la Maison de la presse, un projet évalué à 1,729 milliard de FCFA.",
+   "texte": [
+    "La cérémonie s'est tenue ce samedi 5 décembre au quartier Gassi, à N'Djamena, en clôture des rencontres internationales sur la régulation des médias organisées par la HAMA, rapportent Tchadinfos et le journal Le Pays.",
+    "Selon Tchadinfos, le bâtiment sera construit sur un terrain de 5 000 m², pour un coût évalué à 1,729 milliard de FCFA et un délai d'exécution de 14 mois."
+   ],
+   "src": "Tchadinfos / Le Pays",
+   "url": "https://tchadinfos.com/2026/12/05/tchad-la-premiere-pierre-du-siege-de-la-maison-de-la-presse-posee/"
   },
   {
    "id": "toulouse-psg",
@@ -1170,9 +1172,9 @@
     "ao": true
    },
    {
-    "date": "5 et 6 déc.",
+    "date": "Dim. 6 déc.",
     "comp": "Formule 1",
-    "affiche": "Grand Prix d'Abu Dhabi : qualifications samedi, course dimanche"
+    "affiche": "Grand Prix d'Abu Dhabi : la course"
    },
    {
     "date": "Sam. 5 déc.",
@@ -1182,7 +1184,7 @@
    {
     "date": "Sam. 5 déc.",
     "comp": "Ligue 1",
-    "affiche": "Lille – Auxerre (17 h 15, heure de Paris), puis Monaco – Angers, Lens – Le Havre…"
+    "affiche": "Monaco – Angers, Lens – Le Havre…"
    },
    {
     "date": "Dim. 6 déc.",
@@ -1312,14 +1314,6 @@
   },
   {
    "t": "2026-12-05T00:00Z",
-   "cat": "Monde",
-   "texte": "Chine : le bilan de l'incendie du tunnel de Jikeng (Fujian) atteint 26 morts et 10 blessés, selon CCTV ; le chauffeur du camion a été placé en détention, selon Reuters.",
-   "article": "chine-tunnel-fujian",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
    "cat": "Afrique centrale",
    "texte": "RD Congo : huit nouveaux guéris d'Ebola à Oïcha (Beni), 58 au total sur 200 cas confirmés, dont 86 décès.",
    "article": "rdc-ebola-oicha",
@@ -1421,28 +1415,12 @@
    "article": "emploi-us",
    "src": "Boursorama / Reuters",
    "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-alors-que-nvidia-et-openai-ravivent-les-craintes-liees-a-l-ia-b0aba842a4f9a0be6fd753c60d9b08be"
-  },
-  {
-   "t": "2026-12-04T16:45Z",
-   "cat": "Économie",
-   "texte": "Wall Street vers 16 h 45 UTC : Dow Jones −0,24 %, S&P 500 −1,16 %, Nasdaq Composite −2,11 %. Nvidia, Oracle et les valeurs des puces plongent après l'article du WSJ sur des revenus d'OpenAI stagnants à 50 milliards de dollars.",
-   "article": "emploi-us",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-tech-wobbles-141733249.html"
-  },
-  {
-   "t": "2026-12-04T16:17Z",
-   "cat": "Économie",
-   "texte": "Wall Street : vers 16 h 17 UTC, le Dow Jones gagne 0,3 %, le S&P 500 recule de 0,5 % et le Nasdaq de 1,1 %, entre craintes sur l'IA et recul surprise de l'emploi américain.",
-   "article": "emploi-us",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
   }
  ],
- "heure": "2026-12-05T16:00Z",
+ "heure": "2026-12-05T17:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 15 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 16 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1490,6 +1468,62 @@
   "marchesNote": "Marchés fermés ce week-end : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
   "articles": [
    {
+    "id": "kiev-centre-commercial",
+    "une": true,
+    "cat": "Monde",
+    "date": "2026-12-05T12:00Z",
+    "lieu": "Kiev, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "img": "missile",
+    "photo": "Kyiv Ukraine city",
+    "titre": "Ukraine : un missile russe frappe un centre commercial à Kiev, au moins quatre morts",
+    "chapo": "Un missile russe a touché un centre commercial de la capitale ukrainienne, tuant au moins quatre personnes et en blessant douze, selon le bulletin d'information d'Euronews de la mi-journée.",
+    "texte": [
+     "Au moins quatre personnes ont été tuées et douze blessées lorsqu'un missile russe a frappé un centre commercial à Kiev, rapporte Euronews dans son journal de la mi-journée de ce samedi 5 décembre.",
+     "Sur le plan diplomatique, la France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham au sujet de l'Ukraine, selon la même source."
+    ],
+    "src": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+   },
+   {
+    "id": "chelsea-liverpool",
+    "cat": "Sport",
+    "date": "2026-12-05T14:25Z",
+    "lieu": "Londres, Royaume-Uni",
+    "lat": 51.48,
+    "lon": -0.19,
+    "img": "but",
+    "photo": "Stamford Bridge stadium Chelsea",
+    "titre": "Premier League : Chelsea étrille Liverpool (3-0), Barcola expulsé",
+    "chapo": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi ; réduits à dix après l'expulsion de Bradley Barcola, les Reds voient s'arrêter leur série de quatre matchs sans défaite en championnat.",
+    "texte": [
+     "Moisés Caicedo a ouvert le score de la tête, avant qu'Emmanuel Emegha et Estevão Willian ne corsent l'addition en fin de match, rapporte Yahoo Sports.",
+     "Bradley Barcola a été exclu après deux cartons jaunes reçus coup sur coup. Liverpool reste troisième avec 25 points."
+    ],
+    "src": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
+   },
+   {
+    "id": "rdc-dialogue-mokonda",
+    "cat": "Afrique centrale",
+    "pays": "RD Congo",
+    "date": "2026-12-05T10:00Z",
+    "lieu": "Kinshasa, RD Congo",
+    "lat": -4.32,
+    "lon": 15.31,
+    "img": "diplomatie",
+    "photo": "Palais de la Nation Kinshasa",
+    "titre": "RD Congo : Tshisekedi confie à Florentin Mokonda Bonza l'organisation du dialogue national",
+    "chapo": "Le président Félix Tshisekedi a nommé Florentin Mokonda Bonza à la tête du comité d'organisation du dialogue national, rapporte la presse congolaise ce samedi.",
+    "texte": [
+     "Félix Tshisekedi a désigné Florentin Mokonda Bonza pour diriger le comité chargé d'organiser le dialogue national, selon les titres de la presse congolaise du 5 décembre. Radio Okapi signale par ailleurs la nomination du lieutenant-général Johnny Luboya à la tête de la Maison militaire du chef de l'État.",
+     "Dans le Kasaï, un cambiste a été tué par des hommes armés à Tshikapa, selon la même revue de l'actualité."
+    ],
+    "src": "Afrique-sur7 / Radio Okapi",
+    "url": "https://www.afrique-sur7.fr/category/rdc"
+   },
+   {
     "id": "gambie",
     "cat": "Afrique de l'Ouest",
     "lieu": "Banjul, Gambie",
@@ -1507,13 +1541,48 @@
      "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats. Lors de la présidentielle de 2021, il avait été réélu avec 53,2 % des voix, devant Ousainou Darboe (27,7 %) et Mama Kandeh (12,3 %), selon les chiffres de la commission électorale.",
      "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires (sept candidats au total), dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
      "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels.",
-     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays."
+     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
+     "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
     ],
     "src": "Reuters / AFP / AP / Al Jazeera / France 24 / Voice of Nigeria",
     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
     "photo": "Banjul Arch 22",
-    "date": "2026-12-05T08:01Z",
-    "une": true
+    "date": "2026-12-05T08:01Z"
+   },
+   {
+    "id": "pakistan-balouchistan",
+    "cat": "Monde",
+    "date": "2026-12-05T06:00Z",
+    "lieu": "Balouchistan, Pakistan",
+    "lat": 28.5,
+    "lon": 65.5,
+    "img": "helico",
+    "photo": "Balochistan Pakistan",
+    "titre": "Pakistan : attaque meurtrière contre un camp minier au Balouchistan, des otages retenus",
+    "chapo": "Des hommes armés ont attaqué un camp minier au Balouchistan, tuant quatre civils et un membre des forces de sécurité ; selon NPR, environ deux douzaines de personnes, dont des étrangers, restent retenues en otages.",
+    "texte": [
+     "Selon Reuters, cité par l'agence Anadolu, le site visé est une mine exploitée par le géant minier canadien Barrick. L'attaque a fait cinq morts : quatre civils et un membre des forces de sécurité.",
+     "Environ deux douzaines de personnes, dont des ressortissants étrangers, étaient toujours retenues en otages, selon NPR."
+    ],
+    "src": "Anadolu / Reuters / NPR",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+   },
+   {
+    "id": "russie-sarov",
+    "cat": "Monde",
+    "date": "2026-12-05T06:00Z",
+    "lieu": "Sarov, Russie",
+    "lat": 54.93,
+    "lon": 43.32,
+    "img": "memoire",
+    "photo": "Sarov Russia",
+    "titre": "Russie : cinq morts dans une explosion dans un centre de recherche nucléaire à Sarov",
+    "chapo": "Une explosion a tué cinq personnes dans un centre de recherche nucléaire de Sarov, ville fermée de Russie, selon les dépêches de ce samedi matin.",
+    "texte": [
+     "Cinq personnes ont été tuées dans une explosion survenue dans un centre de recherche nucléaire à Sarov, rapporte l'agence Anadolu dans son point du matin. Les causes de l'explosion n'ont pas été précisées dans nos sources."
+    ],
+    "src": "Anadolu",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
    },
    {
     "id": "nba-cup-quarts",
@@ -1799,44 +1868,6 @@
     "date": "2026-12-04T20:00Z"
    },
    {
-    "id": "mondial-u17",
-    "cat": "Sport",
-    "zone": "Afrique de l'Ouest",
-    "lieu": "Doha, Qatar",
-    "lat": 25.29,
-    "lon": 51.53,
-    "img": "but",
-    "titre": "Mondial U17 : le Sénégal bat la Grèce (1-0) et rejoint le Mali en quarts de finale",
-    "chapo": "Une tête de Séga Fall Mbodji à la 18e minute a suffi aux Lionceaux, qualifiés pour la première fois pour les quarts d'un Mondial U17. Ils y retrouveront le Mali, vainqueur du Venezuela (2-0).",
-    "texte": [
-     "Vendredi 4 décembre à Doha, le Sénégal a battu la Grèce 1-0 en huitièmes de finale de la Coupe du monde U17. À la 18e minute, Séga Fall Mbodji a repris de la tête une longue passe de Mouhamed Faye. La Grèce, qui découvrait la compétition et était invaincue, a joué une grande partie de la seconde période à dix après l'expulsion d'un attaquant pour un second carton jaune. Les Lionceaux, privés du milieu suspendu Ibrahima Konté, n'avaient jamais atteint les quarts de finale d'un Mondial U17.",
-     "Plus tôt dans la journée, le Mali avait battu le Venezuela 2-0 (Ismaïl Kamissoko 30e, Yaya Niang 42e), malgré l'expulsion d'un de ses joueurs à la 64e minute. Les deux sélections ouest-africaines s'affronteront donc en quarts de finale. Jeudi, le Brésil avait éliminé le Maroc (2-0). Ce quart de finale 100 % ouest-africain est programmé le lundi 7 décembre."
-    ],
-    "src": "Foot Africa / Pollar / Wiwsport",
-    "url": "https://pollar.news/en/event/greece-u17-out-of-world-cup",
-    "photo": "Aspire Zone Doha stadium",
-    "date": "2026-12-04T15:50Z"
-   },
-   {
-    "id": "tchad-am-timan",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T01:00Z",
-    "lieu": "Am-Timan, Tchad",
-    "lat": 10.98,
-    "lon": 20.28,
-    "img": "ville-nuit",
-    "photo": "Am Timan Chad",
-    "titre": "Salamat : un cambriolage nocturne tourne à la bagarre au couteau à Am-Timan",
-    "chapo": "Un homme s'est introduit vers 2 heures du matin dans une concession du quartier Al-Kessé ; une rixe au couteau a suivi avec le propriétaire.",
-    "texte": [
-     "Dans la nuit de jeudi à vendredi 4 décembre, vers 2 heures (heure locale), un individu s'est introduit dans une concession du quartier Al-Kessé à Am-Timan, chef-lieu de la province du Salamat, rapporte Alwihda Info.",
-     "Surpris par le propriétaire, l'intrus s'est battu avec lui au couteau. Le bilan détaillé n'est pas précisé dans les éléments disponibles."
-    ],
-    "src": "Alwihda Info",
-    "url": "https://www.alwihdainfo.com/tchad-un-cambriolage-nocturne-se-termine-en-bagarre-au-couteau-a-al-kesse-au-salamat/"
-   },
-   {
     "id": "tchad-farcha-saisies",
     "cat": "Afrique centrale",
     "pays": "Tchad",
@@ -1969,25 +2000,6 @@
     "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
    },
    {
-    "id": "tchad-mankana-incendie",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "Mankana, Mayo-Kebbi Ouest, Tchad",
-    "lat": 9.9,
-    "lon": 14.9,
-    "img": "ville-nuit",
-    "photo": "Mayo-Kebbi Chad village",
-    "titre": "Mayo-Kebbi Ouest : une boutique ravagée par un incendie présumé criminel à Mankana",
-    "chapo": "Dans la nuit de jeudi à vendredi, un incendie a détruit 400 000 FCFA et des marchandises ; une bouteille d'essence retrouvée sur place fait soupçonner un acte criminel.",
-    "texte": [
-     "Une boutique de Mankana, dans la province du Mayo-Kebbi Ouest, a été détruite par un incendie dans la nuit du jeudi 3 au vendredi 4 décembre, rapporte Tchadinfos. Les pertes s'élèvent à 400 000 FCFA en espèces et à des marchandises.",
-     "Une bouteille d'essence retrouvée sur les lieux laisse penser à un acte criminel."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/04/mayo-kebbi-ouest-400-000-fcfa-et-des-marchandises-consumes-dans-un-incendie-presume-criminel-a-mankana/"
-   },
-   {
     "id": "tchad-transport-loi",
     "cat": "Afrique centrale",
     "pays": "Tchad",
@@ -2022,44 +2034,6 @@
     ],
     "src": "Tchadinfos",
     "url": "https://tchadinfos.com/2026/12/04/les-agents-intervenus-lors-de-lincendie-du-marche-central-de-kousseri-distingues/"
-   },
-   {
-    "id": "tchad-magistrats",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "diplomatie",
-    "photo": "N'Djamena Chad",
-    "titre": "Tchad : un décret présidentiel nomme des magistrats dans plusieurs juridictions",
-    "chapo": "Le décret n° 3557/PR/2026 du 4 décembre 2026 procède à des nominations de magistrats, notamment à la cour d'appel de N'Djamena.",
-    "texte": [
-     "Un décret présidentiel daté du vendredi 4 décembre 2026 (n° 3557/PR/2026) nomme des magistrats dans des juridictions du pays, dont la cour d'appel de N'Djamena, rapporte Alwihda Info.",
-     "Le détail complet des affectations n'a pas pu être vérifié au-delà de l'extrait publié."
-    ],
-    "src": "Alwihda Info",
-    "url": "https://www.alwihdainfo.com/tchad-des-magistrats-nommes-dans-des-juridictions-decret/"
-   },
-   {
-    "id": "tchad-assongha-legislative",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-04T00:00Z",
-    "lieu": "Assongha, Ouaddaï, Tchad",
-    "lat": 13.33,
-    "lon": 21.9,
-    "img": "route",
-    "photo": "Ouaddai Chad",
-    "titre": "Ouaddaï : la liste électorale d'Assongha publiée en vue d'une législative partielle",
-    "chapo": "Un décret du 4 décembre 2026 rend publique la liste électorale du département d'Assongha, dans la province du Ouaddaï.",
-    "texte": [
-     "Le décret n° 3556/PR/2026 du 4 décembre 2026 publie la liste électorale du département d'Assongha (province du Ouaddaï), en vue d'une élection législative partielle, selon Alwihda Info.",
-     "La date du scrutin n'est pas précisée dans les éléments consultés."
-    ],
-    "src": "Alwihda Info",
-    "url": "https://www.alwihdainfo.com/"
    },
    {
     "id": "tchad-youssouf-boy",
@@ -2101,6 +2075,35 @@
    }
   ],
   "videos": [
+   {
+    "id": "kiev-v",
+    "article": "kiev-centre-commercial",
+    "cat": "Monde",
+    "titre": "Kiev : un centre commercial frappé par un missile",
+    "plans": [
+     {
+      "img": "missile",
+      "key": "v20a",
+      "photo": "Kyiv Ukraine city",
+      "legende": "Un missile frappe un centre commercial",
+      "texte": "Un missile russe a frappé un centre commercial à Kiev ce samedi. Au moins quatre personnes ont été tuées et douze blessées, selon Euronews."
+     },
+     {
+      "img": "diplomatie",
+      "key": "v20b",
+      "photo": "Quai d Orsay Paris",
+      "legende": "Paris convoque le chargé d'affaires russe",
+      "texte": "La France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham sur l'Ukraine."
+     },
+     {
+      "img": "ville-nuit",
+      "key": "v20c",
+      "photo": "Kyiv Maidan Nezalezhnosti",
+      "legende": "La capitale ukrainienne de nouveau visée",
+      "texte": "La capitale ukrainienne est de nouveau visée par une frappe meurtrière. Un reportage DTV Infos."
+     }
+    ]
+   },
    {
     "id": "gambie-vote",
     "article": "gambie",
@@ -2218,31 +2221,31 @@
     ]
    },
    {
-    "id": "u17",
-    "article": "mondial-u17",
+    "id": "chelsea-v",
+    "article": "chelsea-liverpool",
     "cat": "Sport",
-    "titre": "Mondial U17 : Sénégal et Mali en quarts",
+    "titre": "Chelsea corrige Liverpool 3-0",
     "plans": [
      {
       "img": "but",
-      "key": "v17a",
-      "photo": "Aspire Zone Doha stadium",
-      "legende": "Le Mali bat le Venezuela 2-0",
-      "texte": "Vendredi à Doha, le Mali a battu le Venezuela 2-0 en huitièmes de finale de la Coupe du monde U17. Ismaïl Kamissoko a ouvert le score à la 30e minute, Yaya Niang a doublé la mise à la 42e."
+      "key": "v20d",
+      "photo": "Stamford Bridge stadium Chelsea",
+      "legende": "Chelsea 3, Liverpool 0",
+      "texte": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi en Premier League."
      },
      {
       "img": "football",
-      "key": "v17b",
-      "photo": "Mali national football team",
-      "legende": "Réduits à dix, les Aiglonnets tiennent",
-      "texte": "Un joueur malien a été expulsé à la 64e minute, après un second carton jaune. Le Mali a tenu jusqu'au bout et reste invaincu au Qatar, avec cinq victoires."
+      "key": "v20e",
+      "photo": "Moises Caicedo",
+      "legende": "Caicedo ouvre le score de la tête",
+      "texte": "Moisés Caicedo a ouvert le score de la tête. Emmanuel Emegha et Estevão Willian ont alourdi la marque en fin de match."
      },
      {
       "img": "but",
-      "key": "v17d",
-      "photo": "Senegal national football team",
-      "legende": "Le Sénégal bat la Grèce 1-0",
-      "texte": "Dans l'autre huitième, le Sénégal a battu la Grèce 1-0, grâce à une tête de Séga Fall Mbodji à la 18e minute. Les Lionceaux, qui atteignent les quarts pour la première fois, y affronteront le Mali. Un reportage DTV Infos."
+      "key": "v20f",
+      "photo": "Bradley Barcola",
+      "legende": "Barcola expulsé, Liverpool reste 3e",
+      "texte": "Bradley Barcola a été exclu après deux cartons jaunes. Liverpool, troisième avec 25 points, voit s'arrêter sa série de quatre matchs sans défaite. Un reportage DTV Infos."
      }
     ]
    }
@@ -2312,6 +2315,20 @@
      "ao": true
     },
     {
+     "comp": "Premier League",
+     "date": "Samedi 5 décembre",
+     "src": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html",
+     "matchs": [
+      [
+       "Chelsea",
+       3,
+       0,
+       "Liverpool"
+      ]
+     ]
+    },
+    {
      "comp": "NBA Cup, quarts de finale",
      "date": "Nuit du 4 au 5 décembre",
      "basket": true,
@@ -2345,39 +2362,12 @@
        "Paris SG"
       ]
      ]
-    },
-    {
-     "comp": "NBA",
-     "date": "Nuit du 3 au 4 décembre",
-     "basket": true,
-     "src": "NBA.com / CBS Sports",
-     "url": "https://www.nba.com/game/cle-vs-chi-0022600338",
-     "matchs": [
-      [
-       "Miami Heat",
-       125,
-       121,
-       "Washington Wizards"
-      ],
-      [
-       "Chicago Bulls",
-       104,
-       116,
-       "Cleveland Cavaliers"
-      ],
-      [
-       "Portland Trail Blazers",
-       118,
-       109,
-       "Utah Jazz"
-      ]
-     ]
     }
    ],
    "classements": [
     {
      "titre": "Premier League",
-     "note": "Tête du classement après le 2 décembre",
+     "note": "Tête du classement après le 2 décembre ; Liverpool reste 3e après sa défaite à Chelsea (5 déc.)",
      "src": "Sky Sports",
      "url": "https://www.skysports.com/premier-league-table",
      "cols": [
@@ -2629,6 +2619,38 @@
   },
   "direct": [
    {
+    "t": "2026-12-05T14:25Z",
+    "cat": "Sport",
+    "texte": "Premier League : Chelsea bat Liverpool 3-0 à Stamford Bridge (Caicedo, Emegha, Estevão). Bradley Barcola expulsé côté Liverpool.",
+    "article": "chelsea-liverpool",
+    "src": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
+   },
+   {
+    "t": "2026-12-05T12:00Z",
+    "cat": "Monde",
+    "texte": "Ukraine : un missile russe frappe un centre commercial à Kiev, au moins 4 morts et 12 blessés.",
+    "article": "kiev-centre-commercial",
+    "src": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+   },
+   {
+    "t": "2026-12-05T12:00Z",
+    "cat": "Monde",
+    "texte": "La France convoque le chargé d'affaires russe après un compte rendu jugé « faux » d'un échange Macron-Burnham sur l'Ukraine.",
+    "article": "kiev-centre-commercial",
+    "src": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+   },
+   {
+    "t": "2026-12-05T10:00Z",
+    "cat": "Afrique centrale",
+    "texte": "RD Congo : Félix Tshisekedi nomme Florentin Mokonda Bonza à la tête du comité d'organisation du dialogue national.",
+    "article": "rdc-dialogue-mokonda",
+    "src": "Afrique-sur7",
+    "url": "https://www.afrique-sur7.fr/category/rdc"
+   },
+   {
     "t": "2026-12-05T08:01Z",
     "cat": "Afrique de l'Ouest",
     "texte": "Gambie : l'AFP a observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs, dont Brusubi, avant l'ouverture. Résultats finaux attendus dimanche.",
@@ -2659,6 +2681,22 @@
     "article": "gambie",
     "src": "Yahoo News / Reuters",
     "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html"
+   },
+   {
+    "t": "2026-12-05T06:00Z",
+    "cat": "Monde",
+    "texte": "Pakistan : attaque contre un camp minier exploité par Barrick au Balouchistan, 5 morts ; environ deux douzaines d'otages, selon NPR.",
+    "article": "pakistan-balouchistan",
+    "src": "Anadolu",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+   },
+   {
+    "t": "2026-12-05T06:00Z",
+    "cat": "Monde",
+    "texte": "Russie : cinq morts dans une explosion dans un centre de recherche nucléaire à Sarov.",
+    "article": "russie-sarov",
+    "src": "Anadolu",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
    },
    {
     "t": "2026-12-05T03:00Z",
@@ -2819,14 +2857,6 @@
     "article": "emploi-us",
     "src": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-   },
-   {
-    "t": "2026-12-04T15:00Z",
-    "cat": "Économie",
-    "texte": "Nvidia recule de 7,8 % une demi-heure après l'ouverture (10 h, heure de New York), dans une vague de ventes sur l'IA après un rapport du WSJ sur OpenAI.",
-    "article": "emploi-us",
-    "src": "GuruFocus",
-    "url": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"
    }
   ]
  }
