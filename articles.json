@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 3 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 4 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+ "marchesNote": "Marchés fermés ce week-end (aucune nouvelle cotation depuis vendredi soir). Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
  "articles": [
   {
    "id": "gambie",
@@ -1498,27 +1498,12 @@
    "texte": "Les investisseurs étrangers redeviennent vendeurs nets à Séoul après six séances ; le « choc OpenAI » fait passer le Kospi sous les 5 400 points.",
    "src": "MoneyToday",
    "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
-  },
-  {
-   "t": "2026-12-04T03:42Z",
-   "cat": "Économie",
-   "texte": "Dollar/yen : la hausse marque une pause près de 161,50, les marchés redoutant une intervention japonaise.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/16150-usd-jpys-rally-pauses-near-this-level-amid-japan-intervention-risks-202612040342"
-  },
-  {
-   "t": "2026-12-04T00:00Z",
-   "cat": "Afrique centrale",
-   "texte": "Tchad : l'ancien directeur de cabinet civil de la présidence Idriss Youssouf Boy a quitté N'Djamena le 3 décembre, selon Alwihda Info ; raisons et destination inconnues.",
-   "article": "tchad-youssouf-boy",
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/depart-precipite-du-tchad-pour-lancien-directeur-de-cabinet-idriss-youssouf-boy/"
   }
  ],
- "heure": "2026-12-05T03:00Z",
+ "heure": "2026-12-05T04:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 2 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 3 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1563,26 +1548,27 @@
     "up": false
    }
   ],
-  "marchesNote": "Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+  "marchesNote": "Marchés fermés ce week-end. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
   "articles": [
    {
-    "id": "emploi-us",
-    "cat": "Économie",
-    "lieu": "Washington, États-Unis",
-    "lat": 38.9,
-    "lon": -77.04,
-    "img": "finance",
-    "titre": "Wall Street termine en net recul : Nvidia chute de près de 8 %, le Nasdaq cède 2,4 %, le Dow Jones perd 0,8 %",
-    "chapo": "Plombée par Nvidia, menacée d'un retard dans le dépôt de son rapport trimestriel, et par les doutes sur les revenus d'OpenAI, la Bourse de New York a fini vendredi dans le rouge malgré un rapport sur l'emploi qui fait reculer les taux : S&P 500 −1,47 %, Nasdaq Composite −2,37 %, Dow Jones −0,78 %.",
+    "id": "gambie",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Banjul, Gambie",
+    "lat": 13.45,
+    "lon": -16.58,
+    "img": "diplomatie",
+    "titre": "Gambie : les électeurs aux urnes ce samedi, Adama Barrow vise un troisième mandat face à Ousainou Darboe",
+    "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour plus de 1,14 million d'électeurs inscrits.",
     "texte": [
-     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
-     "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
-     "En clôture, le S&P 500 a reculé de 1,47 % à 7 297,07 points et le Nasdaq Composite de 2,37 % à 24 186,78 points, selon CNBC ; le Dow Jones a cédé 0,78 %, autour de 50 761 points, selon Investing.com. Nvidia a fini à 138,81 dollars, en baisse d'environ 7,8 %, dans un volume d'échanges très élevé, selon The Motley Fool ; Reuters chiffrait à quelque 270 milliards de dollars la capitalisation effacée. Le Russell 2000 des petites valeurs n'a perdu que 0,2 %. Selon Reuters, les trois grands indices restaient toutefois en voie d'aligner une deuxième semaine de hausse."
+     "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
+     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
+     "Selon les chiffres relayés par la presse régionale, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Le principal adversaire du président sortant est son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP. Les sources divergent sur le nombre exact de candidats (huit ou neuf).",
+     "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Les bureaux ouvrent à 8 h et ferment à 17 h (UTC), les électeurs encore dans la file à la fermeture pouvant voter ; la commission électorale n'a pas encore fixé la date de proclamation des résultats."
     ],
-    "src": "BLS / CNBC / Reuters / Investing.com / The Motley Fool",
-    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
-    "photo": "Bureau of Labor Statistics building Washington",
-    "date": "2026-12-04T21:05Z",
+    "src": "APA News / allAfrica / CNBC Africa (Reuters) / The Rio Times",
+    "url": "https://allafrica.com/stories/202612040370.html",
+    "photo": "Banjul Arch 22",
+    "date": "2026-12-04T09:00Z",
     "une": true
    },
    {
@@ -1602,6 +1588,25 @@
     ],
     "src": "Foot Mercato / Ouest-France / Sportsdunia",
     "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
+   },
+   {
+    "id": "emploi-us",
+    "cat": "Économie",
+    "lieu": "Washington, États-Unis",
+    "lat": 38.9,
+    "lon": -77.04,
+    "img": "finance",
+    "titre": "Wall Street termine en net recul : Nvidia chute de près de 8 %, le Nasdaq cède 2,4 %, le Dow Jones perd 0,8 %",
+    "chapo": "Plombée par Nvidia, menacée d'un retard dans le dépôt de son rapport trimestriel, et par les doutes sur les revenus d'OpenAI, la Bourse de New York a fini vendredi dans le rouge malgré un rapport sur l'emploi qui fait reculer les taux : S&P 500 −1,47 %, Nasdaq Composite −2,37 %, Dow Jones −0,78 %.",
+    "texte": [
+     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
+     "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
+     "En clôture, le S&P 500 a reculé de 1,47 % à 7 297,07 points et le Nasdaq Composite de 2,37 % à 24 186,78 points, selon CNBC ; le Dow Jones a cédé 0,78 %, autour de 50 761 points, selon Investing.com. Nvidia a fini à 138,81 dollars, en baisse d'environ 7,8 %, dans un volume d'échanges très élevé, selon The Motley Fool ; Reuters chiffrait à quelque 270 milliards de dollars la capitalisation effacée. Le Russell 2000 des petites valeurs n'a perdu que 0,2 %. Selon Reuters, les trois grands indices restaient toutefois en voie d'aligner une deuxième semaine de hausse."
+    ],
+    "src": "BLS / CNBC / Reuters / Investing.com / The Motley Fool",
+    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
+    "photo": "Bureau of Labor Statistics building Washington",
+    "date": "2026-12-04T21:05Z"
    },
    {
     "id": "mondial-u17",
@@ -1734,25 +1739,6 @@
     "date": "2026-12-04T09:00Z"
    },
    {
-    "id": "gambie",
-    "cat": "Afrique de l'Ouest",
-    "lieu": "Banjul, Gambie",
-    "lat": 13.45,
-    "lon": -16.58,
-    "img": "diplomatie",
-    "titre": "Gambie : jour de présidentielle, Adama Barrow vise un troisième mandat face à Ousainou Darboe",
-    "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour plus de 1,14 million d'électeurs inscrits.",
-    "texte": [
-     "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
-     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
-     "Selon les chiffres relayés par la presse régionale, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Le principal adversaire du président sortant est son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP. Les sources divergent sur le nombre exact de candidats (huit ou neuf)."
-    ],
-    "src": "APA News / allAfrica / CNBC Africa (Reuters)",
-    "url": "https://allafrica.com/stories/202612040370.html",
-    "photo": "Banjul Arch 22",
-    "date": "2026-12-04T09:00Z"
-   },
-   {
     "id": "beach-soccer-can",
     "cat": "Sport",
     "zone": "Afrique de l'Ouest",
@@ -1880,25 +1866,6 @@
     ],
     "src": "OsunDefender / The Fellow Press (revues de presse)",
     "url": "https://osundefender.com/nigerian-newspaper-review-friday-december-4-2026/"
-   },
-   {
-    "id": "burkina-itie",
-    "cat": "Afrique de l'Ouest",
-    "zone": "Afrique de l'Ouest",
-    "lieu": "Ouagadougou, Burkina Faso",
-    "lat": 12.37,
-    "lon": -1.52,
-    "img": "finance",
-    "titre": "Le Burkina Faso se retire de l'ITIE et crée son propre contrôle du secteur minier",
-    "chapo": "Ouagadougou quitte l'Initiative pour la transparence dans les industries extractives, qu'il avait rejointe en 2009, et la remplace par un secrétariat national.",
-    "texte": [
-     "Le gouvernement burkinabè a annoncé, à l'issue du Conseil des ministres de jeudi 3 décembre, son retrait de l'Initiative pour la transparence dans les industries extractives (ITIE). Le ministre de l'Économie et des Finances, Aboubakar Nacanabo, a présenté la création d'un Secrétariat permanent pour la transparence dans le secteur extractif (SPTSE), structure nationale chargée d'enquêter et de produire des rapports pour les autorités ; le retrait prendra effet avec la mise en place de cet organe.",
-     "Le ministre a évoqué des divergences avec l'ITIE depuis 2023, notamment sur l'évaluation des libertés de la société civile et les restrictions visant certains médias, et dit vouloir faire de la transparence « un instrument de souveraineté ». Membre de l'ITIE depuis le 15 mai 2009, le pays tire du secteur extractif 15,3 % de ses recettes publiques et 69,6 % de ses exportations, selon le rapport ITIE 2024, rappelle Financial Afrik."
-    ],
-    "src": "Financial Afrik / APA News / Benin Web TV",
-    "url": "https://www.financialafrik.com/2026/12/03/mines-le-burkina-faso-se-retire-de-litie-sur-fond-de-divergences/",
-    "photo": "Burkina Faso gold mine",
-    "date": "2026-12-04T02:21Z"
    },
    {
     "id": "tchad-am-timan",
@@ -2160,6 +2127,25 @@
     ],
     "src": "Alwihda Info",
     "url": "https://www.alwihdainfo.com/"
+   },
+   {
+    "id": "tchad-youssouf-boy",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-04T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "img": "diplomatie",
+    "photo": "N'Djamena Chad",
+    "titre": "Tchad : départ précipité du pays pour Idriss Youssouf Boy, ancien directeur de cabinet du président",
+    "chapo": "Selon Alwihda Info, l'ancien directeur de cabinet civil de la présidence a quitté N'Djamena le 3 décembre ; les raisons de ce départ et sa destination finale restent inconnues.",
+    "texte": [
+     "Idriss Youssouf Boy, ancien directeur de cabinet civil du président Mahamat Idriss Déby Itno, a quitté N'Djamena le jeudi 3 décembre, rapporte Alwihda Info, qui parle d'un « départ précipité ». Les raisons de ce départ et sa destination finale n'ont pas été précisées.",
+     "Limogé en septembre 2024, l'ancien bras droit du chef de l'État avait ensuite été poursuivi pour corruption et escroquerie, puis condamné en 2025 à sept ans de prison et radié de l'armée par décret, selon APA News et Koaci. Les circonstances qui ont permis son départ n'ont pas été rendues publiques."
+    ],
+    "src": "Alwihda Info / APA News",
+    "url": "https://www.alwihdainfo.com/depart-precipite-du-tchad-pour-lancien-directeur-de-cabinet-idriss-youssouf-boy/"
    }
   ],
   "videos": [
@@ -3024,12 +3010,12 @@
     "url": "https://www.fxstreet.com/news/16150-usd-jpys-rally-pauses-near-this-level-amid-japan-intervention-risks-202612040342"
    },
    {
-    "t": "2026-12-04T02:21Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Le Burkina Faso se retire de l'ITIE et crée un Secrétariat permanent pour la transparence dans le secteur extractif.",
-    "article": "burkina-itie",
-    "src": "APA News",
-    "url": "https://fr.apanews.net/governance/le-burkina-se-retire-de-litie/"
+    "t": "2026-12-04T00:00Z",
+    "cat": "Afrique centrale",
+    "texte": "Tchad : l'ancien directeur de cabinet civil de la présidence Idriss Youssouf Boy a quitté N'Djamena le 3 décembre, selon Alwihda Info ; raisons et destination inconnues.",
+    "article": "tchad-youssouf-boy",
+    "src": "Alwihda Info",
+    "url": "https://www.alwihdainfo.com/depart-precipite-du-tchad-pour-lancien-directeur-de-cabinet-idriss-youssouf-boy/"
    }
   ]
  }
