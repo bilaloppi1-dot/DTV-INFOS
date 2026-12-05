@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 4 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 5 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (aucune nouvelle cotation depuis vendredi soir). Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+ "marchesNote": "Marchés fermés ce week-end : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
  "articles": [
   {
    "id": "gambie",
@@ -54,16 +54,16 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : les électeurs aux urnes ce samedi, Adama Barrow vise un troisième mandat face à Ousainou Darboe",
-   "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour plus de 1,14 million d'électeurs inscrits.",
+   "titre": "Gambie : jour de vote, Adama Barrow brigue un troisième mandat face à six adversaires",
+   "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour 1 146 474 électeurs inscrits, selon la commission électorale indépendante (IEC).",
    "texte": [
     "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
-    "Selon les chiffres relayés par la presse régionale, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Le principal adversaire du président sortant est son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP. Les sources divergent sur le nombre exact de candidats (huit ou neuf).",
-    "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Les bureaux ouvrent à 8 h et ferment à 17 h (UTC), les électeurs encore dans la file à la fermeture pouvant voter ; la commission électorale n'a pas encore fixé la date de proclamation des résultats."
+    "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires, dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
+    "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels."
    ],
-   "src": "APA News / allAfrica / CNBC Africa (Reuters) / The Rio Times",
-   "url": "https://allafrica.com/stories/202612040370.html",
+   "src": "AP / Reuters / APA News / allAfrica",
+   "url": "https://www.lanacion.com.ar/usa/gambians-are-voting-with-marbles-for-the-next-president-with-incumbent-barrow-seeking-a-3rd-term-nid05122026/",
    "photo": "Banjul Arch 22",
    "date": "2026-12-04T09:00Z",
    "une": true
@@ -327,42 +327,6 @@
    "src": "allAfrica / 3News",
    "url": "https://allafrica.com/stories/202612040128.html",
    "date": "2026-12-04T06:00Z"
-  },
-  {
-   "id": "nba-heat",
-   "cat": "Sport",
-   "lieu": "Miami, États-Unis",
-   "lat": 25.78,
-   "lon": -80.19,
-   "img": "basket",
-   "photo": "Kaseya Center Miami",
-   "date": "2026-12-04T05:00Z",
-   "titre": "NBA : Giannis Antetokounmpo (29 points) mène la remontée du Heat face à Washington",
-   "chapo": "Miami, mené de 16 points, s'est imposé 125-121. Cleveland et Portland ont aussi gagné dans la nuit de jeudi à vendredi.",
-   "texte": [
-    "Giannis Antetokounmpo a compilé 29 points et 13 rebonds pour Miami, vainqueur 125-121 des Wizards après avoir été mené de 16 points ; Klay Thompson a ajouté 18 points, Kyshawn George en a inscrit 28 pour Washington.",
-    "Cleveland a mis fin à une série de quatre défaites en battant Chicago 116-104 (22 points pour Jarrett Allen et Donovan Mitchell) ; James Harden, côté Bulls, a franchi la barre des 9 000 passes décisives en carrière. Portland a dominé Utah 118-109 grâce à Deni Avdija (27 points, 10 passes) et Scoot Henderson (26 points)."
-   ],
-   "src": "NBA.com / CBS Sports",
-   "url": "https://www.nba.com/game/was-vs-mia-0022600337"
-  },
-  {
-   "id": "nigeria-borno",
-   "cat": "Afrique de l'Ouest",
-   "lieu": "Maiduguri, Nigeria",
-   "lat": 11.85,
-   "lon": 13.16,
-   "img": "refugies",
-   "photo": "Maiduguri Borno State",
-   "date": "2026-12-04T05:00Z",
-   "titre": "Nigeria : 11 morts dans des attaques de Boko Haram dans les États de Borno et Zamfara",
-   "chapo": "Des maisons ont été incendiées ; l'armée a lancé des opérations dans les deux États, selon le Daily Trust.",
-   "texte": [
-    "Selon le Daily Trust, cité dans les revues de presse nigérianes de vendredi, des attaques attribuées à Boko Haram ont tué 11 personnes et détruit des habitations dans les États de Borno et de Zamfara ; les troupes ont lancé des opérations dans ces deux États. Le même quotidien publie un rapport de renseignement décrivant les tueries de la zone de Borgu, dans l'État du Niger, comme des attaques coordonnées contre des communautés kambari.",
-    "Sur le plan politique, la commission électorale INEC pourrait laisser sur les bulletins les noms des candidats qui se retireraient après la date limite légale, selon The Punch, au lendemain du soutien d'Olusegun Obasanjo au ticket Obi-Kwankwaso."
-   ],
-   "src": "OsunDefender / The Fellow Press (revues de presse)",
-   "url": "https://osundefender.com/nigerian-newspaper-review-friday-december-4-2026/"
   },
   {
    "id": "tchad-am-timan",
@@ -793,18 +757,6 @@
   }
  ],
  "journaux": [
-  {
-   "titre": "Latest news bulletin, 4 décembre, édition du matin",
-   "chaine": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
-   "img": "studio"
-  },
-  {
-   "titre": "CEDEAO Report, édition du 4 décembre",
-   "chaine": "Africa24",
-   "url": "https://africa24tv.com/journal-cedeao-report-edition-du-04-decembre-2026/",
-   "img": "studio"
-  },
   {
    "titre": "Journal de l'Afrique, toutes les éditions",
    "chaine": "France 24",
@@ -1476,34 +1428,12 @@
    "texte": "Séoul : le Kospi termine en chute de 5,1 % à 5 241,55 points, mettant fin à six séances de hausse, après un article sur des revenus d'OpenAI inférieurs à ses objectifs.",
    "src": "PiQ",
    "url": "https://piqmarkets.com/story/kospi-falls-5-1-as-openai-revenue-report-ends-six-session-rally"
-  },
-  {
-   "t": "2026-12-04T04:55Z",
-   "cat": "Économie",
-   "texte": "L'indice du dollar américain repasse au-dessus de 105 points avant les chiffres de l'emploi aux États-Unis.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/united-states-dollar-index-strengthens-above-10500-ahead-of-us-nfp-data-202612040455"
-  },
-  {
-   "t": "2026-12-04T04:41Z",
-   "cat": "Économie",
-   "texte": "Le bitcoin s'approche des 50 000 dollars, pénalisé par les craintes liées au calcul quantique et à l'IA.",
-   "article": "fed",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/cryptocurrencies/news/starknet-algorand-zcash-rally-as-bitcoin-nears-50-000-on-post-quantum-and-ai-threats-202612040441"
-  },
-  {
-   "t": "2026-12-04T04:38Z",
-   "cat": "Économie",
-   "texte": "Les investisseurs étrangers redeviennent vendeurs nets à Séoul après six séances ; le « choc OpenAI » fait passer le Kospi sous les 5 400 points.",
-   "src": "MoneyToday",
-   "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
   }
  ],
- "heure": "2026-12-05T04:00Z",
+ "heure": "2026-12-05T05:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 3 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 4 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1548,7 +1478,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+  "marchesNote": "Marchés fermés ce week-end (aucune nouvelle cotation depuis vendredi soir). Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
   "articles": [
    {
     "id": "gambie",
@@ -3001,21 +2931,6 @@
     "texte": "Les investisseurs étrangers redeviennent vendeurs nets à Séoul après six séances ; le « choc OpenAI » fait passer le Kospi sous les 5 400 points.",
     "src": "MoneyToday",
     "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
-   },
-   {
-    "t": "2026-12-04T03:42Z",
-    "cat": "Économie",
-    "texte": "Dollar/yen : la hausse marque une pause près de 161,50, les marchés redoutant une intervention japonaise.",
-    "src": "FXStreet",
-    "url": "https://www.fxstreet.com/news/16150-usd-jpys-rally-pauses-near-this-level-amid-japan-intervention-risks-202612040342"
-   },
-   {
-    "t": "2026-12-04T00:00Z",
-    "cat": "Afrique centrale",
-    "texte": "Tchad : l'ancien directeur de cabinet civil de la présidence Idriss Youssouf Boy a quitté N'Djamena le 3 décembre, selon Alwihda Info ; raisons et destination inconnues.",
-    "article": "tchad-youssouf-boy",
-    "src": "Alwihda Info",
-    "url": "https://www.alwihdainfo.com/depart-precipite-du-tchad-pour-lancien-directeur-de-cabinet-idriss-youssouf-boy/"
    }
   ]
  }
