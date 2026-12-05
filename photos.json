@@ -8,15 +8,6 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
-"bundesliga-j13": {
-"f": "photos/bundesliga-j13.jpg",
-"q": "BayArena Leverkusen",
-"titre": "File:Bayarena Leverkusen 2020.jpg",
-"auteur": "Arne Müseler",
-"licence": "CC BY-SA 3.0 de",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
-},
 "pl-villa-palace": {
 "f": "photos/pl-villa-palace.jpg",
 "q": "Villa Park stadium Birmingham",
@@ -25,6 +16,15 @@
 "licence": "CC BY-SA 3.0 de",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
+},
+"bundesliga-j13": {
+"f": "photos/bundesliga-j13.jpg",
+"q": "BayArena Leverkusen",
+"titre": "File:Bayarena Leverkusen 2020.jpg",
+"auteur": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
 },
 "f1-abu-dhabi-pole-hadjar": {
 "f": "photos/f1-abu-dhabi-pole-hadjar.jpg",
@@ -88,6 +88,24 @@
 "licence": "CC0",
 "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:2013.01.26.110133_Philips_Arena_Atlanta_Georgia.jpg"
+},
+"tchad-oapi-boukar-michel": {
+"f": "photos/tchad-oapi-boukar-michel.jpg",
+"q": "Abidjan Plateau Ivory Coast",
+"titre": "File:Plateau 2010, Abidjan.jpg",
+"auteur": "RyansWorld",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Plateau_2010,_Abidjan.jpg"
+},
+"tchad-mongo-vbg": {
+"f": "photos/tchad-mongo-vbg.jpg",
+"q": "Mongo Chad Guera",
+"titre": "File:Ancien gouvernorat dans la ville de Mongo.jpg",
+"auteur": "Fatakaya",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ancien_gouvernorat_dans_la_ville_de_Mongo.jpg"
 },
 "ormuz": {
 "f": "photos/ormuz.jpg",
@@ -232,24 +250,6 @@
 "licence": "CC0",
 "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Les_endroits_publics_de_Brazzaville,_R%C3%A9publique_du_Congo_04.jpg"
-},
-"chine-tunnel-incendie": {
-"f": "photos/chine-tunnel-incendie.jpg",
-"q": "China highway tunnel",
-"titre": "File:柞水 秦岭终南山公路隧道南口.jpg",
-"auteur": "Liuxingy",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:%E6%9F%9E%E6%B0%B4_%E7%A7%A6%E5%B2%AD%E7%BB%88%E5%8D%97%E5%B1%B1%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E5%8D%97%E5%8F%A3.jpg"
-},
-"bolton-prison": {
-"f": "photos/bolton-prison.jpg",
-"q": "John Bolton",
-"titre": "File:John Bolton and WFP Chief Beasley.jpg",
-"auteur": "Office of U.S. National Security Advisor",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:John_Bolton_and_WFP_Chief_Beasley.jpg"
 },
 "tchad-amboukna-solaire": {
 "f": "photos/tchad-amboukna-solaire.jpg",
@@ -422,40 +422,22 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
 },
-"v:v18c": {
-"f": "photos/v-v18c.jpg",
-"q": "New York Stock Exchange facade",
-"titre": "File:New York City (New York, USA), Wall Street -- 2012 -- 6614.jpg",
-"auteur": "Dietmar Rabich",
+"chine-tunnel-incendie": {
+"f": "photos/chine-tunnel-incendie.jpg",
+"q": "China highway tunnel",
+"titre": "File:柞水 秦岭终南山公路隧道南口.jpg",
+"auteur": "Liuxingy",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:%E6%9F%9E%E6%B0%B4_%E7%A7%A6%E5%B2%AD%E7%BB%88%E5%8D%97%E5%B1%B1%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E5%8D%97%E5%8F%A3.jpg"
 },
-"emploi-us": {
-"f": "photos/emploi-us.jpg",
-"q": "Bureau of Labor Statistics building Washington",
-"titre": "File:Vista de Seattle, Washington, Estados Unidos, 2017-09-02, DD 07-08 HDR.jpg",
-"auteur": "Diego Delso",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
-},
-"v:v18a": {
-"f": "photos/v-v18a.jpg",
-"q": "Bureau of Labor Statistics building Washington",
-"titre": "File:Washington Dulles International Airport at Dusk.jpg",
-"auteur": "Joe Ravi (Shutterstock iStock Dreamstime)",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg"
-},
-"v:v18b": {
-"f": "photos/v-v18b.jpg",
-"q": "Marriner S. Eccles Federal Reserve Board Building",
-"titre": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
-"auteur": "AgnosticPreachersKid",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+"bolton-prison": {
+"f": "photos/bolton-prison.jpg",
+"q": "John Bolton",
+"titre": "File:John Bolton and WFP Chief Beasley.jpg",
+"auteur": "Office of U.S. National Security Advisor",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Bolton_and_WFP_Chief_Beasley.jpg"
 }
 }

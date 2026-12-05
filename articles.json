@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 22 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 23 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -54,9 +54,10 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : la commission électorale appelle à la patience, les résultats attendus dimanche",
-   "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main. Aucun résultat provisoire n'a encore été communiqué samedi soir : la commission électorale (IEC) a demandé à la population de patienter et a reconnu des plaintes d'électeurs absents des listes. Adama Barrow brigue un troisième mandat.",
+   "titre": "Gambie : premiers résultats partiels, Ousainou Darboe en tête à Janjanbureh",
+   "chapo": "Le premier résultat de circonscription publié par la commission électorale (IEC) place l'opposant Ousainou Darboe (UDP) devant le président sortant Adama Barrow (NPP) à Janjanbureh. Des résultats très partiels : la proclamation officielle est attendue dimanche.",
    "texte": [
+    "Dans la nuit de samedi, la Commission électorale indépendante (IEC) a publié un premier résultat de circonscription : à Janjanbureh, Ousainou Darboe (UDP) arrive en tête avec 550 voix, devant Adama Barrow (NPP, 379 voix) et Talib Ahmed Bensouda (UNITE, 110 voix), rapportent les sites sénégalais Leral, Exclusif.net et Sunugal24. Des analystes divergent sur la portée de ce résultat, l'un des 53 que compte le pays ; seule l'IEC proclamera les résultats officiels, attendus dimanche.",
     "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP).",
     "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
     "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
@@ -73,29 +74,11 @@
     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
     "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
    ],
-   "src": "AFP / Al Jazeera / France 24 / Reuters / AP / Madar",
-   "url": "https://www.dakaractu.com/Presidentielle-en-Gambie-les-bureaux-de-vote-commencent-a-fermer-apres-un-vote-dispute_a278894.html",
+   "src": "IEC / Leral / Exclusif.net / AFP / Al Jazeera / France 24 / Reuters / AP",
+   "url": "https://www.exclusif.net/Presidentielle-en-Gambie-Ousainou-Darboe-remporte-la-circonscription-de-Janjanbureh-IEC_a67428.html",
    "photo": "Banjul Arch 22",
    "date": "2026-12-05T17:49Z",
    "une": true
-  },
-  {
-   "id": "bundesliga-j13",
-   "cat": "Sport",
-   "lieu": "Leverkusen, Allemagne",
-   "lat": 51.04,
-   "lon": 7.0,
-   "img": "but",
-   "photo": "BayArena Leverkusen",
-   "date": "2026-12-05T16:20Z",
-   "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
-   "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
-   "texte": [
-    "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
-    "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
-   ],
-   "src": "Sky Sports / Flashscore",
-   "url": "https://www.skysports.com/football-scores-fixtures"
   },
   {
    "id": "pl-villa-palace",
@@ -115,6 +98,24 @@
    ],
    "src": "Sky Sports / beIN Sports / NBC Sports",
    "url": "https://www.skysports.com/football/news/13619628/aston-villa-3-3-crystal-palace-ibrahim-mbaye-rescues-stunning-point-as-villa-mount-16-minute-three-goal-comeback"
+  },
+  {
+   "id": "bundesliga-j13",
+   "cat": "Sport",
+   "lieu": "Leverkusen, Allemagne",
+   "lat": 51.04,
+   "lon": 7.0,
+   "img": "but",
+   "photo": "BayArena Leverkusen",
+   "date": "2026-12-05T16:20Z",
+   "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
+   "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
+   "texte": [
+    "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
+    "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
+   ],
+   "src": "Sky Sports / Flashscore",
+   "url": "https://www.skysports.com/football-scores-fixtures"
   },
   {
    "id": "f1-abu-dhabi-pole-hadjar",
@@ -241,6 +242,42 @@
    ],
    "src": "NBA.com / Fox Sports",
    "url": "https://www.nba.com/game/phi-vs-atl-0022601202"
+  },
+  {
+   "id": "tchad-oapi-boukar-michel",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Abidjan, Côte d'Ivoire",
+   "lat": 5.35,
+   "lon": -4.01,
+   "img": "diplomatie",
+   "photo": "Abidjan Plateau Ivory Coast",
+   "titre": "OAPI : le Tchadien Boukar Michel élu directeur général",
+   "chapo": "Le candidat du Tchad a été désigné à la tête de l'Organisation africaine de la propriété intellectuelle lors du conseil d'administration réuni à Abidjan.",
+   "texte": [
+    "Le candidat tchadien Boukar Michel a été élu directeur général de l'Organisation africaine de la propriété intellectuelle (OAPI), rapporte Alwihda Info, lors de la 66e session du conseil d'administration de l'organisation, tenue le 3 décembre à Abidjan. Les 17 États membres devaient y désigner le successeur de l'Ivoirien Denis L. Bohoussou, à la tête de l'OAPI depuis 2017, selon Benin Web TV."
+   ],
+   "src": "Alwihda Info / Benin Web TV",
+   "url": "https://www.alwihdainfo.com/le-tchad-prend-les-commandes-de-lorganisation-africaine-de-la-propriete-intellectuelle/"
+  },
+  {
+   "id": "tchad-mongo-vbg",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Mongo, Guéra, Tchad",
+   "lat": 12.18,
+   "lon": 18.69,
+   "img": "sante",
+   "photo": "Mongo Chad Guera",
+   "titre": "Guéra : Mongo lance la campagne des 16 jours d'activisme contre les violences basées sur le genre",
+   "chapo": "La province du Guéra s'associe à la campagne mondiale contre les violences faites aux femmes et aux filles.",
+   "texte": [
+    "La campagne des 16 jours d'activisme contre les violences basées sur le genre a été lancée à Mongo, chef-lieu de la province du Guéra, rapporte Tchadinfos ce 5 décembre. Cette campagne internationale vise à prévenir et à combattre les violences faites aux femmes et aux filles."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/05/mongo-lancement-de-la-campagne-des-16-jours-dactivisme-contre-les-violences-basees-sur-le-genre/"
   },
   {
    "id": "ormuz",
@@ -545,41 +582,6 @@
    ],
    "src": "allAfrica",
    "url": "https://fr.allafrica.com/stories/202612050028.html"
-  },
-  {
-   "id": "chine-tunnel-incendie",
-   "cat": "Monde",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Chine",
-   "lat": 35.0,
-   "lon": 105.0,
-   "img": "route",
-   "photo": "China highway tunnel",
-   "titre": "Chine : 26 morts dans l'incendie d'un tunnel",
-   "chapo": "Un incendie dans un tunnel a fait 26 morts en Chine, l'un des plus meurtriers de ce type depuis des années, selon le résumé matinal de l'agence Anadolu.",
-   "texte": [
-    "Un incendie survenu dans un tunnel en Chine a fait 26 morts, rapporte l'agence turque Anadolu dans son point matinal du 5 décembre, qui le présente comme l'un des feux de tunnel les plus meurtriers au monde depuis des années. Les circonstances précises n'étaient pas détaillées dans les éléments consultés."
-   ],
-   "src": "Anadolu",
-   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-  },
-  {
-   "id": "bolton-prison",
-   "cat": "Monde",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Washington, États-Unis",
-   "lat": 38.9,
-   "lon": -77.04,
-   "img": "capitole",
-   "photo": "John Bolton",
-   "titre": "États-Unis : John Bolton condamné à six mois de prison",
-   "chapo": "L'ancien conseiller à la sécurité nationale a été condamné pour avoir conservé des renseignements classifiés ; le juge a estimé qu'une mise à l'épreuve ne suffisait pas.",
-   "texte": [
-    "Un juge fédéral a condamné l'ancien conseiller à la sécurité nationale John Bolton à six mois de prison pour avoir conservé des informations classifiées, rapporte l'agence Anadolu. Le juge a estimé qu'une simple mise à l'épreuve ne serait pas une sanction suffisante.",
-    "Selon la même source, la Cour suprême des États-Unis a par ailleurs ouvert la voie à la première exécution militaire dans le pays depuis 65 ans, et Mike Waltz, ambassadeur à l'ONU, doit devenir le prochain porte-parole de la Maison Blanche."
-   ],
-   "src": "Anadolu",
-   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
   },
   {
    "id": "tchad-amboukna-solaire",
@@ -1433,10 +1435,10 @@
    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term"
   }
  ],
- "heure": "2026-12-05T22:00Z",
+ "heure": "2026-12-05T23:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 21 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 22 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1490,9 +1492,10 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : le dépouillement a commencé, Barrow attend son verdict",
-    "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main dans chacun des 1 773 bureaux. Selon Al Jazeera, des résultats préliminaires sont attendus à partir de 21 h (GMT) ; la commission électorale doit proclamer les résultats officiels dimanche. Adama Barrow, favori, brigue un troisième mandat.",
+    "titre": "Gambie : la commission électorale appelle à la patience, les résultats attendus dimanche",
+    "chapo": "Les bureaux ont fermé à 17 h (UTC) et les billes sont comptées à la main. Aucun résultat provisoire n'a encore été communiqué samedi soir : la commission électorale (IEC) a demandé à la population de patienter et a reconnu des plaintes d'électeurs absents des listes. Adama Barrow brigue un troisième mandat.",
     "texte": [
+     "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP).",
      "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
      "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
      "Selon France 24, les Gambiens attendent désormais les résultats du scrutin. Le journal The Standard a ouvert une page de suivi des 53 circonscriptions ; il précise que ses chiffres provisoires peuvent évoluer et que seule la Commission électorale indépendante proclame les résultats officiels, attendus dimanche soir.",
@@ -1508,11 +1511,29 @@
      "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
      "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
     ],
-    "src": "Al Jazeera / France 24 / Reuters / AFP / AP",
-    "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term",
+    "src": "AFP / Al Jazeera / France 24 / Reuters / AP / Madar",
+    "url": "https://www.dakaractu.com/Presidentielle-en-Gambie-les-bureaux-de-vote-commencent-a-fermer-apres-un-vote-dispute_a278894.html",
     "photo": "Banjul Arch 22",
-    "date": "2026-12-05T17:00Z",
+    "date": "2026-12-05T17:49Z",
     "une": true
+   },
+   {
+    "id": "bundesliga-j13",
+    "cat": "Sport",
+    "lieu": "Leverkusen, Allemagne",
+    "lat": 51.04,
+    "lon": 7.0,
+    "img": "but",
+    "photo": "BayArena Leverkusen",
+    "date": "2026-12-05T16:20Z",
+    "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
+    "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
+    "texte": [
+     "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
+     "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
+    ],
+    "src": "Sky Sports / Flashscore",
+    "url": "https://www.skysports.com/football-scores-fixtures"
    },
    {
     "id": "pl-villa-palace",
@@ -2017,25 +2038,6 @@
     "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
    },
    {
-    "id": "emploi-us",
-    "cat": "Économie",
-    "lieu": "Washington, États-Unis",
-    "lat": 38.9,
-    "lon": -77.04,
-    "img": "finance",
-    "titre": "Wall Street termine en net recul : Nvidia chute de près de 8 %, le Nasdaq cède 2,4 %, le Dow Jones perd 0,8 %",
-    "chapo": "Plombée par Nvidia, menacée d'un retard dans le dépôt de son rapport trimestriel, et par les doutes sur les revenus d'OpenAI, la Bourse de New York a fini vendredi dans le rouge malgré un rapport sur l'emploi qui fait reculer les taux : S&P 500 −1,47 %, Nasdaq Composite −2,37 %, Dow Jones −0,78 %.",
-    "texte": [
-     "L'économie américaine a perdu 6 000 emplois non agricoles en novembre, selon le Bureau des statistiques du travail (BLS), publié vendredi, alors que les prévisions tablaient sur 80 000 à 92 000 créations de postes. Le taux de chômage a reculé à 4,0 %. Les rendements des bons du Trésor ont baissé et les anticipations d'une hausse des taux de la Réserve fédérale, qui se réunit les 8 et 9 décembre, se sont réduites.",
-     "Mais c'est l'intelligence artificielle qui fait plonger Wall Street. Selon le Wall Street Journal, le chiffre d'affaires annualisé d'OpenAI est resté stable autour de 50 milliards de dollars de septembre à novembre, près de 20 % sous ses prévisions internes. Nvidia, également pénalisée par l'annonce d'un possible report de la publication de ses résultats, cédait 7,8 % à 15 h UTC puis 8,3 % selon l'agence AP ; Oracle a glissé de 8,5 %, au plus bas depuis plus de trois ans, et l'indice des semi-conducteurs de Philadelphie de 5,7 %. AMD reculait aussi de plus de 7 %, tandis que les investisseurs se repliaient sur les valeurs défensives comme la santé et la consommation de base, selon Forbes et Benzinga. Selon Benzinga, Nvidia a été sanctionnée après qu'un journaliste de Semafor a indiqué sur X que le groupe ne déposerait pas son rapport trimestriel 10-Q avant l'échéance réglementaire de vendredi ; l'action a reculé de 7,7 % à 138,92 dollars, l'une des trois pires séances du titre en 2026.",
-     "En clôture, le S&P 500 a reculé de 1,47 % à 7 297,07 points et le Nasdaq Composite de 2,37 % à 24 186,78 points, selon CNBC ; le Dow Jones a cédé 0,78 %, autour de 50 761 points, selon Investing.com. Nvidia a fini à 138,81 dollars, en baisse d'environ 7,8 %, dans un volume d'échanges très élevé, selon The Motley Fool ; Reuters chiffrait à quelque 270 milliards de dollars la capitalisation effacée. Le Russell 2000 des petites valeurs n'a perdu que 0,2 %. Selon Reuters, les trois grands indices restaient toutefois en voie d'aligner une deuxième semaine de hausse."
-    ],
-    "src": "BLS / CNBC / Reuters / Investing.com / The Motley Fool",
-    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
-    "photo": "Bureau of Labor Statistics building Washington",
-    "date": "2026-12-04T21:05Z"
-   },
-   {
     "id": "tchad-farcha-saisies",
     "cat": "Afrique centrale",
     "pays": "Tchad",
@@ -2150,35 +2152,6 @@
       "photo": "Kyiv Maidan Nezalezhnosti",
       "legende": "La capitale ukrainienne de nouveau visée",
       "texte": "La capitale ukrainienne est de nouveau visée par une frappe meurtrière. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
-    "id": "emploi",
-    "article": "emploi-us",
-    "cat": "Économie",
-    "titre": "États-Unis : l'emploi recule, Wall Street vacille",
-    "plans": [
-     {
-      "img": "capitole",
-      "key": "v18a",
-      "photo": "Bureau of Labor Statistics building Washington",
-      "legende": "6 000 emplois détruits en novembre",
-      "texte": "Selon le Bureau des statistiques du travail, l'économie américaine a perdu 6 000 emplois non agricoles en novembre, alors que les économistes attendaient jusqu'à 90 000 créations. Les mois précédents ont été révisés en baisse."
-     },
-     {
-      "img": "finance",
-      "key": "v18b",
-      "photo": "Marriner S. Eccles Federal Reserve Board Building",
-      "legende": "Le chômage recule à 4,0 %",
-      "texte": "Le taux de chômage a reculé à 4,0 %, contre 4,1 % en octobre. La Réserve fédérale se réunit les 8 et 9 décembre ; les marchés anticipaient une hausse de taux d'un quart de point."
-     },
-     {
-      "img": "bourse",
-      "key": "v18c",
-      "photo": "New York Stock Exchange facade",
-      "legende": "La tech plonge à Wall Street",
-      "texte": "À l'ouverture, le Nasdaq Composite perdait 1,48 % et le S&P 500 0,77 %, tandis que le Dow Jones gagnait 0,22 %. Les valeurs des semi-conducteurs chutaient de près de 6 %. Un reportage DTV Infos."
      }
     ]
    },
@@ -2373,6 +2346,32 @@
      ]
     },
     {
+     "comp": "Bundesliga",
+     "date": "Samedi 5 décembre",
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football-scores-fixtures",
+     "matchs": [
+      [
+       "Union Berlin",
+       1,
+       2,
+       "Hambourg"
+      ],
+      [
+       "Leverkusen",
+       3,
+       1,
+       "Mönchengladbach"
+      ],
+      [
+       "Francfort",
+       2,
+       1,
+       "Werder Brême"
+      ]
+     ]
+    },
+    {
      "comp": "Serie A",
      "date": "Samedi 5 décembre",
      "src": "Livescore",
@@ -2415,27 +2414,6 @@
        1,
        2,
        "Deportivo La Corogne"
-      ]
-     ]
-    },
-    {
-     "comp": "NBA Cup, quarts de finale",
-     "date": "Nuit du 4 au 5 décembre",
-     "basket": true,
-     "src": "NBA.com",
-     "url": "https://www.nba.com/game/phi-vs-atl-0022601202",
-     "matchs": [
-      [
-       "Atlanta Hawks",
-       107,
-       98,
-       "Philadelphia 76ers"
-      ],
-      [
-       "Dallas Mavericks",
-       122,
-       129,
-       "San Antonio Spurs"
       ]
      ]
     }
@@ -2685,6 +2663,14 @@
   },
   "direct": [
    {
+    "t": "2026-12-05T17:49Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Gambie : aucun résultat provisoire n'a encore été communiqué ; la commission électorale appelle à la patience, les premiers résultats sont attendus dimanche (AFP).",
+    "article": "gambie",
+    "src": "AFP / Dakaractu",
+    "url": "https://www.dakaractu.com/Presidentielle-en-Gambie-les-bureaux-de-vote-commencent-a-fermer-apres-un-vote-dispute_a278894.html"
+   },
+   {
     "t": "2026-12-05T17:00Z",
     "cat": "Afrique de l'Ouest",
     "texte": "Gambie : le dépouillement a commencé dans chaque bureau dès la fermeture ; les résultats doivent remonter aux centres de collecte avant la proclamation officielle par l'IEC, attendue dimanche.",
@@ -2723,6 +2709,14 @@
     "article": "gambie",
     "src": "France 24",
     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+   },
+   {
+    "t": "2026-12-05T16:20Z",
+    "cat": "Sport",
+    "texte": "Bundesliga : Leverkusen bat Gladbach 3-1, Union Berlin 1-2 Hambourg, Francfort 2-1 Werder Brême (résultats Sky Sports).",
+    "article": "bundesliga-j13",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/football-scores-fixtures"
    },
    {
     "t": "2026-12-05T15:00Z",
@@ -2875,29 +2869,6 @@
     "article": "gambie",
     "src": "Free Malaysia Today / Reuters",
     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term"
-   },
-   {
-    "t": "2026-12-04T21:35Z",
-    "cat": "Sport",
-    "texte": "Ligue 1, coup de sifflet final au Stadium : le PSG bat Toulouse 2-0 (McKenzie c.s.c. 15e, Torres 30e) et termine à dix après une expulsion en seconde période.",
-    "src": "Foot Mercato",
-    "url": "https://www.footmercato.net/live/6264016760063366217-toulouse-vs-paris-saint-germain"
-   },
-   {
-    "t": "2026-12-04T21:00Z",
-    "cat": "Économie",
-    "texte": "Clôture à Wall Street : le Dow Jones cède 0,78 %, le S&P 500 1,47 % et le Nasdaq 2,37 % ; Nvidia termine à 138,81 $, en recul d'environ 7,8 %.",
-    "article": "emploi-us",
-    "src": "Investing.com",
-    "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5068080"
-   },
-   {
-    "t": "2026-12-04T21:00Z",
-    "cat": "Économie",
-    "texte": "Clôture de Wall Street : le S&P 500 recule d'environ 1,47 % à 7 297 points et le Nasdaq Composite de 2,37 % à 24 187 points, selon CNBC ; Nvidia perd environ 7,5 %.",
-    "article": "emploi-us",
-    "src": "CNBC / Reuters",
-    "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
    }
   ]
  }
