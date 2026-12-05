@@ -107,15 +107,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Nature_mer_climat_a_saly_au_senegal.jpg"
 },
-"obasanjo": {
-"f": "photos/obasanjo.jpg",
-"q": "Olusegun Obasanjo",
-"titre": "File:John Kerry & Olusegun Obasanjo 2014.jpg",
-"auteur": "U.S. Department of State",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:John_Kerry_%26_Olusegun_Obasanjo_2014.jpg"
-},
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
 "q": "Am Timan Chad",
@@ -395,13 +386,13 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
-"fed": {
-"f": "photos/fed.jpg",
-"q": "New York Stock Exchange",
-"titre": "File:New York Stock Exchange August 2017 02.jpg",
-"auteur": "Arild Vågen",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
+"obasanjo": {
+"f": "photos/obasanjo.jpg",
+"q": "Olusegun Obasanjo",
+"titre": "File:John Kerry & Olusegun Obasanjo 2014.jpg",
+"auteur": "U.S. Department of State",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Kerry_%26_Olusegun_Obasanjo_2014.jpg"
 }
 }
