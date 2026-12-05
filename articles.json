@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 0 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 1 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -184,15 +184,12 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : veille de présidentielle sous haute surveillance, Adama Barrow vise un troisième mandat",
-   "chapo": "Silence électoral ce vendredi : 1 146 474 électeurs sont appelés aux urnes samedi 5 décembre dans 1 773 bureaux de vote, en un seul tour ; les résultats sont attendus dès le lendemain.",
+   "titre": "Gambie : jour de présidentielle, Adama Barrow vise un troisième mandat face à Ousainou Darboe",
+   "chapo": "Les bureaux de vote ouvrent ce samedi 5 décembre de 8 h à 17 h (heure locale, UTC) pour plus de 1,14 million d'électeurs inscrits.",
    "texte": [
     "À la veille du scrutin de samedi, la tension reste contenue, selon APA News. Adama Barrow, favori selon Reuters, a promis de relancer s'il est réélu le projet de nouvelle Constitution limitant le nombre de mandats présidentiels. Chômage, coupures d'électricité et hausse des prix dominent les préoccupations des électeurs ; les observateurs de la CEDEAO sont déployés.",
     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats.",
-    "Face à lui : Ousainou Darboe (UDP, premier parti du pays), qui l'affronte pour la sixième fois, Mama Kandeh (GDC, 12 % en 2021), Bakary Badjie, l'indépendante Isatou Touray et la coalition menée par Halifa Sallah. Les sources divergent sur le nombre de candidats retenus (sept ou neuf). En 2021, Adama Barrow avait été réélu avec 53,2 % des voix contre 27,7 % à Ousainou Darboe. Les législatives suivront le 10 avril 2027.",
-    "La campagne, ouverte le 16 novembre, s'est close jeudi 3 décembre. Chômage, coût de la vie, coupures d'électricité, migration irrégulière et réforme constitutionnelle limitant les mandats ont dominé les débats. Ousainou Darboe promet des réformes constitutionnelles, économiques et du secteur de la sécurité ; Adama Barrow a averti qu'en tant que commandant en chef il agirait « de manière décisive si nécessaire ». Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, sans second tour. Les sondages publiés divergent. Dans les derniers jours, des échauffourées ont éclaté dans le sud de Banjul lorsque des cortèges rivaux se sont croisés ; les deux principaux partis ont appelé leurs partisans au calme et les forces de sécurité ont renforcé leur présence dans la capitale.",
-    "Deux sondages publiés en novembre donnent des écarts très différents : l'un place Adama Barrow à 37,9 % devant Ousainou Darboe (24,2 %), l'autre à 28 % contre 25 % à Darboe et 24 % à Talib Ahmed Bensouda. Ousainou Darboe, 78 ans, s'engage à n'effectuer qu'un seul mandat. Les résultats sont attendus le lendemain du scrutin.",
-    "La CEDEAO a déployé une mission d'observation de 66 membres, dirigée par l'ancien Premier ministre cap-verdien José Ulisses Correia e Silva, qui a appelé candidats et militants à respecter le pacte de paix ; elle a aussi remis 480 000 dollars à la Commission électorale indépendante et à d'autres institutions. L'Union africaine envoie 40 observateurs, conduits par l'ancienne présidente du Malawi Joyce Banda."
+    "Selon les chiffres relayés par la presse régionale, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Le principal adversaire du président sortant est son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP. Les sources divergent sur le nombre exact de candidats (huit ou neuf)."
    ],
    "src": "APA News / allAfrica / CNBC Africa (Reuters)",
    "url": "https://allafrica.com/stories/202612040370.html",
@@ -406,25 +403,6 @@
    "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-sengage-a-reformer-les-douanes-sans-complaisance/"
   },
   {
-   "id": "rdc-kakina",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "Kisangani, RD Congo",
-   "lat": 0.5153,
-   "lon": 25.191,
-   "img": "sante",
-   "photo": "Kisangani Congo",
-   "titre": "RDC : le footballeur Shekinah Kakina meurt après un malaise en plein match à Kisangani",
-   "chapo": "Le joueur de Ligue 2 de la Linafoot s'est effondré pendant une rencontre jeudi 3 décembre à Kisangani et n'a pas survécu.",
-   "texte": [
-    "Shekinah Kakina N'Simba, joueur évoluant en Ligue 2 de la Linafoot, est décédé jeudi 3 décembre 2026 après un malaise survenu en plein match à Kisangani, rapporte Radio Okapi.",
-    "Par ailleurs, en sport, l'équipe féminine de handball de la RDC a battu le Maroc et s'est qualifiée pour les quarts de finale de la CAN Handball Dames 2026, selon la même source."
-   ],
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/04/actualite/sport/linafoot-ligue-2-le-joueur-shekinah-kakina-meurt-apres-un-malaise-en"
-  },
-  {
    "id": "tchad-hilton",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -535,25 +513,6 @@
    "url": "https://tchadinfos.com/2026/12/04/recrutement-dans-la-fonction-publique-le-collectif-des-pharmaciens-plaide-pour-un-processus-equitable-et-transparent/"
   },
   {
-   "id": "rdc-m23-sud-kivu",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "Kinshasa, RD Congo",
-   "lat": -4.32,
-   "lon": 15.31,
-   "img": "diplomatie",
-   "photo": "South Kivu Congo",
-   "titre": "RDC : Kinshasa accuse Kigali de soutenir une nouvelle offensive du M23 au Sud-Kivu",
-   "chapo": "Un an après les accords de Washington, le ministère congolais des Affaires étrangères dénonce une nouvelle offensive et réclame des mesures internationales. À Kalehe, de nouveaux combats opposent le FRN à l'armée.",
-   "texte": [
-    "Dans un communiqué publié le 4 décembre, au lendemain du premier anniversaire des accords de Washington, le ministère des Affaires étrangères de la RD Congo accuse le Rwanda de soutenir une nouvelle offensive du M23 au Sud-Kivu et demande des mesures de la communauté internationale, rapportent APA et Wakat Séra. Selon Wakat Séra, plus de 354 assassinats et exécutions sommaires auraient été recensés entre septembre et novembre 2026 au Nord-Kivu et au Sud-Kivu, un chiffre que Kinshasa attribue en partie à un groupe d'experts de l'ONU.",
-    "Dans le territoire de Kalehe, Radio Okapi fait état de nouveaux affrontements entre le FRN et les FARDC, appuyées par les Wazalendo, dans le groupement de Bitale, après des violences qui ont fait au moins six civils tués à Cifunzi et Rambo ; de nombreux habitants se confinent ou fuient. À Kinshasa, le Sénat a adopté la loi de programmation militaire 2027-2030, selon Actualite.CD."
-   ],
-   "src": "APA / Wakat Séra / Radio Okapi",
-   "url": "https://www.wakatsera.com/kinshasa-accuse-kigali-de-soutenir-une-nouvelle-offensive-du-m23-au-sud-kivu/"
-  },
-  {
    "id": "tchad-mankana-incendie",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -609,42 +568,42 @@
    "url": "https://tchadinfos.com/2026/12/04/les-agents-intervenus-lors-de-lincendie-du-marche-central-de-kousseri-distingues/"
   },
   {
-   "id": "ethiopie-abiy",
-   "cat": "Afrique",
-   "pays": "Éthiopie",
+   "id": "tchad-magistrats",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
    "date": "2026-12-04T00:00Z",
-   "lieu": "Addis-Abeba, Éthiopie",
-   "lat": 9.03,
-   "lon": 38.74,
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
    "img": "diplomatie",
-   "photo": "Abiy Ahmed",
-   "titre": "Éthiopie : Abiy Ahmed défend la révision constitutionnelle qui doit faire de lui le président",
-   "chapo": "Le Premier ministre assure que l'amendement, qui doit entrer en vigueur le 8 décembre, n'enfreint aucune loi ; deux partis d'opposition dénoncent une concentration du pouvoir.",
+   "photo": "N'Djamena Chad",
+   "titre": "Tchad : un décret présidentiel nomme des magistrats dans plusieurs juridictions",
+   "chapo": "Le décret n° 3557/PR/2026 du 4 décembre 2026 procède à des nominations de magistrats, notamment à la cour d'appel de N'Djamena.",
    "texte": [
-    "Le Premier ministre éthiopien Abiy Ahmed a affirmé vendredi que l'amendement constitutionnel qui doit faire de lui le président en avril ne viole aucune loi, selon Daily News Egypt. Deux partis d'opposition estiment au contraire que la réforme concentre le pouvoir entre les mains d'un seul homme.",
-    "Le texte, issu des recommandations du dialogue national et adopté par le Parlement, doit entrer en vigueur le 8 décembre."
+    "Un décret présidentiel daté du vendredi 4 décembre 2026 (n° 3557/PR/2026) nomme des magistrats dans des juridictions du pays, dont la cour d'appel de N'Djamena, rapporte Alwihda Info.",
+    "Le détail complet des affectations n'a pas pu être vérifié au-delà de l'extrait publié."
    ],
-   "src": "Daily News Egypt",
-   "url": "https://africa.dailynewsegypt.com/africa-news-today-abiy-drc/"
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/tchad-des-magistrats-nommes-dans-des-juridictions-decret/"
   },
   {
-   "id": "mali-goundam-explosion",
-   "cat": "Afrique de l'Ouest",
-   "pays": "Mali",
-   "lieu": "Goundam, Mali",
-   "lat": 16.41,
-   "lon": -3.67,
-   "img": "route",
-   "photo": "Goundam Mali",
+   "id": "tchad-assongha-legislative",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
    "date": "2026-12-04T00:00Z",
-   "titre": "Mali : huit morts, dont deux enfants, dans l'explosion d'un engin entre Tonka et Goundam",
-   "chapo": "Deux femmes et deux enfants figurent parmi les victimes de l'explosion survenue jeudi dans la région de Tombouctou, selon Studio Tamani.",
+   "lieu": "Assongha, Ouaddaï, Tchad",
+   "lat": 13.33,
+   "lon": 21.9,
+   "img": "route",
+   "photo": "Ouaddai Chad",
+   "titre": "Ouaddaï : la liste électorale d'Assongha publiée en vue d'une législative partielle",
+   "chapo": "Un décret du 4 décembre 2026 rend publique la liste électorale du département d'Assongha, dans la province du Ouaddaï.",
    "texte": [
-    "Huit personnes, dont deux femmes et deux enfants, ont péri jeudi 3 décembre dans l'explosion d'un engin explosif entre Tonka et Goundam, dans la région de Tombouctou, dans le nord du Mali, rapporte Studio Tamani dans ses titres du 4 décembre.",
-    "Les engins explosifs posés sur les routes du centre et du nord du pays font régulièrement des victimes civiles. Aucune revendication n'était signalée dans les informations disponibles."
+    "Le décret n° 3556/PR/2026 du 4 décembre 2026 publie la liste électorale du département d'Assongha (province du Ouaddaï), en vue d'une élection législative partielle, selon Alwihda Info.",
+    "La date du scrutin n'est pas précisée dans les éléments consultés."
    ],
-   "src": "Studio Tamani",
-   "url": "https://www.studiotamani.org/211125-les-titres-du-4-decembre-2026"
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/"
   }
  ],
  "videos": [
@@ -674,35 +633,6 @@
      "photo": "New York Stock Exchange facade",
      "legende": "La tech plonge à Wall Street",
      "texte": "À l'ouverture, le Nasdaq Composite perdait 1,48 % et le S&P 500 0,77 %, tandis que le Dow Jones gagnait 0,22 %. Les valeurs des semi-conducteurs chutaient de près de 6 %. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "rdc-m23",
-   "article": "rdc-m23-sud-kivu",
-   "cat": "Afrique centrale",
-   "titre": "RDC : Kinshasa accuse Kigali au Sud-Kivu",
-   "plans": [
-    {
-     "img": "diplomatie",
-     "key": "rdc-m23-1",
-     "photo": "Kinshasa Congo",
-     "legende": "Kinshasa hausse le ton contre Kigali",
-     "texte": "En RD Congo, le ministère des Affaires étrangères accuse le Rwanda de soutenir une nouvelle offensive du M23 au Sud-Kivu, un an après les accords de Washington, et réclame des mesures internationales."
-    },
-    {
-     "img": "refugies",
-     "key": "rdc-m23-2",
-     "photo": "South Kivu Congo",
-     "legende": "Des centaines d'exactions signalées",
-     "texte": "Selon Wakat Séra, plus de 354 assassinats et exécutions sommaires auraient été recensés entre septembre et novembre au Nord et au Sud-Kivu."
-    },
-    {
-     "img": "helico",
-     "key": "rdc-m23-3",
-     "photo": "Kalehe South Kivu",
-     "legende": "Combats à Kalehe",
-     "texte": "À Kalehe, Radio Okapi signale de nouveaux combats entre le FRN et l'armée, appuyée par les Wazalendo ; des habitants fuient. Un reportage DTV Infos."
     }
    ]
   },
@@ -1545,10 +1475,10 @@
    "url": "https://www.fxstreet.com/news/wti-flatlines-above-8350-as-supply-surplus-counters-geopolitical-risks-202612040153"
   }
  ],
- "heure": "2026-12-05T00:00Z",
+ "heure": "2026-12-05T01:00Z",
  "avant": {
-  "edition": "2026-12-04",
-  "maj": "Vendredi 4 décembre 2026, 23 h 00 (UTC)",
+  "edition": "2026-12-05",
+  "maj": "Samedi 5 décembre 2026, 0 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
