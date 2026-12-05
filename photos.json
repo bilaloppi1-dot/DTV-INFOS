@@ -89,6 +89,33 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Cameroun_Women%27s_World_Cup_2019.jpg"
 },
+"tchad-jiv-croix-rouge": {
+"f": "photos/tchad-jiv-croix-rouge.jpg",
+"q": "Red Cross Chad volunteers",
+"titre": "File:Communauté Wikimedia Tchad.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Communaut%C3%A9_Wikimedia_Tchad.jpg"
+},
+"tchad-moyen-chari-femmes": {
+"f": "photos/tchad-moyen-chari-femmes.jpg",
+"q": "Sarh Chad",
+"titre": "File:Chad volunteers 02.jpg",
+"auteur": "Khoudar ahamat mahamat",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Chad_volunteers_02.jpg"
+},
+"madagascar-rajoelina": {
+"f": "photos/madagascar-rajoelina.jpg",
+"q": "Andry Rajoelina",
+"titre": "File:Andry Rajoelina (P054585-469320).jpg",
+"auteur": "Claudio Centonze / European Union",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Andry_Rajoelina_(P054585-469320).jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -124,15 +151,6 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:AspireAcademyGraduates2012.jpg"
-},
-"f1-abu-dhabi": {
-"f": "photos/f1-abu-dhabi.jpg",
-"q": "Yas Marina Circuit",
-"titre": "File:North Grandstand at the Yas Marina circuit in Abu Dhabi.jpg",
-"auteur": "TravelPhotosNL",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg"
 },
 "tchad-am-timan": {
 "f": "photos/tchad-am-timan.jpg",
@@ -187,15 +205,6 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:ShesaidTchad.jpg"
-},
-"tchad-baume": {
-"f": "photos/tchad-baume.jpg",
-"q": "N'Djamena market Chad",
-"titre": "File:Marché central de N'djamena.jpg",
-"auteur": "Korom10",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
 },
 "tchad-detenus": {
 "f": "photos/tchad-detenus.jpg",
@@ -413,22 +422,22 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
-"burkina-bilgo": {
-"f": "photos/burkina-bilgo.jpg",
-"q": "Bobo-Dioulasso Burkina Faso",
-"titre": "File:Female Bread Vendors - Bobo-Dioulasso - Burkina Faso.jpg",
-"auteur": "Adam Jones, Ph.D.",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Female_Bread_Vendors_-_Bobo-Dioulasso_-_Burkina_Faso.jpg"
+"tchad-baume": {
+"f": "photos/tchad-baume.jpg",
+"q": "N'Djamena market Chad",
+"titre": "File:Marché central de N'djamena.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
 },
-"rdc-washington-bilan": {
-"f": "photos/rdc-washington-bilan.jpg",
-"q": "Kinshasa Democratic Republic of the Congo",
-"titre": "File:Congo River from Kinshasa in Democratic Republic of the Congo (DRC).jpg",
-"auteur": "EdwinAlden.1995",
+"f1-abu-dhabi": {
+"f": "photos/f1-abu-dhabi.jpg",
+"q": "Yas Marina Circuit",
+"titre": "File:North Grandstand at the Yas Marina circuit in Abu Dhabi.jpg",
+"auteur": "TravelPhotosNL",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg"
+"page": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg"
 }
 }

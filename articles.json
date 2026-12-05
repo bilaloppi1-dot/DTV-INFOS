@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-05",
- "maj": "Samedi 5 décembre 2026, 13 h 00 (UTC)",
+ "maj": "Samedi 5 décembre 2026, 14 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -243,6 +243,63 @@
    "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-5-decembre-2026/"
   },
   {
+   "id": "tchad-jiv-croix-rouge",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.1348,
+   "lon": 15.0557,
+   "img": "sante",
+   "photo": "Red Cross Chad volunteers",
+   "titre": "Journée des volontaires : la Croix-Rouge du Tchad revendique plus de 75 000 bénévoles",
+   "chapo": "Le Tchad célèbre ce samedi 5 décembre la Journée internationale des volontaires, l'occasion de rendre hommage aux « soldats de l'humanitaire », rapporte l'ATPE.",
+   "texte": [
+    "La Journée internationale des volontaires (JIV) est célébrée ce samedi 5 décembre, rappelle l'Agence tchadienne de presse et d'édition (ATPE), qui y consacre un hommage aux « soldats de l'humanitaire ».",
+    "Selon l'ATPE, la Croix-Rouge du Tchad revendique plus de 75 000 volontaires répartis sur l'ensemble du territoire national."
+   ],
+   "src": "ATPE",
+   "url": "https://www.atpe.td/jiv-2026-hommage-aux-soldats-de-lhumanitaire/"
+  },
+  {
+   "id": "tchad-moyen-chari-femmes",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Sarh, Tchad",
+   "lat": 9.1429,
+   "lon": 18.3923,
+   "img": "finance",
+   "photo": "Sarh Chad",
+   "titre": "Moyen-Chari : 100 femmes rurales formées à la gestion financière",
+   "chapo": "Une centaine de femmes rurales de la province du Moyen-Chari ont bénéficié d'une formation en gestion financière, rapporte Tchadinfos ce samedi.",
+   "texte": [
+    "Selon Tchadinfos, qui publie l'information ce samedi 5 décembre, 100 femmes rurales du Moyen-Chari, province du sud du Tchad dont Sarh est le chef-lieu, ont été formées en gestion financière.",
+    "Cette formation s'ajoute, à N'Djamena, à l'inauguration par la Maison nationale de la Femme d'un espace numérique soutenu par le HCR, destiné à renforcer les compétences numériques des femmes et des jeunes filles, selon l'ATPE."
+   ],
+   "src": "Tchadinfos / ATPE",
+   "url": "https://tchadinfos.com/2026/12/05/moyen-chari-100-femmes-rurales-formees-en-gestion-financiere/"
+  },
+  {
+   "id": "madagascar-rajoelina",
+   "cat": "Afrique",
+   "pays": "Madagascar",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "Antananarivo, Madagascar",
+   "lat": -18.8792,
+   "lon": 47.5079,
+   "img": "diplomatie",
+   "photo": "Andry Rajoelina",
+   "titre": "Madagascar : des mandats d'arrêt internationaux contre l'ex-président Rajoelina et son ancien Premier ministre",
+   "chapo": "Selon Tchadinfos, des mandats d'arrêt internationaux ont été émis contre Andry Rajoelina et Christian Ntsay dans l'affaire des cinq Boeing 777 retrouvés en Iran.",
+   "texte": [
+    "Le Pôle anticorruption (PAC) d'Antananarivo avait requis fin novembre des mandats d'arrêt contre l'ancien président Andry Rajoelina et son ex-Premier ministre Christian Ntsay, rapportaient Africanews et Koaci ; Tchadinfos indique ce samedi 5 décembre que des mandats d'arrêt internationaux ont été émis contre eux.",
+    "L'affaire porte sur cinq Boeing 777 immatriculés provisoirement à Madagascar puis repérés en Iran en juillet 2025. Le parquet évoque une complicité de financement du terrorisme et de financement de l'acquisition d'armes lourdes. Les deux hommes ont quitté le pays en octobre 2025."
+   ],
+   "src": "Tchadinfos / Africanews / Koaci",
+   "url": "https://tchadinfos.com/2026/12/05/madagascar-des-mandats-darret-internationaux-emis-contre-lancien-president-rajoelina-et-son-premier-ministre-ntsay/"
+  },
+  {
    "id": "toulouse-psg",
    "cat": "Sport",
    "lieu": "Toulouse, France",
@@ -316,24 +373,6 @@
    "url": "https://pollar.news/en/event/greece-u17-out-of-world-cup",
    "photo": "Aspire Zone Doha stadium",
    "date": "2026-12-04T15:50Z"
-  },
-  {
-   "id": "f1-abu-dhabi",
-   "cat": "Sport",
-   "lieu": "Abu Dhabi, Émirats arabes unis",
-   "lat": 24.47,
-   "lon": 54.6,
-   "img": "formule1",
-   "titre": "F1 à Abu Dhabi : Verstappen en tête des premiers essais, Norris le plus rapide en EL2",
-   "chapo": "Pour le dernier Grand Prix de la saison, le champion du monde Kimi Antonelli s'est classé 6e puis 5e des deux séances d'essais libres de vendredi.",
-   "texte": [
-    "Max Verstappen (Red Bull) a signé le meilleur temps de la première séance d'essais libres en 1 min 26 s 381, sans utiliser de pneus tendres, devant les Ferrari de Charles Leclerc (à 0,254 s) et Lewis Hamilton. Mercedes y a testé un nouvel aileron ; Kimi Antonelli a terminé 6e et Frederik Vesti 7e au volant de la voiture de George Russell. Lando Norris (McLaren) a ensuite été le plus rapide de la deuxième séance, devant Verstappen ; Antonelli a pris la 5e place.",
-    "Antonelli, sacré champion du monde, aborde la finale avec 427 points et Mercedes a déjà remporté le titre des constructeurs. La lutte pour la 3e place du championnat est serrée : Russell 282 points, Hamilton 275, Norris 274. La course a lieu dimanche 6 décembre à Yas Marina."
-   ],
-   "src": "Sky Sports / Autosport / The Race",
-   "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
-   "photo": "Yas Marina Circuit",
-   "date": "2026-12-04T14:00Z"
   },
   {
    "id": "tchad-am-timan",
@@ -448,24 +487,6 @@
    ],
    "src": "Tchadinfos",
    "url": "https://tchadinfos.com/2026/12/04/le-cost-reunit-ses-membres-pour-evaluer-laction-sportive-et-preparer-les-jeux-olympiques-de-2028/"
-  },
-  {
-   "id": "tchad-baume",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.1348,
-   "lon": 15.0557,
-   "img": "sante",
-   "photo": "N'Djamena market Chad",
-   "titre": "N'Djamena interdit la vente ambulante des produits « Baume François »",
-   "chapo": "Selon le ministère de la Santé, ces produits sont d'origine inconnue et n'ont pas d'autorisation de mise sur le marché.",
-   "texte": [
-    "Les autorités de N'Djamena ont interdit la vente ambulante des produits « Baume François », que le ministère de la Santé publique présente comme d'origine inconnue et dépourvus d'autorisation de mise sur le marché, rapporte Tchadinfos ce vendredi 4 décembre."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/04/ndjamena-interdiction-de-la-vente-ambulante-des-produits-baume-francois/"
   },
   {
    "id": "tchad-detenus",
@@ -1206,6 +1227,30 @@
   },
   {
    "t": "2026-12-05T00:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Tchad : journée internationale des volontaires ; la Croix-Rouge du Tchad revendique plus de 75 000 volontaires sur l'ensemble du territoire, selon l'ATPE.",
+   "article": "tchad-jiv-croix-rouge",
+   "src": "ATPE",
+   "url": "https://www.atpe.td/jiv-2026-hommage-aux-soldats-de-lhumanitaire/"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Moyen-Chari : 100 femmes rurales formées en gestion financière, rapporte Tchadinfos.",
+   "article": "tchad-moyen-chari-femmes",
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/05/moyen-chari-100-femmes-rurales-formees-en-gestion-financiere/"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
+   "cat": "Afrique",
+   "texte": "Madagascar : des mandats d'arrêt internationaux émis contre l'ex-président Andry Rajoelina et son ex-Premier ministre Christian Ntsay dans l'affaire des Boeing 777, selon Tchadinfos.",
+   "article": "madagascar-rajoelina",
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/05/madagascar-des-mandats-darret-internationaux-emis-contre-lancien-president-rajoelina-et-son-premier-ministre-ntsay/"
+  },
+  {
+   "t": "2026-12-05T00:00Z",
    "cat": "Monde",
    "texte": "Chine : le bilan de l'incendie du tunnel de Jikeng (Fujian) atteint 26 morts et 10 blessés, selon CCTV ; le chauffeur du camion a été placé en détention, selon Reuters.",
    "article": "chine-tunnel-fujian",
@@ -1378,52 +1423,12 @@
    "article": "mondial-u17",
    "src": "Wiwsport",
    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-senegal-ouvre-le-score-face-a-la-grece-grace-a-sega-fall-mbodji-video/"
-  },
-  {
-   "t": "2026-12-04T14:00Z",
-   "cat": "Sport",
-   "texte": "F1, Abu Dhabi : Lando Norris (McLaren) signe le meilleur temps des deuxièmes essais libres devant Max Verstappen ; le champion du monde Kimi Antonelli est 5e.",
-   "article": "f1-abu-dhabi",
-   "src": "The Race",
-   "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/"
-  },
-  {
-   "t": "2026-12-04T13:45Z",
-   "cat": "Sport",
-   "texte": "Mondial U17, mi-temps : le Mali mène 2-0 face au Venezuela à Doha, grâce à Ismail Kamissoko (30e) et Yaya Niang (42e).",
-   "article": "mondial-u17",
-   "src": "Foot Africa",
-   "url": "https://foot-africa.com/actualites/coupe-du-monde-u17-le-mali-mene-face-au-venezuela-a-la-mi-temps-2-0-1439846"
-  },
-  {
-   "t": "2026-12-04T13:30Z",
-   "cat": "Économie",
-   "texte": "États-Unis : l'économie a détruit 6 000 emplois non agricoles en novembre, contre 80 000 à 92 000 créations attendues. Le taux de chômage recule à 4,0 % (4,1 % attendu). Révisions : −78 000 emplois sur deux mois.",
-   "article": "emploi-us",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
-  },
-  {
-   "t": "2026-12-04T13:30Z",
-   "cat": "Économie",
-   "texte": "Après le rapport sur l'emploi, les contrats à terme sur le Nasdaq 100 cèdent 1,4 % et ceux du S&P 500 0,4 %, tandis que ceux du Dow Jones gagnent 0,3 %, selon CNBC.",
-   "article": "emploi-us",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-  },
-  {
-   "t": "2026-12-04T13:00Z",
-   "cat": "Sport",
-   "texte": "Mondial U17 : coup d'envoi du huitième de finale Mali – Venezuela sur l'Aspire Zone, à Doha. Le Mali a gagné ses quatre matchs au Qatar, le Venezuela est invaincu.",
-   "article": "mondial-u17",
-   "src": "Foot Africa / FIFA",
-   "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-vs-venezuela-kick-off-time-tv-channels-and-predicted-line-ups-1439174/"
   }
  ],
- "heure": "2026-12-05T13:00Z",
+ "heure": "2026-12-05T14:00Z",
  "avant": {
   "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 12 h 00 (UTC)",
+  "maj": "Samedi 5 décembre 2026, 13 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1481,6 +1486,7 @@
     "chapo": "Le vote se poursuit jusqu'à 17 h (UTC) pour plus de 1,1 million d'électeurs inscrits ; observateurs de l'Union européenne et de la CEDEAO sont déployés et les résultats sont attendus dimanche soir, selon Reuters.",
     "texte": [
      "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
+     "Des journalistes de l'AFP ont observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs avant même l'ouverture, juste après 8 h, notamment à Brusubi. En début de semaine, des heurts entre le cortège d'Adama Barrow et des partisans de l'UDP avaient fait plusieurs blessés, selon l'AFP.",
      "L'Union européenne et la CEDEAO ont dépêché des observateurs ; la CEDEAO a décrit un climat électoral relativement apaisé, rapporte Reuters, tandis que des observateurs redoutent que certains bastions du NPP de Barrow et de l'UDP de Darboe ne contestent les résultats.",
      "Sur place, un correspondant d'Al Jazeera rapporte que le nombre de votants semble « bien » plus élevé qu'il y a cinq ans. La commission électorale fait état de plus de 1,1 million d'inscrits et de plus de 1 700 bureaux de vote ; le candidat qui obtient le plus de voix l'emporte, même sans majorité absolue. La participation de 2021 avait atteint 89 %.",
      "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats. Lors de la présidentielle de 2021, il avait été réélu avec 53,2 % des voix, devant Ousainou Darboe (27,7 %) et Mama Kandeh (12,3 %), selon les chiffres de la commission électorale.",
@@ -1488,7 +1494,7 @@
      "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels.",
      "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays."
     ],
-    "src": "Reuters / AP / Al Jazeera / France 24",
+    "src": "Reuters / AFP / AP / Al Jazeera / France 24",
     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T08:01Z",
@@ -1626,6 +1632,45 @@
     "date": "2026-12-05T00:00Z"
    },
    {
+    "id": "tchad-azumeina-bilan",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "memoire",
+    "photo": "N'Djamena Chad traditional dance",
+    "titre": "Culture : le festival Azumeina présente le bilan de sa première édition",
+    "chapo": "La coordination du festival des arts et de la culture Azumeina a présenté vendredi à N'Djamena le rapport narratif et financier de sa première édition, rapporte Tchadinfos.",
+    "texte": [
+     "Au cours d'un point de presse tenu le vendredi 4 décembre 2026 à N'Djamena, la coordination du festival des arts et de la culture Azumeina a présenté le rapport narratif et financier de la première édition de l'événement, selon Tchadinfos.",
+     "Cette première édition s'était déroulée du 26 au 30 mai 2026 dans le 9e arrondissement de N'Djamena, autour du thème « Identité culturelle au service de la paix et du développement », avec danses traditionnelles, concerts et expositions."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/05/culture-la-coordination-du-festival-azumeina-presente-le-bilan-de-la-premiere-edition/"
+   },
+   {
+    "id": "cameroun-lionnes-turquie",
+    "cat": "Sport",
+    "zone": "Afrique centrale",
+    "pays": "Cameroun",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "Antalya, Turquie",
+    "lat": 36.9,
+    "lon": 30.7,
+    "img": "but",
+    "photo": "Cameroon women national football team",
+    "titre": "Football féminin : les Lionnes Indomptables battent à nouveau la Turquie (2-0)",
+    "chapo": "En match amical à Antalya, le Cameroun s'est imposé 2-0 face à la Turquie, après sa victoire 1-0 du 1er décembre, selon Sport News Africa.",
+    "texte": [
+     "Les Lionnes Indomptables du Cameroun ont dominé la Turquie 2-0 à Antalya, deux jours après un premier succès 1-0 le 1er décembre, rapporte le fil du sport africain de Sport News Africa.",
+     "La sélectionneuse Valentine Nguélé s'est dite satisfaite, tout en pointant des manquements à corriger. Par ailleurs, Leslie Ayong a rejoint la sélection camerounaise à la CAN féminine de handball, disputée en Tunisie jusqu'au 12 décembre."
+    ],
+    "src": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-5-decembre-2026/"
+   },
+   {
     "id": "toulouse-psg",
     "cat": "Sport",
     "lieu": "Toulouse, France",
@@ -1717,43 +1762,6 @@
     "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
     "photo": "Yas Marina Circuit",
     "date": "2026-12-04T14:00Z"
-   },
-   {
-    "id": "burkina-bilgo",
-    "cat": "Afrique de l'Ouest",
-    "lieu": "Bobo-Dioulasso, Burkina Faso",
-    "lat": 11.18,
-    "lon": -4.29,
-    "img": "memoire",
-    "photo": "Bobo-Dioulasso Burkina Faso",
-    "date": "2026-12-04T12:31Z",
-    "titre": "Burkina Faso : l'ex-ministre Lionel Bilgo relaxé dans l'affaire SITRAF",
-    "chapo": "Le pôle économique et financier du tribunal de Bobo-Dioulasso a relaxé l'ancien porte-parole du gouvernement « au bénéfice du doute » ; l'État burkinabè est débouté.",
-    "texte": [
-     "Le pôle économique et financier (ECOFI) du tribunal de grande instance de Bobo-Dioulasso a relaxé vendredi 4 décembre l'ancien ministre Lionel Bilgo, son coprévenu Vincent de Paul Kaboré et la société SITRAF, poursuivis dans une affaire de lotissement de parcelles et de blanchiment. Le tribunal a jugé les infractions non constituées et déclaré irrecevables les constitutions de partie civile, dont celle de l'État.",
-     "Le parquet avait requis cinq ans de prison ferme, une amende de plus de 21 milliards de FCFA et une interdiction d'exercer toute activité immobilière pendant cinq ans. La défense faisait valoir que les opérations d'aménagement remontaient à 2019 et qu'aucune parcelle n'avait été vendue après 2023, et invoquait la prescription et la non-rétroactivité de la loi pénale."
-    ],
-    "src": "APA News / Ouest Info / Minute.bf",
-    "url": "https://www.ouestinfo.bf/burkina-affaire-sitraf-lionel-bilgo-et-ses-co-prevenus-relaxes/"
-   },
-   {
-    "id": "rdc-washington-bilan",
-    "cat": "Afrique centrale",
-    "pays": "RD Congo",
-    "date": "2026-12-04T12:01Z",
-    "lieu": "Kinshasa, RD Congo",
-    "lat": -4.32,
-    "lon": 15.31,
-    "img": "diplomatie",
-    "photo": "Kinshasa Democratic Republic of the Congo",
-    "titre": "RD Congo-Rwanda : un an après, un bilan mitigé pour les accords de Washington",
-    "chapo": "Seule une partie des engagements de l'accord de paix entériné il y a un an a été mise en œuvre, et l'insécurité persiste dans l'Est de la RDC.",
-    "texte": [
-     "Un an après l'entérinement à Washington de l'accord de paix entre la RD Congo et le Rwanda, le bilan reste contrasté : selon les dernières évaluations du Baromètre des accords de paix en Afrique, seule une partie des engagements prévus a été mise en œuvre, rapporte allAfrica.",
-     "L'insécurité persiste dans plusieurs zones de l'Est du pays. Radio Okapi a consacré vendredi son émission « Regard sur l'actualité de la semaine » aux gagnants et aux perdants de cet accord."
-    ],
-    "src": "allAfrica / Radio Okapi",
-    "url": "https://www.radiookapi.net/2026/12/04/emissions/regard-sur-lactualite-de-la-semaine/qui-sont-les-gagnants-et-les-perdants-une"
    },
    {
     "id": "tchad-am-timan",
@@ -2226,6 +2234,21 @@
   "sport": {
    "resultats": [
     {
+     "comp": "Football féminin, match amical",
+     "date": "Décembre 2026 (Antalya)",
+     "src": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-5-decembre-2026/",
+     "ao": true,
+     "matchs": [
+      [
+       "Turquie",
+       0,
+       2,
+       "Cameroun"
+      ]
+     ]
+    },
+    {
      "comp": "Coupe du monde U17, huitièmes de finale",
      "date": "3 et 4 décembre",
      "src": "Foot Africa / Pollar / Wiwsport",
@@ -2572,6 +2595,14 @@
    {
     "t": "2026-12-05T08:01Z",
     "cat": "Afrique de l'Ouest",
+    "texte": "Gambie : l'AFP a observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs, dont Brusubi, avant l'ouverture. Résultats finaux attendus dimanche.",
+    "article": "gambie",
+    "src": "Channels TV / AFP",
+    "url": "https://www.channelstv.com/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/"
+   },
+   {
+    "t": "2026-12-05T08:01Z",
+    "cat": "Afrique de l'Ouest",
     "texte": "Gambie : le vote se poursuit ; l'UE et la CEDEAO ont déployé des observateurs, la CEDEAO décrivant un climat relativement apaisé. Résultats attendus dimanche soir.",
     "article": "gambie",
     "src": "France 24",
@@ -2815,14 +2846,6 @@
     "article": "mondial-u17",
     "src": "Foot Africa / FIFA",
     "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-vs-venezuela-kick-off-time-tv-channels-and-predicted-line-ups-1439174/"
-   },
-   {
-    "t": "2026-12-04T12:31Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Burkina Faso : l'ancien ministre Lionel Bilgo et ses coprévenus relaxés par le pôle ECOFI de Bobo-Dioulasso dans l'affaire SITRAF ; le parquet avait requis cinq ans ferme.",
-    "article": "burkina-bilgo",
-    "src": "APA News",
-    "url": "https://fr.apanews.net/burkina-faso/burkina-lex-ministre-lionel-bilgo-relaxe/"
    }
   ]
  }
