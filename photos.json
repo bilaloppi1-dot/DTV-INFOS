@@ -188,6 +188,33 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bunia,_Ituri_Province,_DR_Congo-_MONUSCO_Guatemala_and_Bangladesh_Contingents_ready_to_confront_illegal_armed_groups.jpg"
 },
+"tchad-salamat-attaque": {
+"f": "photos/tchad-salamat-attaque.jpg",
+"q": "Salamat Chad cattle",
+"titre": "File:Village sur la route d'AM-TIMAN01-Tchad.jpg",
+"auteur": "Chrisrosenk",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Village_sur_la_route_d%27AM-TIMAN01-Tchad.jpg"
+},
+"tchad-moundou-15km": {
+"f": "photos/tchad-moundou-15km.jpg",
+"q": "Moundou Chad",
+"titre": "File:La ville de Moundou 4.jpg",
+"auteur": "Korom10",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:La_ville_de_Moundou_4.jpg"
+},
+"congo-electricite": {
+"f": "photos/congo-electricite.jpg",
+"q": "Brazzaville Congo",
+"titre": "File:Les endroits publics de Brazzaville, République du Congo 04.jpg",
+"auteur": "Africany",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Les_endroits_publics_de_Brazzaville,_R%C3%A9publique_du_Congo_04.jpg"
+},
 "toulouse-psg": {
 "f": "photos/toulouse-psg.jpg",
 "q": "Stadium de Toulouse",
@@ -205,15 +232,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg"
-},
-"tunisie-chebba": {
-"f": "photos/tunisie-chebba.jpg",
-"q": "Mahdia Tunisia coast",
-"titre": "File:Coast of Mahdia, Tunisia 1.jpg",
-"auteur": "Fatma Hamdi",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Coast_of_Mahdia,_Tunisia_1.jpg"
 },
 "tchad-farcha-saisies": {
 "f": "photos/tchad-farcha-saisies.jpg",
@@ -260,15 +278,6 @@
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:ShesaidTchad.jpg"
 },
-"tchad-detenus": {
-"f": "photos/tchad-detenus.jpg",
-"q": "Chad Ministry of Justice",
-"titre": "File:Atelier Shesaid au Tchad à N'Djamena 2.jpg",
-"auteur": "MAKIA ANNAELLE Hyacinthe",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Atelier_Shesaid_au_Tchad_%C3%A0_N%27Djamena_2.jpg"
-},
 "tchad-fonction-publique": {
 "f": "photos/tchad-fonction-publique.jpg",
 "q": "University of N'Djamena",
@@ -277,15 +286,6 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Nu_Femen%C3%AD_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg"
-},
-"tchad-transport-loi": {
-"f": "photos/tchad-transport-loi.jpg",
-"q": "N'Djamena Chad road traffic",
-"titre": "File:Place de la nation2 (Tchad).jpg",
-"auteur": "Yacoub",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Place_de_la_nation2_(Tchad).jpg"
 },
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
@@ -449,31 +449,31 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
 },
-"tchad-finances-reformes": {
-"f": "photos/tchad-finances-reformes.jpg",
-"q": "Ministry of Finance N'Djamena Chad",
-"titre": "File:Shesaid Wikimedia Tchad.jpg",
-"auteur": "Korom10",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Shesaid_Wikimedia_Tchad.jpg"
-},
-"tchad-youssouf-boy": {
-"f": "photos/tchad-youssouf-boy.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Çad N'Djamena Hediyelik Eşya Dükkanı.jpg",
-"auteur": "Mehmettorun",
+"tchad-transport-loi": {
+"f": "photos/tchad-transport-loi.jpg",
+"q": "N'Djamena Chad road traffic",
+"titre": "File:Place de la nation2 (Tchad).jpg",
+"auteur": "Yacoub",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Place_de_la_nation2_(Tchad).jpg"
 },
-"tchad-kousseri-pompiers": {
-"f": "photos/tchad-kousseri-pompiers.jpg",
-"q": "firefighters fire truck Africa",
-"titre": "File:NSA Naples Fire Department Performs Maintenance on Fire Truck (5953949).jpg",
-"auteur": "U.S. Navy photo by Lt. Jamie Moroney",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:NSA_Naples_Fire_Department_Performs_Maintenance_on_Fire_Truck_(5953949).jpg"
+"tchad-detenus": {
+"f": "photos/tchad-detenus.jpg",
+"q": "Chad Ministry of Justice",
+"titre": "File:Atelier Shesaid au Tchad à N'Djamena 2.jpg",
+"auteur": "MAKIA ANNAELLE Hyacinthe",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Atelier_Shesaid_au_Tchad_%C3%A0_N%27Djamena_2.jpg"
+},
+"tunisie-chebba": {
+"f": "photos/tunisie-chebba.jpg",
+"q": "Mahdia Tunisia coast",
+"titre": "File:Coast of Mahdia, Tunisia 1.jpg",
+"auteur": "Fatma Hamdi",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Coast_of_Mahdia,_Tunisia_1.jpg"
 }
 }
