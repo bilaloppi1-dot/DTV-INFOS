@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 12 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 13 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 12 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 13 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -1335,10 +1335,10 @@
    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
   }
  ],
- "heure": "2026-12-06T12:00Z",
+ "heure": "2026-12-06T13:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 11 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 12 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1383,7 +1383,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 11 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 12 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1392,18 +1392,36 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : Barrow à 54,4 % après 26 circonscriptions sur 53, la proclamation attendue ce dimanche soir",
-    "chapo": "Selon des résultats provisoires couvrant 26 des 53 circonscriptions (environ 49 % du décompte), le président sortant Adama Barrow totalise 54,4 % des suffrages valides contre 28,8 % à Ousainou Darboe, rapporte Dakaractu. La commission électorale (IEC) n'a pas encore proclamé de vainqueur ; le résultat final est attendu dimanche soir, selon Reuters.",
+    "titre": "Gambie : Barrow repasse sous les 50 % (49,8 %) après 34 circonscriptions sur 53, Gibba troisième",
+    "chapo": "Selon des résultats provisoires couvrant 34 des 53 circonscriptions, le président sortant Adama Barrow totalise 164 794 voix (49,8 %), contre 92 204 (27,9 %) à Ousainou Darboe, rapporte Dakaractu. L'indépendant Almameh Gibba passe troisième. La commission électorale (IEC) n'a pas encore proclamé de vainqueur.",
     "texte": [
-     "Après 26 des 53 circonscriptions, soit environ 49 % du décompte, Adama Barrow (NPP) recueille 128 899 voix (54,4 %), devant Ousainou Darboe (UDP, coalition Gambia First) avec 68 285 voix (28,8 %), Talib Ahmed Bensouda avec 23 930 voix (10,1 %) et le candidat indépendant Almameh Gibba avec 11 166 voix (4,7 %), selon Dakaractu. Ousainou Darboe s'impose dans plusieurs bastions, dont Brikama South (13 651 voix), tandis qu'Almameh Gibba remporte Foni Kansala avec 76,2 %.",
-     "Plus tôt, à 3 heures GMT, avec environ 18,87 % des voix dépouillées, Adama Barrow obtenait 49,04 % contre 29,81 % à Ousainou Darboe, selon N Globe News. Les décomptes provisoires avaient divergé dans la nuit ; à Banjul, Adama Barrow arrive en tête avec 6 644 voix (38,6 %), contre 62,29 % en 2021, selon Afreeque.",
-     "Le scrutin s'est déroulé dans le calme samedi. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. La loi réserve l'annonce des résultats au président de l'IEC, Joseph Colley ; le résultat final est attendu dimanche soir selon Reuters."
+     "Après 34 des 53 circonscriptions, Adama Barrow (NPP) recueille 164 794 voix, soit 49,8 % des suffrages valides : il repasse sous la barre des 50 % qu'il dépassait au décompte précédent (54,4 % après 26 circonscriptions). Ousainou Darboe (UDP, coalition Gambia First) compte 92 204 voix (27,9 %) et le candidat indépendant Almameh Gibba 35 573 voix (10,7 %), devant Talib Ahmed Bensouda, selon Dakaractu.",
+     "Adama Barrow s'impose notamment à Basse (12 256 voix contre 2 258 à Darboe) et à Wulli East (70,5 %). Ousainou Darboe arrive en tête à Brikama South (13 651 voix, 41,8 %) et à Kombo East, tandis qu'Almameh Gibba remporte plusieurs circonscriptions du Foni, dont Foni Kansala avec 76,2 %, selon Seneweb et Afreeque.",
+     "Le scrutin à un seul tour, remporté à la majorité relative, s'est déroulé samedi dans le calme. Plus de 1,14 million d'électeurs étaient appelés aux urnes ; Adama Barrow, au pouvoir depuis 2016, brigue un troisième mandat. La loi réserve l'annonce des résultats au président de l'IEC, Joseph Colley ; le résultat final est attendu dimanche soir selon Reuters."
     ],
-    "src": "Dakaractu / N Globe News / Afreeque / IEC / Reuters",
-    "url": "https://www.dakaractu.com/Presidentielle-Gambienne-Les-tendances-des-26-circonscriptions-sur-53_a278902.html",
+    "src": "Dakaractu / Seneweb / Afreeque / IEC / Reuters",
+    "url": "https://www.dakaractu.com/Presidentielle-gambienne-Adama-Barrow-repasse-sous-les-50-498-apres-34-circonscriptions-sur-53-Almameh-Gibba-s_a278905.html",
     "photo": "Banjul Arch 22",
-    "date": "2026-12-06T10:00Z",
+    "date": "2026-12-06T11:00Z",
     "une": true
+   },
+   {
+    "id": "gaza-chef-branche-armee-hamas",
+    "cat": "Monde",
+    "date": "2026-12-06T08:14Z",
+    "lieu": "Gaza, Territoires palestiniens",
+    "lat": 31.5,
+    "lon": 34.47,
+    "img": "missile",
+    "photo": "Gaza City",
+    "titre": "Gaza : Israël dit avoir tué le chef de la branche armée du Hamas, Nafez Sbeih",
+    "chapo": "L'armée israélienne affirme avoir tué Nafez Sbeih, chef de la branche armée du Hamas, dans une frappe nocturne sur un appartement du quartier d'Al-Daraj, à Gaza. Selon des habitants et des secouristes, six personnes, dont deux enfants, ont été tuées. Le Hamas n'a pas confirmé publiquement sa mort.",
+    "texte": [
+     "Dans un communiqué commun avec son ministre de la Défense, Israël Katz, le Premier ministre Benjamin Netanyahu a affirmé que Nafez Sbeih avait été impliqué dans des attaques contre des civils et des soldats israéliens, et qu'Israël continuerait de viser les dirigeants du Hamas.",
+     "La frappe a touché dans la nuit de samedi à dimanche un appartement du quartier d'Al-Daraj. Les sources divergent sur le bilan et sur la mort éventuelle d'un second responsable du mouvement. Israël a tué cinq chefs de la branche armée du Hamas depuis le 7 octobre 2023 et mène des frappes quasi quotidiennes sur Gaza malgré le cessez-le-feu négocié sous l'égide des États-Unis en octobre 2025."
+    ],
+    "src": "Al-Monitor / AFP / The Week",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike"
    },
    {
     "id": "kiev-centre-commercial",
@@ -1499,6 +1517,43 @@
     ],
     "src": "Afriksoir",
     "url": "https://afriksoir.net/environnement-lorpaillage-illegal-un-defi-multidimensionnel-pour-lafrique-centrale/"
+   },
+   {
+    "id": "ormuz-cinq-petroliers",
+    "cat": "Monde",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "Détroit d'Ormuz",
+    "lat": 26.57,
+    "lon": 56.25,
+    "img": "petrolier",
+    "photo": "Strait of Hormuz oil tanker",
+    "titre": "Ormuz : explosions et incendies sur cinq pétroliers, selon les Gardiens de la révolution",
+    "chapo": "La marine des Gardiens de la révolution iraniens affirme que cinq pétroliers ont été touchés par des explosions et des incendies dans l'est du détroit d'Ormuz, lors de transbordements vers des superpétroliers. La cause n'est pas précisée et le bilan n'est pas confirmé de source indépendante.",
+    "texte": [
+     "Selon les Gardiens de la révolution, les navires effectuaient des transferts de cargaison de navire à navire, avaient coupé leurs systèmes de positionnement et empruntaient une route sud non autorisée. Ils n'ont ni indiqué la cause des explosions ni identifié les navires.",
+     "Les informations indépendantes restent minces : un média évoque trois navires touchés selon l'agence britannique UKMTO, qui a par ailleurs signalé un projectile ayant frappé un pétrolier à 18 milles nautiques à l'est de Fujaïrah, aux Émirats, sans qu'on sache s'il fait partie des cinq. Les États-Unis maintiennent un blocus naval des ports iraniens."
+    ],
+    "src": "Gulf News / Business Standard / Yahoo News",
+    "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686"
+   },
+   {
+    "id": "tchad-wadi-fira-galmai",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "Biltine, Tchad",
+    "lat": 14.53,
+    "lon": 20.92,
+    "img": "route",
+    "photo": "Biltine Chad",
+    "titre": "Wadi Fira : « La réconciliation par la justice et le dialogue, non par la vengeance », plaide le délégué général",
+    "chapo": "Dans un entretien publié dimanche par Tchadinfos, Brahim Issa Galmaï, délégué général du gouvernement auprès de la province du Wadi Fira, fixe ses priorités pour les zones récemment déstabilisées : le retour des populations, la réouverture des écoles et des marchés, et la réconciliation par la justice et le dialogue.",
+    "texte": [
+     "Brahim Issa Galmaï cite l'eau comme le premier problème de la province, dans l'est du Tchad. Il plaide pour une réconciliation des communautés « par la justice et le dialogue, non par la vengeance ».",
+     "Il a pris ses fonctions au début de 2026, en remplacement du général Djimbaye Kamdoh. En avril 2026, des violences intercommunautaires nées d'un différend autour d'un puits avaient fait officiellement 42 morts dans la province, et le médiateur de la République avait appelé à un dialogue permanent."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/06/la-reconciliation-par-la-justice-et-le-dialogue-non-par-la-vengeance-brahim-issa-galmai-delegue-general-du-gouvernement-aupres-de-la-province-du-wadi-fira/"
    },
    {
     "id": "liga-barca-celta",
@@ -1608,81 +1663,6 @@
     ],
     "src": "Yahoo Sports",
     "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
-   },
-   {
-    "id": "nigeria-plateau-attaques",
-    "cat": "Afrique de l'Ouest",
-    "pays": "Nigeria",
-    "lieu": "Barkin Ladi, Nigeria",
-    "lat": 9.53,
-    "lon": 8.9,
-    "img": "refugies",
-    "photo": "Jos Plateau Nigeria",
-    "titre": "Nigeria : plus de 50 morts dans des attaques contre cinq villages du Plateau",
-    "chapo": "Des hommes armés ont attaqué jeudi et vendredi cinq villages de la zone de Barkin Ladi, dans l'État du Plateau (centre), selon l'AFP qui cite un secouriste et un habitant.",
-    "texte": [
-     "Plus de 50 personnes ont été tuées dans des attaques menées jeudi et vendredi contre cinq villages de la zone de gouvernement local de Barkin Ladi, dans l'État du Plateau, au centre du Nigeria, a rapporté l'AFP le 5 décembre. Un membre de la Croix-Rouge a indiqué que les secours avaient retrouvé plus de 50 corps ; Mark Joshua, fondateur du groupe communautaire Save Lives, avance un bilan de 54 morts.",
-     "Les auteurs et le mobile des attaques n'étaient pas immédiatement connus. Le gouvernement de l'État a condamné une attaque de « bandits », tandis que l'association d'éleveurs Miyetti Allah affirme que les victimes comptent des « hommes, femmes et enfants peuls innocents ». L'insécurité est un thème central à l'approche des élections prévues le mois prochain."
-    ],
-    "src": "AFP / Sharjah24",
-    "url": "https://sharjah24.ae/en/Articles/2026/12/05/More-than-50-killed-in-coordinated-village-attacks-in-Nigeria",
-    "date": "2026-12-05T12:00Z"
-   },
-   {
-    "id": "ormuz-f16",
-    "cat": "Monde",
-    "lieu": "Détroit d'Ormuz",
-    "lat": 26.57,
-    "lon": 56.25,
-    "img": "missile",
-    "photo": "F-16 Fighting Falcon",
-    "titre": "Ormuz : un F-16 américain abattu, Washington enquête sur un possible tir ami",
-    "chapo": "Le pilote, éjecté près des côtes d'Oman, a été récupéré par un drone de surface. Selon CBS News, l'armée américaine enquête sur un possible tir ami ; Téhéran affirme qu'il a été touché par un missile tiré par un autre F-16.",
-    "texte": [
-     "Un avion de chasse F-16 américain s'est abîmé vendredi près du détroit d'Ormuz. Le commandement central américain (CENTCOM) a indiqué que le pilote avait été secouru « après une éjection d'urgence près des côtes d'Oman » et qu'il était en bonne santé ; selon Axios, il a été récupéré par un drone naval de surface.",
-     "Des responsables américains ont indiqué à CBS News que l'armée enquêtait sur un possible tir ami, sans exclure un missile sol-air. Le commandement militaire iranien affirme que l'appareil a été touché par un missile tiré par un autre F-16 américain. Les causes restent officiellement sous enquête."
-    ],
-    "src": "CBS News / Axios / CENTCOM",
-    "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-    "date": "2026-12-05T12:00Z"
-   },
-   {
-    "id": "burkina-itie",
-    "cat": "Afrique de l'Ouest",
-    "pays": "Burkina Faso",
-    "lieu": "Ouagadougou, Burkina Faso",
-    "lat": 12.37,
-    "lon": -1.52,
-    "img": "conteneurs",
-    "photo": "Ouagadougou Burkina Faso",
-    "titre": "Mines : le Burkina Faso officialise son retrait de l'ITIE",
-    "chapo": "Les autorités burkinabè ont officialisé le retrait du pays de l'Initiative pour la transparence dans les industries extractives (ITIE), rapporte Impact.sn.",
-    "texte": [
-     "Le Burkina Faso a officialisé son retrait de l'Initiative pour la transparence dans les industries extractives (ITIE), selon le site sénégalais Impact.sn, qui a rapporté l'information le 5 décembre dans sa revue de l'actualité régionale.",
-     "L'ITIE est une norme internationale qui vise à la publication des revenus tirés du pétrole, du gaz et des mines. Les motifs avancés par Ouagadougou ne sont pas détaillés dans les éléments disponibles."
-    ],
-    "src": "Impact.sn",
-    "url": "https://impact.sn/Mines-Le-Burkina-Faso-officialise-son-retrait-de-l-ITIE_a60071.html",
-    "date": "2026-12-05T12:00Z"
-   },
-   {
-    "id": "rdc-moratoire-controles",
-    "cat": "Afrique centrale",
-    "pays": "RD Congo",
-    "date": "2026-12-05T12:00Z",
-    "lieu": "Kinshasa, RD Congo",
-    "lat": -4.32,
-    "lon": 15.31,
-    "img": "finance",
-    "photo": "Kinshasa Gombe skyline",
-    "titre": "RD Congo : le gouvernement suspend les contrôles de l'État auprès des entreprises jusqu'au 23 janvier",
-    "chapo": "Le moratoire court du 7 décembre 2026 au 23 janvier 2027 ; les contrôles liés à la facture normalisée restent en vigueur.",
-    "texte": [
-     "Le gouvernement congolais a suspendu temporairement les contrôles des services de l'État auprès des entreprises, du 7 décembre 2026 au 23 janvier 2027, a annoncé le porte-parole du gouvernement Patrick Muyaya à l'issue du Conseil des ministres du 4 décembre, rapporte Radio Okapi. Les contrôles portant sur la facture normalisée restent maintenus.",
-     "Par ailleurs, le Sénat a adopté la loi de programmation militaire 2027-2030 des FARDC, déjà votée en première lecture par l'Assemblée nationale, selon Radio Okapi."
-    ],
-    "src": "Radio Okapi",
-    "url": "https://www.radiookapi.net/2026/12/05/actualite/politique/le-gouvernement-congolais-suspend-les-controles-etatiques-aupres-des"
    },
    {
     "id": "tchad-oapi-boukar-michel",
@@ -1926,6 +1906,25 @@
     ],
     "src": "Alwihda Info / Tchadinfos",
     "url": "https://tchadinfos.com/2026/12/03/indice-de-developpement-humain-2025-le-tchad-est-189e-sur-193-pays/"
+   },
+   {
+    "id": "tchad-loi-transport-routier",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-05T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "route",
+    "photo": "National Assembly Chad N'Djamena",
+    "titre": "Assemblée nationale : la nouvelle loi sur le transport routier adoptée par 137 voix",
+    "chapo": "Les députés ont adopté le projet de loi portant régime du transport routier en République du Tchad par 137 voix pour, 4 contre et aucune abstention, selon Tchadinfos repris par Madar. Le texte prévoit des sanctions allant jusqu'au retrait de l'agrément.",
+    "texte": [
+     "La plénière était présidée par le premier vice-président de l'Assemblée, David Houdeingar Ngarimaden. Le ministre des Transports a souligné que la performance du transport routier est essentielle à la compétitivité d'un pays enclavé comme le Tchad.",
+     "En octobre, le Sénat avait déjà dénoncé la dégradation prématurée du réseau routier et la surcharge généralisée des poids lourds, en réclamant des sanctions financières fermes."
+    ],
+    "src": "Madar / Tchadinfos",
+    "url": "https://fr.madar.mr/actualites/sahel/chad-national-assembly-adopts-road-transport-law-137-votes-six-pillars-licence-withdrawal-20261205"
    }
   ],
   "videos": [
@@ -2104,7 +2103,20 @@
     ]
    }
   ],
-  "journaux": [],
+  "journaux": [
+   {
+    "titre": "Euronews – Bulletin d'information du 6 décembre (midi)",
+    "chaine": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
+    "img": "studio"
+   },
+   {
+    "titre": "Euronews – Bulletin d'information du 6 décembre (matin)",
+    "chaine": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
+    "img": "studio"
+   }
+  ],
   "sport": {
    "resultats": [
     {
@@ -2541,6 +2553,22 @@
   },
   "direct": [
    {
+    "t": "2026-12-06T08:32Z",
+    "cat": "Monde",
+    "texte": "Gaza : dans un communiqué commun, Benjamin Netanyahu et son ministre de la Défense Israël Katz affirment que Nafez Sbeih était impliqué dans des attaques contre des Israéliens et promettent de continuer à viser les dirigeants du Hamas.",
+    "article": "gaza-chef-branche-armee-hamas",
+    "src": "Yahoo News / AFP",
+    "url": "https://www.yahoo.com/news/articles/israeli-military-says-chief-hamas-083251494.html"
+   },
+   {
+    "t": "2026-12-06T08:14Z",
+    "cat": "Monde",
+    "texte": "Gaza : l'armée israélienne affirme avoir tué Nafez Sbeih, chef de la branche armée du Hamas, dans une frappe nocturne à Al-Daraj ; six morts dont deux enfants selon des secouristes.",
+    "article": "gaza-chef-branche-armee-hamas",
+    "src": "Yahoo News / AFP",
+    "url": "https://www.yahoo.com/news/world/articles/hamas-military-chief-killed-overnight-081400004.html"
+   },
+   {
     "t": "2026-12-06T06:43Z",
     "cat": "Économie",
     "texte": "Bitcoin : autour de 43 728 $ vers 6 h 43 UTC (−1,9 % sur 24 h, −26,6 % sur 7 jours, données CoinGecko), après être passé samedi sous 41 000 $, une première depuis janvier 2024.",
@@ -2643,38 +2671,6 @@
     "article": "chelsea-liverpool",
     "src": "Yahoo Sports",
     "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
-   },
-   {
-    "t": "2026-12-05T12:00Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Nigeria : plus de 50 morts dans des attaques contre cinq villages de Barkin Ladi, dans l'État du Plateau, selon l'AFP.",
-    "article": "nigeria-plateau-attaques",
-    "src": "AFP / Sharjah24",
-    "url": "https://sharjah24.ae/en/Articles/2026/12/05/More-than-50-killed-in-coordinated-village-attacks-in-Nigeria"
-   },
-   {
-    "t": "2026-12-05T12:00Z",
-    "cat": "Monde",
-    "texte": "Ormuz : l'armée américaine enquête sur un possible tir ami après la perte d'un F-16, dont le pilote a été secouru, selon CBS News.",
-    "article": "ormuz-f16",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-   },
-   {
-    "t": "2026-12-05T12:00Z",
-    "cat": "Monde",
-    "texte": "Ukraine : un missile russe frappe un centre commercial à Kiev, au moins 4 morts et 12 blessés.",
-    "article": "kiev-centre-commercial",
-    "src": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
-   },
-   {
-    "t": "2026-12-05T12:00Z",
-    "cat": "Monde",
-    "texte": "La France convoque le chargé d'affaires russe après un compte rendu jugé « faux » d'un échange Macron-Burnham sur l'Ukraine.",
-    "article": "kiev-centre-commercial",
-    "src": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
    }
   ]
  }
