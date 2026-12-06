@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 4 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 5 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -58,7 +58,7 @@
    "chapo": "Selon des décomptes provisoires relevés dans 36 des 53 circonscriptions, l'opposant Ousainou Darboe (UDP) devançait samedi soir le président sortant Adama Barrow (NPP), qui a remporté les trois circonscriptions de Banjul. Seule la commission électorale (IEC) fait foi ; ses résultats sont attendus ce dimanche.",
    "texte": [
     "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
-    "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC.",
+    "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East.",
     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
    ],
    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio",
@@ -1259,10 +1259,10 @@
    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
   }
  ],
- "heure": "2026-12-06T04:00Z",
+ "heure": "2026-12-06T05:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 3 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 4 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1321,9 +1321,9 @@
     "texte": [
      "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
      "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC.",
-     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche."
+     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
     ],
-    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters",
+    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio",
     "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T22:18Z",
