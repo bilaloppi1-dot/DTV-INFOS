@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 13 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 14 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 13 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 14 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -1335,10 +1335,10 @@
    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
   }
  ],
- "heure": "2026-12-06T13:00Z",
+ "heure": "2026-12-06T14:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 12 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 13 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1383,7 +1383,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 12 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 13 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
