@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 10 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 11 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 10 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 11 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -54,18 +54,38 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : Barrow en tête du dépouillement partiel, la proclamation officielle attendue ce dimanche soir",
-   "chapo": "À 3 h GMT ce dimanche, avec environ 18,9 % des voix dépouillées, le président sortant Adama Barrow obtenait 49,04 % des suffrages contre 29,81 % à l'opposant Ousainou Darboe, selon N Globe News. La commission électorale (IEC) n'a encore déclaré aucun vainqueur ; le résultat final est attendu dimanche soir.",
+   "titre": "Gambie : Barrow à 54,4 % après 26 circonscriptions sur 53, la proclamation attendue ce dimanche soir",
+   "chapo": "Selon des résultats provisoires couvrant 26 des 53 circonscriptions (environ 49 % du décompte), le président sortant Adama Barrow totalise 54,4 % des suffrages valides contre 28,8 % à Ousainou Darboe, rapporte Dakaractu. La commission électorale (IEC) n'a pas encore proclamé de vainqueur ; le résultat final est attendu dimanche soir, selon Reuters.",
    "texte": [
-    "À 3 heures GMT ce dimanche, environ 18,87 % des voix avaient été dépouillées : Adama Barrow totalisait 35 252 voix, soit environ 49,04 %, contre 29,81 % à Ousainou Darboe (UDP), rapporte N Globe News ; Talib Ahmed Bensouda arrivait troisième avec environ 15 %, les autres candidats restant sous les 4 %. Selon le média ghanéen 3News, l'IEC avait officiellement proclamé les résultats de 8 des 53 circonscriptions, Adama Barrow menant alors avec 13 025 voix d'avance ; le résultat final est attendu dimanche soir.",
-    "Les décomptes provisoires ont divergé dans la nuit : samedi vers 22 h GMT, Sunugal24 plaçait Ousainou Darboe en tête (45,3 %) dans les chiffres relevés dans 36 circonscriptions, alors qu'une seule avait été officiellement proclamée. À Banjul, Adama Barrow arrive en tête avec 6 644 voix (38,6 %), contre 62,29 % en 2021, selon Afreeque ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379.",
-    "Le scrutin s'est déroulé dans le calme samedi. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. Les deux principaux candidats revendiquent chacun la victoire ; la loi réserve l'annonce des résultats au président de l'IEC. Les observateurs de l'Union européenne doivent livrer une première évaluation deux jours après le vote, selon Africanews."
+    "Après 26 des 53 circonscriptions, soit environ 49 % du décompte, Adama Barrow (NPP) recueille 128 899 voix (54,4 %), devant Ousainou Darboe (UDP, coalition Gambia First) avec 68 285 voix (28,8 %), Talib Ahmed Bensouda avec 23 930 voix (10,1 %) et le candidat indépendant Almameh Gibba avec 11 166 voix (4,7 %), selon Dakaractu. Ousainou Darboe s'impose dans plusieurs bastions, dont Brikama South (13 651 voix), tandis qu'Almameh Gibba remporte Foni Kansala avec 76,2 %.",
+    "Plus tôt, à 3 heures GMT, avec environ 18,87 % des voix dépouillées, Adama Barrow obtenait 49,04 % contre 29,81 % à Ousainou Darboe, selon N Globe News. Les décomptes provisoires avaient divergé dans la nuit ; à Banjul, Adama Barrow arrive en tête avec 6 644 voix (38,6 %), contre 62,29 % en 2021, selon Afreeque.",
+    "Le scrutin s'est déroulé dans le calme samedi. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. La loi réserve l'annonce des résultats au président de l'IEC, Joseph Colley ; le résultat final est attendu dimanche soir selon Reuters."
    ],
-   "src": "N Globe News / 3News / IEC / Sunugal24 / Afreeque / Reuters",
-   "url": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06",
+   "src": "Dakaractu / N Globe News / Afreeque / IEC / Reuters",
+   "url": "https://www.dakaractu.com/Presidentielle-Gambienne-Les-tendances-des-26-circonscriptions-sur-53_a278902.html",
    "photo": "Banjul Arch 22",
-   "date": "2026-12-06T03:00Z",
+   "date": "2026-12-06T10:00Z",
    "une": true
+  },
+  {
+   "id": "kiev-centre-commercial",
+   "cat": "Monde",
+   "date": "2026-12-06T08:00Z",
+   "lieu": "Kiev, Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "img": "missile",
+   "photo": "Kyiv Ukraine city",
+   "titre": "Ukraine : Kiev de nouveau visée par des drones dimanche, après au moins 12 morts samedi",
+   "chapo": "Ce dimanche 6 décembre au matin, Kiev était à nouveau la cible de drones russes, les attaques s'étant poursuivies toute la nuit jusque dans l'ouest du pays, selon RFI. Samedi, au moins douze personnes avaient été tuées par des frappes russes, selon Reuters.",
+   "texte": [
+    "Selon la correspondante de RFI à Kiev, les attaques de drones russes se sont poursuivies toute la nuit de samedi à dimanche, jusque dans l'ouest de l'Ukraine, et la capitale était de nouveau visée dimanche matin, après une semaine meurtrière pour les civils.",
+    "Au moins douze personnes ont été tuées par les attaques russes de la nuit et de la journée de samedi, rapporte Reuters, dont quatre lors d'une frappe dans l'après-midi sur la ville de Zaporijjia. À Kiev, un missile a frappé un centre commercial, faisant au moins quatre morts et douze blessés selon Euronews.",
+    "Le Premier ministre ukrainien a indiqué que les missiles et drones russes avaient touché treize régions et que la centrale hydroélectrique de Kaniv était l'une des cibles principales. Selon Volodymyr Zelensky, la Russie a tiré 25 missiles de croisière, tous abattus, et 123 drones à longue portée, pour la plupart neutralisés ; des missiles balistiques ont atteint des cibles à Kiev et à Kaniv.",
+    "Sur le plan diplomatique, la France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham au sujet de l'Ukraine, selon Euronews."
+   ],
+   "src": "RFI / Reuters / Ukrinform / Euronews",
+   "url": "https://fr.news.yahoo.com/ukraine-aucun-r%C3%A9pit-civils-ukrainiens-080637506.html"
   },
   {
    "id": "bitcoin-sous-41000",
@@ -124,6 +144,25 @@
    "url": "https://allafrica.com/stories/202606300543.html"
   },
   {
+   "id": "cameroun-orpaillage-illegal",
+   "cat": "Afrique centrale",
+   "pays": "Cameroun",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "Bertoua, Cameroun",
+   "lat": 4.58,
+   "lon": 13.68,
+   "img": "conteneurs",
+   "photo": "artisanal gold mining Cameroon",
+   "titre": "Cameroun : environ 200 sociétés d'orpaillage illégal recensées dans l'Est et l'Adamaoua",
+   "chapo": "Une enquête gouvernementale a recensé quelque 200 sociétés d'orpaillage illégal dans les régions de l'Est et de l'Adamaoua, dont plus de 95 % sont étrangères, rapporte Afriksoir.",
+   "texte": [
+    "Au Cameroun, une enquête gouvernementale a dénombré environ 200 sociétés pratiquant l'orpaillage illégal dans les régions de l'Est et de l'Adamaoua ; plus de 95 % d'entre elles sont étrangères, selon Afriksoir, qui présente l'exploitation illégale de l'or comme un défi environnemental, économique et sécuritaire pour l'Afrique centrale.",
+    "Le même article souligne que le phénomène touche aussi la RD Congo, notamment la province du Sud-Kivu."
+   ],
+   "src": "Afriksoir",
+   "url": "https://afriksoir.net/environnement-lorpaillage-illegal-un-defi-multidimensionnel-pour-lafrique-centrale/"
+  },
+  {
    "id": "liga-barca-celta",
    "cat": "Sport",
    "lieu": "Barcelone, Espagne",
@@ -158,25 +197,6 @@
    ],
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/scoreboard/_/league/ita.1"
-  },
-  {
-   "id": "kiev-centre-commercial",
-   "cat": "Monde",
-   "date": "2026-12-05T20:00Z",
-   "lieu": "Kiev, Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "img": "missile",
-   "photo": "Kyiv Ukraine city",
-   "titre": "Ukraine : au moins 12 morts dans des frappes russes, le barrage de Kaniv visé",
-   "chapo": "Au moins douze personnes ont été tuées par des attaques russes en Ukraine dans la nuit de vendredi à samedi et samedi, selon Reuters ; treize régions ont été touchées et la centrale hydroélectrique de Kaniv figurait parmi les cibles principales.",
-   "texte": [
-    "Au moins douze personnes ont été tuées par les attaques russes de la nuit et de la journée de samedi, rapporte Reuters, dont quatre lors d'une frappe dans l'après-midi sur la ville de Zaporijjia. À Kiev, un missile a frappé un centre commercial, faisant au moins quatre morts et douze blessés selon Euronews.",
-    "Le Premier ministre ukrainien a indiqué que les missiles et drones russes avaient touché treize régions et que la centrale hydroélectrique de Kaniv était l'une des cibles principales. Selon Volodymyr Zelensky, la Russie a tiré 25 missiles de croisière, tous abattus, et 123 drones à longue portée, pour la plupart neutralisés ; des missiles balistiques ont atteint des cibles à Kiev et à Kaniv.",
-    "Sur le plan diplomatique, la France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham au sujet de l'Ukraine, selon Euronews."
-   ],
-   "src": "Reuters / Ukrinform / Euronews",
-   "url": "https://usnews.com/news/world/articles/2026-12-05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says"
   },
   {
    "id": "pl-villa-palace",
@@ -1319,10 +1339,10 @@
    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
   }
  ],
- "heure": "2026-12-06T10:00Z",
+ "heure": "2026-12-06T11:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 9 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 10 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1362,12 +1382,12 @@
    },
    {
     "n": "Bitcoin",
-    "v": "< 50 000 $",
-    "c": "sous 50 000 $ vendredi (Yahoo Finance)",
+    "v": "≈ 43 700 $",
+    "c": "−26,6 % sur 7 jours (6 h 43 UTC dim.)",
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 9 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 10 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1376,18 +1396,55 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : les résultats officiels de la présidentielle attendus ce dimanche, Barrow et Darboe au coude-à-coude",
-    "chapo": "Les Gambiens attendent ce dimanche la proclamation officielle des résultats de la présidentielle de samedi par la commission électorale (IEC). Les décomptes provisoires divergent : certains placent l'opposant Ousainou Darboe (UDP) en tête, d'autres le président sortant Adama Barrow, vainqueur dans les trois circonscriptions de Banjul.",
+    "titre": "Gambie : Barrow en tête du dépouillement partiel, la proclamation officielle attendue ce dimanche soir",
+    "chapo": "À 3 h GMT ce dimanche, avec environ 18,9 % des voix dépouillées, le président sortant Adama Barrow obtenait 49,04 % des suffrages contre 29,81 % à l'opposant Ousainou Darboe, selon N Globe News. La commission électorale (IEC) n'a encore déclaré aucun vainqueur ; le résultat final est attendu dimanche soir.",
     "texte": [
-     "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
-     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East. Dans les trois circonscriptions de Banjul, Adama Barrow totalise 6 644 voix sur 17 222 suffrages valables (38,6 %), selon Afreeque ; Ousainou Darboe y devance Talib Ahmed Bensouda de 63 voix pour la deuxième place, rapporte Dakaractu. Selon le média ghanéen 3News, l'IEC avait officiellement proclamé les résultats de 8 des 53 circonscriptions, Adama Barrow menant alors avec 13 025 voix d'avance et arrivant en tête dans six d'entre elles, dont les trois de Banjul ; Ousainou Darboe s'imposait à Janjanbureh et Jarra West.",
-     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
+     "À 3 heures GMT ce dimanche, environ 18,87 % des voix avaient été dépouillées : Adama Barrow totalisait 35 252 voix, soit environ 49,04 %, contre 29,81 % à Ousainou Darboe (UDP), rapporte N Globe News ; Talib Ahmed Bensouda arrivait troisième avec environ 15 %, les autres candidats restant sous les 4 %. Selon le média ghanéen 3News, l'IEC avait officiellement proclamé les résultats de 8 des 53 circonscriptions, Adama Barrow menant alors avec 13 025 voix d'avance ; le résultat final est attendu dimanche soir.",
+     "Les décomptes provisoires ont divergé dans la nuit : samedi vers 22 h GMT, Sunugal24 plaçait Ousainou Darboe en tête (45,3 %) dans les chiffres relevés dans 36 circonscriptions, alors qu'une seule avait été officiellement proclamée. À Banjul, Adama Barrow arrive en tête avec 6 644 voix (38,6 %), contre 62,29 % en 2021, selon Afreeque ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379.",
+     "Le scrutin s'est déroulé dans le calme samedi. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. Les deux principaux candidats revendiquent chacun la victoire ; la loi réserve l'annonce des résultats au président de l'IEC. Les observateurs de l'Union européenne doivent livrer une première évaluation deux jours après le vote, selon Africanews."
     ],
-    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio / Afreeque / Dakaractu / 3News",
-    "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
+    "src": "N Globe News / 3News / IEC / Sunugal24 / Afreeque / Reuters",
+    "url": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06",
     "photo": "Banjul Arch 22",
-    "date": "2026-12-05T22:18Z",
+    "date": "2026-12-06T03:00Z",
     "une": true
+   },
+   {
+    "id": "bitcoin-sous-41000",
+    "cat": "Économie",
+    "date": "2026-12-06T06:43Z",
+    "lieu": "Marchés mondiaux",
+    "lat": 40.71,
+    "lon": -74.01,
+    "img": "finance",
+    "photo": "Bitcoin coin",
+    "titre": "Cryptomonnaies : le bitcoin passe sous 41 000 dollars, une première depuis janvier 2024",
+    "chapo": "Le bitcoin est tombé samedi sous 41 000 dollars pour la première fois depuis janvier 2024 avant de remonter autour de 43 500 à 44 000 dollars ce dimanche matin, après une chute d'environ 26 % en une semaine.",
+    "texte": [
+     "Le bitcoin a chuté samedi sous la barre des 41 000 dollars, une première depuis janvier 2024, avant de se reprendre autour de 43 500 dollars tôt dimanche, rapporte Financial Watch. Vers 6 h 43 UTC, il s'échangeait autour de 43 728 dollars, en baisse d'environ 1,9 % sur 24 heures et de 26,6 % sur sept jours, selon les données de CoinGecko citées par FinanceFeeds.",
+     "Les sources attribuent cette vente massive à des inquiétudes liées à l'informatique quantique et à la cryptographie ; le cours s'est en partie redressé après une déclaration de laboratoires d'intelligence artificielle estimant que les failles cryptographiques découvertes ne présentent pas de menace immédiate."
+    ],
+    "src": "Financial Watch / FinanceFeeds / CoinDesk",
+    "url": "https://financialwatchngr.com/2026/12/06/bitcoin-recovers-43500-after-fall-below-41000-december-6-2026/"
+   },
+   {
+    "id": "rdc-tshangu-264-jeunes",
+    "cat": "Afrique centrale",
+    "pays": "RD Congo",
+    "date": "2026-12-06T06:00Z",
+    "lieu": "Kinshasa, RD Congo",
+    "lat": -4.32,
+    "lon": 15.31,
+    "img": "capitole",
+    "photo": "Kinshasa Democratic Republic of the Congo",
+    "titre": "RD Congo : 264 jeunes devant la justice militaire après l'agression d'agents du Service national à Kinshasa",
+    "chapo": "Depuis samedi, 264 jeunes comparaissent devant le tribunal militaire de garnison de Kinshasa lors d'une audience foraine liée aux violences du 30 novembre contre des agents du Service national dans le district de la Tshangu, rapporte Radio Okapi.",
+    "texte": [
+     "Le tribunal militaire de garnison de Kinshasa a ouvert samedi 5 décembre une audience foraine où comparaissent 264 jeunes, poursuivis pour les violences commises le 30 novembre contre des agents du Service national dans le district de la Tshangu, selon Radio Okapi.",
+     "Toujours à Kinshasa, un dialogue communautaire contre les violences faites aux femmes et aux filles s'est tenu vendredi au camp Lufungula, à Lingwala, à l'initiative du réseau des femmes UNPOL de la Monusco et de la Police nationale congolaise, rapporte la radio onusienne."
+    ],
+    "src": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/06/actualite/justice/264-jeunes-devant-la-justice-militaire-apres-lagression-des-agents-du"
    },
    {
     "id": "sommet-usa-afrique-maurice",
@@ -1425,6 +1482,43 @@
     "src": "La Grada / LaLiga",
     "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
     "date": "2026-12-05T22:00Z"
+   },
+   {
+    "id": "serie-a-inter-frosinone",
+    "cat": "Sport",
+    "date": "2026-12-05T22:00Z",
+    "lieu": "Frosinone, Italie",
+    "lat": 41.64,
+    "lon": 13.34,
+    "img": "but",
+    "photo": "Stadio Benito Stirpe Frosinone",
+    "titre": "Serie A : l'Inter accroché 4-4 à Frosinone, Naples battu par Lecce",
+    "chapo": "Samedi en Serie A, l'Inter Milan a concédé le nul 4-4 sur le terrain de Frosinone, Naples s'est incliné à domicile face à Lecce (0-1) et Monza a battu Côme (2-0), selon ESPN.",
+    "texte": [
+     "Frosinone et l'Inter se sont séparés sur un spectaculaire 4-4 : Marcus Thuram, Pio Esposito, auteur d'un doublé, et Luis Henrique en fin de match ont marqué pour les Milanais, selon ESPN. Naples a été battu 0-1 au Stadio Maradona par Lecce, sur un but de Wilfried Geubbels.",
+     "Monza s'est imposé 2-0 face à Côme grâce à G. Varela et R. Mangas."
+    ],
+    "src": "ESPN",
+    "url": "https://www.espn.com/soccer/scoreboard/_/league/ita.1"
+   },
+   {
+    "id": "kiev-centre-commercial",
+    "cat": "Monde",
+    "date": "2026-12-05T20:00Z",
+    "lieu": "Kiev, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "img": "missile",
+    "photo": "Kyiv Ukraine city",
+    "titre": "Ukraine : au moins 12 morts dans des frappes russes, le barrage de Kaniv visé",
+    "chapo": "Au moins douze personnes ont été tuées par des attaques russes en Ukraine dans la nuit de vendredi à samedi et samedi, selon Reuters ; treize régions ont été touchées et la centrale hydroélectrique de Kaniv figurait parmi les cibles principales.",
+    "texte": [
+     "Au moins douze personnes ont été tuées par les attaques russes de la nuit et de la journée de samedi, rapporte Reuters, dont quatre lors d'une frappe dans l'après-midi sur la ville de Zaporijjia. À Kiev, un missile a frappé un centre commercial, faisant au moins quatre morts et douze blessés selon Euronews.",
+     "Le Premier ministre ukrainien a indiqué que les missiles et drones russes avaient touché treize régions et que la centrale hydroélectrique de Kaniv était l'une des cibles principales. Selon Volodymyr Zelensky, la Russie a tiré 25 missiles de croisière, tous abattus, et 123 drones à longue portée, pour la plupart neutralisés ; des missiles balistiques ont atteint des cibles à Kiev et à Kaniv.",
+     "Sur le plan diplomatique, la France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham au sujet de l'Ukraine, selon Euronews."
+    ],
+    "src": "Reuters / Ukrinform / Euronews",
+    "url": "https://usnews.com/news/world/articles/2026-12-05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says"
    },
    {
     "id": "pl-villa-palace",
@@ -1500,24 +1594,6 @@
     "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
    },
    {
-    "id": "kiev-centre-commercial",
-    "cat": "Monde",
-    "date": "2026-12-05T12:00Z",
-    "lieu": "Kiev, Ukraine",
-    "lat": 50.45,
-    "lon": 30.52,
-    "img": "missile",
-    "photo": "Kyiv Ukraine city",
-    "titre": "Ukraine : un missile russe frappe un centre commercial à Kiev, au moins quatre morts",
-    "chapo": "Un missile russe a touché un centre commercial de la capitale ukrainienne, tuant au moins quatre personnes et en blessant douze, selon le bulletin d'information d'Euronews de la mi-journée.",
-    "texte": [
-     "Au moins quatre personnes ont été tuées et douze blessées lorsqu'un missile russe a frappé un centre commercial à Kiev, rapporte Euronews dans son journal de la mi-journée de ce samedi 5 décembre.",
-     "Sur le plan diplomatique, la France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham au sujet de l'Ukraine, selon la même source."
-    ],
-    "src": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
-   },
-   {
     "id": "nigeria-plateau-attaques",
     "cat": "Afrique de l'Ouest",
     "pays": "Nigeria",
@@ -1591,25 +1667,6 @@
     ],
     "src": "Radio Okapi",
     "url": "https://www.radiookapi.net/2026/12/05/actualite/politique/le-gouvernement-congolais-suspend-les-controles-etatiques-aupres-des"
-   },
-   {
-    "id": "rdc-dialogue-mokonda",
-    "cat": "Afrique centrale",
-    "pays": "RD Congo",
-    "date": "2026-12-05T10:00Z",
-    "lieu": "Kinshasa, RD Congo",
-    "lat": -4.32,
-    "lon": 15.31,
-    "img": "diplomatie",
-    "photo": "Palais de la Nation Kinshasa",
-    "titre": "RD Congo : Tshisekedi confie à Florentin Mokonda Bonza l'organisation du dialogue national",
-    "chapo": "Le président Félix Tshisekedi a nommé Florentin Mokonda Bonza à la tête du comité d'organisation du dialogue national, rapporte la presse congolaise ce samedi.",
-    "texte": [
-     "Félix Tshisekedi a désigné Florentin Mokonda Bonza pour diriger le comité chargé d'organiser le dialogue national, selon les titres de la presse congolaise du 5 décembre. Radio Okapi signale par ailleurs la nomination du lieutenant-général Johnny Luboya à la tête de la Maison militaire du chef de l'État.",
-     "Dans le Kasaï, un cambiste a été tué par des hommes armés à Tshikapa, selon la même revue de l'actualité."
-    ],
-    "src": "Afrique-sur7 / Radio Okapi",
-    "url": "https://www.afrique-sur7.fr/category/rdc"
    },
    {
     "id": "tchad-oapi-boukar-michel",
@@ -2185,28 +2242,28 @@
      ]
     },
     {
-     "comp": "Bundesliga",
+     "comp": "Serie A",
      "date": "Samedi 5 décembre",
-     "src": "Sky Sports",
-     "url": "https://www.skysports.com/football-scores-fixtures",
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/scoreboard/_/league/ita.1",
      "matchs": [
       [
-       "Union Berlin",
-       1,
-       2,
-       "Hambourg"
+       "Frosinone",
+       4,
+       4,
+       "Inter Milan"
       ],
       [
-       "Leverkusen",
-       3,
+       "Naples",
+       0,
        1,
-       "Mönchengladbach"
+       "Lecce"
       ],
       [
-       "Francfort",
+       "Monza",
        2,
-       1,
-       "Werder Brême"
+       0,
+       "Côme"
       ]
      ]
     }
@@ -2448,6 +2505,18 @@
      "ao": true
     },
     {
+     "date": "Dim. 6 déc.",
+     "comp": "Ligue des champions CAF",
+     "affiche": "MC Alger – Zamalek · Orlando Pirates – RS Berkane",
+     "ao": true
+    },
+    {
+     "date": "Dim. 6 déc. (14 h GMT)",
+     "comp": "Linafoot (RD Congo)",
+     "affiche": "Céleste – Anges Verts",
+     "ao": true
+    },
+    {
      "date": "Mar. 8 et mer. 9 déc.",
      "comp": "Ligue des champions UEFA, 6e journée",
      "affiche": "Phase de ligue"
@@ -2455,6 +2524,22 @@
    ]
   },
   "direct": [
+   {
+    "t": "2026-12-06T06:43Z",
+    "cat": "Économie",
+    "texte": "Bitcoin : autour de 43 728 $ vers 6 h 43 UTC (−1,9 % sur 24 h, −26,6 % sur 7 jours, données CoinGecko), après être passé samedi sous 41 000 $, une première depuis janvier 2024.",
+    "article": "bitcoin-sous-41000",
+    "src": "FinanceFeeds",
+    "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+   },
+   {
+    "t": "2026-12-06T03:00Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Gambie : à 3 h GMT, avec 18,87 % des voix dépouillées, Adama Barrow obtient 49,04 % (35 252 voix) contre 29,81 % à Ousainou Darboe ; Talib Bensouda autour de 15 %. Aucun vainqueur déclaré par l'IEC.",
+    "article": "gambie",
+    "src": "N Globe News",
+    "url": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
+   },
    {
     "t": "2026-12-05T22:18Z",
     "cat": "Afrique de l'Ouest",
@@ -2574,14 +2659,6 @@
     "article": "kiev-centre-commercial",
     "src": "Euronews",
     "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
-   },
-   {
-    "t": "2026-12-05T10:00Z",
-    "cat": "Afrique centrale",
-    "texte": "RD Congo : Félix Tshisekedi nomme Florentin Mokonda Bonza à la tête du comité d'organisation du dialogue national.",
-    "article": "rdc-dialogue-mokonda",
-    "src": "Afrique-sur7",
-    "url": "https://www.afrique-sur7.fr/category/rdc"
    }
   ]
  }
