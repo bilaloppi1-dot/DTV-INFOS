@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 2 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 3 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -54,18 +54,36 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : premiers résultats partiels, Ousainou Darboe en tête à Janjanbureh",
-   "chapo": "Le premier résultat de circonscription publié par la commission électorale (IEC) place l'opposant Ousainou Darboe (UDP) devant le président sortant Adama Barrow (NPP) à Janjanbureh. Des résultats très partiels : la proclamation officielle est attendue dimanche.",
+   "titre": "Gambie : Darboe en tête des décomptes provisoires, Barrow l'emporte à Banjul",
+   "chapo": "Selon des décomptes provisoires relevés dans 36 des 53 circonscriptions, l'opposant Ousainou Darboe (UDP) devançait samedi soir le président sortant Adama Barrow (NPP), qui a remporté les trois circonscriptions de Banjul. Seule la commission électorale (IEC) fait foi ; ses résultats sont attendus ce dimanche.",
    "texte": [
-    "Les Gambiens attendent dimanche les résultats officiels de la présidentielle, que la Commission électorale indépendante (IEC) doit annoncer dans la soirée, selon Al Jazeera. Le vote s'est déroulé dans le calme selon les autorités ; plus de 1,14 million d'électeurs étaient appelés à départager le président sortant Adama Barrow, candidat à un troisième mandat, et six adversaires, dont Ousainou Darboe (UDP).",
-    "Dans la nuit de samedi, la Commission électorale indépendante (IEC) a publié un premier résultat de circonscription : à Janjanbureh, Ousainou Darboe (UDP) arrive en tête avec 550 voix, devant Adama Barrow (NPP, 379 voix) et Talib Ahmed Bensouda (UNITE, 110 voix), rapportent les sites sénégalais Leral, Exclusif.net et Sunugal24. Des analystes divergent sur la portée de ce résultat, l'un des 53 que compte le pays ; seule l'IEC proclamera les résultats officiels, attendus dimanche.",
-    "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP)."
+    "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
+    "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC.",
+    "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche."
    ],
-   "src": "IEC / Leral / Exclusif.net / AFP / Al Jazeera / France 24 / Reuters / AP",
-   "url": "https://www.exclusif.net/Presidentielle-en-Gambie-Ousainou-Darboe-remporte-la-circonscription-de-Janjanbureh-IEC_a67428.html",
+   "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters",
+   "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
    "photo": "Banjul Arch 22",
-   "date": "2026-12-05T17:49Z",
+   "date": "2026-12-05T22:18Z",
    "une": true
+  },
+  {
+   "id": "liga-barca-celta",
+   "cat": "Sport",
+   "lieu": "Barcelone, Espagne",
+   "lat": 41.38,
+   "lon": 2.12,
+   "img": "but",
+   "photo": "Spotify Camp Nou Barcelona",
+   "titre": "Liga : le FC Barcelone bat le Celta (4-1) et compte neuf points d'avance",
+   "chapo": "Lors de la 15e journée, le Barça s'est imposé 4-1 face au Celta de Vigo et termine le samedi en tête avec 45 points, neuf de plus que le Real Madrid.",
+   "texte": [
+    "Le FC Barcelone a battu le Celta de Vigo 4-1 samedi 5 décembre en clôture des matchs de la 15e journée de Liga, selon le résumé de La Grada qui s'appuie sur le site officiel de LaLiga. Le Barça compte 45 points, neuf de plus que le Real Madrid et onze de plus que l'Atlético de Madrid.",
+    "Dans les autres rencontres du samedi, Villarreal a dominé la Real Sociedad (3-1) à La Cerámica, le Rayo Vallecano a battu Levante (2-1) et le Deportivo La Corogne s'est imposé sur la pelouse du Racing Santander (2-1)."
+   ],
+   "src": "La Grada / LaLiga",
+   "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
+   "date": "2026-12-05T22:00Z"
   },
   {
    "id": "pl-villa-palace",
@@ -159,6 +177,62 @@
    "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
   },
   {
+   "id": "nigeria-plateau-attaques",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Nigeria",
+   "lieu": "Barkin Ladi, Nigeria",
+   "lat": 9.53,
+   "lon": 8.9,
+   "img": "refugies",
+   "photo": "Jos Plateau Nigeria",
+   "titre": "Nigeria : plus de 50 morts dans des attaques contre cinq villages du Plateau",
+   "chapo": "Des hommes armés ont attaqué jeudi et vendredi cinq villages de la zone de Barkin Ladi, dans l'État du Plateau (centre), selon l'AFP qui cite un secouriste et un habitant.",
+   "texte": [
+    "Plus de 50 personnes ont été tuées dans des attaques menées jeudi et vendredi contre cinq villages de la zone de gouvernement local de Barkin Ladi, dans l'État du Plateau, au centre du Nigeria, a rapporté l'AFP le 5 décembre. Un membre de la Croix-Rouge a indiqué que les secours avaient retrouvé plus de 50 corps ; Mark Joshua, fondateur du groupe communautaire Save Lives, avance un bilan de 54 morts.",
+    "Les auteurs et le mobile des attaques n'étaient pas immédiatement connus. Le gouvernement de l'État a condamné une attaque de « bandits », tandis que l'association d'éleveurs Miyetti Allah affirme que les victimes comptent des « hommes, femmes et enfants peuls innocents ». L'insécurité est un thème central à l'approche des élections prévues le mois prochain."
+   ],
+   "src": "AFP / Sharjah24",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/05/More-than-50-killed-in-coordinated-village-attacks-in-Nigeria",
+   "date": "2026-12-05T12:00Z"
+  },
+  {
+   "id": "ormuz-f16",
+   "cat": "Monde",
+   "lieu": "Détroit d'Ormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "img": "missile",
+   "photo": "F-16 Fighting Falcon",
+   "titre": "Ormuz : un F-16 américain abattu, Washington enquête sur un possible tir ami",
+   "chapo": "Le pilote, éjecté près des côtes d'Oman, a été récupéré par un drone de surface. Selon CBS News, l'armée américaine enquête sur un possible tir ami ; Téhéran affirme qu'il a été touché par un missile tiré par un autre F-16.",
+   "texte": [
+    "Un avion de chasse F-16 américain s'est abîmé vendredi près du détroit d'Ormuz. Le commandement central américain (CENTCOM) a indiqué que le pilote avait été secouru « après une éjection d'urgence près des côtes d'Oman » et qu'il était en bonne santé ; selon Axios, il a été récupéré par un drone naval de surface.",
+    "Des responsables américains ont indiqué à CBS News que l'armée enquêtait sur un possible tir ami, sans exclure un missile sol-air. Le commandement militaire iranien affirme que l'appareil a été touché par un missile tiré par un autre F-16 américain. Les causes restent officiellement sous enquête."
+   ],
+   "src": "CBS News / Axios / CENTCOM",
+   "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+   "date": "2026-12-05T12:00Z"
+  },
+  {
+   "id": "burkina-itie",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Burkina Faso",
+   "lieu": "Ouagadougou, Burkina Faso",
+   "lat": 12.37,
+   "lon": -1.52,
+   "img": "conteneurs",
+   "photo": "Ouagadougou Burkina Faso",
+   "titre": "Mines : le Burkina Faso officialise son retrait de l'ITIE",
+   "chapo": "Les autorités burkinabè ont officialisé le retrait du pays de l'Initiative pour la transparence dans les industries extractives (ITIE), rapporte Impact.sn.",
+   "texte": [
+    "Le Burkina Faso a officialisé son retrait de l'Initiative pour la transparence dans les industries extractives (ITIE), selon le site sénégalais Impact.sn, qui a rapporté l'information le 5 décembre dans sa revue de l'actualité régionale.",
+    "L'ITIE est une norme internationale qui vise à la publication des revenus tirés du pétrole, du gaz et des mines. Les motifs avancés par Ouagadougou ne sont pas détaillés dans les éléments disponibles."
+   ],
+   "src": "Impact.sn",
+   "url": "https://impact.sn/Mines-Le-Burkina-Faso-officialise-son-retrait-de-l-ITIE_a60071.html",
+   "date": "2026-12-05T12:00Z"
+  },
+  {
    "id": "rdc-dialogue-mokonda",
    "cat": "Afrique centrale",
    "pays": "RD Congo",
@@ -211,24 +285,6 @@
    ],
    "src": "Anadolu",
    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-  },
-  {
-   "id": "nba-cup-quarts",
-   "cat": "Sport",
-   "date": "2026-12-05T03:00Z",
-   "lieu": "Atlanta, États-Unis",
-   "lat": 33.757,
-   "lon": -84.396,
-   "img": "basket",
-   "photo": "State Farm Arena Atlanta",
-   "titre": "NBA Cup : Atlanta et San Antonio filent en demi-finales",
-   "chapo": "Les Hawks ont battu les 76ers 107-98 et les Spurs se sont imposés 129-122 à Dallas, en quarts de finale de la NBA Cup, dans la nuit de vendredi à samedi.",
-   "texte": [
-    "À Atlanta, les Hawks sont revenus d'un retard de 13 points au troisième quart-temps pour battre Philadelphie 107-98. Aaron Wiggins a inscrit 18 points dans le dernier quart-temps ; LeBron James a terminé meilleur marqueur des 76ers avec 28 points.",
-    "À Dallas, les San Antonio Spurs ont battu les Mavericks 129-122 et rejoignent eux aussi le dernier carré de la NBA Cup, selon NBA.com."
-   ],
-   "src": "NBA.com / Fox Sports",
-   "url": "https://www.nba.com/game/phi-vs-atl-0022601202"
   },
   {
    "id": "tchad-oapi-boukar-michel",
@@ -648,6 +704,38 @@
     "ao": true
    },
    {
+    "comp": "Liga, 15e journée",
+    "date": "Samedi 5 décembre",
+    "src": "La Grada / LaLiga",
+    "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
+    "matchs": [
+     [
+      "FC Barcelone",
+      4,
+      1,
+      "Celta Vigo"
+     ],
+     [
+      "Villarreal",
+      3,
+      1,
+      "Real Sociedad"
+     ],
+     [
+      "Rayo Vallecano",
+      2,
+      1,
+      "Levante"
+     ],
+     [
+      "Racing Santander",
+      1,
+      2,
+      "Deportivo La Corogne"
+     ]
+    ]
+   },
+   {
     "comp": "Ligue 1, 13e journée",
     "date": "Samedi 5 décembre",
     "src": "Footeo / EuroFootNews",
@@ -746,26 +834,6 @@
       2,
       1,
       "Werder Brême"
-     ]
-    ]
-   },
-   {
-    "comp": "Serie A",
-    "date": "Samedi 5 décembre",
-    "src": "Livescore",
-    "url": "https://www.livescore.com/en/football/italy/serie-a/",
-    "matchs": [
-     [
-      "Frosinone",
-      4,
-      4,
-      "Inter"
-     ],
-     [
-      "Monza",
-      2,
-      0,
-      "Como"
      ]
     ]
    }
@@ -1015,6 +1083,22 @@
  },
  "direct": [
   {
+   "t": "2026-12-05T22:18Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : selon des décomptes provisoires dans 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix (45,3 %) vers 22 h GMT ; 17 circonscriptions n'avaient pas transmis leurs résultats.",
+   "article": "gambie",
+   "src": "Sunugal24",
+   "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/"
+  },
+  {
+   "t": "2026-12-05T22:00Z",
+   "cat": "Sport",
+   "texte": "Liga, 15e journée : le FC Barcelone bat le Celta 4-1 et compte 45 points, neuf de plus que le Real Madrid. Villarreal s'impose 3-1 face à la Real Sociedad.",
+   "article": "liga-barca-celta",
+   "src": "La Grada",
+   "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/"
+  },
+  {
    "t": "2026-12-05T17:49Z",
    "cat": "Afrique de l'Ouest",
    "texte": "Gambie : aucun résultat provisoire n'a encore été communiqué ; la commission électorale appelle à la patience, les premiers résultats sont attendus dimanche (AFP).",
@@ -1088,6 +1172,22 @@
   },
   {
    "t": "2026-12-05T12:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Nigeria : plus de 50 morts dans des attaques contre cinq villages de Barkin Ladi, dans l'État du Plateau, selon l'AFP.",
+   "article": "nigeria-plateau-attaques",
+   "src": "AFP / Sharjah24",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/05/More-than-50-killed-in-coordinated-village-attacks-in-Nigeria"
+  },
+  {
+   "t": "2026-12-05T12:00Z",
+   "cat": "Monde",
+   "texte": "Ormuz : l'armée américaine enquête sur un possible tir ami après la perte d'un F-16, dont le pilote a été secouru, selon CBS News.",
+   "article": "ormuz-f16",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+  },
+  {
+   "t": "2026-12-05T12:00Z",
    "cat": "Monde",
    "texte": "Ukraine : un missile russe frappe un centre commercial à Kiev, au moins 4 morts et 12 blessés.",
    "article": "kiev-centre-commercial",
@@ -1157,20 +1257,12 @@
    "article": "russie-sarov",
    "src": "Anadolu",
    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-  },
-  {
-   "t": "2026-12-05T03:00Z",
-   "cat": "Sport",
-   "texte": "NBA Cup, quarts de finale : les Hawks battent les 76ers 107-98 malgré 28 points de LeBron James, les Spurs s'imposent 129-122 à Dallas. Atlanta et San Antonio en demi-finales.",
-   "article": "nba-cup-quarts",
-   "src": "NBA.com",
-   "url": "https://www.nba.com/game/0022601203-spurs-vs-mavericks-dallas-tx-12-04-2026"
   }
  ],
- "heure": "2026-12-06T02:00Z",
+ "heure": "2026-12-06T03:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 1 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 2 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1227,22 +1319,9 @@
     "titre": "Gambie : premiers résultats partiels, Ousainou Darboe en tête à Janjanbureh",
     "chapo": "Le premier résultat de circonscription publié par la commission électorale (IEC) place l'opposant Ousainou Darboe (UDP) devant le président sortant Adama Barrow (NPP) à Janjanbureh. Des résultats très partiels : la proclamation officielle est attendue dimanche.",
     "texte": [
+     "Les Gambiens attendent dimanche les résultats officiels de la présidentielle, que la Commission électorale indépendante (IEC) doit annoncer dans la soirée, selon Al Jazeera. Le vote s'est déroulé dans le calme selon les autorités ; plus de 1,14 million d'électeurs étaient appelés à départager le président sortant Adama Barrow, candidat à un troisième mandat, et six adversaires, dont Ousainou Darboe (UDP).",
      "Dans la nuit de samedi, la Commission électorale indépendante (IEC) a publié un premier résultat de circonscription : à Janjanbureh, Ousainou Darboe (UDP) arrive en tête avec 550 voix, devant Adama Barrow (NPP, 379 voix) et Talib Ahmed Bensouda (UNITE, 110 voix), rapportent les sites sénégalais Leral, Exclusif.net et Sunugal24. Des analystes divergent sur la portée de ce résultat, l'un des 53 que compte le pays ; seule l'IEC proclamera les résultats officiels, attendus dimanche.",
-     "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP).",
-     "Le dépouillement a commencé ce samedi soir en Gambie dès la fermeture des bureaux, rapportent France 24 et Al Jazeera : les résultats de chaque bureau remontent vers les centres de collecte des circonscriptions avant d'être vérifiés au siège de la Commission électorale indépendante (IEC), seule habilitée à proclamer les résultats officiels, attendus dimanche. Selon Al Jazeera, les premiers signaux font état d'une forte participation parmi plus de 1,14 million d'inscrits.",
-     "Les bureaux de vote ont fermé ce samedi en Gambie, rapporte Al Jazeera, qui indique que des résultats préliminaires sont attendus à partir de 21 h (GMT) et que la Commission électorale indépendante (IEC) doit annoncer les résultats officiels dimanche. Le président sortant Adama Barrow affronte notamment Ousainou Darboe (UDP) et Talib Ahmed Bensouda (UNITE). Le journal The Standard a ouvert une page de résultats, qui ne recensait encore aucune des 53 circonscriptions ; seule l'IEC proclame les résultats officiels.",
-     "Selon France 24, les Gambiens attendent désormais les résultats du scrutin. Le journal The Standard a ouvert une page de suivi des 53 circonscriptions ; il précise que ses chiffres provisoires peuvent évoluer et que seule la Commission électorale indépendante proclame les résultats officiels, attendus dimanche soir.",
-     "Selon la commission électorale indépendante, citée par France 24 et l'agence AP, le vote s'achève à 17 h (UTC) dans les 1 773 bureaux de vote du pays. Les agents ouvrent alors les bidons de chaque candidat et comptent les billes sur des plateaux, sous les yeux des représentants des candidats ; les résultats de chaque bureau sont ensuite transmis pour centralisation. Les résultats sont attendus dimanche 6 décembre.",
-     "Les bureaux de vote ont ouvert ce samedi 5 décembre à 8 h (heure locale, UTC), rapportent Reuters et Yahoo News, et fermeront à 17 h. Selon Reuters, Adama Barrow part favori malgré les inquiétudes des électeurs face à la vie chère, aux coupures d'électricité et à la corruption ; l'opposition s'est divisée en coalitions rivales. Un sondage de l'institut CepRass le créditait de 37,9 % des intentions de vote, contre 24,2 % pour Ousainou Darboe ; l'institut précise qu'il ne s'agit pas d'une prévision.",
-     "Des journalistes de l'AFP ont observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs avant même l'ouverture, juste après 8 h, notamment à Brusubi. En début de semaine, des heurts entre le cortège d'Adama Barrow et des partisans de l'UDP avaient fait plusieurs blessés, selon l'AFP.",
-     "L'Union européenne et la CEDEAO ont dépêché des observateurs ; la CEDEAO a décrit un climat électoral relativement apaisé, rapporte Reuters, tandis que des observateurs redoutent que certains bastions du NPP de Barrow et de l'UDP de Darboe ne contestent les résultats.",
-     "La CEDEAO a déployé une mission de 66 membres (60 observateurs, trois parlementaires de la CEDEAO et trois représentants de sa Cour de justice), conduite par l'ancien Premier ministre cap-verdien José Ulisses Correia e Silva, après l'envoi de 15 observateurs de long terme le 10 novembre, rapportent Voice of Nigeria et Benin Web TV. L'Union africaine a aussi dépêché une mission et prévoit de publier une évaluation préliminaire le 7 décembre. Un autre sondage, publié en novembre, donnait une course plus serrée : 28 % pour Barrow, 25 % pour Darboe et 24 % pour Bensouda, avec 19 % d'indécis.",
-     "Sur place, un correspondant d'Al Jazeera rapporte que le nombre de votants semble « bien » plus élevé qu'il y a cinq ans. La commission électorale fait état de plus de 1,1 million d'inscrits et de plus de 1 700 bureaux de vote ; le candidat qui obtient le plus de voix l'emporte, même sans majorité absolue. La participation de 2021 avait atteint 89 %.",
-     "Le président Adama Barrow, 61 ans, sollicite un troisième mandat, contrairement à son engagement initial de n'en faire qu'un. La Constitution de 1997, toujours en vigueur après le rejet d'un nouveau texte en juillet 2025, ne limite pas le nombre de mandats. Il s'est dit prêt à respecter les résultats. Lors de la présidentielle de 2021, il avait été réélu avec 53,2 % des voix, devant Ousainou Darboe (27,7 %) et Mama Kandeh (12,3 %), selon les chiffres de la commission électorale.",
-     "Selon la commission électorale indépendante, citée par l'agence AP, 1 146 474 électeurs sont inscrits et répartis dans 1 773 bureaux de vote. Adama Barrow affronte six adversaires (sept candidats au total), dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP, et l'ancien maire de Banjul Talib Ahmed Bensouda. Darboe promet de ne faire qu'un mandat et de faire adopter une Constitution limitant le nombre de mandats.",
-     "Le scrutin se joue en un seul tour : le candidat arrivé en tête l'emporte. Comme le veut la tradition gambienne, les électeurs votent en glissant une bille dans le bidon du candidat de leur choix. Le dépouillement commence dans chaque bureau dès la fermeture, en présence des représentants des candidats ; seule l'IEC proclame les résultats officiels.",
-     "Selon France 24, l'interdiction de l'excision s'est imposée comme l'un des grands thèmes de la campagne et divise le pays.",
-     "Le dépouillement se fera à la main dans chaque bureau de vote, en présence des représentants des candidats : la Commission électorale indépendante a renoncé au système numérique de transmission des résultats prévu, faute de tests achevés, selon France 24. Le scrutin se joue à un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue."
+     "Samedi soir, aucun résultat provisoire n'avait encore été communiqué en Gambie, rapporte l'AFP : la Commission électorale indépendante (IEC) a appelé la population à patienter, les premiers résultats étant attendus à partir de dimanche. Selon le site Madar, l'IEC a reconnu avoir reçu des plaintes d'électeurs qui ne figuraient pas sur les listes. L'AFP qualifie le scrutin de « disputé » entre le président sortant Adama Barrow (NPP) et son principal rival Ousainou Darboe (UDP)."
     ],
     "src": "IEC / Leral / Exclusif.net / AFP / Al Jazeera / France 24 / Reuters / AP",
     "url": "https://www.exclusif.net/Presidentielle-en-Gambie-Ousainou-Darboe-remporte-la-circonscription-de-Janjanbureh-IEC_a67428.html",
@@ -1831,6 +1910,44 @@
      "ao": true
     },
     {
+     "comp": "Ligue 1, 13e journée",
+     "date": "Samedi 5 décembre",
+     "src": "Footeo / EuroFootNews",
+     "url": "https://news.footeo.com/2026/12/05/classement-ligue-1-le-paris-fc-cale-monaco-grimpe-sur-le-podium-le-havre-gagne-enfin-19493",
+     "matchs": [
+      [
+       "Lens",
+       0,
+       1,
+       "Le Havre"
+      ],
+      [
+       "Monaco",
+       2,
+       1,
+       "Angers"
+      ],
+      [
+       "Strasbourg",
+       0,
+       2,
+       "Lorient"
+      ],
+      [
+       "Lille",
+       1,
+       1,
+       "Auxerre"
+      ],
+      [
+       "Paris FC",
+       0,
+       0,
+       "Le Mans"
+      ]
+     ]
+    },
+    {
      "comp": "Premier League",
      "date": "Samedi 5 décembre",
      "src": "Yahoo Sports / Sky Sports / NBC Sports / ESPN",
@@ -1911,32 +2028,6 @@
        2,
        0,
        "Como"
-      ]
-     ]
-    },
-    {
-     "comp": "LaLiga",
-     "date": "Samedi 5 décembre",
-     "src": "Livescore",
-     "url": "https://www.livescore.com/en/football/spain/laliga/",
-     "matchs": [
-      [
-       "Villarreal",
-       3,
-       1,
-       "Real Sociedad"
-      ],
-      [
-       "Rayo Vallecano",
-       2,
-       1,
-       "Levante"
-      ],
-      [
-       "Racing Santander",
-       1,
-       2,
-       "Deportivo La Corogne"
       ]
      ]
     }
