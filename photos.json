@@ -170,15 +170,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Benito_Stirpe_panoramica_Frosinone_Foggia.JPG"
 },
-"pl-villa-palace": {
-"f": "photos/pl-villa-palace.jpg",
-"q": "Villa Park stadium Birmingham",
-"titre": "File:Birmingham aston villa park stadium.jpg",
-"auteur": "Arne Müseler",
-"licence": "CC BY-SA 3.0 de",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
-},
 "tchad-oapi-boukar-michel": {
 "f": "photos/tchad-oapi-boukar-michel.jpg",
 "q": "Abidjan Plateau Ivory Coast",
@@ -449,22 +440,13 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Vic_Elford_McLaren_M7B_Germany_1969.jpg"
 },
-"bundesliga-j13": {
-"f": "photos/bundesliga-j13.jpg",
-"q": "BayArena Leverkusen",
-"titre": "File:Bayarena Leverkusen 2020.jpg",
+"pl-villa-palace": {
+"f": "photos/pl-villa-palace.jpg",
+"q": "Villa Park stadium Birmingham",
+"titre": "File:Birmingham aston villa park stadium.jpg",
 "auteur": "Arne Müseler",
 "licence": "CC BY-SA 3.0 de",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
-},
-"tchad-moyen-chari-femmes": {
-"f": "photos/tchad-moyen-chari-femmes.jpg",
-"q": "Sarh Chad",
-"titre": "File:Chad volunteers 02.jpg",
-"auteur": "Khoudar ahamat mahamat",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Chad_volunteers_02.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
 }
 }
