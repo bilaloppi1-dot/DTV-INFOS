@@ -26,6 +26,15 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg"
 },
+"ligue1-troyes-lyon": {
+"f": "photos/ligue1-troyes-lyon.jpg",
+"q": "Stade de l'Aube Troyes",
+"titre": "File:Stade de l'Aube.jpg",
+"auteur": "TaraO",
+"licence": "CC BY 2.5",
+"licUrl": "https://creativecommons.org/licenses/by/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Stade_de_l%27Aube.jpg"
+},
 "f1-abu-dhabi-course": {
 "f": "photos/f1-abu-dhabi-course.jpg",
 "q": "Yas Marina Circuit",
@@ -223,15 +232,6 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
-},
-"tchad-est-notre-avenir-jeune": {
-"f": "photos/tchad-est-notre-avenir-jeune.jpg",
-"q": "Ennedi Plateau Chad",
-"titre": "File:Camels in the Labyrinthe (Maze) sandstone area of the Ennedi, Chad (42405451704).jpg",
-"auteur": "Valerian Guillot from Cambridge, United Kingdom",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Camels_in_the_Labyrinthe_(Maze)_sandstone_area_of_the_Ennedi,_Chad_(42405451704).jpg"
 },
 "tchad-moundou-15km": {
 "f": "photos/tchad-moundou-15km.jpg",
@@ -448,5 +448,14 @@
 "licence": "CC BY-SA 2.0 de",
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Vic_Elford_McLaren_M7B_Germany_1969.jpg"
+},
+"tchad-est-notre-avenir-jeune": {
+"f": "photos/tchad-est-notre-avenir-jeune.jpg",
+"q": "Ennedi Plateau Chad",
+"titre": "File:Camels in the Labyrinthe (Maze) sandstone area of the Ennedi, Chad (42405451704).jpg",
+"auteur": "Valerian Guillot from Cambridge, United Kingdom",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Camels_in_the_Labyrinthe_(Maze)_sandstone_area_of_the_Ennedi,_Chad_(42405451704).jpg"
 }
 }

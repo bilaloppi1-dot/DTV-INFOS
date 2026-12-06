@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 20 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 21 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 20 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 21 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -59,9 +59,9 @@
    "texte": [
     "Selon les résultats provisoires proclamés dimanche par le président de l'Independent Electoral Commission (IEC) et rapportés par l'AP, Reuters et France 24, Adama Barrow arrive en tête avec 39,3 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille 34,5 %. L'AP fait état de 309 774 voix pour le président sortant.",
     "Près de 70 % des 1,1 million d'électeurs inscrits ont voté. Ce troisième mandat est jugé controversé : Barrow avait promis en 2016 d'introduire une limite de deux mandats, mais deux tentatives de réforme constitutionnelle ont échoué au Parlement. Il a déclaré à Reuters qu'en cas de réélection, il ferait « vigoureusement » campagne pour imposer cette limite.",
-    "Darboe, qui s'était engagé à ne faire qu'un seul mandat s'il était élu, n'avait pas encore réagi publiquement aux résultats dans les sources consultées. L'IEC avait qualifié samedi le vote de « pacifique et ordonné ». En 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
+    "Selon les médias ayant suivi la proclamation, la participation s'établit à 68,8 % ; Darboe (UDP, coalition Gambia First) totalise 272 222 voix. L'opposition, qui n'avait pas réussi à s'unir derrière un candidat unique, n'avait pas formellement contesté les résultats dans les sources consultées. Une patrouille de police antiémeute a été observée devant la résidence de Darboe à Kololi, et les missions d'observation de la CEDEAO, de l'UA et du Commonwealth ont appelé à s'en tenir aux résultats officiels. Talib Ahmed Bensouda, autre candidat, a félicité Barrow peu après l'annonce."
    ],
-   "src": "AP / Reuters / France 24",
+   "src": "AP / Reuters / France 24 / Madar / SenePlus",
    "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/",
    "photo": "Banjul Arch 22",
    "date": "2026-12-06T16:58Z",
@@ -102,6 +102,24 @@
    "src": "TNT Sports",
    "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-sunderland_mtc21883060/live-commentary.shtml",
    "date": "2026-12-06T16:00Z"
+  },
+  {
+   "id": "ligue1-troyes-lyon",
+   "cat": "Sport",
+   "lieu": "Troyes, France",
+   "lat": 48.3075,
+   "lon": 4.0989,
+   "img": "but",
+   "photo": "Stade de l'Aube Troyes",
+   "titre": "Ligue 1 : Lyon s'impose 2-1 à Troyes et monte provisoirement sur le podium",
+   "chapo": "L'Olympique lyonnais a battu Troyes 2-1 dimanche au stade de l'Aube lors de la 13e journée et pointe provisoirement à la 3e place avec 23 points.",
+   "texte": [
+    "Alejandro Gomes Rodríguez a ouvert le score pour Lyon peu après la 20e minute, avant que Rémi Himbert ne double la mise au retour des vestiaires (48e). Lucas Maronnier a réduit l'écart pour Troyes à la 70e minute, et le gardien lyonnais Dominik Greif a repoussé les dernières tentatives de Mouhamed Diop.",
+    "Lyon grimpe provisoirement au 3e rang avec 23 points, avant les autres matchs de la journée. Troyes, battu pour la deuxième fois de suite en championnat, est 16e, place de barragiste."
+   ],
+   "src": "Foot Mercato / Flashscore / Sport News Africa",
+   "url": "https://www.footmercato.net/live/4847963003775656502-troyes-vs-lyon",
+   "date": "2026-12-06T15:55Z"
   },
   {
    "id": "f1-abu-dhabi-course",
@@ -209,9 +227,10 @@
    "chapo": "Le Groupe de contact international pour les Grands Lacs exige le retrait des forces rwandaises, l'arrêt de l'offensive du FRN vers Uvira et une pause humanitaire face à Ebola, selon Afrik.com.",
    "texte": [
     "Le Groupe de contact international pour la région des Grands Lacs, qui réunit des pays occidentaux, réclame le retrait des forces rwandaises du territoire congolais et l'arrêt de l'offensive du FRN en direction d'Uvira, dans le Sud-Kivu, rapporte Afrik.com.",
-    "Il demande aussi une pause humanitaire pour faire face à l'épidémie d'Ebola et appelle à la reprise des négociations de Doha."
+    "Il demande aussi une pause humanitaire pour faire face à l'épidémie d'Ebola et appelle à la reprise des négociations de Doha.",
+    "Dans un communiqué relayé dimanche par Actualite.cd, l'ONG Solidarité Internationale dit craindre que « l'intensification des combats autour d'Uvira » entre les FARDC et leurs alliés et le FRN, soutenu par le Rwanda, ne contraigne de nouvelles familles à fuir dans l'urgence, les efforts diplomatiques de Washington et du processus de Doha n'ayant pas encore produit les résultats attendus."
    ],
-   "src": "Afrik.com",
+   "src": "Afrik.com / Actualite.cd",
    "url": "https://www.afrik.com/est-de-la-rdc-face-a-la-menace-sur-uvira-les-occidentaux-mettent-kigali-et-le-frn-sous-pression",
    "date": "2026-12-06T00:00Z"
   },
@@ -529,25 +548,6 @@
    ],
    "src": "Tchadinfos / Le Pays",
    "url": "https://tchadinfos.com/2026/12/05/tchad-la-premiere-pierre-du-siege-de-la-maison-de-la-presse-posee/"
-  },
-  {
-   "id": "tchad-est-notre-avenir-jeune",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Ennedi et Wadi Fira, Tchad",
-   "lat": 15.5,
-   "lon": 21.5,
-   "img": "secheresse",
-   "photo": "Ennedi Plateau Chad",
-   "titre": "Tchad : l'association « Notre Avenir Jeune » alerte sur la précarité des infrastructures dans l'Est",
-   "chapo": "L'association a présenté ce 5 décembre le rapport d'une mission de terrain dans l'Ennedi-Est, l'Ennedi-Ouest et le Wadi Fira, qui fait état de difficultés d'accès à l'eau potable, aux soins et à l'éducation.",
-   "texte": [
-    "Selon Alwihda Info, l'association Notre Avenir Jeune du Tchad a rendu public le 5 décembre le rapport d'une mission menée du 10 octobre au 27 novembre 2026 dans les provinces de l'Ennedi-Est, de l'Ennedi-Ouest et du Wadi Fira.",
-    "Le rapport décrit des difficultés d'accès à l'eau potable, aux soins de santé et à l'éducation dans ces provinces de l'Est, et l'association appelle à la solidarité."
-   ],
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/tchad-notre-avenir-jeune-alerte-sur-la-precarite-des-infrastructures-dans-lest/"
   },
   {
    "id": "tchad-moundou-15km",
@@ -925,10 +925,16 @@
    },
    {
     "comp": "Ligue 1, 13e journée",
-    "date": "Samedi 5 décembre",
-    "src": "Footeo / EuroFootNews",
+    "date": "5 et 6 décembre",
+    "src": "Footeo / EuroFootNews / Foot Mercato",
     "url": "https://news.footeo.com/2026/12/05/classement-ligue-1-le-paris-fc-cale-monaco-grimpe-sur-le-podium-le-havre-gagne-enfin-19493",
     "matchs": [
+     [
+      "Troyes",
+      1,
+      2,
+      "Lyon"
+     ],
      [
       "Lens",
       0,
@@ -1013,10 +1019,22 @@
    },
    {
     "comp": "Serie A",
-    "date": "Samedi 5 décembre",
-    "src": "ESPN",
-    "url": "https://www.espn.com/soccer/scoreboard/_/league/ita.1",
+    "date": "5 et 6 décembre",
+    "src": "ESPN / CBS Sports",
+    "url": "https://www.cbssports.com/soccer/serie-a/schedule/",
     "matchs": [
+     [
+      "Genoa",
+      2,
+      2,
+      "Torino"
+     ],
+     [
+      "Lazio",
+      2,
+      2,
+      "Atalanta"
+     ],
      [
       "Frosinone",
       4,
@@ -1323,6 +1341,14 @@
    "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-sunderland_mtc21883060/live-commentary.shtml"
   },
   {
+   "t": "2026-12-06T15:55Z",
+   "cat": "Sport",
+   "texte": "Ligue 1 : Lyon s'impose 2-1 à Troyes (Gomes Rodríguez, Himbert ; Maronnier pour l'Estac) et monte provisoirement à la 3e place avec 23 points.",
+   "article": "ligue1-troyes-lyon",
+   "src": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/4847963003775656502-troyes-vs-lyon"
+  },
+  {
    "t": "2026-12-06T14:31Z",
    "cat": "Sport",
    "texte": "F1 : Max Verstappen remporte le GP d'Abou Dhabi 1,672 s devant Oscar Piastri, doublé dans l'avant-dernier tour ; Kimi Antonelli, champion du monde, 3e, Isack Hadjar 8e.",
@@ -1395,10 +1421,10 @@
    "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/"
   }
  ],
- "heure": "2026-12-06T20:00Z",
+ "heure": "2026-12-06T21:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 19 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 20 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1443,7 +1469,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 19 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 20 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1453,14 +1479,14 @@
     "lon": -16.58,
     "img": "diplomatie",
     "titre": "Gambie : Adama Barrow remporte un troisième mandat selon les résultats provisoires de l'IEC",
-    "chapo": "La commission électorale (IEC) a annoncé dimanche les résultats provisoires de la présidentielle de samedi : le sortant Adama Barrow obtient environ 39 % des voix, devant Ousainou Darboe (UDP), autour de 34 %, face à une opposition divisée. La participation a atteint environ 69 %.",
+    "chapo": "Le président de la commission électorale (IEC) a proclamé dimanche les résultats provisoires de la présidentielle de samedi : le sortant Adama Barrow obtient 39,3 % des voix (309 774 suffrages selon l'AP), devant Ousainou Darboe (UDP), 34,5 %. La participation a approché 70 %.",
     "texte": [
-     "Selon les résultats provisoires annoncés dimanche par l'Independent Electoral Commission (IEC) et rapportés par Bloomberg, l'AP et Reuters, Adama Barrow arrive en tête avec environ 39 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille environ 34 %. Une compilation des résultats des 53 circonscriptions arrêtée à 16 h 58 GMT donnait 39,3 % à Barrow et 34,5 % à Darboe (PressAfrik).",
-     "Quelque 69 % des 1,1 million d'électeurs inscrits ont voté. L'opposition, fragmentée, n'a pas réussi à s'unir derrière un candidat unique. L'élection de ce troisième mandat est jugée controversée : Barrow avait promis d'introduire une limite de deux mandats, mais la Constitution de 1997, toujours en vigueur, n'en prévoit aucune.",
-     "L'IEC avait qualifié samedi le vote de « pacifique et ordonné », sans incident majeur. Le scrutin se jouait en un seul tour, à la majorité relative. En 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
+     "Selon les résultats provisoires proclamés dimanche par le président de l'Independent Electoral Commission (IEC) et rapportés par l'AP, Reuters et France 24, Adama Barrow arrive en tête avec 39,3 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille 34,5 %. L'AP fait état de 309 774 voix pour le président sortant.",
+     "Près de 70 % des 1,1 million d'électeurs inscrits ont voté. Ce troisième mandat est jugé controversé : Barrow avait promis en 2016 d'introduire une limite de deux mandats, mais deux tentatives de réforme constitutionnelle ont échoué au Parlement. Il a déclaré à Reuters qu'en cas de réélection, il ferait « vigoureusement » campagne pour imposer cette limite.",
+     "Darboe, qui s'était engagé à ne faire qu'un seul mandat s'il était élu, n'avait pas encore réagi publiquement aux résultats dans les sources consultées. L'IEC avait qualifié samedi le vote de « pacifique et ordonné ». En 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
     ],
-    "src": "Bloomberg / AP / Reuters / PressAfrik",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition",
+    "src": "AP / Reuters / France 24",
+    "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/",
     "photo": "Banjul Arch 22",
     "date": "2026-12-06T16:58Z",
     "une": true
@@ -2047,7 +2073,7 @@
     "id": "gambie-vote",
     "article": "gambie",
     "cat": "Afrique de l'Ouest",
-    "titre": "Gambie : jour d'élection présidentielle",
+    "titre": "Gambie : Adama Barrow réélu pour un troisième mandat",
     "plans": [
      {
       "img": "diplomatie",
@@ -2068,7 +2094,14 @@
       "key": "v19c",
       "photo": "Gambia election marble ballot drum",
       "legende": "Un vote à la bille, en un seul tour",
-      "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters. Un reportage DTV Infos."
+      "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters."
+     },
+     {
+      "img": "diplomatie",
+      "key": "v20d",
+      "photo": "Banjul Gambia",
+      "legende": "Barrow réélu avec 39,3 % des voix",
+      "texte": "Dimanche, la commission électorale a proclamé Adama Barrow vainqueur avec 39,3 % des voix, devant Ousainou Darboe, 34,5 %. La participation a approché 70 %. Barrow promet de faire campagne pour une limite des mandats. Un reportage DTV Infos."
      }
     ]
    },
@@ -2219,6 +2252,12 @@
    }
   ],
   "journaux": [
+   {
+    "titre": "Euronews – Bulletin d'information du 6 décembre (soir)",
+    "chaine": "Euronews",
+    "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
+    "img": "studio"
+   },
    {
     "titre": "Euronews – Bulletin d'information du 6 décembre (midi)",
     "chaine": "Euronews",
