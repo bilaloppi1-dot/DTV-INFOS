@@ -107,15 +107,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Ancien_gouvernorat_dans_la_ville_de_Mongo.jpg"
 },
-"ormuz": {
-"f": "photos/ormuz.jpg",
-"q": "Strait of Hormuz",
-"titre": "File:Strait of Hormuz (MODIS 2020-12-04).jpg",
-"auteur": "MODIS Land Rapid Response Team, NASA GSFC",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
-},
 "tchad-circaf-maison-presse": {
 "f": "photos/tchad-circaf-maison-presse.jpg",
 "q": "N'Djamena Chad",
@@ -125,33 +116,6 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Enroute_Kome_to_N%27Djamena_(10665391945).jpg"
 },
-"rdc-ebola-oicha": {
-"f": "photos/rdc-ebola-oicha.jpg",
-"q": "Ebola treatment centre Congo",
-"titre": "File:SECRETARY-GENERAL’S VISIT TO THE DEMOCRATIC REPUBLIC OF THE CONGO (48710353961).jpg",
-"auteur": "MONUSCO Photos",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:SECRETARY-GENERAL%E2%80%99S_VISIT_TO_THE_DEMOCRATIC_REPUBLIC_OF_THE_CONGO_(48710353961).jpg"
-},
-"rdc-lac-albert": {
-"f": "photos/rdc-lac-albert.jpg",
-"q": "Lake Albert Congo boats",
-"titre": "File:Des pirogues sur la plage du Lac Albert.jpg",
-"auteur": "Alfani Franck",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Des_pirogues_sur_la_plage_du_Lac_Albert.jpg"
-},
-"nigeria-plateau": {
-"f": "photos/nigeria-plateau.jpg",
-"q": "Jos Plateau Nigeria",
-"titre": "File:Sunrise over Jos Plateau 02.jpg",
-"auteur": "Shadygaz",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
-},
 "tchad-azumeina-bilan": {
 "f": "photos/tchad-azumeina-bilan.jpg",
 "q": "N'Djamena Chad traditional dance",
@@ -160,15 +124,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Monument_siege_Cap-sur_%C3%A0_N%27Djamena_au_Tchad.jpg"
-},
-"cameroun-lionnes-turquie": {
-"f": "photos/cameroun-lionnes-turquie.jpg",
-"q": "Cameroon women national football team",
-"titre": "File:Cameroun Women's World Cup 2019.jpg",
-"auteur": "Liondartois",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Cameroun_Women%27s_World_Cup_2019.jpg"
 },
 "tchad-jiv-croix-rouge": {
 "f": "photos/tchad-jiv-croix-rouge.jpg",
@@ -188,15 +143,6 @@
 "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Chad_volunteers_02.jpg"
 },
-"madagascar-rajoelina": {
-"f": "photos/madagascar-rajoelina.jpg",
-"q": "Andry Rajoelina",
-"titre": "File:Andry Rajoelina (P054585-469320).jpg",
-"auteur": "Claudio Centonze / European Union",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Andry_Rajoelina_(P054585-469320).jpg"
-},
 "tchad-maison-presse-premiere-pierre": {
 "f": "photos/tchad-maison-presse-premiere-pierre.jpg",
 "q": "N'Djamena Chad",
@@ -214,15 +160,6 @@
 "licence": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Camels_in_the_Labyrinthe_(Maze)_sandstone_area_of_the_Ennedi,_Chad_(42405451704).jpg"
-},
-"rdc-ebola-vaccin-bunia": {
-"f": "photos/rdc-ebola-vaccin-bunia.jpg",
-"q": "Bunia Ituri Congo",
-"titre": "File:Bunia, Ituri Province, DR Congo- MONUSCO Guatemala and Bangladesh Contingents ready to confront illegal armed groups.jpg",
-"auteur": "MONUSCO Photos",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Bunia,_Ituri_Province,_DR_Congo-_MONUSCO_Guatemala_and_Bangladesh_Contingents_ready_to_confront_illegal_armed_groups.jpg"
 },
 "tchad-salamat-attaque": {
 "f": "photos/tchad-salamat-attaque.jpg",
@@ -242,15 +179,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:La_ville_de_Moundou_4.jpg"
 },
-"congo-electricite": {
-"f": "photos/congo-electricite.jpg",
-"q": "Brazzaville Congo",
-"titre": "File:Les endroits publics de Brazzaville, République du Congo 04.jpg",
-"auteur": "Africany",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Les_endroits_publics_de_Brazzaville,_R%C3%A9publique_du_Congo_04.jpg"
-},
 "tchad-amboukna-solaire": {
 "f": "photos/tchad-amboukna-solaire.jpg",
 "q": "solar power plant Africa",
@@ -259,33 +187,6 @@
 "licence": "CC BY-SA 2.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Khi_Solar_One,_50_megawatt_solar_power_tower.jpg"
-},
-"tchad-farcha-saisies": {
-"f": "photos/tchad-farcha-saisies.jpg",
-"q": "N'Djamena Chad police",
-"titre": "File:Patrol of the Chadian National Police patrols in Ndjamena, 2018.jpg",
-"auteur": "André Kodmadjingar (VOA)",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Patrol_of_the_Chadian_National_Police_patrols_in_Ndjamena,_2018.jpg"
-},
-"tchad-douanes-kondol": {
-"f": "photos/tchad-douanes-kondol.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Police officers in N'Djamena, Chad, 2017.jpg",
-"auteur": "André Kodmadjingar (VOA)",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Police_officers_in_N%27Djamena,_Chad,_2017.jpg"
-},
-"tchad-hilton": {
-"f": "photos/tchad-hilton.jpg",
-"q": "N'Djamena Chad hotel",
-"titre": "File:Kempinski Hotel Pool (8079997285).jpg",
-"auteur": "Ken Doerr from Chester, UK",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Kempinski_Hotel_Pool_(8079997285).jpg"
 },
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
@@ -341,60 +242,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
 },
-"v:tchad-douanes-1": {
-"f": "photos/v-tchad-douanes-1.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Storm clouds over N'Djamena (15386229016).jpg",
-"auteur": "Ken Doerr from Chester, UK",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg"
-},
-"v:tchad-douanes-2": {
-"f": "photos/v-tchad-douanes-2.jpg",
-"q": "Chad customs border post",
-"titre": "File:DHS Acting Secretary Chad Wolf press event marking the installation of 100 miles of new border wall system (50436840166).jpg",
-"auteur": "CBP Photography",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:DHS_Acting_Secretary_Chad_Wolf_press_event_marking_the_installation_of_100_miles_of_new_border_wall_system_(50436840166).jpg"
-},
-"v:tchad-douanes-3": {
-"f": "photos/v-tchad-douanes-3.jpg",
-"q": "Chad road truck",
-"titre": "File:Crandon 2013 Pro 2 Chad Hord 9.jpg",
-"auteur": "I, the copyright holder of this work, hereby publish it under the following lice",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Crandon_2013_Pro_2_Chad_Hord_9.jpg"
-},
-"v:vhil1": {
-"f": "photos/v-vhil1.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Couché de Soleil (N'Djamena).jpg",
-"auteur": "YACOUB DOUNGOUS",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Couch%C3%A9_de_Soleil_(N%27Djamena).jpg"
-},
-"v:vhil2": {
-"f": "photos/v-vhil2.jpg",
-"q": "Chari river N'Djamena",
-"titre": "File:ISS022-E-60686 - View of Chad.jpg",
-"auteur": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:ISS022-E-60686_-_View_of_Chad.jpg"
-},
-"v:vhil3": {
-"f": "photos/v-vhil3.jpg",
-"q": "Monaco Prince Palace",
-"titre": "File:PrincePalace of Monaco.jpg",
-"auteur": "Pufacz",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:PrincePalace_of_Monaco.jpg"
-},
 "v:v20d": {
 "f": "photos/v-v20d.jpg",
 "q": "Stamford Bridge stadium Chelsea",
@@ -421,5 +268,212 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
+},
+"v:tchad-oapi-1": {
+"f": "photos/v-tchad-oapi-1.jpg",
+"q": "Abidjan Plateau Ivory Coast",
+"titre": "File:Plateau Abidjan de nuit.jpg",
+"auteur": "abdallahh",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Plateau_Abidjan_de_nuit.jpg"
+},
+"v:tchad-oapi-2": {
+"f": "photos/v-tchad-oapi-2.jpg",
+"q": "African Intellectual Property Organization",
+"titre": "File:African Intellectual Property Organization (OAPI) Joins Geneva Act of WIPO’s Lisbon Agreement.jpg",
+"auteur": "WIPO | OMPI",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:African_Intellectual_Property_Organization_(OAPI)_Joins_Geneva_Act_of_WIPO%E2%80%99s_Lisbon_Agreement.jpg"
+},
+"v:tchad-oapi-3": {
+"f": "photos/v-tchad-oapi-3.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:National Museum and National Library of Chad in N'Djamena - 2014-10-01 a.jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:National_Museum_and_National_Library_of_Chad_in_N%27Djamena_-_2014-10-01_a.jpg"
+},
+"v:tchad-amboukna-1": {
+"f": "photos/v-tchad-amboukna-1.jpg",
+"q": "solar power plant Africa",
+"titre": "File:Fort Portal Home.jpg",
+"auteur": "Timothy Akolamazima",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fort_Portal_Home.jpg"
+},
+"v:tchad-amboukna-2": {
+"f": "photos/v-tchad-amboukna-2.jpg",
+"q": "photovoltaic panels field",
+"titre": "File:Student on a field trip, studying photovoltaic solar panels.jpg",
+"auteur": "Black Rock Solar",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Student_on_a_field_trip,_studying_photovoltaic_solar_panels.jpg"
+},
+"v:tchad-amboukna-3": {
+"f": "photos/v-tchad-amboukna-3.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Çad N'Djamena Hediyelik Eşya Dükkanı.jpg",
+"auteur": "Mehmettorun",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+},
+"tchad-douanes-kondol": {
+"f": "photos/tchad-douanes-kondol.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Police officers in N'Djamena, Chad, 2017.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Police_officers_in_N%27Djamena,_Chad,_2017.jpg"
+},
+"v:vhil1": {
+"f": "photos/v-vhil1.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Couché de Soleil (N'Djamena).jpg",
+"auteur": "YACOUB DOUNGOUS",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Couch%C3%A9_de_Soleil_(N%27Djamena).jpg"
+},
+"v:tchad-douanes-3": {
+"f": "photos/v-tchad-douanes-3.jpg",
+"q": "Chad road truck",
+"titre": "File:Crandon 2013 Pro 2 Chad Hord 9.jpg",
+"auteur": "I, the copyright holder of this work, hereby publish it under the following lice",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Crandon_2013_Pro_2_Chad_Hord_9.jpg"
+},
+"cameroun-lionnes-turquie": {
+"f": "photos/cameroun-lionnes-turquie.jpg",
+"q": "Cameroon women national football team",
+"titre": "File:Cameroun Women's World Cup 2019.jpg",
+"auteur": "Liondartois",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cameroun_Women%27s_World_Cup_2019.jpg"
+},
+"madagascar-rajoelina": {
+"f": "photos/madagascar-rajoelina.jpg",
+"q": "Andry Rajoelina",
+"titre": "File:Andry Rajoelina (P054585-469320).jpg",
+"auteur": "Claudio Centonze / European Union",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Andry_Rajoelina_(P054585-469320).jpg"
+},
+"nigeria-plateau": {
+"f": "photos/nigeria-plateau.jpg",
+"q": "Jos Plateau Nigeria",
+"titre": "File:Sunrise over Jos Plateau 02.jpg",
+"auteur": "Shadygaz",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
+},
+"rdc-ebola-oicha": {
+"f": "photos/rdc-ebola-oicha.jpg",
+"q": "Ebola treatment centre Congo",
+"titre": "File:SECRETARY-GENERAL’S VISIT TO THE DEMOCRATIC REPUBLIC OF THE CONGO (48710353961).jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:SECRETARY-GENERAL%E2%80%99S_VISIT_TO_THE_DEMOCRATIC_REPUBLIC_OF_THE_CONGO_(48710353961).jpg"
+},
+"tchad-farcha-saisies": {
+"f": "photos/tchad-farcha-saisies.jpg",
+"q": "N'Djamena Chad police",
+"titre": "File:Patrol of the Chadian National Police patrols in Ndjamena, 2018.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Patrol_of_the_Chadian_National_Police_patrols_in_Ndjamena,_2018.jpg"
+},
+"v:tchad-douanes-1": {
+"f": "photos/v-tchad-douanes-1.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Storm clouds over N'Djamena (15386229016).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg"
+},
+"rdc-lac-albert": {
+"f": "photos/rdc-lac-albert.jpg",
+"q": "Lake Albert Congo boats",
+"titre": "File:Des pirogues sur la plage du Lac Albert.jpg",
+"auteur": "Alfani Franck",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Des_pirogues_sur_la_plage_du_Lac_Albert.jpg"
+},
+"tchad-hilton": {
+"f": "photos/tchad-hilton.jpg",
+"q": "N'Djamena Chad hotel",
+"titre": "File:Kempinski Hotel Pool (8079997285).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kempinski_Hotel_Pool_(8079997285).jpg"
+},
+"v:vhil3": {
+"f": "photos/v-vhil3.jpg",
+"q": "Monaco Prince Palace",
+"titre": "File:PrincePalace of Monaco.jpg",
+"auteur": "Pufacz",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:PrincePalace_of_Monaco.jpg"
+},
+"rdc-ebola-vaccin-bunia": {
+"f": "photos/rdc-ebola-vaccin-bunia.jpg",
+"q": "Bunia Ituri Congo",
+"titre": "File:Bunia, Ituri Province, DR Congo- MONUSCO Guatemala and Bangladesh Contingents ready to confront illegal armed groups.jpg",
+"auteur": "MONUSCO Photos",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bunia,_Ituri_Province,_DR_Congo-_MONUSCO_Guatemala_and_Bangladesh_Contingents_ready_to_confront_illegal_armed_groups.jpg"
+},
+"v:tchad-douanes-2": {
+"f": "photos/v-tchad-douanes-2.jpg",
+"q": "Chad customs border post",
+"titre": "File:DHS Acting Secretary Chad Wolf press event marking the installation of 100 miles of new border wall system (50436840166).jpg",
+"auteur": "CBP Photography",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:DHS_Acting_Secretary_Chad_Wolf_press_event_marking_the_installation_of_100_miles_of_new_border_wall_system_(50436840166).jpg"
+},
+"v:vhil2": {
+"f": "photos/v-vhil2.jpg",
+"q": "Chari river N'Djamena",
+"titre": "File:ISS022-E-60686 - View of Chad.jpg",
+"auteur": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISS022-E-60686_-_View_of_Chad.jpg"
+},
+"ormuz": {
+"f": "photos/ormuz.jpg",
+"q": "Strait of Hormuz",
+"titre": "File:Strait of Hormuz (MODIS 2020-12-04).jpg",
+"auteur": "MODIS Land Rapid Response Team, NASA GSFC",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
+},
+"congo-electricite": {
+"f": "photos/congo-electricite.jpg",
+"q": "Brazzaville Congo",
+"titre": "File:Les endroits publics de Brazzaville, République du Congo 04.jpg",
+"auteur": "Africany",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Les_endroits_publics_de_Brazzaville,_R%C3%A9publique_du_Congo_04.jpg"
 }
 }

@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 0 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 1 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -280,25 +280,6 @@
    "url": "https://tchadinfos.com/2026/12/05/mongo-lancement-de-la-campagne-des-16-jours-dactivisme-contre-les-violences-basees-sur-le-genre/"
   },
   {
-   "id": "ormuz",
-   "cat": "Monde",
-   "lieu": "Détroit d'Ormuz",
-   "lat": 26.6,
-   "lon": 56.3,
-   "img": "helico",
-   "titre": "Ormuz : un F-16 américain s'abîme près du détroit, son pilote secouru",
-   "chapo": "Donald Trump a annoncé vendredi la perte de l'appareil ; le commandement américain enquête sur la cause, que Téhéran revendique ou attribue à un tir ami selon les versions.",
-   "texte": [
-    "Le président américain Donald Trump a déclaré vendredi qu'un avion de chasse F-16 américain s'était abîmé près du détroit d'Ormuz et que son pilote avait été secouru et était en bonne santé, rapporte l'agence Anadolu. Selon le Wall Street Journal, cité par Anadolu, le pilote a été récupéré par un navire-drone américain. Le commandement central américain (CENTCOM) indique que « la cause exacte de l'incident fait l'objet d'une enquête ».",
-    "Les versions iraniennes divergent : l'agence semi-officielle Mehr affirme que l'avion a été visé par le système de défense aérienne iranien Khordad 15, tandis que le commandement militaire iranien affirme qu'il a été touché par un missile tiré par un autre avion américain. Aucune de ces affirmations n'a été confirmée de source indépendante.",
-    "Jeudi, la marine des Gardiens de la révolution, citée par l'agence Tasnim, avait affirmé qu'un pétrolier avait explosé et pris feu après avoir heurté une mine sur la route sud du détroit. Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis novembre."
-   ],
-   "src": "Anadolu / Reuters",
-   "url": "https://www.aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
-   "photo": "Strait of Hormuz",
-   "date": "2026-12-05T00:00Z"
-  },
-  {
    "id": "tchad-circaf-maison-presse",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -318,63 +299,6 @@
    "url": "https://tchadinfos.com/2026/12/05/regulation-des-medias-halime-assadya-ali-prend-la-presidence-du-riarc-pour-deux-ans/"
   },
   {
-   "id": "rdc-ebola-oicha",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "lieu": "Oïcha, Nord-Kivu, RD Congo",
-   "lat": 0.7,
-   "lon": 29.52,
-   "img": "sante",
-   "photo": "Ebola treatment centre Congo",
-   "titre": "RD Congo : huit nouveaux guéris d'Ebola à Oïcha, 58 au total",
-   "chapo": "La zone de santé d'Oïcha, dans le territoire de Beni, compte désormais 58 guérisons sur 200 cas confirmés, dont 86 décès, rapporte Radio Okapi.",
-   "texte": [
-    "Huit nouveaux patients atteints de la maladie à virus Ebola sont sortis guéris dans la zone de santé d'Oïcha (Nord-Kivu), portant le nombre de guérisons à 58, selon Radio Okapi. La zone a enregistré 200 cas confirmés, dont 86 décès.",
-    "Dans la même région de Beni, la Brigade d'intervention de la MONUSCO annonce un renforcement de son dispositif dans plusieurs zones de l'ouest du territoire face aux attaques des ADF, selon la radio onusienne."
-   ],
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/05/actualite/sante/beni-huit-nouveaux-patients-gueris-debola-oicha-le-bilan-passe-58",
-   "date": "2026-12-05T00:00Z"
-  },
-  {
-   "id": "rdc-lac-albert",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "lieu": "Lac Albert, Ituri, RD Congo",
-   "lat": 1.7,
-   "lon": 30.9,
-   "img": "pirogue",
-   "photo": "Lake Albert Congo boats",
-   "titre": "Ituri : plus de 40 passagers rescapés d'un naufrage sur le lac Albert",
-   "chapo": "Une pirogue a sombré dans la nuit du 3 au 4 décembre près du village de Bukuku ; aucun mort n'est signalé, mais les marchandises ont été perdues, selon Radio Okapi.",
-   "texte": [
-    "Plus de 40 passagers ont échappé à la mort lors du naufrage d'une pirogue sur le lac Albert, près de Bukuku, en Ituri, dans la nuit du 3 au 4 décembre, rapporte Radio Okapi. La pirogue et sa cargaison ont été perdues.",
-    "Selon la société civile locale citée par la radio, de violents vents ont aussi causé d'importants dégâts matériels dans plusieurs localités riveraines du lac."
-   ],
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/05/actualite/societe/plus-de-40-passagers-echappent-la-mort-lors-dun-naufrage-sur-le-lac",
-   "date": "2026-12-05T00:00Z"
-  },
-  {
-   "id": "nigeria-plateau",
-   "cat": "Afrique de l'Ouest",
-   "pays": "Nigeria",
-   "lieu": "Bokkos, Plateau, Nigeria",
-   "lat": 9.3,
-   "lon": 8.99,
-   "img": "refugies",
-   "photo": "Jos Plateau Nigeria",
-   "titre": "Nigeria : plus de 40 morts dans des attaques dans l'État du Plateau, selon des habitants",
-   "chapo": "Des hommes armés ont tué plus de 40 personnes et incendié plus de 1 000 habitations vendredi dans les districts de Barkin Ladi et Bokkos, selon des habitants cités par le quotidien Punch ; le bilan reste à confirmer.",
-   "texte": [
-    "Selon des habitants cités par Punch et repris par Afreeque, des assaillants armés ont attaqué vendredi plusieurs localités des zones de Barkin Ladi et Bokkos, dans l'État du Plateau, au centre du Nigeria. Au moins 30 victimes ont été recensées dans la seule localité d'Exland et plusieurs personnes sont portées disparues.",
-    "Ces chiffres n'ont pas été confirmés par les autorités. L'État du Plateau est régulièrement le théâtre de violences meurtrières entre communautés et d'attaques de groupes armés."
-   ],
-   "src": "Punch / Afreeque",
-   "url": "https://afreeque.com/en/news/attacks-in-nigeria-s-plateau-state-kill-40-burn-1-000-homes",
-   "date": "2026-12-05T00:00Z"
-  },
-  {
    "id": "tchad-azumeina-bilan",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -392,26 +316,6 @@
    ],
    "src": "Tchadinfos",
    "url": "https://tchadinfos.com/2026/12/05/culture-la-coordination-du-festival-azumeina-presente-le-bilan-de-la-premiere-edition/"
-  },
-  {
-   "id": "cameroun-lionnes-turquie",
-   "cat": "Sport",
-   "zone": "Afrique centrale",
-   "pays": "Cameroun",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Antalya, Turquie",
-   "lat": 36.9,
-   "lon": 30.7,
-   "img": "but",
-   "photo": "Cameroon women national football team",
-   "titre": "Football féminin : les Lionnes Indomptables battent à nouveau la Turquie (2-0)",
-   "chapo": "En match amical à Antalya, le Cameroun s'est imposé 2-0 face à la Turquie, après sa victoire 1-0 du 1er décembre, selon Sport News Africa.",
-   "texte": [
-    "Les Lionnes Indomptables du Cameroun ont dominé la Turquie 2-0 à Antalya, deux jours après un premier succès 1-0 le 1er décembre, rapporte le fil du sport africain de Sport News Africa.",
-    "La sélectionneuse Valentine Nguélé s'est dite satisfaite, tout en pointant des manquements à corriger. Par ailleurs, Leslie Ayong a rejoint la sélection camerounaise à la CAN féminine de handball, disputée en Tunisie jusqu'au 12 décembre."
-   ],
-   "src": "Sport News Africa",
-   "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-5-decembre-2026/"
   },
   {
    "id": "tchad-jiv-croix-rouge",
@@ -452,25 +356,6 @@
    "url": "https://tchadinfos.com/2026/12/05/moyen-chari-100-femmes-rurales-formees-en-gestion-financiere/"
   },
   {
-   "id": "madagascar-rajoelina",
-   "cat": "Afrique",
-   "pays": "Madagascar",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Antananarivo, Madagascar",
-   "lat": -18.8792,
-   "lon": 47.5079,
-   "img": "diplomatie",
-   "photo": "Andry Rajoelina",
-   "titre": "Madagascar : des mandats d'arrêt internationaux contre l'ex-président Rajoelina et son ancien Premier ministre",
-   "chapo": "Selon Tchadinfos, des mandats d'arrêt internationaux ont été émis contre Andry Rajoelina et Christian Ntsay dans l'affaire des cinq Boeing 777 retrouvés en Iran.",
-   "texte": [
-    "Le Pôle anticorruption (PAC) d'Antananarivo avait requis fin novembre des mandats d'arrêt contre l'ancien président Andry Rajoelina et son ex-Premier ministre Christian Ntsay, rapportaient Africanews et Koaci ; Tchadinfos indique ce samedi 5 décembre que des mandats d'arrêt internationaux ont été émis contre eux.",
-    "L'affaire porte sur cinq Boeing 777 immatriculés provisoirement à Madagascar puis repérés en Iran en juillet 2025. Le parquet évoque une complicité de financement du terrorisme et de financement de l'acquisition d'armes lourdes. Les deux hommes ont quitté le pays en octobre 2025."
-   ],
-   "src": "Tchadinfos / Africanews / Koaci",
-   "url": "https://tchadinfos.com/2026/12/05/madagascar-des-mandats-darret-internationaux-emis-contre-lancien-president-rajoelina-et-son-premier-ministre-ntsay/"
-  },
-  {
    "id": "tchad-maison-presse-premiere-pierre",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -507,25 +392,6 @@
    ],
    "src": "Alwihda Info",
    "url": "https://www.alwihdainfo.com/tchad-notre-avenir-jeune-alerte-sur-la-precarite-des-infrastructures-dans-lest/"
-  },
-  {
-   "id": "rdc-ebola-vaccin-bunia",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Bunia, RD Congo",
-   "lat": 1.566,
-   "lon": 30.252,
-   "img": "sante",
-   "photo": "Bunia Ituri Congo",
-   "titre": "RD Congo : premier participant vacciné dans un essai contre la souche Bundibugyo d'Ebola à Bunia",
-   "chapo": "Un essai vaccinal contre la souche Bundibugyo, à l'origine de l'épidémie d'Ebola en cours, a vacciné son premier participant à Bunia, en Ituri. Aucun vaccin n'est homologué contre cette souche.",
-   "texte": [
-    "Selon le bulletin Afrique du Rio Times daté du 5 décembre, le premier participant d'un essai clinique de vaccin contre la souche Bundibugyo du virus Ebola a été vacciné à Bunia, chef-lieu de la province de l'Ituri.",
-    "Le même bulletin rappelle qu'aucun vaccin n'est approuvé contre la souche Bundibugyo, responsable de l'épidémie. Dans la région de Beni, huit nouveaux guéris ont été annoncés à Oïcha, portant le total à 58."
-   ],
-   "src": "The Rio Times",
-   "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-5-2026/"
   },
   {
    "id": "tchad-salamat-attaque",
@@ -565,25 +431,6 @@
    "url": "https://tchadinfos.com/2026/12/05/moundou-koulemadji-maxime-et-mounoua-denise-sacres-champions-de-la-20e-edition-des-15km/"
   },
   {
-   "id": "congo-electricite",
-   "cat": "Afrique centrale",
-   "pays": "Congo",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Brazzaville, Congo",
-   "lat": -4.27,
-   "lon": 15.28,
-   "img": "finance",
-   "photo": "Brazzaville Congo",
-   "titre": "Congo : 60 milliards FCFA pour réhabiliter le réseau électrique de Brazzaville",
-   "chapo": "Le ministre de l'Énergie a présenté un programme financé par un accord signé avec cinq banques, qui prévoit un poste de 220 kV à Mpila et 42 000 compteurs prépayés intelligents.",
-   "texte": [
-    "Le 3 décembre, le ministre congolais de l'Énergie a détaillé un programme de réhabilitation du réseau électrique, appuyé par un accord de financement de 60 milliards de francs CFA signé avec cinq banques, rapporte allAfrica le 5 décembre.",
-    "Le programme prévoit notamment la construction d'un poste de 220 kV à Mpila et l'installation de 42 000 compteurs intelligents prépayés à Brazzaville."
-   ],
-   "src": "allAfrica",
-   "url": "https://fr.allafrica.com/stories/202612050028.html"
-  },
-  {
    "id": "tchad-amboukna-solaire",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -600,64 +447,6 @@
    ],
    "src": "APA news",
    "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
-  },
-  {
-   "id": "tchad-farcha-saisies",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "Farcha, N'Djamena, Tchad",
-   "lat": 12.12,
-   "lon": 14.99,
-   "img": "helico",
-   "photo": "N'Djamena Chad police",
-   "titre": "N'Djamena : six interpellations et d'importantes saisies d'armes et de drogue à Farcha",
-   "chapo": "Les forces de sécurité intérieure ont mené une opération dans le 1er arrondissement de la capitale tchadienne, avec à la clé des saisies d'armes, de carburant et de stupéfiants.",
-   "texte": [
-    "Selon Alwihda Info, les forces de sécurité intérieure ont procédé à six interpellations lors d'une opération menée dans les quartiers Farcha Milezi, Djougoulié et Coq ville, dans le 1er arrondissement de N'Djamena.",
-    "Des fusils d'assaut et des munitions figurent parmi les saisies, aux côtés de carburant et de stupéfiants, d'après le média tchadien."
-   ],
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/ndjamena-six-interpellations-et-dimportantes-saisies-darmes-et-de-drogue-a-farcha/"
-  },
-  {
-   "id": "tchad-douanes-kondol",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.1348,
-   "lon": 15.0557,
-   "img": "finance",
-   "photo": "N'Djamena Chad",
-   "titre": "Tchad : Neldji Ismael Kondol prend la tête des douanes et promet des réformes « sans complaisance »",
-   "chapo": "Nommé par décret du 2 décembre, le nouveau directeur général des douanes et droits indirects a pris ses fonctions ce vendredi 4 décembre à N'Djamena.",
-   "texte": [
-    "Par décret du 2 décembre 2026, Neldji Ismael Kondol a été nommé directeur général des douanes du Tchad, avec Ousmane Mahamadine Kessou comme directeur général adjoint, selon Alwihda Info.",
-    "Installé ce vendredi 4 décembre, le nouveau patron des douanes a présenté une feuille de route axée sur la rigueur et la performance, et s'est engagé à réformer l'administration douanière « sans complaisance ». Il en était jusqu'ici le directeur général adjoint et avait notamment pris part, à la mi-octobre, à un atelier sur le plan de modernisation des douanes.",
-    "Selon Tchadinfos, les recettes douanières atteignaient 305,997 milliards de FCFA au 3 décembre, pour un objectif annuel de 315,786 milliards de FCFA, et le nouveau directeur général a annoncé une lutte renforcée contre la fraude.",
-    "Lors de la passation, son prédécesseur, le général Ousman Brahim Djouma, a dressé le bilan de son action et lui a transmis trois dossiers prioritaires ; selon ce bilan, le taux de réalisation des recettes douanières de l'exercice 2026 atteignait 96,72 % au 3 décembre, rapporte Alwihda Info."
-   ],
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/tchad-le-directeur-general-sortant-des-douanes-transmet-trois-dossiers-prioritaires-a-son-successeur/"
-  },
-  {
-   "id": "tchad-hilton",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-04T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.1348,
-   "lon": 15.0557,
-   "img": "finance",
-   "photo": "N'Djamena Chad hotel",
-   "titre": "Tchad : l'ex-hôtel Hilton de N'Djamena revient officiellement dans le giron de l'État",
-   "chapo": "Le ministre du Développement touristique, Abakar Rozzi Teguil, a signé ce vendredi une convention avec plusieurs banques pour la reprise de l'établissement.",
-   "texte": [
-    "Ce vendredi 4 décembre 2026, dans un hôtel de N'Djamena, le ministre du Développement touristique, de la Culture et de l'Artisanat, Abakar Rozzi Teguil, a officiellement signé une convention avec plusieurs banques, qui consacre le retour de l'ex-hôtel Hilton dans le patrimoine de l'État tchadien, selon Tchadinfos."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/04/lex-hotel-hilton-revient-officiellement-dans-le-giron-de-letat-tchadien/"
   }
  ],
  "videos": [
@@ -720,64 +509,6 @@
    ]
   },
   {
-   "id": "tchad-douanes",
-   "article": "tchad-douanes-kondol",
-   "cat": "Afrique centrale",
-   "titre": "Tchad : un nouveau patron pour les douanes",
-   "plans": [
-    {
-     "img": "finance",
-     "key": "tchad-douanes-1",
-     "photo": "N'Djamena Chad",
-     "legende": "N'Djamena : relève à la tête des douanes",
-     "texte": "Au Tchad, Neldji Ismael Kondol a été nommé directeur général des douanes par décret du 2 décembre 2026, avec Ousmane Mahamadine Kessou comme adjoint."
-    },
-    {
-     "img": "conteneurs",
-     "key": "tchad-douanes-2",
-     "photo": "Chad customs border post",
-     "legende": "Rigueur et performance au programme",
-     "texte": "Installé ce vendredi 4 décembre, il a présenté une feuille de route axée sur la rigueur et la performance, et promet de réformer les douanes sans complaisance."
-    },
-    {
-     "img": "route",
-     "key": "tchad-douanes-3",
-     "photo": "Chad road truck",
-     "legende": "Un ancien adjoint promu",
-     "texte": "Il était jusqu'ici directeur général adjoint et avait participé en octobre à un atelier sur la modernisation des douanes. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "tchad-hilton-v",
-   "article": "tchad-hilton",
-   "cat": "Afrique centrale",
-   "titre": "L'ex-Hilton de N'Djamena revient à l'État",
-   "plans": [
-    {
-     "img": "finance",
-     "key": "vhil1",
-     "photo": "N'Djamena Chad",
-     "legende": "Convention signée à N'Djamena",
-     "texte": "Ce vendredi 4 décembre, à N'Djamena, le ministre tchadien du Développement touristique, Abakar Rozzi Teguil, a signé une convention avec plusieurs banques."
-    },
-    {
-     "img": "ville-nuit",
-     "key": "vhil2",
-     "photo": "Chari river N'Djamena",
-     "legende": "L'ex-Hilton dans le patrimoine public",
-     "texte": "Ce texte consacre le retour officiel de l'ex-hôtel Hilton dans le giron de l'État tchadien, selon Tchadinfos."
-    },
-    {
-     "img": "diplomatie",
-     "key": "vhil3",
-     "photo": "Monaco Prince Palace",
-     "legende": "Relations avec Monaco",
-     "texte": "La veille, à Paris, le Tchad et la principauté de Monaco avaient établi des relations diplomatiques. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
    "id": "chelsea-v",
    "article": "chelsea-liverpool",
    "cat": "Sport",
@@ -803,6 +534,64 @@
      "photo": "Bradley Barcola",
      "legende": "Barcola expulsé, Liverpool reste 3e",
      "texte": "Bradley Barcola a été exclu après deux cartons jaunes. Liverpool, troisième avec 25 points, voit s'arrêter sa série de quatre matchs sans défaite. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "tchad-oapi-v",
+   "article": "tchad-oapi-boukar-michel",
+   "cat": "Afrique centrale",
+   "titre": "OAPI : un Tchadien à la tête de l'organisation",
+   "plans": [
+    {
+     "img": "diplomatie",
+     "key": "tchad-oapi-1",
+     "photo": "Abidjan Plateau Ivory Coast",
+     "legende": "Abidjan : l'OAPI choisit un Tchadien",
+     "texte": "Le candidat tchadien Boukar Michel a été élu directeur général de l'Organisation africaine de la propriété intellectuelle, lors de la 66e session de son conseil d'administration, le 3 décembre à Abidjan."
+    },
+    {
+     "img": "memoire",
+     "key": "tchad-oapi-2",
+     "photo": "African Intellectual Property Organization",
+     "legende": "17 États membres",
+     "texte": "Les 17 États membres de l'OAPI devaient désigner le successeur de l'Ivoirien Denis L. Bohoussou, à la tête de l'organisation depuis 2017."
+    },
+    {
+     "img": "ville-nuit",
+     "key": "tchad-oapi-3",
+     "photo": "N'Djamena Chad",
+     "legende": "Une victoire pour N'Djamena",
+     "texte": "Le Tchad prend ainsi les commandes de l'organisation, selon Alwihda Info. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "tchad-amboukna-v",
+   "article": "tchad-amboukna-solaire",
+   "cat": "Afrique centrale",
+   "titre": "Tchad : la centrale solaire d'Amboukna presque prête",
+   "plans": [
+    {
+     "img": "secheresse",
+     "key": "tchad-amboukna-1",
+     "photo": "solar power plant Africa",
+     "legende": "Amboukna : 35 mégawatts solaires",
+     "texte": "Près de N'Djamena, le ministre tchadien de l'Eau et de l'Énergie a supervisé le chantier de la centrale solaire d'Amboukna, d'une capacité de 35 mégawatts."
+    },
+    {
+     "img": "route",
+     "key": "tchad-amboukna-2",
+     "photo": "photovoltaic panels field",
+     "legende": "Travaux achevés à 97 %",
+     "texte": "Selon l'agence APA, le taux d'exécution des travaux est estimé à 97 %."
+    },
+    {
+     "img": "ville-nuit",
+     "key": "tchad-amboukna-3",
+     "photo": "N'Djamena Chad",
+     "legende": "En phase d'essai avant la mise en service",
+     "texte": "L'installation est actuellement en phase d'essai, en prélude à sa mise en service. Un reportage DTV Infos."
     }
    ]
   }
@@ -1377,68 +1166,12 @@
    "article": "nba-cup-quarts",
    "src": "NBA.com",
    "url": "https://www.nba.com/game/0022601203-spurs-vs-mavericks-dallas-tx-12-04-2026"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique centrale",
-   "texte": "Tchad : journée internationale des volontaires ; la Croix-Rouge du Tchad revendique plus de 75 000 volontaires sur l'ensemble du territoire, selon l'ATPE.",
-   "article": "tchad-jiv-croix-rouge",
-   "src": "ATPE",
-   "url": "https://www.atpe.td/jiv-2026-hommage-aux-soldats-de-lhumanitaire/"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique centrale",
-   "texte": "Moyen-Chari : 100 femmes rurales formées en gestion financière, rapporte Tchadinfos.",
-   "article": "tchad-moyen-chari-femmes",
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/05/moyen-chari-100-femmes-rurales-formees-en-gestion-financiere/"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique",
-   "texte": "Madagascar : des mandats d'arrêt internationaux émis contre l'ex-président Andry Rajoelina et son ex-Premier ministre Christian Ntsay dans l'affaire des Boeing 777, selon Tchadinfos.",
-   "article": "madagascar-rajoelina",
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/05/madagascar-des-mandats-darret-internationaux-emis-contre-lancien-president-rajoelina-et-son-premier-ministre-ntsay/"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique centrale",
-   "texte": "RD Congo : huit nouveaux guéris d'Ebola à Oïcha (Beni), 58 au total sur 200 cas confirmés, dont 86 décès.",
-   "article": "rdc-ebola-oicha",
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/05/actualite/sante/beni-huit-nouveaux-patients-gueris-debola-oicha-le-bilan-passe-58"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique centrale",
-   "texte": "Ituri : plus de 40 passagers rescapés du naufrage d'une pirogue sur le lac Albert, près de Bukuku.",
-   "article": "rdc-lac-albert",
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/05/actualite/societe/plus-de-40-passagers-echappent-la-mort-lors-dun-naufrage-sur-le-lac"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Nigeria : plus de 40 morts et plus de 1 000 maisons incendiées dans des attaques à Barkin Ladi et Bokkos (Plateau), selon des habitants cités par Punch ; bilan non confirmé.",
-   "article": "nigeria-plateau",
-   "src": "Afreeque",
-   "url": "https://afreeque.com/en/news/attacks-in-nigeria-s-plateau-state-kill-40-burn-1-000-homes"
-  },
-  {
-   "t": "2026-12-05T00:00Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : jour de présidentielle. Les bureaux de vote sont ouverts de 8 h à 17 h ; les résultats provisoires sont d'ordinaire annoncés le lendemain par la commission électorale.",
-   "article": "gambie",
-   "src": "Free Malaysia Today / Reuters",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term"
   }
  ],
- "heure": "2026-12-06T00:00Z",
+ "heure": "2026-12-06T01:00Z",
  "avant": {
-  "edition": "2026-12-05",
-  "maj": "Samedi 5 décembre 2026, 23 h 00 (UTC)",
+  "edition": "2026-12-06",
+  "maj": "Dimanche 6 décembre 2026, 0 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
