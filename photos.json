@@ -8,6 +8,24 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"bitcoin-sous-41000": {
+"f": "photos/bitcoin-sous-41000.jpg",
+"q": "Bitcoin coin",
+"titre": "File:Bitcoin BTC golden coin with the symbol.jpg",
+"auteur": "Satheesh Sankaran",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
+},
+"rdc-tshangu-264-jeunes": {
+"f": "photos/rdc-tshangu-264-jeunes.jpg",
+"q": "Kinshasa Democratic Republic of the Congo",
+"titre": "File:A view of Congo River from Kinshasa, Democratic Republic of the Congo (DRC).jpg",
+"auteur": "EdwinAlden.1995",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg"
+},
 "sommet-usa-afrique-maurice": {
 "f": "photos/sommet-usa-afrique-maurice.jpg",
 "q": "Port Louis Mauritius",
@@ -25,6 +43,24 @@
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg"
+},
+"serie-a-inter-frosinone": {
+"f": "photos/serie-a-inter-frosinone.jpg",
+"q": "Stadio Benito Stirpe Frosinone",
+"titre": "File:Benito Stirpe panoramica Frosinone Foggia.JPG",
+"auteur": "Simone Perciballi",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Benito_Stirpe_panoramica_Frosinone_Foggia.JPG"
+},
+"kiev-centre-commercial": {
+"f": "photos/kiev-centre-commercial.jpg",
+"q": "Kyiv Ukraine city",
+"titre": "File:Видубицький монастир-3.JPG",
+"auteur": "Nick Grapsy",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG"
 },
 "pl-villa-palace": {
 "f": "photos/pl-villa-palace.jpg",
@@ -62,15 +98,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_(Ank_kumar)_06.jpg"
 },
-"kiev-centre-commercial": {
-"f": "photos/kiev-centre-commercial.jpg",
-"q": "Kyiv Ukraine city",
-"titre": "File:Видубицький монастир-3.JPG",
-"auteur": "Nick Grapsy",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG"
-},
 "nigeria-plateau-attaques": {
 "f": "photos/nigeria-plateau-attaques.jpg",
 "q": "Jos Plateau Nigeria",
@@ -106,15 +133,6 @@
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:2010-03-07-Kinshasa_depuis_Brazzaville.jpg"
-},
-"rdc-dialogue-mokonda": {
-"f": "photos/rdc-dialogue-mokonda.jpg",
-"q": "Palais de la Nation Kinshasa",
-"titre": "File:Palace of the Nation Brussels.jpg",
-"auteur": "Senate of Belgium",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Nation_Brussels.jpg"
 },
 "tchad-oapi-boukar-michel": {
 "f": "photos/tchad-oapi-boukar-michel.jpg",
@@ -394,5 +412,14 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+},
+"rdc-dialogue-mokonda": {
+"f": "photos/rdc-dialogue-mokonda.jpg",
+"q": "Palais de la Nation Kinshasa",
+"titre": "File:Palace of the Nation Brussels.jpg",
+"auteur": "Senate of Belgium",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Nation_Brussels.jpg"
 }
 }
