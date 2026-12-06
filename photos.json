@@ -8,6 +8,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"gaza-chef-branche-armee-hamas": {
+"f": "photos/gaza-chef-branche-armee-hamas.jpg",
+"q": "Gaza City",
+"titre": "File:Damage in Gaza Strip during the October 2023 - 29.jpg",
+"auteur": "WAFA in contract with a local company (APAimages)‏‏",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg"
+},
 "kiev-centre-commercial": {
 "f": "photos/kiev-centre-commercial.jpg",
 "q": "Kyiv Ukraine city",
@@ -52,6 +61,24 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Plaque_Bertoua.jpg"
+},
+"ormuz-cinq-petroliers": {
+"f": "photos/ormuz-cinq-petroliers.jpg",
+"q": "Strait of Hormuz oil tanker",
+"titre": "File:Flickr - DVIDSHUB - USS Porter damaged in collision with oil tanker (Image 2 of 3).jpg",
+"auteur": "DVIDSHUB",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_USS_Porter_damaged_in_collision_with_oil_tanker_(Image_2_of_3).jpg"
+},
+"tchad-wadi-fira-galmai": {
+"f": "photos/tchad-wadi-fira-galmai.jpg",
+"q": "Biltine Chad",
+"titre": "File:Chad 2019-south of Biltine marginalized DSC4092.jpg",
+"auteur": "Gerhard Holub",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chad_2019-south_of_Biltine_marginalized_DSC4092.jpg"
 },
 "liga-barca-celta": {
 "f": "photos/liga-barca-celta.jpg",
@@ -106,42 +133,6 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_(Ank_kumar)_06.jpg"
-},
-"nigeria-plateau-attaques": {
-"f": "photos/nigeria-plateau-attaques.jpg",
-"q": "Jos Plateau Nigeria",
-"titre": "File:Sunrise over Jos Plateau 02.jpg",
-"auteur": "Shadygaz",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
-},
-"ormuz-f16": {
-"f": "photos/ormuz-f16.jpg",
-"q": "F-16 Fighting Falcon",
-"titre": "File:A USAF F-16 pilot breaking right on final approach over northern Las Vegas.jpg",
-"auteur": "Master Sgt. Benjamin Bloker",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:A_USAF_F-16_pilot_breaking_right_on_final_approach_over_northern_Las_Vegas.jpg"
-},
-"burkina-itie": {
-"f": "photos/burkina-itie.jpg",
-"q": "Ouagadougou Burkina Faso",
-"titre": "File:Echangeur du Nord , Ouagadougou, Burkina Faso.jpg",
-"auteur": "Dakissaga Abdoul Phataho",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Echangeur_du_Nord_,_Ouagadougou,_Burkina_Faso.jpg"
-},
-"rdc-moratoire-controles": {
-"f": "photos/rdc-moratoire-controles.jpg",
-"q": "Kinshasa Gombe skyline",
-"titre": "File:2010-03-07-Kinshasa depuis Brazzaville.jpg",
-"auteur": "Karin Lakeman",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2010-03-07-Kinshasa_depuis_Brazzaville.jpg"
 },
 "tchad-oapi-boukar-michel": {
 "f": "photos/tchad-oapi-boukar-michel.jpg",
@@ -259,6 +250,15 @@
 "licence": "Public domain",
 "licUrl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Mike_Mullen_at_the_Pushghar_Village_Girls_School_in_Panjshir_Valley,_Afghanistan_-_2009_(3726515785).jpg"
+},
+"tchad-loi-transport-routier": {
+"f": "photos/tchad-loi-transport-routier.jpg",
+"q": "National Assembly Chad N'Djamena",
+"titre": "File:Building of National Assembly DJAMENA.jpg",
+"auteur": "Kayhan ERTUGRUL",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Building_of_National_Assembly_DJAMENA.jpg"
 },
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
@@ -421,5 +421,41 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+},
+"ormuz-f16": {
+"f": "photos/ormuz-f16.jpg",
+"q": "F-16 Fighting Falcon",
+"titre": "File:A USAF F-16 pilot breaking right on final approach over northern Las Vegas.jpg",
+"auteur": "Master Sgt. Benjamin Bloker",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_USAF_F-16_pilot_breaking_right_on_final_approach_over_northern_Las_Vegas.jpg"
+},
+"rdc-moratoire-controles": {
+"f": "photos/rdc-moratoire-controles.jpg",
+"q": "Kinshasa Gombe skyline",
+"titre": "File:2010-03-07-Kinshasa depuis Brazzaville.jpg",
+"auteur": "Karin Lakeman",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:2010-03-07-Kinshasa_depuis_Brazzaville.jpg"
+},
+"burkina-itie": {
+"f": "photos/burkina-itie.jpg",
+"q": "Ouagadougou Burkina Faso",
+"titre": "File:Echangeur du Nord , Ouagadougou, Burkina Faso.jpg",
+"auteur": "Dakissaga Abdoul Phataho",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Echangeur_du_Nord_,_Ouagadougou,_Burkina_Faso.jpg"
+},
+"nigeria-plateau-attaques": {
+"f": "photos/nigeria-plateau-attaques.jpg",
+"q": "Jos Plateau Nigeria",
+"titre": "File:Sunrise over Jos Plateau 02.jpg",
+"auteur": "Shadygaz",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
 }
 }
