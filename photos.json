@@ -8,6 +8,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"f1-abu-dhabi-course": {
+"f": "photos/f1-abu-dhabi-course.jpg",
+"q": "Yas Marina Circuit",
+"titre": "File:YasMarina1.jpeg",
+"auteur": "Pi3.124",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:YasMarina1.jpeg"
+},
 "gaza-chef-branche-armee-hamas": {
 "f": "photos/gaza-chef-branche-armee-hamas.jpg",
 "q": "Gaza City",
@@ -115,24 +124,6 @@
 "licence": "CC BY-SA 3.0 de",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
-},
-"f1-abu-dhabi-pole-hadjar": {
-"f": "photos/f1-abu-dhabi-pole-hadjar.jpg",
-"q": "Yas Marina Circuit",
-"titre": "File:North Grandstand at the Yas Marina circuit in Abu Dhabi.jpg",
-"auteur": "TravelPhotosNL",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg"
-},
-"chelsea-liverpool": {
-"f": "photos/chelsea-liverpool.jpg",
-"q": "Stamford Bridge stadium Chelsea",
-"titre": "File:Chelsea Football Club, Stamford Bridge (Ank kumar) 06.jpg",
-"auteur": "Ank kumar",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_(Ank_kumar)_06.jpg"
 },
 "tchad-oapi-boukar-michel": {
 "f": "photos/tchad-oapi-boukar-michel.jpg",
@@ -341,33 +332,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg"
 },
-"v:v20d": {
-"f": "photos/v-v20d.jpg",
-"q": "Stamford Bridge stadium Chelsea",
-"titre": "File:Chelsea Football Club, Stamford Bridge 11.jpg",
-"auteur": "Ank kumar",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_11.jpg"
-},
-"v:v20e": {
-"f": "photos/v-v20e.jpg",
-"q": "Moises Caicedo",
-"titre": "File:Willian Pacho Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-167.jpg",
-"auteur": "Bryan Berlin",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Willian_Pacho_Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-167.jpg"
-},
-"v:v20f": {
-"f": "photos/v-v20f.jpg",
-"q": "Bradley Barcola",
-"titre": "File:Bradley Barcola France v Sweden 6.30.26-163.jpg",
-"auteur": "Bryan Berlin",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
-},
 "v:tchad-oapi-1": {
 "f": "photos/v-tchad-oapi-1.jpg",
 "q": "Abidjan Plateau Ivory Coast",
@@ -421,5 +385,68 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+},
+"v:v21a": {
+"f": "photos/v-v21a.jpg",
+"q": "Yas Marina Circuit",
+"titre": "File:Yas Marina Circuit 005.JPG",
+"auteur": "Nepenthes",
+"licence": "CC BY-SA 2.5",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit_005.JPG"
+},
+"v:v21b": {
+"f": "photos/v-v21b.jpg",
+"q": "Max Verstappen",
+"titre": "File:Max Verstappen 2022.jpg",
+"auteur": "Wastrick",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_2022.jpg"
+},
+"v:v21c": {
+"f": "photos/v-v21c.jpg",
+"q": "McLaren Formula One car",
+"titre": "File:Vic Elford McLaren M7B Germany 1969.jpg",
+"auteur": "The original uploader was Spurzem at German Wikipedia.",
+"licence": "CC BY-SA 2.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Vic_Elford_McLaren_M7B_Germany_1969.jpg"
+},
+"v:v20e": {
+"f": "photos/v-v20e.jpg",
+"q": "Moises Caicedo",
+"titre": "File:Willian Pacho Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-167.jpg",
+"auteur": "Bryan Berlin",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Willian_Pacho_Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-167.jpg"
+},
+"chelsea-liverpool": {
+"f": "photos/chelsea-liverpool.jpg",
+"q": "Stamford Bridge stadium Chelsea",
+"titre": "File:Chelsea Football Club, Stamford Bridge (Ank kumar) 06.jpg",
+"auteur": "Ank kumar",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_(Ank_kumar)_06.jpg"
+},
+"v:v20d": {
+"f": "photos/v-v20d.jpg",
+"q": "Stamford Bridge stadium Chelsea",
+"titre": "File:Chelsea Football Club, Stamford Bridge 11.jpg",
+"auteur": "Ank kumar",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_11.jpg"
+},
+"v:v20f": {
+"f": "photos/v-v20f.jpg",
+"q": "Bradley Barcola",
+"titre": "File:Bradley Barcola France v Sweden 6.30.26-163.jpg",
+"auteur": "Bryan Berlin",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Sweden_6.30.26-163.jpg"
 }
 }

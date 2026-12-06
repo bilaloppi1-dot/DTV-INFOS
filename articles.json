@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 14 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 15 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 14 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 15 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -66,6 +66,24 @@
    "photo": "Banjul Arch 22",
    "date": "2026-12-06T11:00Z",
    "une": true
+  },
+  {
+   "id": "f1-abu-dhabi-course",
+   "cat": "Sport",
+   "date": "2026-12-06T14:31Z",
+   "lieu": "Yas Marina, Abou Dhabi",
+   "lat": 24.47,
+   "lon": 54.6,
+   "img": "formule1",
+   "photo": "Yas Marina Circuit",
+   "titre": "F1 : Verstappen remporte la finale d'Abou Dhabi selon Sky Sports, Hadjar privé d'une première victoire",
+   "chapo": "Parti quatrième, Max Verstappen s'est imposé devant Oscar Piastri et Kimi Antonelli lors du dernier Grand Prix de la saison, selon le direct de Sky Sports. Le poleman Isack Hadjar n'a pas décroché sa première victoire.",
+   "texte": [
+    "Le direct de Sky Sports indique à 14 h 31 UTC ce dimanche que Max Verstappen a « achevé sa remontée » pour battre Oscar Piastri au Grand Prix d'Abou Dhabi, dernière manche de la saison 2026, Kimi Antonelli, champion du monde, complétant le podium. Une autre source en ligne donne un classement différent : le résultat officiel reste à confirmer.",
+    "Isack Hadjar (Red Bull) partait de la pole position, signée samedi en 1 min 23 s 956, devant Antonelli et George Russell. Au championnat des constructeurs, McLaren et Red Bull abordaient la finale à égalité (456 points) pour la troisième place ; selon Sky Sports, McLaren était en position de la conserver, Lando Norris tenant Russell à distance pour la quatrième place."
+   ],
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
   },
   {
    "id": "gaza-chef-branche-armee-hamas",
@@ -289,42 +307,6 @@
    ],
    "src": "Sky Sports / Flashscore",
    "url": "https://www.skysports.com/football-scores-fixtures"
-  },
-  {
-   "id": "f1-abu-dhabi-pole-hadjar",
-   "cat": "Sport",
-   "date": "2026-12-05T15:00Z",
-   "lieu": "Yas Marina, Abou Dhabi",
-   "lat": 24.47,
-   "lon": 54.6,
-   "img": "formule1",
-   "photo": "Yas Marina Circuit",
-   "titre": "F1 : Isack Hadjar signe sa première pole position à Abou Dhabi",
-   "chapo": "Le pilote Red Bull a dominé les qualifications du dernier Grand Prix de la saison en 1 min 23 s 956, devant Kimi Antonelli et George Russell. Max Verstappen, son coéquipier, partira quatrième.",
-   "texte": [
-    "Isack Hadjar a décroché ce samedi sa première pole position en Formule 1, lors des qualifications du Grand Prix d'Abou Dhabi, dernière manche de la saison, rapportent Sky Sports et The Race. Le Français a bouclé le tour en 1 min 23 s 956 en Q3, 117 millièmes devant le champion du monde Kimi Antonelli (Mercedes) ; George Russell est troisième.",
-    "Max Verstappen, battu par son coéquipier dans les trois phases de la séance, s'élancera quatrième, devant Oscar Piastri, Lewis Hamilton, Lando Norris, Charles Leclerc et Arvid Lindblad. La course a lieu dimanche 6 décembre."
-   ],
-   "src": "Sky Sports / The Race",
-   "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
-  },
-  {
-   "id": "chelsea-liverpool",
-   "cat": "Sport",
-   "date": "2026-12-05T14:25Z",
-   "lieu": "Londres, Royaume-Uni",
-   "lat": 51.48,
-   "lon": -0.19,
-   "img": "but",
-   "photo": "Stamford Bridge stadium Chelsea",
-   "titre": "Premier League : Chelsea étrille Liverpool (3-0), Barcola expulsé",
-   "chapo": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi ; réduits à dix après l'expulsion de Bradley Barcola, les Reds voient s'arrêter leur série de quatre matchs sans défaite en championnat.",
-   "texte": [
-    "Moisés Caicedo a ouvert le score de la tête, avant qu'Emmanuel Emegha (82e ou 83e minute selon les sources) et Estevão ne corsent l'addition en fin de match, rapportent Yahoo Sports, TNT Sports et Al Jazeera, dans ce match de la 14e journée.",
-    "Bradley Barcola a été exclu après deux cartons jaunes reçus coup sur coup. Liverpool reste troisième avec 25 points."
-   ],
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
   },
   {
    "id": "tchad-oapi-boukar-michel",
@@ -678,35 +660,6 @@
    ]
   },
   {
-   "id": "chelsea-v",
-   "article": "chelsea-liverpool",
-   "cat": "Sport",
-   "titre": "Chelsea corrige Liverpool 3-0",
-   "plans": [
-    {
-     "img": "but",
-     "key": "v20d",
-     "photo": "Stamford Bridge stadium Chelsea",
-     "legende": "Chelsea 3, Liverpool 0",
-     "texte": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi en Premier League."
-    },
-    {
-     "img": "football",
-     "key": "v20e",
-     "photo": "Moises Caicedo",
-     "legende": "Caicedo ouvre le score de la tête",
-     "texte": "Moisés Caicedo a ouvert le score de la tête. Emmanuel Emegha et Estevão Willian ont alourdi la marque en fin de match."
-    },
-    {
-     "img": "but",
-     "key": "v20f",
-     "photo": "Bradley Barcola",
-     "legende": "Barcola expulsé, Liverpool reste 3e",
-     "texte": "Bradley Barcola a été exclu après deux cartons jaunes. Liverpool, troisième avec 25 points, voit s'arrêter sa série de quatre matchs sans défaite. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
    "id": "tchad-oapi-v",
    "article": "tchad-oapi-boukar-michel",
    "cat": "Afrique centrale",
@@ -761,6 +714,35 @@
      "photo": "N'Djamena Chad",
      "legende": "En phase d'essai avant la mise en service",
      "texte": "L'installation est actuellement en phase d'essai, en prélude à sa mise en service. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "f1-abu-v",
+   "article": "f1-abu-dhabi-course",
+   "cat": "Sport",
+   "titre": "F1 : la finale d'Abou Dhabi",
+   "plans": [
+    {
+     "img": "formule1",
+     "key": "v21a",
+     "photo": "Yas Marina Circuit",
+     "legende": "Dernier Grand Prix de la saison",
+     "texte": "À Yas Marina, la saison 2026 de Formule 1 s'est achevée ce dimanche avec le Grand Prix d'Abou Dhabi. Isack Hadjar partait en pole position, devant le champion du monde Kimi Antonelli."
+    },
+    {
+     "img": "formule1",
+     "key": "v21b",
+     "photo": "Max Verstappen",
+     "legende": "Verstappen vainqueur selon Sky Sports",
+     "texte": "Selon le direct de Sky Sports, Max Verstappen, parti quatrième, a remonté le peloton pour s'imposer devant Oscar Piastri, Antonelli complétant le podium. Le résultat officiel reste à confirmer."
+    },
+    {
+     "img": "formule1",
+     "key": "v21c",
+     "photo": "McLaren Formula One car",
+     "legende": "McLaren et Red Bull pour la 3e place",
+     "texte": "McLaren et Red Bull abordaient la course à égalité pour la troisième place des constructeurs ; selon Sky Sports, McLaren était en position de la conserver. Un reportage DTV Infos."
     }
    ]
   }
@@ -989,7 +971,7 @@
    },
    {
     "titre": "Formule 1, pilotes",
-    "note": "Avant la course d'Abou Dhabi (dim. 6 déc.) ; Hadjar en pole. 2e place : non précisée par nos sources.",
+    "note": "Avant la course d'Abou Dhabi (6 déc.) ; Verstappen vainqueur de la course selon le direct de Sky Sports, classement final à confirmer.",
     "src": "ESPN",
     "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
     "cols": [
@@ -1185,11 +1167,6 @@
    },
    {
     "date": "Dim. 6 déc.",
-    "comp": "Formule 1",
-    "affiche": "Grand Prix d'Abou Dhabi : la course (Hadjar en pole)"
-   },
-   {
-    "date": "Dim. 6 déc.",
     "comp": "Ligue des champions CAF, 2e journée",
     "affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
     "ao": true
@@ -1201,12 +1178,6 @@
     "ao": true
    },
    {
-    "date": "Dim. 6 déc. (14 h GMT)",
-    "comp": "Linafoot (RD Congo)",
-    "affiche": "Céleste – Anges Verts",
-    "ao": true
-   },
-   {
     "date": "Mar. 8 et mer. 9 déc.",
     "comp": "Ligue des champions UEFA, 6e journée",
     "affiche": "Phase de ligue"
@@ -1214,6 +1185,22 @@
   ]
  },
  "direct": [
+  {
+   "t": "2026-12-06T14:31Z",
+   "cat": "Sport",
+   "texte": "F1, GP d'Abou Dhabi : selon le direct de Sky Sports, Max Verstappen remporte la dernière course de la saison devant Oscar Piastri et Kimi Antonelli. Résultat officiel à confirmer.",
+   "article": "f1-abu-dhabi-course",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
+  },
+  {
+   "t": "2026-12-06T10:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : vers 10 h GMT, la commission électorale avait proclamé 34 des 53 circonscriptions ; Adama Barrow totalise 164 794 voix, soit 49,8 % des suffrages valides. Aucun vainqueur déclaré, résultat final attendu dimanche soir selon Reuters.",
+   "article": "gambie",
+   "src": "The Rio Times",
+   "url": "https://www.riotimesonline.com/gambia-barrow-leads-count-third-term-bid"
+  },
   {
    "t": "2026-12-06T08:32Z",
    "cat": "Monde",
@@ -1317,28 +1304,12 @@
    "article": "bundesliga-j13",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football-scores-fixtures"
-  },
-  {
-   "t": "2026-12-05T15:00Z",
-   "cat": "Sport",
-   "texte": "F1, GP d'Abou Dhabi : Isack Hadjar (Red Bull) signe sa première pole en 1 min 23 s 956, devant Antonelli et Russell ; Verstappen 4e.",
-   "article": "f1-abu-dhabi-pole-hadjar",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
-  },
-  {
-   "t": "2026-12-05T14:25Z",
-   "cat": "Sport",
-   "texte": "Premier League : Chelsea bat Liverpool 3-0 à Stamford Bridge (Caicedo, Emegha, Estevão). Bradley Barcola expulsé côté Liverpool.",
-   "article": "chelsea-liverpool",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
   }
  ],
- "heure": "2026-12-06T14:00Z",
+ "heure": "2026-12-06T15:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 13 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 14 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1383,7 +1354,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 13 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 14 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1629,22 +1600,22 @@
     "url": "https://www.skysports.com/football-scores-fixtures"
    },
    {
-    "id": "f1-abu-dhabi-pole-hadjar",
+    "id": "f1-abu-dhabi-course",
     "cat": "Sport",
-    "date": "2026-12-05T15:00Z",
+    "date": "2026-12-06T14:31Z",
     "lieu": "Yas Marina, Abou Dhabi",
     "lat": 24.47,
     "lon": 54.6,
     "img": "formule1",
     "photo": "Yas Marina Circuit",
-    "titre": "F1 : Isack Hadjar signe sa première pole position à Abou Dhabi",
-    "chapo": "Le pilote Red Bull a dominé les qualifications du dernier Grand Prix de la saison en 1 min 23 s 956, devant Kimi Antonelli et George Russell. Max Verstappen, son coéquipier, partira quatrième.",
+    "titre": "F1 : Verstappen remporte la finale d'Abou Dhabi selon Sky Sports, Hadjar privé d'une première victoire",
+    "chapo": "Parti quatrième, Max Verstappen s'est imposé devant Oscar Piastri et Kimi Antonelli lors du dernier Grand Prix de la saison, selon le direct de Sky Sports. Le poleman Isack Hadjar n'a pas décroché sa première victoire.",
     "texte": [
-     "Isack Hadjar a décroché ce samedi sa première pole position en Formule 1, lors des qualifications du Grand Prix d'Abou Dhabi, dernière manche de la saison, rapportent Sky Sports et The Race. Le Français a bouclé le tour en 1 min 23 s 956 en Q3, 117 millièmes devant le champion du monde Kimi Antonelli (Mercedes) ; George Russell est troisième.",
-     "Max Verstappen, battu par son coéquipier dans les trois phases de la séance, s'élancera quatrième, devant Oscar Piastri, Lewis Hamilton, Lando Norris, Charles Leclerc et Arvid Lindblad. La course a lieu dimanche 6 décembre."
+     "Le direct de Sky Sports indique à 14 h 31 UTC ce dimanche que Max Verstappen a « achevé sa remontée » pour battre Oscar Piastri au Grand Prix d'Abou Dhabi, dernière manche de la saison 2026, Kimi Antonelli, champion du monde, complétant le podium. Une autre source en ligne donne un classement différent : le résultat officiel reste à confirmer.",
+     "Isack Hadjar (Red Bull) partait de la pole position, signée samedi en 1 min 23 s 956, devant Antonelli et George Russell. Au championnat des constructeurs, McLaren et Red Bull abordaient la finale à égalité (456 points) pour la troisième place ; selon Sky Sports, McLaren était en position de la conserver, Lando Norris tenant Russell à distance pour la quatrième place."
     ],
-    "src": "Sky Sports / The Race",
-    "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
    },
    {
     "id": "chelsea-liverpool",
@@ -2327,7 +2298,7 @@
     },
     {
      "titre": "Formule 1, pilotes",
-     "note": "Avant la course d'Abou Dhabi (dim. 6 déc.) ; Hadjar en pole. 2e place : non précisée par nos sources.",
+     "note": "Avant la course d'Abou Dhabi (6 déc.) ; Verstappen vainqueur de la course selon le direct de Sky Sports, classement final à confirmer.",
      "src": "ESPN",
      "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
      "cols": [
@@ -2523,11 +2494,6 @@
     },
     {
      "date": "Dim. 6 déc.",
-     "comp": "Formule 1",
-     "affiche": "Grand Prix d'Abou Dhabi : la course (Hadjar en pole)"
-    },
-    {
-     "date": "Dim. 6 déc.",
      "comp": "Ligue des champions CAF, 2e journée",
      "affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
      "ao": true
@@ -2536,12 +2502,6 @@
      "date": "Dim. 6 déc.",
      "comp": "Ligue des champions CAF",
      "affiche": "MC Alger – Zamalek · Orlando Pirates – RS Berkane",
-     "ao": true
-    },
-    {
-     "date": "Dim. 6 déc. (14 h GMT)",
-     "comp": "Linafoot (RD Congo)",
-     "affiche": "Céleste – Anges Verts",
      "ao": true
     },
     {
