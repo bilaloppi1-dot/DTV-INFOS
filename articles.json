@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 16 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 17 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 16 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 17 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -54,19 +54,37 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : Barrow en tête dans 25 des 45 circonscriptions dépouillées, la proclamation attendue dimanche soir",
-   "chapo": "Selon des résultats provisoires couvrant 34 des 53 circonscriptions, le président sortant Adama Barrow totalise 164 794 voix (49,8 %), contre 92 204 (27,9 %) à Ousainou Darboe, rapporte Dakaractu. L'indépendant Almameh Gibba passe troisième. La commission électorale (IEC) n'a pas encore proclamé de vainqueur.",
+   "titre": "Gambie : toujours pas de vainqueur proclamé, Adama Barrow en tête d'un dépouillement qui se resserre",
+   "chapo": "À la mi-journée de dimanche, la commission électorale (IEC) n'avait toujours pas proclamé de vainqueur de la présidentielle de samedi. Le sortant Adama Barrow reste en tête des résultats partiels, devant Ousainou Darboe et Talib Ahmed Bensouda, mais les décomptes publiés divergent sur son score.",
    "texte": [
-    "Après 34 des 53 circonscriptions, Adama Barrow (NPP) recueille 164 794 voix, soit 49,8 % des suffrages valides : il repasse sous la barre des 50 % qu'il dépassait au décompte précédent (54,4 % après 26 circonscriptions). Ousainou Darboe (UDP, coalition Gambia First) compte 92 204 voix (27,9 %) et le candidat indépendant Almameh Gibba 35 573 voix (10,7 %), devant Talib Ahmed Bensouda, selon Dakaractu.",
-    "Adama Barrow s'impose notamment à Basse (12 256 voix contre 2 258 à Darboe) et à Wulli East (70,5 %). Ousainou Darboe arrive en tête à Brikama South (13 651 voix, 41,8 %) et à Kombo East, tandis qu'Almameh Gibba remporte plusieurs circonscriptions du Foni, dont Foni Kansala avec 76,2 %, selon Seneweb et Afreeque.",
-    "Selon une compilation de l'agence APA à partir des résultats publiés par l'IEC, Adama Barrow arrive en tête dans 25 des 45 circonscriptions dépouillées. Les décomptes provisoires publiés par différents médias divergent toutefois sur les pourcentages nationaux, et l'IEC n'a encore publié aucun total national.",
-    "Le scrutin à un seul tour, remporté à la majorité relative, s'est déroulé samedi dans le calme. Plus de 1,14 million d'électeurs étaient appelés aux urnes ; Adama Barrow, au pouvoir depuis 2016, brigue un troisième mandat. La loi réserve l'annonce des résultats au président de l'IEC, Joseph Colley ; le résultat final est attendu dimanche soir selon Reuters."
+    "Aucun vainqueur n'avait été déclaré dimanche à 13 h 25 GMT, rapporte The Rio Times : Adama Barrow, qui brigue un troisième mandat, reste en tête d'un décompte encore en cours. Selon les résultats partiels, il devance nationalement Ousainou Darboe (UDP) et Talib Ahmed Bensouda. La loi réserve l'annonce du résultat officiel au président de l'IEC ; tout chiffre diffusé avant est officieux.",
+    "Les pourcentages varient fortement selon les sources. Après 34 des 53 circonscriptions, Dakaractu donnait Barrow à 49,8 % contre 27,9 % à Darboe. Un compteur en ligne (Poliwave), avec 87,9 % des sections dépouillées, le crédite en revanche de 38,6 % (269 956 voix) contre 34,9 % à Darboe ; un média espagnol évoque environ 39 % avec près de 85 % des voix comptées. DTV Infos attend le total officiel de l'IEC.",
+    "L'avance de Barrow n'est pas uniforme : il recule notamment à Banjul par rapport à 2021, où il avait obtenu 62,29 %, et Darboe arrive en tête dans certaines circonscriptions comme Banjul North. Dans la capitale, Talib Ahmed Bensouda (4 402 voix) devance de peu Ousainou Darboe (4 339 voix).",
+    "Le scrutin à un seul tour, à la majorité relative, s'est tenu samedi dans le calme. Plus de 1,1 million d'électeurs étaient inscrits dans 1 773 bureaux de vote. La Constitution de 1997 ne limite pas le nombre de mandats ; en 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
    ],
-   "src": "APA / Dakaractu / Seneweb / IEC / Reuters",
-   "url": "https://www.dakaractu.com/Presidentielle-gambienne-Adama-Barrow-repasse-sous-les-50-498-apres-34-circonscriptions-sur-53-Almameh-Gibba-s_a278905.html",
+   "src": "The Rio Times / Poliwave / Dakaractu / Gambiaj",
+   "url": "https://www.riotimesonline.com/gambia-awaits-results-after-peaceful-vote-barrow-third-term/",
    "photo": "Banjul Arch 22",
-   "date": "2026-12-06T11:00Z",
+   "date": "2026-12-06T13:25Z",
    "une": true
+  },
+  {
+   "id": "pl-newcastle-sunderland",
+   "cat": "Sport",
+   "lieu": "Newcastle, Royaume-Uni",
+   "lat": 54.976,
+   "lon": -1.622,
+   "img": "but",
+   "photo": "St James' Park Newcastle",
+   "titre": "Premier League : Sunderland s'impose 1-0 à Newcastle dans le derby du Nord-Est",
+   "chapo": "Sunderland a battu Newcastle 1-0 dimanche à St James' Park grâce à un penalty de Trai Hume. Les Magpies, réduits à dix après l'expulsion de Dedic, n'ont pas su profiter de leur domination en première période.",
+   "texte": [
+    "Dans ce derby du Tyne-Wear disputé dimanche à 14 h, Sunderland l'a emporté 1-0 sur la pelouse de Newcastle. Trai Hume a inscrit l'unique but sur penalty, selon TNT Sports.",
+    "Newcastle a terminé la rencontre à dix après l'exclusion de Dedic et a payé son manque de réalisme après une première période dominée. La journée se poursuit avec le derby du nord de Londres, Tottenham – Arsenal, à 16 h 30 GMT : le leader Arsenal peut porter son avance à six points sur Manchester City."
+   ],
+   "src": "TNT Sports",
+   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-sunderland_mtc21883060/live-commentary.shtml",
+   "date": "2026-12-06T16:00Z"
   },
   {
    "id": "f1-abu-dhabi-course",
@@ -160,6 +178,25 @@
    ],
    "src": "Radio Okapi",
    "url": "https://www.radiookapi.net/2026/12/06/actualite/justice/264-jeunes-devant-la-justice-militaire-apres-lagression-des-agents-du"
+  },
+  {
+   "id": "rdc-uvira-gci",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "lieu": "Uvira, RD Congo",
+   "lat": -3.395,
+   "lon": 29.138,
+   "img": "diplomatie",
+   "photo": "Uvira Lake Tanganyika",
+   "titre": "Est de la RDC : face à la menace sur Uvira, les Occidentaux mettent Kigali et le FRN sous pression",
+   "chapo": "Le Groupe de contact international pour les Grands Lacs exige le retrait des forces rwandaises, l'arrêt de l'offensive du FRN vers Uvira et une pause humanitaire face à Ebola, selon Afrik.com.",
+   "texte": [
+    "Le Groupe de contact international pour la région des Grands Lacs, qui réunit des pays occidentaux, réclame le retrait des forces rwandaises du territoire congolais et l'arrêt de l'offensive du FRN en direction d'Uvira, dans le Sud-Kivu, rapporte Afrik.com.",
+    "Il demande aussi une pause humanitaire pour faire face à l'épidémie d'Ebola et appelle à la reprise des négociations de Doha."
+   ],
+   "src": "Afrik.com",
+   "url": "https://www.afrik.com/est-de-la-rdc-face-a-la-menace-sur-uvira-les-occidentaux-mettent-kigali-et-le-frn-sous-pression",
+   "date": "2026-12-06T00:00Z"
   },
   {
    "id": "sommet-usa-afrique-maurice",
@@ -384,24 +421,6 @@
    "url": "https://www.skysports.com/football/news/13619628/aston-villa-3-3-crystal-palace-ibrahim-mbaye-rescues-stunning-point-as-villa-mount-16-minute-three-goal-comeback"
   },
   {
-   "id": "bundesliga-j13",
-   "cat": "Sport",
-   "lieu": "Leverkusen, Allemagne",
-   "lat": 51.04,
-   "lon": 7.0,
-   "img": "but",
-   "photo": "BayArena Leverkusen",
-   "date": "2026-12-05T16:20Z",
-   "titre": "Bundesliga : Leverkusen renverse Gladbach, Hambourg s'impose à l'Union Berlin",
-   "chapo": "Le Bayer Leverkusen a battu le Borussia Mönchengladbach 3-1 après avoir été mené, Hambourg l'a emporté 2-1 chez l'Union Berlin et Francfort a dominé le Werder Brême 2-1.",
-   "texte": [
-    "Selon les résultats publiés par Sky Sports, le Bayer Leverkusen s'est imposé 3-1 face au Borussia Mönchengladbach samedi ; Flashscore précise que Leverkusen est revenu au score face à Gladbach, lanterne rouge du championnat.",
-    "Dans les autres rencontres de l'après-midi, Hambourg a gagné 2-1 sur la pelouse de l'Union Berlin et l'Eintracht Francfort a battu le Werder Brême 2-1."
-   ],
-   "src": "Sky Sports / Flashscore",
-   "url": "https://www.skysports.com/football-scores-fixtures"
-  },
-  {
    "id": "tchad-oapi-boukar-michel",
    "cat": "Afrique centrale",
    "pays": "Tchad",
@@ -493,25 +512,6 @@
    ],
    "src": "ATPE",
    "url": "https://www.atpe.td/jiv-2026-hommage-aux-soldats-de-lhumanitaire/"
-  },
-  {
-   "id": "tchad-moyen-chari-femmes",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Sarh, Tchad",
-   "lat": 9.1429,
-   "lon": 18.3923,
-   "img": "finance",
-   "photo": "Sarh Chad",
-   "titre": "Moyen-Chari : 100 femmes rurales formées à la gestion financière",
-   "chapo": "Une centaine de femmes rurales de la province du Moyen-Chari ont bénéficié d'une formation en gestion financière, rapporte Tchadinfos ce samedi.",
-   "texte": [
-    "Selon Tchadinfos, qui publie l'information ce samedi 5 décembre, 100 femmes rurales du Moyen-Chari, province du sud du Tchad dont Sarh est le chef-lieu, ont été formées en gestion financière.",
-    "Cette formation s'ajoute, à N'Djamena, à l'inauguration par la Maison nationale de la Femme d'un espace numérique soutenu par le HCR, destiné à renforcer les compétences numériques des femmes et des jeunes filles, selon l'ATPE."
-   ],
-   "src": "Tchadinfos / ATPE",
-   "url": "https://tchadinfos.com/2026/12/05/moyen-chari-100-femmes-rurales-formees-en-gestion-financiere/"
   },
   {
    "id": "tchad-maison-presse-premiere-pierre",
@@ -952,10 +952,16 @@
    },
    {
     "comp": "Premier League",
-    "date": "Samedi 5 décembre",
+    "date": "5 et 6 décembre",
     "src": "Yahoo Sports / Sky Sports / NBC Sports / ESPN",
     "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html",
     "matchs": [
+     [
+      "Newcastle",
+      0,
+      1,
+      "Sunderland"
+     ],
      [
       "Chelsea",
       3,
@@ -1235,26 +1241,24 @@
   ],
   "agenda": [
    {
-    "date": "Dim. 6 déc., 16 h 30 UTC",
+    "date": "Dim. 6 déc., 16 h 30 UTC (en cours)",
     "comp": "Premier League",
     "affiche": "Tottenham – Arsenal"
+   },
+   {
+    "date": "Dim. 6 déc., 16 h 30 UTC (en cours)",
+    "comp": "Bundesliga",
+    "affiche": "Schalke 04 – Borussia Dortmund"
+   },
+   {
+    "date": "Dim. 6 déc., 17 h UTC",
+    "comp": "Serie A",
+    "affiche": "Juventus – Udinese"
    },
    {
     "date": "Lun. 7 déc.",
     "comp": "Coupe du monde U17, quarts de finale",
     "affiche": "Mali – Sénégal",
-    "ao": true
-   },
-   {
-    "date": "Dim. 6 déc.",
-    "comp": "Ligue des champions CAF, 2e journée",
-    "affiche": "FC Nouadhibou – ES Tunis · Horoya – Pyramids FC",
-    "ao": true
-   },
-   {
-    "date": "Dim. 6 déc.",
-    "comp": "Ligue des champions CAF",
-    "affiche": "MC Alger – Zamalek · Orlando Pirates – RS Berkane",
     "ao": true
    },
    {
@@ -1266,12 +1270,35 @@
  },
  "direct": [
   {
+   "t": "2026-12-06T16:30Z",
+   "cat": "Sport",
+   "texte": "Premier League : coup d'envoi du derby Tottenham – Arsenal à 16 h 30 GMT ; le leader Arsenal peut prendre six points d'avance sur Manchester City en cas de victoire.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league"
+  },
+  {
+   "t": "2026-12-06T16:00Z",
+   "cat": "Sport",
+   "texte": "Premier League : Sunderland bat Newcastle 1-0 à St James' Park sur un penalty de Trai Hume ; Newcastle a fini à dix après l'expulsion de Dedic.",
+   "article": "pl-newcastle-sunderland",
+   "src": "TNT Sports",
+   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-sunderland_mtc21883060/live-commentary.shtml"
+  },
+  {
    "t": "2026-12-06T14:31Z",
    "cat": "Sport",
    "texte": "F1 : Max Verstappen remporte le GP d'Abou Dhabi 1,672 s devant Oscar Piastri, doublé dans l'avant-dernier tour ; Kimi Antonelli, champion du monde, 3e, Isack Hadjar 8e.",
    "article": "f1-abu-dhabi-course",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+  },
+  {
+   "t": "2026-12-06T13:25Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : à 13 h 25 GMT, l'IEC n'avait toujours pas proclamé de vainqueur ; Adama Barrow reste en tête des résultats partiels, devant Ousainou Darboe et Talib Ahmed Bensouda.",
+   "article": "gambie",
+   "src": "The Rio Times",
+   "url": "https://www.riotimesonline.com/gambia-awaits-results-after-peaceful-vote-barrow-third-term/"
   },
   {
    "t": "2026-12-06T10:00Z",
@@ -1376,20 +1403,12 @@
    "article": "gambie",
    "src": "France 24",
    "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
-  },
-  {
-   "t": "2026-12-05T16:20Z",
-   "cat": "Sport",
-   "texte": "Bundesliga : Leverkusen bat Gladbach 3-1, Union Berlin 1-2 Hambourg, Francfort 2-1 Werder Brême (résultats Sky Sports).",
-   "article": "bundesliga-j13",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football-scores-fixtures"
   }
  ],
- "heure": "2026-12-06T16:00Z",
+ "heure": "2026-12-06T17:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 15 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 16 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1434,7 +1453,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 15 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 16 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1443,14 +1462,15 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : Barrow repasse sous les 50 % (49,8 %) après 34 circonscriptions sur 53, Gibba troisième",
+    "titre": "Gambie : Barrow en tête dans 25 des 45 circonscriptions dépouillées, la proclamation attendue dimanche soir",
     "chapo": "Selon des résultats provisoires couvrant 34 des 53 circonscriptions, le président sortant Adama Barrow totalise 164 794 voix (49,8 %), contre 92 204 (27,9 %) à Ousainou Darboe, rapporte Dakaractu. L'indépendant Almameh Gibba passe troisième. La commission électorale (IEC) n'a pas encore proclamé de vainqueur.",
     "texte": [
      "Après 34 des 53 circonscriptions, Adama Barrow (NPP) recueille 164 794 voix, soit 49,8 % des suffrages valides : il repasse sous la barre des 50 % qu'il dépassait au décompte précédent (54,4 % après 26 circonscriptions). Ousainou Darboe (UDP, coalition Gambia First) compte 92 204 voix (27,9 %) et le candidat indépendant Almameh Gibba 35 573 voix (10,7 %), devant Talib Ahmed Bensouda, selon Dakaractu.",
      "Adama Barrow s'impose notamment à Basse (12 256 voix contre 2 258 à Darboe) et à Wulli East (70,5 %). Ousainou Darboe arrive en tête à Brikama South (13 651 voix, 41,8 %) et à Kombo East, tandis qu'Almameh Gibba remporte plusieurs circonscriptions du Foni, dont Foni Kansala avec 76,2 %, selon Seneweb et Afreeque.",
+     "Selon une compilation de l'agence APA à partir des résultats publiés par l'IEC, Adama Barrow arrive en tête dans 25 des 45 circonscriptions dépouillées. Les décomptes provisoires publiés par différents médias divergent toutefois sur les pourcentages nationaux, et l'IEC n'a encore publié aucun total national.",
      "Le scrutin à un seul tour, remporté à la majorité relative, s'est déroulé samedi dans le calme. Plus de 1,14 million d'électeurs étaient appelés aux urnes ; Adama Barrow, au pouvoir depuis 2016, brigue un troisième mandat. La loi réserve l'annonce des résultats au président de l'IEC, Joseph Colley ; le résultat final est attendu dimanche soir selon Reuters."
     ],
-    "src": "Dakaractu / Seneweb / Afreeque / IEC / Reuters",
+    "src": "APA / Dakaractu / Seneweb / IEC / Reuters",
     "url": "https://www.dakaractu.com/Presidentielle-gambienne-Adama-Barrow-repasse-sous-les-50-498-apres-34-circonscriptions-sur-53-Almameh-Gibba-s_a278905.html",
     "photo": "Banjul Arch 22",
     "date": "2026-12-06T11:00Z",
@@ -1465,14 +1485,14 @@
     "lon": 54.6,
     "img": "formule1",
     "photo": "Yas Marina Circuit",
-    "titre": "F1 : Verstappen remporte la finale d'Abou Dhabi selon Sky Sports, Hadjar privé d'une première victoire",
-    "chapo": "Parti quatrième, Max Verstappen s'est imposé devant Oscar Piastri et Kimi Antonelli lors du dernier Grand Prix de la saison, selon le direct de Sky Sports. Le poleman Isack Hadjar n'a pas décroché sa première victoire.",
+    "titre": "F1 : Verstappen s'impose à Abou Dhabi en dépassant Piastri dans l'avant-dernier tour, Antonelli 3e",
+    "chapo": "Max Verstappen a remporté dimanche le dernier Grand Prix de la saison 2026, 1,672 s devant Oscar Piastri, Kimi Antonelli, déjà sacré champion du monde, complétant le podium, selon Sky Sports et Grandprix.com. Le poleman Isack Hadjar a terminé 8e.",
     "texte": [
-     "Le direct de Sky Sports indique à 14 h 31 UTC ce dimanche que Max Verstappen a « achevé sa remontée » pour battre Oscar Piastri au Grand Prix d'Abou Dhabi, dernière manche de la saison 2026, Kimi Antonelli, champion du monde, complétant le podium. Une autre source en ligne donne un classement différent : le résultat officiel reste à confirmer.",
-     "Isack Hadjar (Red Bull) partait de la pole position, signée samedi en 1 min 23 s 956, devant Antonelli et George Russell. Au championnat des constructeurs, McLaren et Red Bull abordaient la finale à égalité (456 points) pour la troisième place ; selon Sky Sports, McLaren était en position de la conserver, Lando Norris tenant Russell à distance pour la quatrième place."
+     "Max Verstappen a doublé Oscar Piastri au virage 9 dans l'avant-dernier tour pour s'imposer avec 1,672 seconde d'avance à Yas Marina. C'est sa cinquième victoire de la saison 2026 et la 76e de sa carrière. Kimi Antonelli, champion du monde, signe son 18e podium de l'année.",
+     "Isack Hadjar (Red Bull), parti en pole position, a fini huitième, selon le classement de la course. Au championnat des constructeurs, McLaren conserve la troisième place pour un point sur la piste, un résultat qui reste soumis à une enquête des commissaires, selon RaceFans."
     ],
-    "src": "Sky Sports",
-    "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
+    "src": "Sky Sports / Grandprix.com / RaceFans / Motorsport Week",
+    "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
    },
    {
     "id": "gaza-chef-branche-armee-hamas",
@@ -1623,6 +1643,98 @@
     ],
     "src": "Tchadinfos",
     "url": "https://tchadinfos.com/2026/12/06/la-reconciliation-par-la-justice-et-le-dialogue-non-par-la-vengeance-brahim-issa-galmai-delegue-general-du-gouvernement-aupres-de-la-province-du-wadi-fira/"
+   },
+   {
+    "id": "tchad-mps-udb-gabon",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "Libreville, Gabon",
+    "lat": 0.39,
+    "lon": 9.45,
+    "img": "diplomatie",
+    "photo": "Libreville Gabon",
+    "titre": "Le MPS signe à Libreville un accord de partenariat avec l'UDB du président gabonais Oligui Nguema",
+    "chapo": "Le Mouvement patriotique du salut (MPS), parti au pouvoir au Tchad, a signé à Libreville un accord de partenariat politique avec l'Union démocratique des bâtisseurs (UDB) du président gabonais Brice Clotaire Oligui Nguema, rapporte Tchadinfos.",
+    "texte": [
+     "L'accord scelle un rapprochement entre les formations au pouvoir à N'Djamena et à Libreville, selon Tchadinfos.",
+     "Les modalités de mise en œuvre du partenariat et les domaines précis de coopération entre les deux partis n'ont pas été détaillés."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/06/le-mps-et-ludb-du-president-gabonais-oligui-nguema-signent-un-accord-de-partenariat-politique/"
+   },
+   {
+    "id": "tchad-hadjer-lamis-equipements",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "Massakory, Tchad",
+    "lat": 13.0,
+    "lon": 15.73,
+    "img": "sante",
+    "photo": "Massakory Chad",
+    "titre": "Santé : le Hadjer-Lamis réceptionne un important lot d'équipements médicaux",
+    "chapo": "Une cérémonie organisée à Massakory a marqué la remise d'un lot d'équipements médicaux destinés aux hôpitaux et centres de santé de la province du Hadjer-Lamis, selon Tchadinfos.",
+    "texte": [
+     "Le matériel doit équiper les hôpitaux et les centres de santé de la province, a rapporté Tchadinfos dimanche ; l'information a été reprise par Afreeque."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/06/sante-la-province-du-hadjer-lamis-receptionne-un-important-lot-dequipements-medicaux/"
+   },
+   {
+    "id": "tchad-radalgala-secheresse",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "Wadi Fira, Tchad",
+    "lat": 14.9,
+    "lon": 21.2,
+    "img": "secheresse",
+    "photo": "Wadi Fira Chad",
+    "titre": "Wadi Fira : à Radalgala, hommes et animaux contraints de partager les dernières mares",
+    "chapo": "Dans la province du Wadi Fira, les puits se tarissent et les forages sont rares ou hors d'usage : à Radalgala, les habitants partagent les dernières mares avec le bétail, rapporte Tchadinfos.",
+    "texte": [
+     "Le reportage de Tchadinfos décrit un village confronté à la sécheresse, où l'accès à l'eau potable est devenu une préoccupation quotidienne, faute de forages en état de fonctionner.",
+     "L'eau figure parmi les priorités citées par le délégué général du gouvernement auprès de la province, Brahim Issa Galmaï, dans un entretien publié le même jour."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/06/wadi-fira-a-radalgala-hommes-et-animaux-contraints-de-partager-les-dernieres-mares/"
+   },
+   {
+    "id": "tchad-doba-scolarisation-filles",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "Doba, Tchad",
+    "lat": 8.65,
+    "lon": 16.85,
+    "img": "memoire",
+    "photo": "Doba Chad",
+    "titre": "Doba : une campagne pour renforcer la scolarisation des filles et la protection des mineurs",
+    "chapo": "Une campagne menée à Doba, dans le cadre du projet SAFE, vise à renforcer la scolarisation des filles et la protection des mineurs, avec l'appui technique et financier du consortium ACRA/PILC, selon Tchadinfos.",
+    "texte": [
+     "La campagne s'inscrit dans le projet SAFE, soutenu par le consortium ACRA/PILC, rapporte Tchadinfos."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/06/doba-une-campagne-pour-renforcer-la-scolarisation-des-filles-et-la-protection-des-mineurs/"
+   },
+   {
+    "id": "tchad-cathedrale-fete-patronale",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-06T00:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "ville-nuit",
+    "photo": "Cathedral of Our Lady of Peace N'Djamena",
+    "titre": "N'Djamena : la cathédrale Notre-Dame de la Paix célèbre sa fête patronale",
+    "chapo": "La cathédrale Notre-Dame de la Paix de N'Djamena a célébré sa fête patronale, dédiée à l'Immaculée Conception, lors d'une messe présidée par Mgr Jean Miguina, nouvel évêque de Sarh, selon Tchadinfos.",
+    "texte": [
+     "La célébration intervient alors que l'assemblée plénière de la Conférence épiscopale du Tchad se tient à N'Djamena du 30 novembre au 12 décembre, selon Alwihda Info."
+    ],
+    "src": "Tchadinfos / Alwihda Info",
+    "url": "https://tchadinfos.com/2026/12/06/religion-la-cathedrale-notre-dame-de-la-paix-de-ndjamena-celebre-sa-fete-patronale-2/"
    },
    {
     "id": "liga-barca-celta",
@@ -1846,24 +1958,6 @@
     ],
     "src": "Alwihda Info",
     "url": "https://www.alwihdainfo.com/tchad-notre-avenir-jeune-alerte-sur-la-precarite-des-infrastructures-dans-lest/"
-   },
-   {
-    "id": "tchad-salamat-attaque",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Am Timan, Salamat, Tchad",
-    "lat": 10.98,
-    "lon": 20.28,
-    "img": "route",
-    "photo": "Salamat Chad cattle",
-    "titre": "Salamat : un commerçant de bétail repousse ses agresseurs",
-    "chapo": "Visé par une tentative de vol à main armée, le commerçant, frappé et pris pour cible par des tirs, s'est défendu à la machette et a blessé l'un des assaillants.",
-    "texte": [
-     "Une attaque à main armée contre un commerçant de bétail a été signalée dans la province du Salamat, rapporte Tchadinfos. La victime a été frappée et visée par des tirs, mais elle a riposté avec une machette et blessé l'un des agresseurs, qui a abandonné son arme en prenant la fuite."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/05/salamat-une-attaque-contre-un-commercant-de-betail-tourne-mal-pour-les-assaillants/"
    },
    {
     "id": "tchad-moundou-15km",
@@ -2110,7 +2204,7 @@
     "id": "f1-abu-v",
     "article": "f1-abu-dhabi-course",
     "cat": "Sport",
-    "titre": "F1 : la finale d'Abou Dhabi",
+    "titre": "F1 : Verstappen gagne la finale d'Abou Dhabi",
     "plans": [
      {
       "img": "formule1",
@@ -2123,15 +2217,15 @@
       "img": "formule1",
       "key": "v21b",
       "photo": "Max Verstappen",
-      "legende": "Verstappen vainqueur selon Sky Sports",
-      "texte": "Selon le direct de Sky Sports, Max Verstappen, parti quatrième, a remonté le peloton pour s'imposer devant Oscar Piastri, Antonelli complétant le podium. Le résultat officiel reste à confirmer."
+      "legende": "Verstappen vainqueur devant Piastri",
+      "texte": "Max Verstappen a doublé Oscar Piastri dans l'avant-dernier tour et s'impose avec 1,672 seconde d'avance. C'est sa cinquième victoire de la saison. Le champion Kimi Antonelli complète le podium, Hadjar termine huitième."
      },
      {
       "img": "formule1",
       "key": "v21c",
       "photo": "McLaren Formula One car",
-      "legende": "McLaren et Red Bull pour la 3e place",
-      "texte": "McLaren et Red Bull abordaient la course à égalité pour la troisième place des constructeurs ; selon Sky Sports, McLaren était en position de la conserver. Un reportage DTV Infos."
+      "legende": "McLaren 3e des constructeurs",
+      "texte": "McLaren conserve la troisième place du championnat des constructeurs pour un point sur la piste, un résultat soumis à une enquête des commissaires. Un reportage DTV Infos."
      }
     ]
    }
@@ -2360,7 +2454,7 @@
     },
     {
      "titre": "Formule 1, pilotes",
-     "note": "Avant la course d'Abou Dhabi (6 déc.) ; Verstappen vainqueur de la course selon le direct de Sky Sports, classement final à confirmer.",
+     "note": "Points avant la course d'Abou Dhabi (6 déc.), remportée par Verstappen ; Antonelli, 3e de la course, est champion du monde. Classement final à confirmer.",
      "src": "ESPN",
      "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
      "cols": [
@@ -2549,6 +2643,11 @@
    ],
    "agenda": [
     {
+     "date": "Dim. 6 déc., 16 h 30 UTC",
+     "comp": "Premier League",
+     "affiche": "Tottenham – Arsenal"
+    },
+    {
      "date": "Lun. 7 déc.",
      "comp": "Coupe du monde U17, quarts de finale",
      "affiche": "Mali – Sénégal",
@@ -2577,10 +2676,10 @@
    {
     "t": "2026-12-06T14:31Z",
     "cat": "Sport",
-    "texte": "F1, GP d'Abou Dhabi : selon le direct de Sky Sports, Max Verstappen remporte la dernière course de la saison devant Oscar Piastri et Kimi Antonelli. Résultat officiel à confirmer.",
+    "texte": "F1 : Max Verstappen remporte le GP d'Abou Dhabi 1,672 s devant Oscar Piastri, doublé dans l'avant-dernier tour ; Kimi Antonelli, champion du monde, 3e, Isack Hadjar 8e.",
     "article": "f1-abu-dhabi-course",
     "src": "Sky Sports",
-    "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
+    "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
    },
    {
     "t": "2026-12-06T10:00Z",

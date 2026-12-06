@@ -8,6 +8,15 @@
 "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
 },
+"pl-newcastle-sunderland": {
+"f": "photos/pl-newcastle-sunderland.jpg",
+"q": "St James' Park Newcastle",
+"titre": "File:Newcastle st-james-park stadium.jpg",
+"auteur": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg"
+},
 "f1-abu-dhabi-course": {
 "f": "photos/f1-abu-dhabi-course.jpg",
 "q": "Yas Marina Circuit",
@@ -52,6 +61,15 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg"
+},
+"rdc-uvira-gci": {
+"f": "photos/rdc-uvira-gci.jpg",
+"q": "Uvira Lake Tanganyika",
+"titre": "File:Shores of lake Tanganyika - Uvira (21062605105).jpg",
+"auteur": "MONUSCO Photos, Abel Kavanagh",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shores_of_lake_Tanganyika_-_Uvira_(21062605105).jpg"
 },
 "sommet-usa-afrique-maurice": {
 "f": "photos/sommet-usa-afrique-maurice.jpg",
@@ -161,15 +179,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
 },
-"bundesliga-j13": {
-"f": "photos/bundesliga-j13.jpg",
-"q": "BayArena Leverkusen",
-"titre": "File:Bayarena Leverkusen 2020.jpg",
-"auteur": "Arne Müseler",
-"licence": "CC BY-SA 3.0 de",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
-},
 "tchad-oapi-boukar-michel": {
 "f": "photos/tchad-oapi-boukar-michel.jpg",
 "q": "Abidjan Plateau Ivory Coast",
@@ -214,15 +223,6 @@
 "licence": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Communaut%C3%A9_Wikimedia_Tchad.jpg"
-},
-"tchad-moyen-chari-femmes": {
-"f": "photos/tchad-moyen-chari-femmes.jpg",
-"q": "Sarh Chad",
-"titre": "File:Chad volunteers 02.jpg",
-"auteur": "Khoudar ahamat mahamat",
-"licence": "CC0",
-"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"page": "https://commons.wikimedia.org/wiki/File:Chad_volunteers_02.jpg"
 },
 "tchad-maison-presse-premiere-pierre": {
 "f": "photos/tchad-maison-presse-premiere-pierre.jpg",
@@ -449,13 +449,22 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Vic_Elford_McLaren_M7B_Germany_1969.jpg"
 },
-"tchad-salamat-attaque": {
-"f": "photos/tchad-salamat-attaque.jpg",
-"q": "Salamat Chad cattle",
-"titre": "File:Village sur la route d'AM-TIMAN01-Tchad.jpg",
-"auteur": "Chrisrosenk",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Village_sur_la_route_d%27AM-TIMAN01-Tchad.jpg"
+"bundesliga-j13": {
+"f": "photos/bundesliga-j13.jpg",
+"q": "BayArena Leverkusen",
+"titre": "File:Bayarena Leverkusen 2020.jpg",
+"auteur": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Bayarena_Leverkusen_2020.jpg"
+},
+"tchad-moyen-chari-femmes": {
+"f": "photos/tchad-moyen-chari-femmes.jpg",
+"q": "Sarh Chad",
+"titre": "File:Chad volunteers 02.jpg",
+"auteur": "Khoudar ahamat mahamat",
+"licence": "CC0",
+"licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Chad_volunteers_02.jpg"
 }
 }
