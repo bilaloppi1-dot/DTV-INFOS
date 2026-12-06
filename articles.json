@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 5 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 6 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -58,10 +58,10 @@
    "chapo": "Selon des décomptes provisoires relevés dans 36 des 53 circonscriptions, l'opposant Ousainou Darboe (UDP) devançait samedi soir le président sortant Adama Barrow (NPP), qui a remporté les trois circonscriptions de Banjul. Seule la commission électorale (IEC) fait foi ; ses résultats sont attendus ce dimanche.",
    "texte": [
     "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
-    "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East.",
+    "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East. Dans les trois circonscriptions de Banjul, Adama Barrow totalise 6 644 voix sur 17 222 suffrages valables (38,6 %), selon Afreeque ; Ousainou Darboe y devance Talib Ahmed Bensouda de 63 voix pour la deuxième place, rapporte Dakaractu.",
     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
    ],
-   "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio",
+   "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio / Afreeque / Dakaractu",
    "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
    "photo": "Banjul Arch 22",
    "date": "2026-12-05T22:18Z",
@@ -250,41 +250,6 @@
    ],
    "src": "Afrique-sur7 / Radio Okapi",
    "url": "https://www.afrique-sur7.fr/category/rdc"
-  },
-  {
-   "id": "pakistan-balouchistan",
-   "cat": "Monde",
-   "date": "2026-12-05T06:00Z",
-   "lieu": "Balouchistan, Pakistan",
-   "lat": 28.5,
-   "lon": 65.5,
-   "img": "helico",
-   "photo": "Balochistan Pakistan",
-   "titre": "Pakistan : attaque meurtrière contre un camp minier au Balouchistan, des otages retenus",
-   "chapo": "Des hommes armés ont attaqué un camp minier au Balouchistan, tuant quatre civils et un membre des forces de sécurité ; selon NPR, environ deux douzaines de personnes, dont des étrangers, restent retenues en otages.",
-   "texte": [
-    "Selon Reuters, cité par l'agence Anadolu, le site visé est une mine exploitée par le géant minier canadien Barrick. L'attaque a fait cinq morts : quatre civils et un membre des forces de sécurité.",
-    "Environ deux douzaines de personnes, dont des ressortissants étrangers, étaient toujours retenues en otages, selon NPR."
-   ],
-   "src": "Anadolu / Reuters / NPR",
-   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-  },
-  {
-   "id": "russie-sarov",
-   "cat": "Monde",
-   "date": "2026-12-05T06:00Z",
-   "lieu": "Sarov, Russie",
-   "lat": 54.93,
-   "lon": 43.32,
-   "img": "memoire",
-   "photo": "Sarov Russia",
-   "titre": "Russie : cinq morts dans une explosion dans un centre de recherche nucléaire à Sarov",
-   "chapo": "Une explosion a tué cinq personnes dans un centre de recherche nucléaire de Sarov, ville fermée de Russie, selon les dépêches de ce samedi matin.",
-   "texte": [
-    "Cinq personnes ont été tuées dans une explosion survenue dans un centre de recherche nucléaire à Sarov, rapporte l'agence Anadolu dans son point du matin. Les causes de l'explosion n'ont pas été précisées dans nos sources."
-   ],
-   "src": "Anadolu",
-   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
   },
   {
    "id": "tchad-oapi-boukar-michel",
@@ -1241,28 +1206,12 @@
    "article": "gambie",
    "src": "Yahoo News / Reuters",
    "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html"
-  },
-  {
-   "t": "2026-12-05T06:00Z",
-   "cat": "Monde",
-   "texte": "Pakistan : attaque contre un camp minier exploité par Barrick au Balouchistan, 5 morts ; environ deux douzaines d'otages, selon NPR.",
-   "article": "pakistan-balouchistan",
-   "src": "Anadolu",
-   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-  },
-  {
-   "t": "2026-12-05T06:00Z",
-   "cat": "Monde",
-   "texte": "Russie : cinq morts dans une explosion dans un centre de recherche nucléaire à Sarov.",
-   "article": "russie-sarov",
-   "src": "Anadolu",
-   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
   }
  ],
- "heure": "2026-12-06T05:00Z",
+ "heure": "2026-12-06T06:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 4 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 5 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1320,7 +1269,7 @@
     "chapo": "Selon des décomptes provisoires relevés dans 36 des 53 circonscriptions, l'opposant Ousainou Darboe (UDP) devançait samedi soir le président sortant Adama Barrow (NPP), qui a remporté les trois circonscriptions de Banjul. Seule la commission électorale (IEC) fait foi ; ses résultats sont attendus ce dimanche.",
     "texte": [
      "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
-     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC.",
+     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East.",
      "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
     ],
     "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio",

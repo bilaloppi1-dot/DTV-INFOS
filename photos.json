@@ -98,24 +98,6 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Nation_Brussels.jpg"
 },
-"pakistan-balouchistan": {
-"f": "photos/pakistan-balouchistan.jpg",
-"q": "Balochistan Pakistan",
-"titre": "File:Sunset - Balochistan (Pakistan).jpg",
-"auteur": "Umer Ghazanfar Malik (UGM). PE, FCIArb",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sunset_-_Balochistan_(Pakistan).jpg"
-},
-"russie-sarov": {
-"f": "photos/russie-sarov.jpg",
-"q": "Sarov Russia",
-"titre": "File:Shopping mall in Sarov, Russia.jpg",
-"auteur": "Merkushev Vladimir",
-"licence": "CC BY 3.0",
-"licUrl": "https://creativecommons.org/licenses/by/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Shopping_mall_in_Sarov,_Russia.jpg"
-},
 "tchad-oapi-boukar-michel": {
 "f": "photos/tchad-oapi-boukar-michel.jpg",
 "q": "Abidjan Plateau Ivory Coast",
@@ -349,5 +331,23 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
+},
+"russie-sarov": {
+"f": "photos/russie-sarov.jpg",
+"q": "Sarov Russia",
+"titre": "File:Shopping mall in Sarov, Russia.jpg",
+"auteur": "Merkushev Vladimir",
+"licence": "CC BY 3.0",
+"licUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shopping_mall_in_Sarov,_Russia.jpg"
+},
+"pakistan-balouchistan": {
+"f": "photos/pakistan-balouchistan.jpg",
+"q": "Balochistan Pakistan",
+"titre": "File:Sunset - Balochistan (Pakistan).jpg",
+"auteur": "Umer Ghazanfar Malik (UGM). PE, FCIArb",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sunset_-_Balochistan_(Pakistan).jpg"
 }
 }
