@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 15 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 16 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 15 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 16 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -54,14 +54,15 @@
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : Barrow repasse sous les 50 % (49,8 %) après 34 circonscriptions sur 53, Gibba troisième",
+   "titre": "Gambie : Barrow en tête dans 25 des 45 circonscriptions dépouillées, la proclamation attendue dimanche soir",
    "chapo": "Selon des résultats provisoires couvrant 34 des 53 circonscriptions, le président sortant Adama Barrow totalise 164 794 voix (49,8 %), contre 92 204 (27,9 %) à Ousainou Darboe, rapporte Dakaractu. L'indépendant Almameh Gibba passe troisième. La commission électorale (IEC) n'a pas encore proclamé de vainqueur.",
    "texte": [
     "Après 34 des 53 circonscriptions, Adama Barrow (NPP) recueille 164 794 voix, soit 49,8 % des suffrages valides : il repasse sous la barre des 50 % qu'il dépassait au décompte précédent (54,4 % après 26 circonscriptions). Ousainou Darboe (UDP, coalition Gambia First) compte 92 204 voix (27,9 %) et le candidat indépendant Almameh Gibba 35 573 voix (10,7 %), devant Talib Ahmed Bensouda, selon Dakaractu.",
     "Adama Barrow s'impose notamment à Basse (12 256 voix contre 2 258 à Darboe) et à Wulli East (70,5 %). Ousainou Darboe arrive en tête à Brikama South (13 651 voix, 41,8 %) et à Kombo East, tandis qu'Almameh Gibba remporte plusieurs circonscriptions du Foni, dont Foni Kansala avec 76,2 %, selon Seneweb et Afreeque.",
+    "Selon une compilation de l'agence APA à partir des résultats publiés par l'IEC, Adama Barrow arrive en tête dans 25 des 45 circonscriptions dépouillées. Les décomptes provisoires publiés par différents médias divergent toutefois sur les pourcentages nationaux, et l'IEC n'a encore publié aucun total national.",
     "Le scrutin à un seul tour, remporté à la majorité relative, s'est déroulé samedi dans le calme. Plus de 1,14 million d'électeurs étaient appelés aux urnes ; Adama Barrow, au pouvoir depuis 2016, brigue un troisième mandat. La loi réserve l'annonce des résultats au président de l'IEC, Joseph Colley ; le résultat final est attendu dimanche soir selon Reuters."
    ],
-   "src": "Dakaractu / Seneweb / Afreeque / IEC / Reuters",
+   "src": "APA / Dakaractu / Seneweb / IEC / Reuters",
    "url": "https://www.dakaractu.com/Presidentielle-gambienne-Adama-Barrow-repasse-sous-les-50-498-apres-34-circonscriptions-sur-53-Almameh-Gibba-s_a278905.html",
    "photo": "Banjul Arch 22",
    "date": "2026-12-06T11:00Z",
@@ -76,14 +77,14 @@
    "lon": 54.6,
    "img": "formule1",
    "photo": "Yas Marina Circuit",
-   "titre": "F1 : Verstappen remporte la finale d'Abou Dhabi selon Sky Sports, Hadjar privé d'une première victoire",
-   "chapo": "Parti quatrième, Max Verstappen s'est imposé devant Oscar Piastri et Kimi Antonelli lors du dernier Grand Prix de la saison, selon le direct de Sky Sports. Le poleman Isack Hadjar n'a pas décroché sa première victoire.",
+   "titre": "F1 : Verstappen s'impose à Abou Dhabi en dépassant Piastri dans l'avant-dernier tour, Antonelli 3e",
+   "chapo": "Max Verstappen a remporté dimanche le dernier Grand Prix de la saison 2026, 1,672 s devant Oscar Piastri, Kimi Antonelli, déjà sacré champion du monde, complétant le podium, selon Sky Sports et Grandprix.com. Le poleman Isack Hadjar a terminé 8e.",
    "texte": [
-    "Le direct de Sky Sports indique à 14 h 31 UTC ce dimanche que Max Verstappen a « achevé sa remontée » pour battre Oscar Piastri au Grand Prix d'Abou Dhabi, dernière manche de la saison 2026, Kimi Antonelli, champion du monde, complétant le podium. Une autre source en ligne donne un classement différent : le résultat officiel reste à confirmer.",
-    "Isack Hadjar (Red Bull) partait de la pole position, signée samedi en 1 min 23 s 956, devant Antonelli et George Russell. Au championnat des constructeurs, McLaren et Red Bull abordaient la finale à égalité (456 points) pour la troisième place ; selon Sky Sports, McLaren était en position de la conserver, Lando Norris tenant Russell à distance pour la quatrième place."
+    "Max Verstappen a doublé Oscar Piastri au virage 9 dans l'avant-dernier tour pour s'imposer avec 1,672 seconde d'avance à Yas Marina. C'est sa cinquième victoire de la saison 2026 et la 76e de sa carrière. Kimi Antonelli, champion du monde, signe son 18e podium de l'année.",
+    "Isack Hadjar (Red Bull), parti en pole position, a fini huitième, selon le classement de la course. Au championnat des constructeurs, McLaren conserve la troisième place pour un point sur la piste, un résultat qui reste soumis à une enquête des commissaires, selon RaceFans."
    ],
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
+   "src": "Sky Sports / Grandprix.com / RaceFans / Motorsport Week",
+   "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
   },
   {
    "id": "gaza-chef-branche-armee-hamas",
@@ -234,6 +235,98 @@
    ],
    "src": "Tchadinfos",
    "url": "https://tchadinfos.com/2026/12/06/la-reconciliation-par-la-justice-et-le-dialogue-non-par-la-vengeance-brahim-issa-galmai-delegue-general-du-gouvernement-aupres-de-la-province-du-wadi-fira/"
+  },
+  {
+   "id": "tchad-mps-udb-gabon",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "Libreville, Gabon",
+   "lat": 0.39,
+   "lon": 9.45,
+   "img": "diplomatie",
+   "photo": "Libreville Gabon",
+   "titre": "Le MPS signe à Libreville un accord de partenariat avec l'UDB du président gabonais Oligui Nguema",
+   "chapo": "Le Mouvement patriotique du salut (MPS), parti au pouvoir au Tchad, a signé à Libreville un accord de partenariat politique avec l'Union démocratique des bâtisseurs (UDB) du président gabonais Brice Clotaire Oligui Nguema, rapporte Tchadinfos.",
+   "texte": [
+    "L'accord scelle un rapprochement entre les formations au pouvoir à N'Djamena et à Libreville, selon Tchadinfos.",
+    "Les modalités de mise en œuvre du partenariat et les domaines précis de coopération entre les deux partis n'ont pas été détaillés."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/06/le-mps-et-ludb-du-president-gabonais-oligui-nguema-signent-un-accord-de-partenariat-politique/"
+  },
+  {
+   "id": "tchad-hadjer-lamis-equipements",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "Massakory, Tchad",
+   "lat": 13.0,
+   "lon": 15.73,
+   "img": "sante",
+   "photo": "Massakory Chad",
+   "titre": "Santé : le Hadjer-Lamis réceptionne un important lot d'équipements médicaux",
+   "chapo": "Une cérémonie organisée à Massakory a marqué la remise d'un lot d'équipements médicaux destinés aux hôpitaux et centres de santé de la province du Hadjer-Lamis, selon Tchadinfos.",
+   "texte": [
+    "Le matériel doit équiper les hôpitaux et les centres de santé de la province, a rapporté Tchadinfos dimanche ; l'information a été reprise par Afreeque."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/06/sante-la-province-du-hadjer-lamis-receptionne-un-important-lot-dequipements-medicaux/"
+  },
+  {
+   "id": "tchad-radalgala-secheresse",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "Wadi Fira, Tchad",
+   "lat": 14.9,
+   "lon": 21.2,
+   "img": "secheresse",
+   "photo": "Wadi Fira Chad",
+   "titre": "Wadi Fira : à Radalgala, hommes et animaux contraints de partager les dernières mares",
+   "chapo": "Dans la province du Wadi Fira, les puits se tarissent et les forages sont rares ou hors d'usage : à Radalgala, les habitants partagent les dernières mares avec le bétail, rapporte Tchadinfos.",
+   "texte": [
+    "Le reportage de Tchadinfos décrit un village confronté à la sécheresse, où l'accès à l'eau potable est devenu une préoccupation quotidienne, faute de forages en état de fonctionner.",
+    "L'eau figure parmi les priorités citées par le délégué général du gouvernement auprès de la province, Brahim Issa Galmaï, dans un entretien publié le même jour."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/06/wadi-fira-a-radalgala-hommes-et-animaux-contraints-de-partager-les-dernieres-mares/"
+  },
+  {
+   "id": "tchad-doba-scolarisation-filles",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "Doba, Tchad",
+   "lat": 8.65,
+   "lon": 16.85,
+   "img": "memoire",
+   "photo": "Doba Chad",
+   "titre": "Doba : une campagne pour renforcer la scolarisation des filles et la protection des mineurs",
+   "chapo": "Une campagne menée à Doba, dans le cadre du projet SAFE, vise à renforcer la scolarisation des filles et la protection des mineurs, avec l'appui technique et financier du consortium ACRA/PILC, selon Tchadinfos.",
+   "texte": [
+    "La campagne s'inscrit dans le projet SAFE, soutenu par le consortium ACRA/PILC, rapporte Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/06/doba-une-campagne-pour-renforcer-la-scolarisation-des-filles-et-la-protection-des-mineurs/"
+  },
+  {
+   "id": "tchad-cathedrale-fete-patronale",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "ville-nuit",
+   "photo": "Cathedral of Our Lady of Peace N'Djamena",
+   "titre": "N'Djamena : la cathédrale Notre-Dame de la Paix célèbre sa fête patronale",
+   "chapo": "La cathédrale Notre-Dame de la Paix de N'Djamena a célébré sa fête patronale, dédiée à l'Immaculée Conception, lors d'une messe présidée par Mgr Jean Miguina, nouvel évêque de Sarh, selon Tchadinfos.",
+   "texte": [
+    "La célébration intervient alors que l'assemblée plénière de la Conférence épiscopale du Tchad se tient à N'Djamena du 30 novembre au 12 décembre, selon Alwihda Info."
+   ],
+   "src": "Tchadinfos / Alwihda Info",
+   "url": "https://tchadinfos.com/2026/12/06/religion-la-cathedrale-notre-dame-de-la-paix-de-ndjamena-celebre-sa-fete-patronale-2/"
   },
   {
    "id": "liga-barca-celta",
@@ -457,24 +550,6 @@
    ],
    "src": "Alwihda Info",
    "url": "https://www.alwihdainfo.com/tchad-notre-avenir-jeune-alerte-sur-la-precarite-des-infrastructures-dans-lest/"
-  },
-  {
-   "id": "tchad-salamat-attaque",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-05T00:00Z",
-   "lieu": "Am Timan, Salamat, Tchad",
-   "lat": 10.98,
-   "lon": 20.28,
-   "img": "route",
-   "photo": "Salamat Chad cattle",
-   "titre": "Salamat : un commerçant de bétail repousse ses agresseurs",
-   "chapo": "Visé par une tentative de vol à main armée, le commerçant, frappé et pris pour cible par des tirs, s'est défendu à la machette et a blessé l'un des assaillants.",
-   "texte": [
-    "Une attaque à main armée contre un commerçant de bétail a été signalée dans la province du Salamat, rapporte Tchadinfos. La victime a été frappée et visée par des tirs, mais elle a riposté avec une machette et blessé l'un des agresseurs, qui a abandonné son arme en prenant la fuite."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/05/salamat-une-attaque-contre-un-commercant-de-betail-tourne-mal-pour-les-assaillants/"
   },
   {
    "id": "tchad-moundou-15km",
@@ -721,7 +796,7 @@
    "id": "f1-abu-v",
    "article": "f1-abu-dhabi-course",
    "cat": "Sport",
-   "titre": "F1 : la finale d'Abou Dhabi",
+   "titre": "F1 : Verstappen gagne la finale d'Abou Dhabi",
    "plans": [
     {
      "img": "formule1",
@@ -734,15 +809,15 @@
      "img": "formule1",
      "key": "v21b",
      "photo": "Max Verstappen",
-     "legende": "Verstappen vainqueur selon Sky Sports",
-     "texte": "Selon le direct de Sky Sports, Max Verstappen, parti quatrième, a remonté le peloton pour s'imposer devant Oscar Piastri, Antonelli complétant le podium. Le résultat officiel reste à confirmer."
+     "legende": "Verstappen vainqueur devant Piastri",
+     "texte": "Max Verstappen a doublé Oscar Piastri dans l'avant-dernier tour et s'impose avec 1,672 seconde d'avance. C'est sa cinquième victoire de la saison. Le champion Kimi Antonelli complète le podium, Hadjar termine huitième."
     },
     {
      "img": "formule1",
      "key": "v21c",
      "photo": "McLaren Formula One car",
-     "legende": "McLaren et Red Bull pour la 3e place",
-     "texte": "McLaren et Red Bull abordaient la course à égalité pour la troisième place des constructeurs ; selon Sky Sports, McLaren était en position de la conserver. Un reportage DTV Infos."
+     "legende": "McLaren 3e des constructeurs",
+     "texte": "McLaren conserve la troisième place du championnat des constructeurs pour un point sur la piste, un résultat soumis à une enquête des commissaires. Un reportage DTV Infos."
     }
    ]
   }
@@ -971,7 +1046,7 @@
    },
    {
     "titre": "Formule 1, pilotes",
-    "note": "Avant la course d'Abou Dhabi (6 déc.) ; Verstappen vainqueur de la course selon le direct de Sky Sports, classement final à confirmer.",
+    "note": "Points avant la course d'Abou Dhabi (6 déc.), remportée par Verstappen ; Antonelli, 3e de la course, est champion du monde. Classement final à confirmer.",
     "src": "ESPN",
     "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
     "cols": [
@@ -1160,6 +1235,11 @@
   ],
   "agenda": [
    {
+    "date": "Dim. 6 déc., 16 h 30 UTC",
+    "comp": "Premier League",
+    "affiche": "Tottenham – Arsenal"
+   },
+   {
     "date": "Lun. 7 déc.",
     "comp": "Coupe du monde U17, quarts de finale",
     "affiche": "Mali – Sénégal",
@@ -1188,10 +1268,10 @@
   {
    "t": "2026-12-06T14:31Z",
    "cat": "Sport",
-   "texte": "F1, GP d'Abou Dhabi : selon le direct de Sky Sports, Max Verstappen remporte la dernière course de la saison devant Oscar Piastri et Kimi Antonelli. Résultat officiel à confirmer.",
+   "texte": "F1 : Max Verstappen remporte le GP d'Abou Dhabi 1,672 s devant Oscar Piastri, doublé dans l'avant-dernier tour ; Kimi Antonelli, champion du monde, 3e, Isack Hadjar 8e.",
    "article": "f1-abu-dhabi-course",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
+   "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
   },
   {
    "t": "2026-12-06T10:00Z",
@@ -1306,10 +1386,10 @@
    "url": "https://www.skysports.com/football-scores-fixtures"
   }
  ],
- "heure": "2026-12-06T15:00Z",
+ "heure": "2026-12-06T16:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 14 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 15 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1354,7 +1434,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 14 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 15 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1375,6 +1455,24 @@
     "photo": "Banjul Arch 22",
     "date": "2026-12-06T11:00Z",
     "une": true
+   },
+   {
+    "id": "f1-abu-dhabi-course",
+    "cat": "Sport",
+    "date": "2026-12-06T14:31Z",
+    "lieu": "Yas Marina, Abou Dhabi",
+    "lat": 24.47,
+    "lon": 54.6,
+    "img": "formule1",
+    "photo": "Yas Marina Circuit",
+    "titre": "F1 : Verstappen remporte la finale d'Abou Dhabi selon Sky Sports, Hadjar privé d'une première victoire",
+    "chapo": "Parti quatrième, Max Verstappen s'est imposé devant Oscar Piastri et Kimi Antonelli lors du dernier Grand Prix de la saison, selon le direct de Sky Sports. Le poleman Isack Hadjar n'a pas décroché sa première victoire.",
+    "texte": [
+     "Le direct de Sky Sports indique à 14 h 31 UTC ce dimanche que Max Verstappen a « achevé sa remontée » pour battre Oscar Piastri au Grand Prix d'Abou Dhabi, dernière manche de la saison 2026, Kimi Antonelli, champion du monde, complétant le podium. Une autre source en ligne donne un classement différent : le résultat officiel reste à confirmer.",
+     "Isack Hadjar (Red Bull) partait de la pole position, signée samedi en 1 min 23 s 956, devant Antonelli et George Russell. Au championnat des constructeurs, McLaren et Red Bull abordaient la finale à égalité (456 points) pour la troisième place ; selon Sky Sports, McLaren était en position de la conserver, Lando Norris tenant Russell à distance pour la quatrième place."
+    ],
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
    },
    {
     "id": "gaza-chef-branche-armee-hamas",
@@ -1598,42 +1696,6 @@
     ],
     "src": "Sky Sports / Flashscore",
     "url": "https://www.skysports.com/football-scores-fixtures"
-   },
-   {
-    "id": "f1-abu-dhabi-course",
-    "cat": "Sport",
-    "date": "2026-12-06T14:31Z",
-    "lieu": "Yas Marina, Abou Dhabi",
-    "lat": 24.47,
-    "lon": 54.6,
-    "img": "formule1",
-    "photo": "Yas Marina Circuit",
-    "titre": "F1 : Verstappen remporte la finale d'Abou Dhabi selon Sky Sports, Hadjar privé d'une première victoire",
-    "chapo": "Parti quatrième, Max Verstappen s'est imposé devant Oscar Piastri et Kimi Antonelli lors du dernier Grand Prix de la saison, selon le direct de Sky Sports. Le poleman Isack Hadjar n'a pas décroché sa première victoire.",
-    "texte": [
-     "Le direct de Sky Sports indique à 14 h 31 UTC ce dimanche que Max Verstappen a « achevé sa remontée » pour battre Oscar Piastri au Grand Prix d'Abou Dhabi, dernière manche de la saison 2026, Kimi Antonelli, champion du monde, complétant le podium. Une autre source en ligne donne un classement différent : le résultat officiel reste à confirmer.",
-     "Isack Hadjar (Red Bull) partait de la pole position, signée samedi en 1 min 23 s 956, devant Antonelli et George Russell. Au championnat des constructeurs, McLaren et Red Bull abordaient la finale à égalité (456 points) pour la troisième place ; selon Sky Sports, McLaren était en position de la conserver, Lando Norris tenant Russell à distance pour la quatrième place."
-    ],
-    "src": "Sky Sports",
-    "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
-   },
-   {
-    "id": "chelsea-liverpool",
-    "cat": "Sport",
-    "date": "2026-12-05T14:25Z",
-    "lieu": "Londres, Royaume-Uni",
-    "lat": 51.48,
-    "lon": -0.19,
-    "img": "but",
-    "photo": "Stamford Bridge stadium Chelsea",
-    "titre": "Premier League : Chelsea étrille Liverpool (3-0), Barcola expulsé",
-    "chapo": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi ; réduits à dix après l'expulsion de Bradley Barcola, les Reds voient s'arrêter leur série de quatre matchs sans défaite en championnat.",
-    "texte": [
-     "Moisés Caicedo a ouvert le score de la tête, avant qu'Emmanuel Emegha (82e ou 83e minute selon les sources) et Estevão ne corsent l'addition en fin de match, rapportent Yahoo Sports, TNT Sports et Al Jazeera, dans ce match de la 14e journée.",
-     "Bradley Barcola a été exclu après deux cartons jaunes reçus coup sur coup. Liverpool reste troisième avec 25 points."
-    ],
-    "src": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
    },
    {
     "id": "tchad-oapi-boukar-michel",
@@ -1987,35 +2049,6 @@
     ]
    },
    {
-    "id": "chelsea-v",
-    "article": "chelsea-liverpool",
-    "cat": "Sport",
-    "titre": "Chelsea corrige Liverpool 3-0",
-    "plans": [
-     {
-      "img": "but",
-      "key": "v20d",
-      "photo": "Stamford Bridge stadium Chelsea",
-      "legende": "Chelsea 3, Liverpool 0",
-      "texte": "À Stamford Bridge, Chelsea a battu Liverpool 3-0 ce samedi midi en Premier League."
-     },
-     {
-      "img": "football",
-      "key": "v20e",
-      "photo": "Moises Caicedo",
-      "legende": "Caicedo ouvre le score de la tête",
-      "texte": "Moisés Caicedo a ouvert le score de la tête. Emmanuel Emegha et Estevão Willian ont alourdi la marque en fin de match."
-     },
-     {
-      "img": "but",
-      "key": "v20f",
-      "photo": "Bradley Barcola",
-      "legende": "Barcola expulsé, Liverpool reste 3e",
-      "texte": "Bradley Barcola a été exclu après deux cartons jaunes. Liverpool, troisième avec 25 points, voit s'arrêter sa série de quatre matchs sans défaite. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
     "id": "tchad-oapi-v",
     "article": "tchad-oapi-boukar-michel",
     "cat": "Afrique centrale",
@@ -2070,6 +2103,35 @@
       "photo": "N'Djamena Chad",
       "legende": "En phase d'essai avant la mise en service",
       "texte": "L'installation est actuellement en phase d'essai, en prélude à sa mise en service. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "f1-abu-v",
+    "article": "f1-abu-dhabi-course",
+    "cat": "Sport",
+    "titre": "F1 : la finale d'Abou Dhabi",
+    "plans": [
+     {
+      "img": "formule1",
+      "key": "v21a",
+      "photo": "Yas Marina Circuit",
+      "legende": "Dernier Grand Prix de la saison",
+      "texte": "À Yas Marina, la saison 2026 de Formule 1 s'est achevée ce dimanche avec le Grand Prix d'Abou Dhabi. Isack Hadjar partait en pole position, devant le champion du monde Kimi Antonelli."
+     },
+     {
+      "img": "formule1",
+      "key": "v21b",
+      "photo": "Max Verstappen",
+      "legende": "Verstappen vainqueur selon Sky Sports",
+      "texte": "Selon le direct de Sky Sports, Max Verstappen, parti quatrième, a remonté le peloton pour s'imposer devant Oscar Piastri, Antonelli complétant le podium. Le résultat officiel reste à confirmer."
+     },
+     {
+      "img": "formule1",
+      "key": "v21c",
+      "photo": "McLaren Formula One car",
+      "legende": "McLaren et Red Bull pour la 3e place",
+      "texte": "McLaren et Red Bull abordaient la course à égalité pour la troisième place des constructeurs ; selon Sky Sports, McLaren était en position de la conserver. Un reportage DTV Infos."
      }
     ]
    }
@@ -2513,6 +2575,22 @@
   },
   "direct": [
    {
+    "t": "2026-12-06T14:31Z",
+    "cat": "Sport",
+    "texte": "F1, GP d'Abou Dhabi : selon le direct de Sky Sports, Max Verstappen remporte la dernière course de la saison devant Oscar Piastri et Kimi Antonelli. Résultat officiel à confirmer.",
+    "article": "f1-abu-dhabi-course",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/f1/live-blog/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit"
+   },
+   {
+    "t": "2026-12-06T10:00Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Gambie : vers 10 h GMT, la commission électorale avait proclamé 34 des 53 circonscriptions ; Adama Barrow totalise 164 794 voix, soit 49,8 % des suffrages valides. Aucun vainqueur déclaré, résultat final attendu dimanche soir selon Reuters.",
+    "article": "gambie",
+    "src": "The Rio Times",
+    "url": "https://www.riotimesonline.com/gambia-barrow-leads-count-third-term-bid"
+   },
+   {
     "t": "2026-12-06T08:32Z",
     "cat": "Monde",
     "texte": "Gaza : dans un communiqué commun, Benjamin Netanyahu et son ministre de la Défense Israël Katz affirment que Nafez Sbeih était impliqué dans des attaques contre des Israéliens et promettent de continuer à viser les dirigeants du Hamas.",
@@ -2615,22 +2693,6 @@
     "article": "bundesliga-j13",
     "src": "Sky Sports",
     "url": "https://www.skysports.com/football-scores-fixtures"
-   },
-   {
-    "t": "2026-12-05T15:00Z",
-    "cat": "Sport",
-    "texte": "F1, GP d'Abou Dhabi : Isack Hadjar (Red Bull) signe sa première pole en 1 min 23 s 956, devant Antonelli et Russell ; Verstappen 4e.",
-    "article": "f1-abu-dhabi-pole-hadjar",
-    "src": "Sky Sports",
-    "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
-   },
-   {
-    "t": "2026-12-05T14:25Z",
-    "cat": "Sport",
-    "texte": "Premier League : Chelsea bat Liverpool 3-0 à Stamford Bridge (Caicedo, Emegha, Estevão). Bradley Barcola expulsé côté Liverpool.",
-    "article": "chelsea-liverpool",
-    "src": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html"
    }
   ]
  }
