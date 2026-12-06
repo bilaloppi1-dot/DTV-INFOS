@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 6 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 7 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -48,6 +48,26 @@
  "marchesNote": "Marchés fermés ce week-end : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
  "articles": [
   {
+   "id": "sommet-usa-afrique-maurice",
+   "cat": "Afrique",
+   "pays": "Maurice",
+   "date": "2026-12-06T00:00Z",
+   "lieu": "Port-Louis, Maurice",
+   "lat": -20.16,
+   "lon": 57.5,
+   "img": "diplomatie",
+   "photo": "Port Louis Mauritius",
+   "titre": "Maurice accueille à partir de ce dimanche le sommet d'affaires États-Unis–Afrique",
+   "chapo": "La 18e édition du U.S.-Africa Business Summit, organisée par le Corporate Council on Africa et le gouvernement mauricien, est programmée du 6 au 9 décembre au centre de conférences Swami Vivekananda (SVICC).",
+   "texte": [
+    "Initialement prévu du 26 au 29 juillet, le sommet d'affaires États-Unis–Afrique a été reporté aux 6-9 décembre 2026, selon une annonce conjointe du Corporate Council on Africa (CCA) et du gouvernement de Maurice publiée le 30 juin. Il se tient au Swami Vivekananda International Conference Centre (SVICC).",
+    "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains, autour du thème des nouvelles frontières de la prospérité entre les États-Unis et l'Afrique."
+   ],
+   "src": "Corporate Council on Africa / AllAfrica",
+   "url": "https://allafrica.com/stories/202606300543.html",
+   "une": true
+  },
+  {
    "id": "gambie",
    "cat": "Afrique de l'Ouest",
    "lieu": "Banjul, Gambie",
@@ -64,8 +84,7 @@
    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio / Afreeque / Dakaractu",
    "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
    "photo": "Banjul Arch 22",
-   "date": "2026-12-05T22:18Z",
-   "une": true
+   "date": "2026-12-05T22:18Z"
   },
   {
    "id": "liga-barca-celta",
@@ -231,6 +250,25 @@
    "src": "Impact.sn",
    "url": "https://impact.sn/Mines-Le-Burkina-Faso-officialise-son-retrait-de-l-ITIE_a60071.html",
    "date": "2026-12-05T12:00Z"
+  },
+  {
+   "id": "rdc-moratoire-controles",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "date": "2026-12-05T12:00Z",
+   "lieu": "Kinshasa, RD Congo",
+   "lat": -4.32,
+   "lon": 15.31,
+   "img": "finance",
+   "photo": "Kinshasa Gombe skyline",
+   "titre": "RD Congo : le gouvernement suspend les contrôles de l'État auprès des entreprises jusqu'au 23 janvier",
+   "chapo": "Le moratoire court du 7 décembre 2026 au 23 janvier 2027 ; les contrôles liés à la facture normalisée restent en vigueur.",
+   "texte": [
+    "Le gouvernement congolais a suspendu temporairement les contrôles des services de l'État auprès des entreprises, du 7 décembre 2026 au 23 janvier 2027, a annoncé le porte-parole du gouvernement Patrick Muyaya à l'issue du Conseil des ministres du 4 décembre, rapporte Radio Okapi. Les contrôles portant sur la facture normalisée restent maintenus.",
+    "Par ailleurs, le Sénat a adopté la loi de programmation militaire 2027-2030 des FARDC, déjà votée en première lecture par l'Assemblée nationale, selon Radio Okapi."
+   ],
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/2026/12/05/actualite/politique/le-gouvernement-congolais-suspend-les-controles-etatiques-aupres-des"
   },
   {
    "id": "rdc-dialogue-mokonda",
@@ -455,9 +493,76 @@
    ],
    "src": "APA news",
    "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
+  },
+  {
+   "id": "tchad-douanes-kondol",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "conteneurs",
+   "photo": "N'Djamena Chad",
+   "titre": "Douanes : Neldji Ismaël Kondol prend la tête de la Direction générale",
+   "chapo": "Nommé par décret du 2 décembre, l'ancien directeur général adjoint a pris ses fonctions vendredi à N'Djamena et annonce une lutte renforcée contre la fraude.",
+   "texte": [
+    "Neldji Ismaël Kondol a été nommé directeur général des Douanes et des Droits indirects par un décret du 2 décembre 2026, en remplacement du général Ousman Brahim Djouma ; le même décret nomme Ousmane Mahamadine Kessou directeur général adjoint. La passation de service a eu lieu le vendredi 4 décembre au siège de l'institution, à N'Djamena, rapportent Tchadinfos et Alwihda Info.",
+    "Le nouveau directeur général veut faire de la douane un instrument de souveraineté économique et de financement du développement, et appelle les commissionnaires et opérateurs économiques à un partenariat fondé sur la transparence. Selon Tchadinfos, les recettes douanières attendues pour 2027 sont de 388,099 milliards de FCFA, contre 315 milliards prévus pour 2026."
+   ],
+   "src": "Alwihda Info / Tchadinfos",
+   "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-prend-la-tete-de-la-direction-generale-des-douanes/"
+  },
+  {
+   "id": "tchad-idh-pnud",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-05T00:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "sante",
+   "photo": "Chad village school children",
+   "titre": "Développement humain : le Tchad 189e sur 193 pays selon le PNUD",
+   "chapo": "Avec un indice de 0,435, le Tchad gagne une place mais reste parmi les derniers pays du classement, 50e sur 54 en Afrique.",
+   "texte": [
+    "Le Tchad se classe 189e sur 193 pays à l'indice de développement humain (IDH) du PNUD, avec un score de 0,435 portant sur les données 2025, rapportent Tchadinfos et Alwihda Info. Le pays gagne une place par rapport au précédent classement, où il était 190e, et se situe au 50e rang sur 54 en Afrique.",
+    "Le Burundi le précède au 188e rang (0,443), tandis que moins d'un point d'IDH le sépare de la Centrafrique et 0,025 du Soudan du Sud, dernier du classement, selon Tchadinfos."
+   ],
+   "src": "Alwihda Info / Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/03/indice-de-developpement-humain-2025-le-tchad-est-189e-sur-193-pays/"
   }
  ],
  "videos": [
+  {
+   "id": "sommet-maurice-v",
+   "article": "sommet-usa-afrique-maurice",
+   "cat": "Afrique",
+   "titre": "Maurice accueille le sommet d'affaires États-Unis–Afrique",
+   "plans": [
+    {
+     "img": "diplomatie",
+     "key": "maurice-sommet-1",
+     "photo": "Port Louis Mauritius",
+     "legende": "Port-Louis : sommet États-Unis–Afrique",
+     "texte": "Maurice accueille du 6 au 9 décembre la 18e édition du sommet d'affaires États-Unis–Afrique, organisée par le Corporate Council on Africa et le gouvernement mauricien."
+    },
+    {
+     "img": "conteneurs",
+     "key": "maurice-sommet-2",
+     "photo": "Mauritius conference centre",
+     "legende": "Reporté de juillet à décembre",
+     "texte": "Initialement prévu fin juillet, le sommet a été reporté à décembre. Il se tient au centre de conférences international Swami Vivekananda."
+    },
+    {
+     "img": "finance",
+     "key": "maurice-sommet-3",
+     "photo": "Mauritius flag",
+     "legende": "Plus de 2 500 participants attendus",
+     "texte": "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains. Un reportage DTV Infos."
+    }
+   ]
+  },
   {
    "id": "gambie-vote",
    "article": "gambie",
@@ -604,26 +709,7 @@
    ]
   }
  ],
- "journaux": [
-  {
-   "titre": "Latest news bulletin, 5 décembre 2026 (soir)",
-   "chaine": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-evening",
-   "img": "studio"
-  },
-  {
-   "titre": "Latest news bulletin, 5 décembre 2026 (midi)",
-   "chaine": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday",
-   "img": "studio"
-  },
-  {
-   "titre": "Latest news bulletin, 5 décembre 2026 (matin)",
-   "chaine": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning",
-   "img": "studio"
-  }
- ],
+ "journaux": [],
  "sport": {
   "resultats": [
    {
@@ -1208,10 +1294,10 @@
    "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html"
   }
  ],
- "heure": "2026-12-06T06:00Z",
+ "heure": "2026-12-06T07:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 5 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 6 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1269,10 +1355,10 @@
     "chapo": "Selon des décomptes provisoires relevés dans 36 des 53 circonscriptions, l'opposant Ousainou Darboe (UDP) devançait samedi soir le président sortant Adama Barrow (NPP), qui a remporté les trois circonscriptions de Banjul. Seule la commission électorale (IEC) fait foi ; ses résultats sont attendus ce dimanche.",
     "texte": [
      "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
-     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East.",
+     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East. Dans les trois circonscriptions de Banjul, Adama Barrow totalise 6 644 voix sur 17 222 suffrages valables (38,6 %), selon Afreeque ; Ousainou Darboe y devance Talib Ahmed Bensouda de 63 voix pour la deuxième place, rapporte Dakaractu.",
      "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
     ],
-    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio",
+    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio / Afreeque / Dakaractu",
     "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
     "photo": "Banjul Arch 22",
     "date": "2026-12-05T22:18Z",
@@ -1461,41 +1547,6 @@
     ],
     "src": "Afrique-sur7 / Radio Okapi",
     "url": "https://www.afrique-sur7.fr/category/rdc"
-   },
-   {
-    "id": "pakistan-balouchistan",
-    "cat": "Monde",
-    "date": "2026-12-05T06:00Z",
-    "lieu": "Balouchistan, Pakistan",
-    "lat": 28.5,
-    "lon": 65.5,
-    "img": "helico",
-    "photo": "Balochistan Pakistan",
-    "titre": "Pakistan : attaque meurtrière contre un camp minier au Balouchistan, des otages retenus",
-    "chapo": "Des hommes armés ont attaqué un camp minier au Balouchistan, tuant quatre civils et un membre des forces de sécurité ; selon NPR, environ deux douzaines de personnes, dont des étrangers, restent retenues en otages.",
-    "texte": [
-     "Selon Reuters, cité par l'agence Anadolu, le site visé est une mine exploitée par le géant minier canadien Barrick. L'attaque a fait cinq morts : quatre civils et un membre des forces de sécurité.",
-     "Environ deux douzaines de personnes, dont des ressortissants étrangers, étaient toujours retenues en otages, selon NPR."
-    ],
-    "src": "Anadolu / Reuters / NPR",
-    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-   },
-   {
-    "id": "russie-sarov",
-    "cat": "Monde",
-    "date": "2026-12-05T06:00Z",
-    "lieu": "Sarov, Russie",
-    "lat": 54.93,
-    "lon": 43.32,
-    "img": "memoire",
-    "photo": "Sarov Russia",
-    "titre": "Russie : cinq morts dans une explosion dans un centre de recherche nucléaire à Sarov",
-    "chapo": "Une explosion a tué cinq personnes dans un centre de recherche nucléaire de Sarov, ville fermée de Russie, selon les dépêches de ce samedi matin.",
-    "texte": [
-     "Cinq personnes ont été tuées dans une explosion survenue dans un centre de recherche nucléaire à Sarov, rapporte l'agence Anadolu dans son point du matin. Les causes de l'explosion n'ont pas été précisées dans nos sources."
-    ],
-    "src": "Anadolu",
-    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
    },
    {
     "id": "tchad-oapi-boukar-michel",
@@ -2452,22 +2503,6 @@
     "article": "gambie",
     "src": "Yahoo News / Reuters",
     "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html"
-   },
-   {
-    "t": "2026-12-05T06:00Z",
-    "cat": "Monde",
-    "texte": "Pakistan : attaque contre un camp minier exploité par Barrick au Balouchistan, 5 morts ; environ deux douzaines d'otages, selon NPR.",
-    "article": "pakistan-balouchistan",
-    "src": "Anadolu",
-    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
-   },
-   {
-    "t": "2026-12-05T06:00Z",
-    "cat": "Monde",
-    "texte": "Russie : cinq morts dans une explosion dans un centre de recherche nucléaire à Sarov.",
-    "article": "russie-sarov",
-    "src": "Anadolu",
-    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
    }
   ]
  }

@@ -1,4 +1,13 @@
 {
+"sommet-usa-afrique-maurice": {
+"f": "photos/sommet-usa-afrique-maurice.jpg",
+"q": "Port Louis Mauritius",
+"titre": "File:Government House Port Louis.JPG",
+"auteur": "Martin Falbisoner",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Government_House_Port_Louis.JPG"
+},
 "gambie": {
 "f": "photos/gambie.jpg",
 "q": "Banjul Arch 22",
@@ -88,6 +97,15 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Echangeur_du_Nord_,_Ouagadougou,_Burkina_Faso.jpg"
+},
+"rdc-moratoire-controles": {
+"f": "photos/rdc-moratoire-controles.jpg",
+"q": "Kinshasa Gombe skyline",
+"titre": "File:2010-03-07-Kinshasa depuis Brazzaville.jpg",
+"auteur": "Karin Lakeman",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:2010-03-07-Kinshasa_depuis_Brazzaville.jpg"
 },
 "rdc-dialogue-mokonda": {
 "f": "photos/rdc-dialogue-mokonda.jpg",
@@ -196,6 +214,51 @@
 "licence": "CC BY-SA 2.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Khi_Solar_One,_50_megawatt_solar_power_tower.jpg"
+},
+"tchad-douanes-kondol": {
+"f": "photos/tchad-douanes-kondol.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Police officers in N'Djamena, Chad, 2017.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Police_officers_in_N%27Djamena,_Chad,_2017.jpg"
+},
+"tchad-idh-pnud": {
+"f": "photos/tchad-idh-pnud.jpg",
+"q": "Chad village school children",
+"titre": "File:Mike Mullen at the Pushghar Village Girls School in Panjshir Valley, Afghanistan - 2009 (3726515785).jpg",
+"auteur": "U.S. Department of Defense Current Photos",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mike_Mullen_at_the_Pushghar_Village_Girls_School_in_Panjshir_Valley,_Afghanistan_-_2009_(3726515785).jpg"
+},
+"v:maurice-sommet-1": {
+"f": "photos/v-maurice-sommet-1.jpg",
+"q": "Port Louis Mauritius",
+"titre": "File:Mauritius port louis.jpg",
+"auteur": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Mauritius_port_louis.jpg"
+},
+"v:maurice-sommet-2": {
+"f": "photos/v-maurice-sommet-2.jpg",
+"q": "Mauritius conference centre",
+"titre": "File:Swami Vivekananda International Convention Centre (SVICC) 001.jpg",
+"auteur": "Suyash Dwivedi",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda_International_Convention_Centre_(SVICC)_001.jpg"
+},
+"v:maurice-sommet-3": {
+"f": "photos/v-maurice-sommet-3.jpg",
+"q": "Mauritius flag",
+"titre": "File:Air Mauritius A340-300 (3B-NAU) @ HKG, Jan 2019.jpg",
+"auteur": "N509FZ",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Mauritius_A340-300_(3B-NAU)_@_HKG,_Jan_2019.jpg"
 },
 "v:v19a": {
 "f": "photos/v-v19a.jpg",
@@ -331,23 +394,5 @@
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%C3%87ad_N%27Djamena_Hediyelik_E%C5%9Fya_D%C3%BCkkan%C4%B1.jpg"
-},
-"russie-sarov": {
-"f": "photos/russie-sarov.jpg",
-"q": "Sarov Russia",
-"titre": "File:Shopping mall in Sarov, Russia.jpg",
-"auteur": "Merkushev Vladimir",
-"licence": "CC BY 3.0",
-"licUrl": "https://creativecommons.org/licenses/by/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Shopping_mall_in_Sarov,_Russia.jpg"
-},
-"pakistan-balouchistan": {
-"f": "photos/pakistan-balouchistan.jpg",
-"q": "Balochistan Pakistan",
-"titre": "File:Sunset - Balochistan (Pakistan).jpg",
-"auteur": "Umer Ghazanfar Malik (UGM). PE, FCIArb",
-"licence": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sunset_-_Balochistan_(Pakistan).jpg"
 }
 }
