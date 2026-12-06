@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 19 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 20 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 19 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 20 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
  "articles": [
   {
    "id": "gambie",
@@ -55,14 +55,14 @@
    "lon": -16.58,
    "img": "diplomatie",
    "titre": "Gambie : Adama Barrow remporte un troisième mandat selon les résultats provisoires de l'IEC",
-   "chapo": "La commission électorale (IEC) a annoncé dimanche les résultats provisoires de la présidentielle de samedi : le sortant Adama Barrow obtient environ 39 % des voix, devant Ousainou Darboe (UDP), autour de 34 %, face à une opposition divisée. La participation a atteint environ 69 %.",
+   "chapo": "Le président de la commission électorale (IEC) a proclamé dimanche les résultats provisoires de la présidentielle de samedi : le sortant Adama Barrow obtient 39,3 % des voix (309 774 suffrages selon l'AP), devant Ousainou Darboe (UDP), 34,5 %. La participation a approché 70 %.",
    "texte": [
-    "Selon les résultats provisoires annoncés dimanche par l'Independent Electoral Commission (IEC) et rapportés par Bloomberg, l'AP et Reuters, Adama Barrow arrive en tête avec environ 39 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille environ 34 %. Une compilation des résultats des 53 circonscriptions arrêtée à 16 h 58 GMT donnait 39,3 % à Barrow et 34,5 % à Darboe (PressAfrik).",
-    "Quelque 69 % des 1,1 million d'électeurs inscrits ont voté. L'opposition, fragmentée, n'a pas réussi à s'unir derrière un candidat unique. L'élection de ce troisième mandat est jugée controversée : Barrow avait promis d'introduire une limite de deux mandats, mais la Constitution de 1997, toujours en vigueur, n'en prévoit aucune.",
-    "L'IEC avait qualifié samedi le vote de « pacifique et ordonné », sans incident majeur. Le scrutin se jouait en un seul tour, à la majorité relative. En 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
+    "Selon les résultats provisoires proclamés dimanche par le président de l'Independent Electoral Commission (IEC) et rapportés par l'AP, Reuters et France 24, Adama Barrow arrive en tête avec 39,3 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille 34,5 %. L'AP fait état de 309 774 voix pour le président sortant.",
+    "Près de 70 % des 1,1 million d'électeurs inscrits ont voté. Ce troisième mandat est jugé controversé : Barrow avait promis en 2016 d'introduire une limite de deux mandats, mais deux tentatives de réforme constitutionnelle ont échoué au Parlement. Il a déclaré à Reuters qu'en cas de réélection, il ferait « vigoureusement » campagne pour imposer cette limite.",
+    "Darboe, qui s'était engagé à ne faire qu'un seul mandat s'il était élu, n'avait pas encore réagi publiquement aux résultats dans les sources consultées. L'IEC avait qualifié samedi le vote de « pacifique et ordonné ». En 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
    ],
-   "src": "Bloomberg / AP / Reuters / PressAfrik",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition",
+   "src": "AP / Reuters / France 24",
+   "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/",
    "photo": "Banjul Arch 22",
    "date": "2026-12-06T16:58Z",
    "une": true
@@ -649,7 +649,7 @@
    "id": "gambie-vote",
    "article": "gambie",
    "cat": "Afrique de l'Ouest",
-   "titre": "Gambie : jour d'élection présidentielle",
+   "titre": "Gambie : Adama Barrow réélu pour un troisième mandat",
    "plans": [
     {
      "img": "diplomatie",
@@ -670,7 +670,14 @@
      "key": "v19c",
      "photo": "Gambia election marble ballot drum",
      "legende": "Un vote à la bille, en un seul tour",
-     "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters. Un reportage DTV Infos."
+     "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v20d",
+     "photo": "Banjul Gambia",
+     "legende": "Barrow réélu avec 39,3 % des voix",
+     "texte": "Dimanche, la commission électorale a proclamé Adama Barrow vainqueur avec 39,3 % des voix, devant Ousainou Darboe, 34,5 %. La participation a approché 70 %. Barrow promet de faire campagne pour une limite des mandats. Un reportage DTV Infos."
     }
    ]
   },
@@ -821,6 +828,12 @@
   }
  ],
  "journaux": [
+  {
+   "titre": "Euronews – Bulletin d'information du 6 décembre (soir)",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
+   "img": "studio"
+  },
   {
    "titre": "Euronews – Bulletin d'information du 6 décembre (midi)",
    "chaine": "Euronews",
@@ -1382,10 +1395,10 @@
    "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/"
   }
  ],
- "heure": "2026-12-06T19:00Z",
+ "heure": "2026-12-06T20:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 18 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 19 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1430,7 +1443,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 18 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 19 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1439,18 +1452,36 @@
     "lat": 13.45,
     "lon": -16.58,
     "img": "diplomatie",
-    "titre": "Gambie : l'IEC a bouclé le décompte dans les 53 circonscriptions, Adama Barrow en tête avant la proclamation nationale",
-    "chapo": "La commission électorale (IEC) a achevé dimanche la proclamation des résultats dans les 53 circonscriptions de la présidentielle de samedi. Selon une compilation arrêtée à 16 h 58 GMT, le sortant Adama Barrow obtient 39,3 % des voix contre 34,5 % à Ousainou Darboe ; le résultat national officiel reste attendu.",
+    "titre": "Gambie : Adama Barrow remporte un troisième mandat selon les résultats provisoires de l'IEC",
+    "chapo": "La commission électorale (IEC) a annoncé dimanche les résultats provisoires de la présidentielle de samedi : le sortant Adama Barrow obtient environ 39 % des voix, devant Ousainou Darboe (UDP), autour de 34 %, face à une opposition divisée. La participation a atteint environ 69 %.",
     "texte": [
-     "Selon une compilation des résultats publiés circonscription par circonscription par l'IEC, arrêtée dimanche à 16 h 58 GMT et rapportée par PressAfrik, Adama Barrow, qui brigue un troisième mandat, recueille 39,3 % des suffrages, devant Ousainou Darboe (UDP), à 34,5 %. Seneweb indique que l'IEC a terminé la proclamation dans les 53 circonscriptions et que la compilation nationale est en cours.",
-     "Ces chiffres restent officieux : la loi réserve l'annonce du résultat national au président de l'IEC. Les décomptes partiels publiés au fil de la journée ont fortement varié selon les médias, l'avance de Barrow s'étant resserrée à mesure que les circonscriptions étaient compilées. Darboe est arrivé en tête dans certaines circonscriptions, comme Janjanbureh.",
-     "Le scrutin à un seul tour, à la majorité relative, s'est tenu samedi dans le calme. Plus de 1,1 million d'électeurs étaient inscrits dans 1 773 bureaux de vote. La Constitution de 1997 ne limite pas le nombre de mandats ; en 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
+     "Selon les résultats provisoires annoncés dimanche par l'Independent Electoral Commission (IEC) et rapportés par Bloomberg, l'AP et Reuters, Adama Barrow arrive en tête avec environ 39 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille environ 34 %. Une compilation des résultats des 53 circonscriptions arrêtée à 16 h 58 GMT donnait 39,3 % à Barrow et 34,5 % à Darboe (PressAfrik).",
+     "Quelque 69 % des 1,1 million d'électeurs inscrits ont voté. L'opposition, fragmentée, n'a pas réussi à s'unir derrière un candidat unique. L'élection de ce troisième mandat est jugée controversée : Barrow avait promis d'introduire une limite de deux mandats, mais la Constitution de 1997, toujours en vigueur, n'en prévoit aucune.",
+     "L'IEC avait qualifié samedi le vote de « pacifique et ordonné », sans incident majeur. Le scrutin se jouait en un seul tour, à la majorité relative. En 2021, Barrow l'avait emporté avec 53,23 % contre 27,72 % à Darboe."
     ],
-    "src": "PressAfrik / Seneweb / IEC / The Rio Times",
-    "url": "https://www.pressafrik.com/Presidentielle-en-Gambie-Adama-Barrow-en-tete-des-resultats-provisoires-avec-393-des-voix_a315631.html",
+    "src": "Bloomberg / AP / Reuters / PressAfrik",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition",
     "photo": "Banjul Arch 22",
     "date": "2026-12-06T16:58Z",
     "une": true
+   },
+   {
+    "id": "pl-tottenham-arsenal",
+    "cat": "Sport",
+    "lieu": "Londres, Royaume-Uni",
+    "lat": 51.604,
+    "lon": -0.066,
+    "img": "but",
+    "photo": "Tottenham Hotspur Stadium",
+    "titre": "Premier League : Tottenham et Arsenal se quittent sur un nul 1-1 dans le derby du nord de Londres",
+    "chapo": "Mohammed Kudus a ouvert le score pour Tottenham d'une reprise acrobatique, avant que Gabriel n'égalise de la tête en seconde période. Arsenal reste leader avec 31 points, quatre de plus que Manchester City.",
+    "texte": [
+     "Le derby du nord de Londres, disputé dimanche au Tottenham Hotspur Stadium, s'est conclu sur un match nul 1-1. Tottenham, qui menait 1-0 à la pause grâce à Mohammed Kudus, a été rejoint en seconde période par une tête du défenseur brésilien Gabriel Magalhães.",
+     "Avec ce point, Arsenal conserve la tête de la Premier League avec 31 points, quatre de plus que Manchester City, tenu samedi 1-1 à Brentford. Tottenham reste 10e avec 20 points. Le résultat met fin à la série de victoires d'Arsenal dans le derby."
+    ],
+    "src": "Pulse / Tribuna / NBC Sports",
+    "url": "https://tribuna.com/en/news/2026-12-06-arsenal-rescue-point-against-tottenham-in-11-north-london-derby-draw/",
+    "date": "2026-12-06T18:29Z"
    },
    {
     "id": "pl-newcastle-sunderland",
@@ -1784,24 +1815,6 @@
     "src": "La Grada / LaLiga",
     "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
     "date": "2026-12-05T22:00Z"
-   },
-   {
-    "id": "serie-a-inter-frosinone",
-    "cat": "Sport",
-    "date": "2026-12-05T22:00Z",
-    "lieu": "Frosinone, Italie",
-    "lat": 41.64,
-    "lon": 13.34,
-    "img": "but",
-    "photo": "Stadio Benito Stirpe Frosinone",
-    "titre": "Serie A : l'Inter accroché 4-4 à Frosinone, Naples battu par Lecce",
-    "chapo": "Samedi en Serie A, l'Inter Milan a concédé le nul 4-4 sur le terrain de Frosinone, Naples s'est incliné à domicile face à Lecce (0-1) et Monza a battu Côme (2-0), selon ESPN.",
-    "texte": [
-     "Frosinone et l'Inter se sont séparés sur un spectaculaire 4-4 : Marcus Thuram, Pio Esposito, auteur d'un doublé, et Luis Henrique en fin de match ont marqué pour les Milanais, selon ESPN. Naples a été battu 0-1 au Stadio Maradona par Lecce, sur un but de Wilfried Geubbels.",
-     "Monza s'est imposé 2-0 face à Côme grâce à G. Varela et R. Mangas."
-    ],
-    "src": "ESPN",
-    "url": "https://www.espn.com/soccer/scoreboard/_/league/ita.1"
    },
    {
     "id": "tchad-oapi-boukar-michel",
@@ -2336,9 +2349,15 @@
     {
      "comp": "Premier League",
      "date": "5 et 6 décembre",
-     "src": "Yahoo Sports / Sky Sports / NBC Sports / ESPN",
+     "src": "Pulse / Tribuna / Premier League / Yahoo Sports",
      "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html",
      "matchs": [
+      [
+       "Tottenham",
+       1,
+       1,
+       "Arsenal"
+      ],
       [
        "Newcastle",
        0,
@@ -2407,9 +2426,9 @@
    "classements": [
     {
      "titre": "Premier League",
-     "note": "Tête du classement après le 2 décembre ; Liverpool reste 3e après sa défaite à Chelsea (5 déc.). Palace dernier (8 pts en 14 matchs) après le 3-3 à Villa Park.",
-     "src": "Sky Sports",
-     "url": "https://www.skysports.com/premier-league-table",
+     "note": "Après le nul 1-1 à Tottenham (6 déc.), Arsenal compte quatre points d'avance sur Manchester City, tenu 1-1 à Brentford (5 déc.). Liverpool, battu à Chelsea, reste 3e.",
+     "src": "Pulse / ESPN",
+     "url": "https://www.espn.com/soccer/standings/_/league/eng.1",
      "cols": [
       "Club",
       "J",
@@ -2418,17 +2437,17 @@
      "lignes": [
       [
        "Arsenal",
-       "13",
-       "30"
+       "14",
+       "31"
       ],
       [
        "Manchester City",
-       "13",
-       "26"
+       "14",
+       "27"
       ],
       [
        "Liverpool",
-       "13",
+       "14",
        "25"
       ]
      ]
@@ -2624,21 +2643,6 @@
    ],
    "agenda": [
     {
-     "date": "Dim. 6 déc., 16 h 30 UTC (en cours, 1-0 à la pause)",
-     "comp": "Premier League",
-     "affiche": "Tottenham – Arsenal"
-    },
-    {
-     "date": "Dim. 6 déc., 16 h 30 UTC (en cours)",
-     "comp": "Bundesliga",
-     "affiche": "Schalke 04 – Borussia Dortmund"
-    },
-    {
-     "date": "Dim. 6 déc., 17 h UTC (en cours)",
-     "comp": "Serie A",
-     "affiche": "Juventus – Udinese"
-    },
-    {
      "date": "Lun. 7 déc.",
      "comp": "Coupe du monde U17, quarts de finale",
      "affiche": "Mali – Sénégal",
@@ -2648,10 +2652,23 @@
      "date": "Mar. 8 et mer. 9 déc.",
      "comp": "Ligue des champions UEFA, 6e journée",
      "affiche": "Phase de ligue"
+    },
+    {
+     "date": "Sam. 12 déc.",
+     "comp": "Premier League",
+     "affiche": "Chelsea – Manchester City"
     }
    ]
   },
   "direct": [
+   {
+    "t": "2026-12-06T18:29Z",
+    "cat": "Sport",
+    "texte": "Premier League : Tottenham et Arsenal font match nul 1-1 ; Kudus avait ouvert le score, Gabriel a égalisé de la tête en seconde période. Arsenal, leader, compte 31 points, quatre de plus que Manchester City.",
+    "article": "pl-tottenham-arsenal",
+    "src": "Pulse",
+    "url": "https://www.pulse.ng/story/tottenham-vs-arsenal-gabriel-rescues-gunners-but-artetas-men-now-5-games-without-a-win-2026120618294570719"
+   },
    {
     "t": "2026-12-06T17:15Z",
     "cat": "Sport",
