@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-06",
- "maj": "Dimanche 6 décembre 2026, 8 h 00 (UTC)",
+ "maj": "Dimanche 6 décembre 2026, 9 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
@@ -45,7 +45,7 @@
    "up": false
   }
  ],
- "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 8 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+ "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 9 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
  "articles": [
   {
    "id": "gambie",
@@ -1260,44 +1260,12 @@
    "article": "rdc-dialogue-mokonda",
    "src": "Afrique-sur7",
    "url": "https://www.afrique-sur7.fr/category/rdc"
-  },
-  {
-   "t": "2026-12-05T08:01Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : l'AFP a observé des files d'attente devant les bureaux de vote à Banjul et dans ses environs, dont Brusubi, avant l'ouverture. Résultats finaux attendus dimanche.",
-   "article": "gambie",
-   "src": "Channels TV / AFP",
-   "url": "https://www.channelstv.com/2026/12/05/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/"
-  },
-  {
-   "t": "2026-12-05T08:01Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : le vote se poursuit ; l'UE et la CEDEAO ont déployé des observateurs, la CEDEAO décrivant un climat relativement apaisé. Résultats attendus dimanche soir.",
-   "article": "gambie",
-   "src": "France 24",
-   "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
-  },
-  {
-   "t": "2026-12-05T08:01Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : selon un correspondant d'Al Jazeera, le nombre de votants semble bien plus élevé qu'il y a cinq ans. Plus de 1,1 million d'inscrits et plus de 1 700 bureaux de vote.",
-   "article": "gambie",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
-  },
-  {
-   "t": "2026-12-05T08:01Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : les bureaux de vote ont ouvert à 8 h (UTC) pour l'élection présidentielle ; ils fermeront à 17 h. Adama Barrow brigue un troisième mandat face à six adversaires.",
-   "article": "gambie",
-   "src": "Yahoo News / Reuters",
-   "url": "https://www.yahoo.com/news/world/articles/gambia-votes-president-incumbent-barrow-080158323.html"
   }
  ],
- "heure": "2026-12-06T08:00Z",
+ "heure": "2026-12-06T09:00Z",
  "avant": {
   "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 7 h 00 (UTC)",
+  "maj": "Dimanche 6 décembre 2026, 8 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1342,8 +1310,28 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
+  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 8 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (21 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). Nvidia 138,81 $ (≈ −7,8 %, The Motley Fool). STOXX 600 −0,1 % vers 9 h 53 GMT (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin passé sous 50 000 $ vendredi (Yahoo Finance).",
   "articles": [
+   {
+    "id": "gambie",
+    "cat": "Afrique de l'Ouest",
+    "lieu": "Banjul, Gambie",
+    "lat": 13.45,
+    "lon": -16.58,
+    "img": "diplomatie",
+    "titre": "Gambie : les résultats officiels de la présidentielle attendus ce dimanche, Barrow et Darboe au coude-à-coude",
+    "chapo": "Les Gambiens attendent ce dimanche la proclamation officielle des résultats de la présidentielle de samedi par la commission électorale (IEC). Les décomptes provisoires divergent : certains placent l'opposant Ousainou Darboe (UDP) en tête, d'autres le président sortant Adama Barrow, vainqueur dans les trois circonscriptions de Banjul.",
+    "texte": [
+     "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
+     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East. Dans les trois circonscriptions de Banjul, Adama Barrow totalise 6 644 voix sur 17 222 suffrages valables (38,6 %), selon Afreeque ; Ousainou Darboe y devance Talib Ahmed Bensouda de 63 voix pour la deuxième place, rapporte Dakaractu. Selon le média ghanéen 3News, l'IEC avait officiellement proclamé les résultats de 8 des 53 circonscriptions, Adama Barrow menant alors avec 13 025 voix d'avance et arrivant en tête dans six d'entre elles, dont les trois de Banjul ; Ousainou Darboe s'imposait à Janjanbureh et Jarra West.",
+     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
+    ],
+    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio / Afreeque / Dakaractu / 3News",
+    "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
+    "photo": "Banjul Arch 22",
+    "date": "2026-12-05T22:18Z",
+    "une": true
+   },
    {
     "id": "sommet-usa-afrique-maurice",
     "cat": "Afrique",
@@ -1361,27 +1349,7 @@
      "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains, autour du thème des nouvelles frontières de la prospérité entre les États-Unis et l'Afrique."
     ],
     "src": "Corporate Council on Africa / AllAfrica",
-    "url": "https://allafrica.com/stories/202606300543.html",
-    "une": true
-   },
-   {
-    "id": "gambie",
-    "cat": "Afrique de l'Ouest",
-    "lieu": "Banjul, Gambie",
-    "lat": 13.45,
-    "lon": -16.58,
-    "img": "diplomatie",
-    "titre": "Gambie : Darboe en tête des décomptes provisoires, Barrow l'emporte à Banjul",
-    "chapo": "Selon des décomptes provisoires relevés dans 36 des 53 circonscriptions, l'opposant Ousainou Darboe (UDP) devançait samedi soir le président sortant Adama Barrow (NPP), qui a remporté les trois circonscriptions de Banjul. Seule la commission électorale (IEC) fait foi ; ses résultats sont attendus ce dimanche.",
-    "texte": [
-     "Vers 22 heures (GMT) samedi, selon des décomptes provisoires relevés dans les centres de dépouillement de 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix, soit 45,3 % des suffrages comptés, rapporte Sunugal24 ; dix-sept circonscriptions n'avaient pas encore transmis leurs résultats à 22 h 18 GMT. Ces chiffres restent très partiels : une seule de ces circonscriptions avait alors fait l'objet d'une proclamation officielle de la Commission électorale indépendante (IEC).",
-     "L'IEC a par ailleurs proclamé les résultats des trois circonscriptions de Banjul, où le président sortant Adama Barrow arrive en tête, selon EmediaSN ; à Janjanbureh, Ousainou Darboe l'emporte avec 550 voix contre 379 à Adama Barrow. Les sources divergent sur la tendance : le site gambien Gambiaj.com faisait état d'une avance d'Adama Barrow (38,1 %) dans les quatre premières circonscriptions déclarées par l'IEC, et Sunu Afrik Radio lui attribuait 50,3 % des suffrages exprimés (35 252 voix) contre 30,6 % (21 431 voix) à Ousainou Darboe après le dépouillement de dix circonscriptions, Darboe s'imposant à Jarra West et Kiang East. Dans les trois circonscriptions de Banjul, Adama Barrow totalise 6 644 voix sur 17 222 suffrages valables (38,6 %), selon Afreeque ; Ousainou Darboe y devance Talib Ahmed Bensouda de 63 voix pour la deuxième place, rapporte Dakaractu.",
-     "Le scrutin, à un seul tour, s'est déroulé dans le calme samedi : le candidat arrivé en tête au niveau national est élu, même sans majorité absolue. Plus de 1,14 million d'électeurs étaient appelés à choisir entre Adama Barrow, candidat à un troisième mandat, et six adversaires. L'IEC pourrait commencer à publier les résultats provisoires à partir de ce dimanche. Dans l'attente de la proclamation officielle, Ousainou Darboe et Adama Barrow revendiquent chacun la victoire sur les réseaux sociaux, rapporte Sunu Afrik Radio ; la loi gambienne réserve l'annonce des résultats au président de l'IEC."
-    ],
-    "src": "IEC / Sunugal24 / EmediaSN / Gambiaj.com / AFP / Reuters / Sunu Afrik Radio / Afreeque / Dakaractu",
-    "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/",
-    "photo": "Banjul Arch 22",
-    "date": "2026-12-05T22:18Z"
+    "url": "https://allafrica.com/stories/202606300543.html"
    },
    {
     "id": "liga-barca-celta",
@@ -1832,35 +1800,6 @@
   ],
   "videos": [
    {
-    "id": "sommet-maurice-v",
-    "article": "sommet-usa-afrique-maurice",
-    "cat": "Afrique",
-    "titre": "Maurice accueille le sommet d'affaires États-Unis–Afrique",
-    "plans": [
-     {
-      "img": "diplomatie",
-      "key": "maurice-sommet-1",
-      "photo": "Port Louis Mauritius",
-      "legende": "Port-Louis : sommet États-Unis–Afrique",
-      "texte": "Maurice accueille du 6 au 9 décembre la 18e édition du sommet d'affaires États-Unis–Afrique, organisée par le Corporate Council on Africa et le gouvernement mauricien."
-     },
-     {
-      "img": "conteneurs",
-      "key": "maurice-sommet-2",
-      "photo": "Mauritius conference centre",
-      "legende": "Reporté de juillet à décembre",
-      "texte": "Initialement prévu fin juillet, le sommet a été reporté à décembre. Il se tient au centre de conférences international Swami Vivekananda."
-     },
-     {
-      "img": "finance",
-      "key": "maurice-sommet-3",
-      "photo": "Mauritius flag",
-      "legende": "Plus de 2 500 participants attendus",
-      "texte": "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
     "id": "gambie-vote",
     "article": "gambie",
     "cat": "Afrique de l'Ouest",
@@ -1886,6 +1825,35 @@
       "photo": "Gambia election marble ballot drum",
       "legende": "Un vote à la bille, en un seul tour",
       "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "sommet-maurice-v",
+    "article": "sommet-usa-afrique-maurice",
+    "cat": "Afrique",
+    "titre": "Maurice accueille le sommet d'affaires États-Unis–Afrique",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "maurice-sommet-1",
+      "photo": "Port Louis Mauritius",
+      "legende": "Port-Louis : sommet États-Unis–Afrique",
+      "texte": "Maurice accueille du 6 au 9 décembre la 18e édition du sommet d'affaires États-Unis–Afrique, organisée par le Corporate Council on Africa et le gouvernement mauricien."
+     },
+     {
+      "img": "conteneurs",
+      "key": "maurice-sommet-2",
+      "photo": "Mauritius conference centre",
+      "legende": "Reporté de juillet à décembre",
+      "texte": "Initialement prévu fin juillet, le sommet a été reporté à décembre. Il se tient au centre de conférences international Swami Vivekananda."
+     },
+     {
+      "img": "finance",
+      "key": "maurice-sommet-3",
+      "photo": "Mauritius flag",
+      "legende": "Plus de 2 500 participants attendus",
+      "texte": "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains. Un reportage DTV Infos."
      }
     ]
    },
