@@ -1,616 +1,658 @@
 {
- "edition": "2026-12-07",
- "maj": "Lundi 7 décembre 2026, 6 h 00 (UTC)",
+ "edition": "2026-12-08",
+ "maj": "Mardi 8 décembre 2026, 6 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
-   "v": "7 297,07",
-   "c": "−1,47 % (clôture vendredi, CNBC)",
+   "v": "7 222,54",
+   "c": "−1,02 % (clôture lundi 7 déc., AP)",
    "up": false
   },
   {
    "n": "Nasdaq",
-   "v": "24 186,78 (Composite)",
-   "c": "−2,37 % (clôture vendredi, CNBC)",
+   "v": "23 826,04 (Composite)",
+   "c": "−1,5 % (clôture lundi, AP)",
    "up": false
   },
   {
    "n": "Dow Jones",
-   "v": "≈ 50 761",
-   "c": "−0,78 % (clôture vendredi, Investing.com)",
+   "v": "50 420,61",
+   "c": "−0,7 % (clôture lundi, AP)",
    "up": false
   },
   {
    "n": "STOXX 600",
    "v": "≈ 655",
-   "c": "−0,1 % (9 h 53 GMT)",
+   "c": "−0,1 % (vendredi 4 déc.)",
    "up": false
   },
   {
    "n": "Pétrole Brent",
    "v": "≈ 90,6 – 91 $",
-   "c": "≈ −2 % (vendredi)",
+   "c": "vendredi ; en baisse lundi (AP), cours non confirmé",
    "up": false
   },
   {
    "n": "Dollar / Yen",
    "v": "≈ 161,0",
-   "c": "plus haut 161,48",
+   "c": "dernier cours connu (vendredi)",
    "up": true
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 43 700 $",
-   "c": "−26,6 % sur 7 jours (6 h 43 UTC dim.)",
-   "up": false
+   "v": "≈ 47 600 $",
+   "c": "+2,4 % lundi, rebond après ≈ 40 900 $ samedi",
+   "up": true
   }
  ],
- "marchesNote": "Point au lundi 7 décembre, 6 h UTC : aucune nouvelle cotation confirmée trouvée depuis la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (22 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+ "marchesNote": "Point au mardi 8 décembre, 6 h UTC. Clôture de Wall Street du lundi 7 décembre (21 h UTC), selon l'AP : S&P 500 7 222,54 (−1,02 %), Dow Jones 50 420,61 (−0,7 %), Nasdaq Composite 23 826,04 (−1,5 %), sous le poids de Nvidia et Tesla, avant la décision de la Fed mercredi. Pétrole en baisse lundi selon l'AP, sans cours confirmé (les sources divergent) : le Brent affiché est celui de vendredi. STOXX 600 et dollar/yen : derniers cours connus du vendredi 4 décembre. Bitcoin autour de 47 600 $ lundi (+2,4 %), après un plancher vers 40 900 $ samedi, son plus bas depuis près de trois ans.",
  "articles": [
+  {
+   "id": "tchad-ceeac-comite-sages",
+   "cat": "Afrique centrale",
+   "une": true,
+   "pays": "Tchad",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "diplomatie",
+   "photo": "N'Djamena Chad",
+   "titre": "N'Djamena accueille dès ce mardi le Comité des Sages de la CEEAC",
+   "chapo": "La deuxième réunion statutaire annuelle du Comité des Sages de la Communauté économique des États de l'Afrique centrale (CEEAC) se tient à N'Djamena du 8 au 10 décembre, annonce un communiqué publié lundi.",
+   "texte": [
+    "La rencontre s'ouvre par une phase technique les 8 et 9 décembre, suivie d'un segment politique le 10 décembre. Selon Tchadinfos, elle réunit une dizaine de participants : cinq membres du Comité, quatre médiateurs et ombudsmans de la région et le président de la Commission de la CEEAC.",
+    "Les travaux doivent arrêter les activités prioritaires communes pour 2027 et examiner la création d'une synergie régionale des médiateurs et ombudsmans de la CEEAC, avec son plan d'action 2027, sa note de cadrage et son règlement intérieur. La réunion intervient quelques jours après le sommet de Malabo, à l'issue duquel le président tchadien a pris la présidence en exercice de l'organisation régionale."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/ndjamena-accueillera-la-deuxieme-reunion-statutaire-annuelle-du-comite-des-sages-de-la-ceeac/"
+  },
+  {
+   "id": "marches-wall-street-7-dec",
+   "cat": "Économie",
+   "date": "2026-12-07T21:00Z",
+   "lieu": "New York, États-Unis",
+   "lat": 40.706,
+   "lon": -74.011,
+   "img": "bourse",
+   "photo": "New York Stock Exchange",
+   "titre": "Wall Street recule encore avant la décision de la Fed, le bitcoin rebondit",
+   "chapo": "Le S&P 500 a perdu 1 % lundi à 7 222,54 points, le Nasdaq 1,5 % et le Dow Jones 0,7 %, plombés par Nvidia et Tesla, à deux jours de la décision de la Réserve fédérale.",
+   "texte": [
+    "Selon l'Associated Press, le S&P 500 a cédé 74,53 points à 7 222,54, le Dow Jones 340,18 points à 50 420,61 et le Nasdaq composite 360,74 points à 23 826,04. Nvidia a le plus pesé sur l'indice après avoir reporté la publication de son rapport trimestriel ; Tesla a suivi, après la fin de ses discussions de fusion avec SpaceX, selon l'AP. Les investisseurs attendent la décision de la Fed mercredi.",
+    "Le bitcoin a rebondi après sa chute du week-end, qui l'avait mené samedi vers 40 900 dollars, son plus bas depuis près de trois ans ; il s'échangeait autour de 47 600 dollars lundi selon un récapitulatif de marché. Les prix du pétrole ont reculé, selon l'AP."
+   ],
+   "src": "AP (via KRMG)",
+   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+  },
+  {
+   "id": "bollore-proces-ports-africains",
+   "cat": "Afrique de l'Ouest",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Paris, France",
+   "lat": 48.855,
+   "lon": 2.345,
+   "img": "diplomatie",
+   "photo": "Vincent Bolloré",
+   "titre": "Procès des « ports africains » : Vincent Bolloré jugé à Paris pour corruption au Togo, giflé à son arrivée",
+   "chapo": "Le milliardaire français, 74 ans, comparaît depuis lundi devant le tribunal correctionnel de Paris pour corruption d'agent public étranger au Togo et complicité d'abus de confiance au Togo et en Guinée. Un homme l'a giflé à son entrée au tribunal.",
+   "texte": [
+    "L'accusation reproche au groupe Bolloré d'avoir fourni des services de communication à prix cassés lors des campagnes présidentielles de Faure Gnassingbé au Togo et d'Alpha Condé en Guinée, entre 2009 et 2011, en échange de la concession des ports de Lomé et de Conakry. Deux anciens dirigeants du groupe sont jugés à ses côtés ; ils encourent jusqu'à dix ans de prison. Vincent Bolloré a toujours nié toute malversation.",
+    "À son arrivée, un homme s'est approché de lui puis l'a giflé ; il a été interpellé et le parquet de Paris a ouvert une enquête préliminaire pour violences avec préméditation, selon Reuters. Le procès doit durer jusqu'au 17 décembre."
+   ],
+   "src": "Reuters / France 24 / Euronews",
+   "url": "https://www.euronews.com/2026/12/07/french-billionaire-vincent-bollore-slapped-on-way-into-corruption-trial"
+  },
+  {
+   "id": "u17-senegal-mali",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Doha, Qatar",
+   "lat": 25.29,
+   "lon": 51.53,
+   "img": "but",
+   "photo": "Senegal national football team",
+   "titre": "Mondial U17 : à dix, le Sénégal renverse le Mali et file en demi-finale",
+   "chapo": "Menés 2-0 à la pause et réduits à dix dès la 10e minute, les Lionceaux de la Teranga ont arraché le nul 2-2 avant de s'imposer 6-5 aux tirs au but face au Mali, lundi à Doha. C'est la première demi-finale de l'histoire du Sénégal dans cette compétition.",
+   "texte": [
+    "Cheikh Dieng a été expulsé dès la 10e minute. Sega Fall Mbodji a relancé les Sénégalais à la reprise (46e), puis a égalisé sur penalty dans le temps additionnel (90e+5), après consultation de la VAR, selon Foot Africa. Le Sénégal s'est ensuite imposé 6-5 lors de la séance de tirs au but.",
+    "C'est une revanche pour le Mali : en mai, en quart de finale de la CAN U17, le Sénégal l'avait déjà éliminé aux tirs au but après un nul 1-1. En demi-finale, les Lionceaux affronteront le vainqueur d'Espagne – Argentine, selon SenePlus."
+   ],
+   "src": "Le Soleil / Foot Africa / SenePlus",
+   "url": "https://lesoleil.sn/actualites/sports/mondial-u17-le-senegal-renverse-le-mali-et-file-en-demi-finales/"
+  },
+  {
+   "id": "tchad-loi-finances-2027",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.13,
+   "lon": 15.06,
+   "img": "finance",
+   "photo": "Chad National Assembly",
+   "titre": "Tchad : la loi de finances 2027 promulguée par le président Mahamat Idriss Déby",
+   "chapo": "Par un décret daté du lundi 7 décembre, le chef de l'État a promulgué la loi n° 016/AN-SENAT/2026 du 3 décembre 2026 portant loi de finances pour l'exercice 2027.",
+   "texte": [
+    "Le texte avait été adopté par le Parlement (Assemblée nationale et Sénat). Le Pays précise qu'il s'agit du décret n° 3563.",
+    "Par un autre décret du même jour, Tedebaye Dangar a été désigné membre du Conseil constitutionnel pour un mandat de neuf ans, rapporte Alwihda Info."
+   ],
+   "src": "Tchadinfos / Alwihda Info",
+   "url": "https://tchadinfos.com/2026/12/07/la-loi-de-finances-2027-est-promulguee/"
+  },
+  {
+   "id": "tchad-assoungha-ange-adre",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Adré, Tchad",
+   "lat": 13.47,
+   "lon": 22.2,
+   "img": "diplomatie",
+   "photo": "Adre Chad",
+   "titre": "Législative partielle d'Assoungha : l'ANGE rappelle que la tribune officielle d'Adré est ouverte à tous les partis",
+   "chapo": "À l'approche du scrutin du 13 décembre, l'Agence nationale de gestion des élections (ANGE) est intervenue sur l'accès à la tribune officielle de campagne à Adré : l'autorisation accordée à un parti sera revue et ne pourra avoir aucun caractère exclusif.",
+   "texte": [
+    "La législative partielle d'Assoungha, dans la province du Ouaddaï, a été convoquée après le décès du député Hassan Moussa Yakhoub (RNDT-Le Réveil). Cinq candidats ont été définitivement retenus sur six dossiers déposés.",
+    "La campagne électorale, ouverte le 21 novembre, s'achève le 11 décembre, 24 heures avant l'ouverture des bureaux de vote."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/adre-lange-rappelle-que-la-tribune-officielle-est-ouverte-a-tous-les-partis-politiques/"
+  },
+  {
+   "id": "tchad-6e-arrondissement-budget",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.08,
+   "lon": 15.07,
+   "img": "route",
+   "photo": "N'Djamena street",
+   "titre": "N'Djamena : le 6e arrondissement consulte ses habitants pour le budget communal 2027",
+   "chapo": "Une semaine de consultations citoyennes s'est ouverte lundi dans le 6e arrondissement de la capitale, du 7 au 13 décembre, pour recueillir les préoccupations et propositions des habitants sur les priorités du budget communal 2027.",
+   "texte": [
+    "L'administratrice déléguée de l'arrondissement, Djedangdé Virginie, a officiellement lancé la semaine lundi 7 décembre, selon Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/tchad-le-6%E1%B5%89-arrondissement-lance-les-consultations-citoyennes-pour-le-budget-communal-2027/"
+  },
+  {
+   "id": "tchad-atelier-frontieres-oim",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.12,
+   "lon": 15.05,
+   "img": "route",
+   "photo": "Chad border post",
+   "titre": "Tchad : un atelier national sur la gouvernance intégrée des frontières avec l'OIM",
+   "chapo": "Un atelier national consacré à la gouvernance intégrée des frontières s'est ouvert lundi 7 décembre à N'Djamena, avec l'appui de l'Organisation internationale pour les migrations (OIM), rapporte le journal Le Pays.",
+   "texte": [
+    "L'atelier est organisé avec l'appui de l'OIM ; le Comité des Sages de la CEEAC se réunit lui aussi à N'Djamena à partir du 8 décembre, selon le même journal."
+   ],
+   "src": "Le Pays",
+   "url": "https://www.lepaystchad.com/"
+  },
+  {
+   "id": "rdc-ebola-travailleurs-tues",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Nord-Kivu, RD Congo",
+   "lat": 0.5,
+   "lon": 29.3,
+   "img": "sante",
+   "photo": "Ebola treatment centre Congo",
+   "titre": "RD Congo : deux transporteurs de la riposte Ebola tués, l'OMS alerte",
+   "chapo": "Deux chauffeurs d'une entreprise sous contrat avec l'OMS pour acheminer du matériel destiné à la riposte contre Ebola ont été tués lors d'une attaque armée dans l'est de la RD Congo, a annoncé le directeur général de l'OMS, Tedros Adhanom Ghebreyesus.",
+   "texte": [
+    "Selon Reuters, ils ont été tués à un poste de contrôle de la zone frontalière entre le Nord-Kivu et l'Ituri, où ils avaient décidé de passer la nuit. « Si cette violence ne cesse pas maintenant, contenir le virus Ebola Bundibugyo deviendra presque impossible », a averti Tedros, qui a aussi cité les attaques de Cantine (Nord-Kivu), qui ont fait 94 morts le mois dernier.",
+    "L'épidémie, causée par le virus Bundibugyo, pour lequel il n'existe ni vaccin ni traitement homologué, a infecté plus de 12 000 personnes et fait plus de 6 000 morts, la plus rapide jamais enregistrée, selon l'AP. La riposte est aussi freinée par des grèves de soignants non payés et des menaces de groupes armés."
+   ],
+   "src": "Reuters / AP / CNews",
+   "url": "https://cnews.fr/monde/2026-12-07/rdc-deux-employes-mobilises-contre-ebola-tues-dans-une-attaque-armee-la-lutte"
+  },
+  {
+   "id": "rdc-magistrats-cour-constitutionnelle",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Kinshasa, RD Congo",
+   "lat": -4.32,
+   "lon": 15.31,
+   "img": "diplomatie",
+   "photo": "Felix Tshisekedi",
+   "titre": "RD Congo : huit magistrats du parquet près la Cour constitutionnelle prêtent serment devant Tshisekedi",
+   "chapo": "Huit magistrats du parquet général près la Cour constitutionnelle ont prêté serment devant le président Félix Tshisekedi, rapporte Radio Okapi.",
+   "texte": [
+    "Dans l'est du pays, un an après l'accord de paix entre Kinshasa et Kigali, les combats persistent, relève la revue régionale d'Impact.sn."
+   ],
+   "src": "Radio Okapi",
+   "url": "https://www.radiookapi.net/"
+  },
+  {
+   "id": "cameroun-decoupage-administratif",
+   "cat": "Afrique centrale",
+   "pays": "Cameroun",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Yaoundé, Cameroun",
+   "lat": 3.87,
+   "lon": 11.52,
+   "img": "diplomatie",
+   "photo": "Yaounde Cameroon",
+   "titre": "Cameroun : le projet de nouveau découpage administratif sur la table du président, le Minat appelle à la patience",
+   "chapo": "Le ministre de l'Administration territoriale, Paul Atanga Nji, indique que le projet de nouveau découpage administratif a été soumis au président de la République, seule autorité compétente pour modifier les unités administratives.",
+   "texte": [
+    "Le ministre invite les populations à la patience, rapporte Journal du Cameroun. Le Mouvement pour la renaissance du Cameroun (MRC) est par ailleurs en désaccord avec le ministre sur le dépôt d'un rapport, dans la perspective des prochaines législatives et municipales."
+   ],
+   "src": "Journal du Cameroun",
+   "url": "https://fr.journalducameroun.com/nouveau-decoupage-administratif-au-cameroun-le-minat-rassure-et-invite-a-la-patience/"
+  },
   {
    "id": "gambie",
    "cat": "Afrique de l'Ouest",
+   "pays": "Gambie",
+   "date": "2026-12-07T12:00Z",
    "lieu": "Banjul, Gambie",
    "lat": 13.45,
    "lon": -16.58,
    "img": "diplomatie",
-   "titre": "Gambie : Adama Barrow remporte un troisième mandat selon les résultats provisoires de l'IEC",
-   "chapo": "Le président de la commission électorale (IEC) a proclamé dimanche les résultats provisoires de la présidentielle de samedi : le sortant Adama Barrow obtient 39,3 % des voix (309 774 suffrages selon l'AP), devant Ousainou Darboe (UDP), 34,5 %. La participation a approché 70 %.",
+   "photo": "Adama Barrow",
+   "titre": "Gambie : réélu pour un troisième mandat, Adama Barrow fêté par des milliers de partisans à Banjul",
+   "chapo": "Le président sortant Adama Barrow a remporté la présidentielle du samedi 5 décembre avec environ 39 % des voix, selon les résultats provisoires de la Commission électorale indépendante. Des milliers de partisans ont célébré sa victoire à Banjul.",
    "texte": [
-    "Selon les résultats provisoires proclamés dimanche par le président de l'Independent Electoral Commission (IEC) et rapportés par l'AP, Reuters et France 24, Adama Barrow arrive en tête avec 39,3 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille 34,5 %. L'AP fait état de 309 774 voix pour le président sortant.",
-    "Près de 70 % des 1,1 million d'électeurs inscrits ont voté. Ce troisième mandat est jugé controversé : Barrow avait promis en 2016 d'introduire une limite de deux mandats, mais deux tentatives de réforme constitutionnelle ont échoué au Parlement. Il a déclaré à Reuters qu'en cas de réélection, il ferait « vigoureusement » campagne pour imposer cette limite.",
-    "Selon les médias ayant suivi la proclamation, la participation s'établit à 68,8 % ; Darboe (UDP, coalition Gambia First) totalise 272 222 voix. L'opposition, qui n'avait pas réussi à s'unir derrière un candidat unique, n'avait pas formellement contesté les résultats dans les sources consultées. Une patrouille de police antiémeute a été observée devant la résidence de Darboe à Kololi, et les missions d'observation de la CEDEAO, de l'UA et du Commonwealth ont appelé à s'en tenir aux résultats officiels. Talib Ahmed Bensouda, autre candidat, a félicité Barrow peu après l'annonce. Selon Bloomberg, qui fait état du décompte final de l'IEC, Talib Ahmed Bensouda (UNITE) arrive troisième avec 104 489 voix (13,2 %), devant l'indépendant Almameh Gibba, 89 594 voix (11,4 %).",
-    "Bloomberg souligne que l'opposition, fragmentée, n'a pas su s'unir derrière un candidat unique, et que les observateurs internationaux ont décrit un climat de scrutin apaisé samedi. Barrow, qui reproche à l'opposition d'avoir bloqué les réformes, assure selon l'AP rester déterminé à les mener à bien."
+    "Son principal adversaire était Ousainou Darboe. Les critiques rappellent qu'Adama Barrow s'était engagé à introduire une limite de deux mandats ; les tentatives de réforme de la Constitution de 1997 visant à limiter le nombre de mandats présidentiels ont échoué au Parlement en 2020 et en 2025, rappelle Africanews."
    ],
-   "src": "AP / Reuters / Bloomberg / France 24 / Al Jazeera",
-   "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/",
-   "photo": "Banjul Arch 22",
-   "date": "2026-12-06T16:58Z",
-   "une": true
+   "src": "Africanews",
+   "url": "https://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/"
   },
   {
-   "id": "pl-tottenham-arsenal",
-   "cat": "Sport",
-   "lieu": "Londres, Royaume-Uni",
-   "lat": 51.604,
-   "lon": -0.066,
-   "img": "but",
-   "photo": "Tottenham Hotspur Stadium",
-   "titre": "Premier League : Tottenham et Arsenal se quittent sur un nul 1-1 dans le derby du nord de Londres",
-   "chapo": "Mohammed Kudus a ouvert le score pour Tottenham d'une reprise acrobatique, avant que Gabriel n'égalise de la tête en seconde période. Arsenal reste leader avec 31 points, quatre de plus que Manchester City.",
-   "texte": [
-    "Le derby du nord de Londres, disputé dimanche au Tottenham Hotspur Stadium, s'est conclu sur un match nul 1-1. Tottenham, qui menait 1-0 à la pause grâce à Mohammed Kudus, a été rejoint en seconde période par une tête du défenseur brésilien Gabriel Magalhães.",
-    "Avec ce point, Arsenal conserve la tête de la Premier League avec 31 points, quatre de plus que Manchester City, tenu samedi 1-1 à Brentford. Tottenham reste 10e avec 20 points. Le résultat met fin à la série de victoires d'Arsenal dans le derby."
-   ],
-   "src": "Pulse / Tribuna / NBC Sports",
-   "url": "https://tribuna.com/en/news/2026-12-06-arsenal-rescue-point-against-tottenham-in-11-north-london-derby-draw/",
-   "date": "2026-12-06T18:29Z"
-  },
-  {
-   "id": "pl-newcastle-sunderland",
-   "cat": "Sport",
-   "lieu": "Newcastle, Royaume-Uni",
-   "lat": 54.976,
-   "lon": -1.622,
-   "img": "but",
-   "photo": "St James' Park Newcastle",
-   "titre": "Premier League : Sunderland s'impose 1-0 à Newcastle dans le derby du Nord-Est",
-   "chapo": "Sunderland a battu Newcastle 1-0 dimanche à St James' Park grâce à un penalty de Trai Hume. Les Magpies, réduits à dix après l'expulsion de Dedic, n'ont pas su profiter de leur domination en première période.",
-   "texte": [
-    "Dans ce derby du Tyne-Wear disputé dimanche à 14 h, Sunderland l'a emporté 1-0 sur la pelouse de Newcastle. Trai Hume a inscrit l'unique but sur penalty, selon TNT Sports.",
-    "Newcastle a terminé la rencontre à dix après l'exclusion de Dedic et a payé son manque de réalisme après une première période dominée. La journée se poursuit avec le derby du nord de Londres, Tottenham – Arsenal, à 16 h 30 GMT : le leader Arsenal peut porter son avance à six points sur Manchester City."
-   ],
-   "src": "TNT Sports",
-   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-sunderland_mtc21883060/live-commentary.shtml",
-   "date": "2026-12-06T16:00Z"
-  },
-  {
-   "id": "ligue1-troyes-lyon",
-   "cat": "Sport",
-   "lieu": "Troyes, France",
-   "lat": 48.3075,
-   "lon": 4.0989,
-   "img": "but",
-   "photo": "Stade de l'Aube Troyes",
-   "titre": "Ligue 1 : Lyon s'impose 2-1 à Troyes et monte provisoirement sur le podium",
-   "chapo": "L'Olympique lyonnais a battu Troyes 2-1 dimanche au stade de l'Aube lors de la 13e journée et pointe provisoirement à la 3e place avec 23 points.",
-   "texte": [
-    "Alejandro Gomes Rodríguez a ouvert le score pour Lyon peu après la 20e minute, avant que Rémi Himbert ne double la mise au retour des vestiaires (48e). Lucas Maronnier a réduit l'écart pour Troyes à la 70e minute, et le gardien lyonnais Dominik Greif a repoussé les dernières tentatives de Mouhamed Diop.",
-    "Lyon grimpe provisoirement au 3e rang avec 23 points, avant les autres matchs de la journée. Troyes, battu pour la deuxième fois de suite en championnat, est 16e, place de barragiste."
-   ],
-   "src": "Foot Mercato / Flashscore / Sport News Africa",
-   "url": "https://www.footmercato.net/live/4847963003775656502-troyes-vs-lyon",
-   "date": "2026-12-06T15:55Z"
-  },
-  {
-   "id": "f1-abu-dhabi-course",
-   "cat": "Sport",
-   "date": "2026-12-06T14:31Z",
-   "lieu": "Yas Marina, Abou Dhabi",
-   "lat": 24.47,
-   "lon": 54.6,
-   "img": "formule1",
-   "photo": "Yas Marina Circuit",
-   "titre": "F1 : Verstappen s'impose à Abou Dhabi en dépassant Piastri dans l'avant-dernier tour, Antonelli 3e",
-   "chapo": "Max Verstappen a remporté dimanche le dernier Grand Prix de la saison 2026, 1,672 s devant Oscar Piastri, Kimi Antonelli, déjà sacré champion du monde, complétant le podium, selon Sky Sports et Grandprix.com. Le poleman Isack Hadjar a terminé 8e.",
-   "texte": [
-    "Max Verstappen a doublé Oscar Piastri au virage 9 dans l'avant-dernier tour pour s'imposer avec 1,672 seconde d'avance à Yas Marina. C'est sa cinquième victoire de la saison 2026 et la 76e de sa carrière. Kimi Antonelli, champion du monde, signe son 18e podium de l'année.",
-    "Isack Hadjar (Red Bull), parti en pole position, a fini huitième, selon le classement de la course. Au championnat des constructeurs, McLaren conserve la troisième place pour un point sur la piste, un résultat qui reste soumis à une enquête des commissaires, selon RaceFans."
-   ],
-   "src": "Sky Sports / Grandprix.com / RaceFans / Motorsport Week",
-   "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
-  },
-  {
-   "id": "gaza-chef-branche-armee-hamas",
-   "cat": "Monde",
-   "date": "2026-12-06T08:14Z",
-   "lieu": "Gaza, Territoires palestiniens",
-   "lat": 31.5,
-   "lon": 34.47,
-   "img": "missile",
-   "photo": "Gaza City",
-   "titre": "Gaza : Israël dit avoir tué le chef de la branche armée du Hamas, Nafez Sbeih",
-   "chapo": "L'armée israélienne affirme avoir tué Nafez Sbeih, chef de la branche armée du Hamas, dans une frappe nocturne sur un appartement du quartier d'Al-Daraj, à Gaza. Selon des habitants et des secouristes, six personnes, dont deux enfants, ont été tuées. Le Hamas n'a pas confirmé publiquement sa mort.",
-   "texte": [
-    "Dans un communiqué commun avec son ministre de la Défense, Israël Katz, le Premier ministre Benjamin Netanyahu a affirmé que Nafez Sbeih avait été impliqué dans des attaques contre des civils et des soldats israéliens, et qu'Israël continuerait de viser les dirigeants du Hamas.",
-    "La frappe a touché dans la nuit de samedi à dimanche un appartement du quartier d'Al-Daraj. Les sources divergent sur le bilan et sur la mort éventuelle d'un second responsable du mouvement. Israël a tué cinq chefs de la branche armée du Hamas depuis le 7 octobre 2023 et mène des frappes quasi quotidiennes sur Gaza malgré le cessez-le-feu négocié sous l'égide des États-Unis en octobre 2025."
-   ],
-   "src": "Al-Monitor / AFP / The Week",
-   "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike"
-  },
-  {
-   "id": "kiev-centre-commercial",
-   "cat": "Monde",
-   "date": "2026-12-06T08:00Z",
-   "lieu": "Kiev, Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "img": "missile",
-   "photo": "Kyiv Ukraine city",
-   "titre": "Ukraine : Kiev de nouveau visée par des drones dimanche, après au moins 12 morts samedi",
-   "chapo": "Ce dimanche 6 décembre au matin, Kiev était à nouveau la cible de drones russes, les attaques s'étant poursuivies toute la nuit jusque dans l'ouest du pays, selon RFI. Samedi, au moins douze personnes avaient été tuées par des frappes russes, selon Reuters.",
-   "texte": [
-    "Selon la correspondante de RFI à Kiev, les attaques de drones russes se sont poursuivies toute la nuit de samedi à dimanche, jusque dans l'ouest de l'Ukraine, et la capitale était de nouveau visée dimanche matin, après une semaine meurtrière pour les civils.",
-    "Au moins douze personnes ont été tuées par les attaques russes de la nuit et de la journée de samedi, rapporte Reuters, dont quatre lors d'une frappe dans l'après-midi sur la ville de Zaporijjia. À Kiev, un missile a frappé un centre commercial, faisant au moins quatre morts et douze blessés selon Euronews.",
-    "Le Premier ministre ukrainien a indiqué que les missiles et drones russes avaient touché treize régions et que la centrale hydroélectrique de Kaniv était l'une des cibles principales. Selon Volodymyr Zelensky, la Russie a tiré 25 missiles de croisière, tous abattus, et 123 drones à longue portée, pour la plupart neutralisés ; des missiles balistiques ont atteint des cibles à Kiev et à Kaniv.",
-    "Sur le plan diplomatique, la France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham au sujet de l'Ukraine, selon Euronews."
-   ],
-   "src": "RFI / Reuters / Ukrinform / Euronews",
-   "url": "https://fr.news.yahoo.com/ukraine-aucun-r%C3%A9pit-civils-ukrainiens-080637506.html"
-  },
-  {
-   "id": "bitcoin-sous-41000",
-   "cat": "Économie",
-   "date": "2026-12-06T06:43Z",
-   "lieu": "Marchés mondiaux",
-   "lat": 40.71,
-   "lon": -74.01,
-   "img": "finance",
-   "photo": "Bitcoin coin",
-   "titre": "Cryptomonnaies : le bitcoin passe sous 41 000 dollars, une première depuis janvier 2024",
-   "chapo": "Le bitcoin est tombé samedi sous 41 000 dollars pour la première fois depuis janvier 2024 avant de remonter autour de 43 500 à 44 000 dollars ce dimanche matin, après une chute d'environ 26 % en une semaine.",
-   "texte": [
-    "Le bitcoin a chuté samedi sous la barre des 41 000 dollars, une première depuis janvier 2024, avant de se reprendre autour de 43 500 dollars tôt dimanche, rapporte Financial Watch. Vers 6 h 43 UTC, il s'échangeait autour de 43 728 dollars, en baisse d'environ 1,9 % sur 24 heures et de 26,6 % sur sept jours, selon les données de CoinGecko citées par FinanceFeeds.",
-    "Les sources attribuent cette vente massive à des inquiétudes liées à l'informatique quantique et à la cryptographie ; le cours s'est en partie redressé après une déclaration de laboratoires d'intelligence artificielle estimant que les failles cryptographiques découvertes ne présentent pas de menace immédiate."
-   ],
-   "src": "Financial Watch / FinanceFeeds / CoinDesk",
-   "url": "https://financialwatchngr.com/2026/12/06/bitcoin-recovers-43500-after-fall-below-41000-december-6-2026/"
-  },
-  {
-   "id": "rdc-tshangu-264-jeunes",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-06T06:00Z",
-   "lieu": "Kinshasa, RD Congo",
-   "lat": -4.32,
-   "lon": 15.31,
-   "img": "capitole",
-   "photo": "Kinshasa Democratic Republic of the Congo",
-   "titre": "RD Congo : 264 jeunes devant la justice militaire après l'agression d'agents du Service national à Kinshasa",
-   "chapo": "Depuis samedi, 264 jeunes comparaissent devant le tribunal militaire de garnison de Kinshasa lors d'une audience foraine liée aux violences du 30 novembre contre des agents du Service national dans le district de la Tshangu, rapporte Radio Okapi.",
-   "texte": [
-    "Le tribunal militaire de garnison de Kinshasa a ouvert samedi 5 décembre une audience foraine où comparaissent 264 jeunes, poursuivis pour les violences commises le 30 novembre contre des agents du Service national dans le district de la Tshangu, selon Radio Okapi.",
-    "Toujours à Kinshasa, un dialogue communautaire contre les violences faites aux femmes et aux filles s'est tenu vendredi au camp Lufungula, à Lingwala, à l'initiative du réseau des femmes UNPOL de la Monusco et de la Police nationale congolaise, rapporte la radio onusienne."
-   ],
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/06/actualite/justice/264-jeunes-devant-la-justice-militaire-apres-lagression-des-agents-du"
-  },
-  {
-   "id": "tchad-wadi-fira-galmai",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "Biltine, Tchad",
-   "lat": 14.53,
-   "lon": 20.92,
-   "img": "route",
-   "photo": "Biltine Chad",
-   "titre": "Wadi Fira : « La réconciliation par la justice et le dialogue, non par la vengeance », plaide le délégué général",
-   "chapo": "Dans un entretien publié dimanche par Tchadinfos, Brahim Issa Galmaï, délégué général du gouvernement auprès de la province du Wadi Fira, fixe ses priorités pour les zones récemment déstabilisées : le retour des populations, la réouverture des écoles et des marchés, et la réconciliation par la justice et le dialogue.",
-   "texte": [
-    "Brahim Issa Galmaï cite l'eau comme le premier problème de la province, dans l'est du Tchad. Il plaide pour une réconciliation des communautés « par la justice et le dialogue, non par la vengeance ».",
-    "Il a pris ses fonctions au début de 2026, en remplacement du général Djimbaye Kamdoh. En avril 2026, des violences intercommunautaires nées d'un différend autour d'un puits avaient fait officiellement 42 morts dans la province, et le médiateur de la République avait appelé à un dialogue permanent."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/06/la-reconciliation-par-la-justice-et-le-dialogue-non-par-la-vengeance-brahim-issa-galmai-delegue-general-du-gouvernement-aupres-de-la-province-du-wadi-fira/"
-  },
-  {
-   "id": "tchad-mps-udb-gabon",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "Libreville, Gabon",
-   "lat": 0.39,
-   "lon": 9.45,
-   "img": "diplomatie",
-   "photo": "Libreville Gabon",
-   "titre": "Le MPS signe à Libreville un accord de partenariat avec l'UDB du président gabonais Oligui Nguema",
-   "chapo": "Le Mouvement patriotique du salut (MPS), parti au pouvoir au Tchad, a signé à Libreville un accord de partenariat politique avec l'Union démocratique des bâtisseurs (UDB) du président gabonais Brice Clotaire Oligui Nguema, rapporte Tchadinfos.",
-   "texte": [
-    "L'accord scelle un rapprochement entre les formations au pouvoir à N'Djamena et à Libreville, selon Tchadinfos.",
-    "Les modalités de mise en œuvre du partenariat et les domaines précis de coopération entre les deux partis n'ont pas été détaillés."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/06/le-mps-et-ludb-du-president-gabonais-oligui-nguema-signent-un-accord-de-partenariat-politique/"
-  },
-  {
-   "id": "tchad-hadjer-lamis-equipements",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "Massakory, Tchad",
-   "lat": 13.0,
-   "lon": 15.73,
+   "id": "mali-sante-public-prive",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Mali",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Bamako, Mali",
+   "lat": 12.64,
+   "lon": -8.0,
    "img": "sante",
-   "photo": "Massakory Chad",
-   "titre": "Santé : le Hadjer-Lamis réceptionne un important lot d'équipements médicaux",
-   "chapo": "Une cérémonie organisée à Massakory a marqué la remise d'un lot d'équipements médicaux destinés aux hôpitaux et centres de santé de la province du Hadjer-Lamis, selon Tchadinfos.",
+   "photo": "Bamako Mali hospital",
+   "titre": "Mali : les agents de santé sommés de choisir entre le public et le privé",
+   "chapo": "Une directive impose désormais aux personnels de santé maliens de choisir entre l'exercice dans le secteur public et dans le secteur privé, rapporte Africa24.",
    "texte": [
-    "Le matériel doit équiper les hôpitaux et les centres de santé de la province, a rapporté Tchadinfos dimanche ; l'information a été reprise par Afreeque."
+    "Le Conseil national de transition (CNT) a par ailleurs adopté à l'unanimité la révision d'une loi organique, selon le journal de l'Afrique de l'Ouest d'Africa24 du 6 décembre."
    ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/06/sante-la-province-du-hadjer-lamis-receptionne-un-important-lot-dequipements-medicaux/"
+   "src": "Africa24 / Impact.sn",
+   "url": "https://www.impact.sn/Les-actualites-du-7-decembre-2026-en-region-ouest-africaine_a60113.html"
   },
   {
-   "id": "tchad-radalgala-secheresse",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "Wadi Fira, Tchad",
-   "lat": 14.9,
-   "lon": 21.2,
-   "img": "secheresse",
-   "photo": "Wadi Fira Chad",
-   "titre": "Wadi Fira : à Radalgala, hommes et animaux contraints de partager les dernières mares",
-   "chapo": "Dans la province du Wadi Fira, les puits se tarissent et les forages sont rares ou hors d'usage : à Radalgala, les habitants partagent les dernières mares avec le bétail, rapporte Tchadinfos.",
+   "id": "uemoa-dispositif-bancaire",
+   "cat": "Économie",
+   "zone": "Afrique de l'Ouest",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Dakar, Sénégal",
+   "lat": 14.69,
+   "lon": -17.44,
+   "img": "finance",
+   "photo": "BCEAO headquarters Dakar",
+   "titre": "UEMOA : le dispositif encadrant l'activité bancaire finalisé dans les huit États membres",
+   "chapo": "L'Union économique et monétaire ouest-africaine a finalisé le dispositif encadrant l'activité bancaire dans ses huit États membres, selon la revue régionale d'Impact.sn.",
    "texte": [
-    "Le reportage de Tchadinfos décrit un village confronté à la sécheresse, où l'accès à l'eau potable est devenu une préoccupation quotidienne, faute de forages en état de fonctionner.",
-    "L'eau figure parmi les priorités citées par le délégué général du gouvernement auprès de la province, Brahim Issa Galmaï, dans un entretien publié le même jour."
+    "L'UEMOA regroupe le Bénin, le Burkina Faso, la Côte d'Ivoire, la Guinée-Bissau, le Mali, le Niger, le Sénégal et le Togo, qui partagent le franc CFA émis par la BCEAO."
    ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/06/wadi-fira-a-radalgala-hommes-et-animaux-contraints-de-partager-les-dernieres-mares/"
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Les-actualites-du-7-decembre-2026-en-region-ouest-africaine_a60113.html"
   },
   {
-   "id": "tchad-doba-scolarisation-filles",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "Doba, Tchad",
-   "lat": 8.65,
-   "lon": 16.85,
-   "img": "memoire",
-   "photo": "Doba Chad",
-   "titre": "Doba : une campagne pour renforcer la scolarisation des filles et la protection des mineurs",
-   "chapo": "Une campagne menée à Doba, dans le cadre du projet SAFE, vise à renforcer la scolarisation des filles et la protection des mineurs, avec l'appui technique et financier du consortium ACRA/PILC, selon Tchadinfos.",
+   "id": "burkina-recettes-2026",
+   "cat": "Économie",
+   "zone": "Afrique de l'Ouest",
+   "pays": "Burkina Faso",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Ouagadougou, Burkina Faso",
+   "lat": 12.37,
+   "lon": -1.52,
+   "img": "finance",
+   "photo": "Ouagadougou Burkina Faso",
+   "titre": "Burkina Faso : des recettes supérieures de près de 100 milliards FCFA aux objectifs 2026",
+   "chapo": "Les recettes de l'État burkinabè dépassent de près de 100 milliards de francs CFA les objectifs fixés pour 2026, selon AfrikEcho.",
    "texte": [
-    "La campagne s'inscrit dans le projet SAFE, soutenu par le consortium ACRA/PILC, rapporte Tchadinfos."
+    "Le chiffre n'a pas pu être recoupé auprès d'une source officielle à l'heure de cette édition."
    ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/06/doba-une-campagne-pour-renforcer-la-scolarisation-des-filles-et-la-protection-des-mineurs/"
+   "src": "AfrikEcho",
+   "url": "https://afrikecho.com/"
   },
   {
-   "id": "tchad-cathedrale-fete-patronale",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.11,
-   "lon": 15.04,
-   "img": "ville-nuit",
-   "photo": "Cathedral of Our Lady of Peace N'Djamena",
-   "titre": "N'Djamena : la cathédrale Notre-Dame de la Paix célèbre sa fête patronale",
-   "chapo": "La cathédrale Notre-Dame de la Paix de N'Djamena a célébré sa fête patronale, dédiée à l'Immaculée Conception, lors d'une messe présidée par Mgr Jean Miguina, nouvel évêque de Sarh, selon Tchadinfos.",
+   "id": "sommet-usa-afrique-maurice",
+   "cat": "Afrique",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Pailles, Maurice",
+   "lat": -20.19,
+   "lon": 57.49,
+   "img": "diplomatie",
+   "photo": "Port Louis Mauritius",
+   "titre": "Maurice : le 18e Sommet des affaires États-Unis–Afrique officiellement ouvert",
+   "chapo": "Le Premier ministre mauricien Navin Ramgoolam a lancé lundi les travaux du 18e U.S.-Africa Business Summit, organisé par le Corporate Council on Africa jusqu'au 9 décembre.",
    "texte": [
-    "La célébration intervient alors que l'assemblée plénière de la Conférence épiscopale du Tchad se tient à N'Djamena du 30 novembre au 12 décembre, selon Alwihda Info."
+    "Plus de 2 000 délégués venus de 29 pays africains et des États-Unis étaient attendus, selon Eco Austral, dont le Premier ministre ivoirien Robert Beugré Mambé. Les discussions portent sur le financement des infrastructures énergétiques, la transition numérique et les chaînes de valeur ; Washington privilégie le commerce et l'investissement privé plutôt que l'aide traditionnelle.",
+    "L'édition précédente, à Luanda, avait débouché sur plus de quatre milliards de dollars d'accords, selon allAfrica. Le sommet, initialement prévu en juillet, avait été reporté à décembre."
    ],
-   "src": "Tchadinfos / Alwihda Info",
-   "url": "https://tchadinfos.com/2026/12/06/religion-la-cathedrale-notre-dame-de-la-paix-de-ndjamena-celebre-sa-fete-patronale-2/"
+   "src": "Eco Austral / allAfrica / Impact.sn",
+   "url": "https://www.impact.sn/Ile-Maurice-Ouverture-du-Sommet-des-affaires-Etats-Unis-Afrique_a60122.html"
   },
   {
-   "id": "tchad-festival-dary-tandjile",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-06T00:00Z",
-   "lieu": "Laï, Tandjilé, Tchad",
-   "lat": 9.4,
-   "lon": 16.3,
-   "img": "memoire",
-   "photo": "Chad traditional art craft",
-   "titre": "Festival Dary 2026 : la Tandjilé mobilisée pour la collecte d'objets d'art",
-   "chapo": "Une délégation provinciale de la culture sillonne la Tandjilé pour rassembler objets d'art et ressources en vue de la 8e édition du Festival Dary, prévue du 19 décembre 2026 au 3 janvier 2027 à N'Djamena.",
+   "id": "israel-eisenkot-gouvernement",
+   "cat": "Monde",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Jérusalem, Israël",
+   "lat": 31.78,
+   "lon": 35.21,
+   "img": "diplomatie",
+   "photo": "Gadi Eisenkot",
+   "titre": "Israël : Gadi Eisenkot annonce un gouvernement minoritaire, la Knesset doit voter",
+   "chapo": "Le Premier ministre désigné Gadi Eisenkot a annoncé avoir formé un nouveau gouvernement, appelé à remplacer celui de Benjamin Netanyahu ; la Knesset doit se prononcer dans les sept jours lors d'un vote de confiance.",
    "texte": [
-    "Selon Tchadinfos, le point focal de la Tandjilé, Keinani Jonas, mène une tournée de sensibilisation pour collecter des objets d'art destinés au Festival Dary, l'événement culturel national dont la 8e édition se tiendra à N'Djamena du 19 décembre 2026 au 3 janvier 2027."
+    "Le ministre de la Défense Israel Katz l'a accusé d'avoir fait cette annonce pour empêcher une attaque israélo-américaine contre l'Iran, ce que dément son parti Yashar, qui affirme qu'il soutiendrait une telle opération. Selon France 24, Gadi Eisenkot cherche désormais à consolider sa coalition minoritaire. Téhéran a déclaré qu'un changement de gouvernement en Israël ne changerait rien pour l'Iran."
    ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/06/festival-dary-2026-la-tandjile-mobilisee-pour-la-collecte-dobjets-dart-et-de-ressources/"
+   "src": "France 24 / Gulf News",
+   "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt"
+  },
+  {
+   "id": "riyad-drone-houthis",
+   "cat": "Monde",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Riyad, Arabie saoudite",
+   "lat": 24.69,
+   "lon": 46.69,
+   "img": "missile",
+   "photo": "Al Faisaliah Tower Riyadh",
+   "titre": "Arabie saoudite : un drone houthi frappe une tour de bureaux à Riyad",
+   "chapo": "Un drone attribué aux rebelles houthis du Yémen a touché la tour Al Faisaliah, dans le centre de Riyad, causant des dégâts limités et aucun blessé, selon la Défense civile saoudienne.",
+   "texte": [
+    "Les Houthis ont revendiqué un « coup direct ». La coalition menée par l'Arabie saoudite dit avoir intercepté un missile et un autre drone visant la région de Riyad, et des frappes saoudiennes ont fait des morts au Yémen en riposte, selon Gulf News. C'est la deuxième fois en quelques jours qu'un drone atteint le centre de la capitale."
+   ],
+   "src": "Middle East Monitor / Gulf News",
+   "url": "https://middleeastmonitor.com/20261206-houthi-drone-hits-office-tower-in-riyadh-saudi-civil-defense-says"
+  },
+  {
+   "id": "iran-blocus-f16",
+   "cat": "Monde",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Détroit d’Ormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "img": "petrolier",
+   "photo": "Strait of Hormuz",
+   "titre": "Iran : blocus américain maintenu, un F-16 abattu par un tir ami près d'Ormuz selon le Centcom",
+   "chapo": "Les États-Unis maintiennent le blocus naval des ports iraniens. Selon une évaluation préliminaire du Commandement central américain, un F-16 de l'US Air Force qui s'est écrasé près du détroit d'Ormuz a été abattu par un tir ami.",
+   "texte": [
+    "Washington dit avoir neutralisé sept navires et en avoir dérouté 166 depuis juillet. L'économie iranienne est sous pression, avec une hausse des prix et un rial au plus bas. L'Iran et l'Arabie saoudite auraient entamé de prudents pourparlers de sécurité à Doha, selon Gulf News."
+   ],
+   "src": "Gulf News / Anadolu",
+   "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
+  },
+  {
+   "id": "etats-unis-nidal-hasan-execute",
+   "cat": "Monde",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Fort Hood, Texas, États-Unis",
+   "lat": 31.14,
+   "lon": -97.78,
+   "img": "capitole",
+   "photo": "Fort Hood Texas",
+   "titre": "États-Unis : Nidal Hasan, auteur de la tuerie de Fort Hood, exécuté par peloton",
+   "chapo": "L'armée américaine a exécuté par peloton d'exécution l'ancien psychiatre militaire Nidal Hasan à Fort Hood, au Texas.",
+   "texte": [
+    "Nidal Hasan avait été condamné à mort pour la fusillade de 2009 sur la base de Fort Hood, selon les récapitulatifs de presse du jour."
+   ],
+   "src": "Anadolu / Democracy Now!",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+  },
+  {
+   "id": "malaisie-rapatriement-birmans",
+   "cat": "Monde",
+   "date": "2026-12-07T12:00Z",
+   "lieu": "Kuala Lumpur, Malaisie",
+   "lat": 3.14,
+   "lon": 101.69,
+   "img": "refugies",
+   "photo": "Kuala Lumpur Malaysia",
+   "titre": "Malaisie : plus de 1 400 Birmans rapatriés malgré les inquiétudes des ONG",
+   "chapo": "La Malaisie a commencé lundi à rapatrier plus de 1 400 ressortissants birmans, malgré les inquiétudes exprimées par des organisations de défense des droits humains.",
+   "texte": [
+    "Le Pakistan a par ailleurs accusé les services de renseignement indiens d'être derrière une attaque meurtrière à la mine, selon le récapitulatif mondial d'Anadolu."
+   ],
+   "src": "Anadolu",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
   }
  ],
  "videos": [
   {
+   "id": "tchad-ceeac-sages-v",
+   "article": "tchad-ceeac-comite-sages",
+   "cat": "Afrique centrale",
+   "titre": "N'Djamena accueille les Sages de la CEEAC",
+   "plans": [
+    {
+     "img": "diplomatie",
+     "key": "v31a",
+     "photo": "N'Djamena Chad",
+     "legende": "N'Djamena, du 8 au 10 décembre",
+     "texte": "N'Djamena accueille à partir de ce mardi la deuxième réunion statutaire annuelle du Comité des Sages de la CEEAC, la Communauté économique des États de l'Afrique centrale."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v31b",
+     "photo": "ECCAS Economic Community of Central African States",
+     "legende": "Une dizaine de participants",
+     "texte": "Cinq membres du Comité, quatre médiateurs et ombudsmans de la région et le président de la Commission de la CEEAC prennent part aux travaux : phase technique les 8 et 9 décembre, segment politique le 10."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v31c",
+     "photo": "Mahamat Idriss Deby",
+     "legende": "Les priorités 2027 au menu",
+     "texte": "Ils doivent arrêter les priorités communes pour 2027 et examiner la création d'une synergie régionale des médiateurs. Le président tchadien assure depuis Malabo la présidence en exercice de la CEEAC. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "tchad-loi-finances-v",
+   "article": "tchad-loi-finances-2027",
+   "cat": "Afrique centrale",
+   "titre": "Tchad : la loi de finances 2027 promulguée",
+   "plans": [
+    {
+     "img": "finance",
+     "key": "v32a",
+     "photo": "Chad National Assembly",
+     "legende": "Décret du 7 décembre",
+     "texte": "Au Tchad, le président Mahamat Idriss Déby Itno a promulgué lundi, par décret, la loi de finances pour l'exercice 2027, adoptée par le Parlement le 3 décembre."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v32b",
+     "photo": "Chad Constitutional Council",
+     "legende": "Nomination au Conseil constitutionnel",
+     "texte": "Le même jour, un autre décret a désigné Tedebaye Dangar membre du Conseil constitutionnel, pour un mandat de neuf ans."
+    },
+    {
+     "img": "finance",
+     "key": "v32c",
+     "photo": "N'Djamena Chad city",
+     "legende": "Le budget 2027 désormais exécutoire",
+     "texte": "La loi n° 016/AN-SENAT/2026 du 3 décembre 2026 fixe le cadre budgétaire de l'État tchadien pour l'exercice 2027. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "bollore-v",
+   "article": "bollore-proces-ports-africains",
+   "cat": "Afrique de l'Ouest",
+   "titre": "Bolloré jugé à Paris pour les ports de Lomé et Conakry",
+   "plans": [
+    {
+     "img": "diplomatie",
+     "key": "v33a",
+     "photo": "Palais de Justice Paris",
+     "legende": "Ouverture du procès à Paris",
+     "texte": "Le procès des « ports africains » s'est ouvert lundi à Paris. Vincent Bolloré, 74 ans, est jugé pour corruption d'agent public étranger au Togo et complicité d'abus de confiance au Togo et en Guinée."
+    },
+    {
+     "img": "conteneurs",
+     "key": "v33b",
+     "photo": "Port of Lome Togo",
+     "legende": "Les concessions de Lomé et Conakry",
+     "texte": "L'accusation lui reproche d'avoir fourni des services de communication à prix cassés lors de campagnes présidentielles, en échange des concessions portuaires de Lomé et de Conakry. Il a toujours nié."
+    },
+    {
+     "img": "diplomatie",
+     "key": "v33c",
+     "photo": "Vincent Bolloré",
+     "legende": "Giflé à son arrivée",
+     "texte": "À son arrivée, un homme l'a giflé ; il a été interpellé et une enquête a été ouverte. Le procès doit durer jusqu'au 17 décembre. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "u17-senegal-v",
+   "article": "u17-senegal-mali",
+   "cat": "Sport",
+   "titre": "Mondial U17 : l'exploit des Lionceaux face au Mali",
+   "plans": [
+    {
+     "img": "but",
+     "key": "v34a",
+     "photo": "Senegal national football team",
+     "legende": "Sénégal – Mali à Doha",
+     "texte": "Au Mondial U17 à Doha, le Sénégal a été réduit à dix dès la 10e minute après l'expulsion de Cheikh Dieng, et menait 0-2 à la pause face au Mali."
+    },
+    {
+     "img": "but",
+     "key": "v34b",
+     "photo": "football penalty kick",
+     "legende": "Sega Fall Mbodji, double buteur",
+     "texte": "Sega Fall Mbodji a réduit l'écart à la reprise, puis égalisé sur penalty dans le temps additionnel, après consultation de la VAR."
+    },
+    {
+     "img": "football",
+     "key": "v34c",
+     "photo": "Mali national football team",
+     "legende": "6-5 aux tirs au but",
+     "texte": "Les Lionceaux se sont imposés 6-5 aux tirs au but et disputeront la première demi-finale de leur histoire. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "rdc-ebola-v",
+   "article": "rdc-ebola-travailleurs-tues",
+   "cat": "Afrique centrale",
+   "titre": "RD Congo : la riposte Ebola sous le feu",
+   "plans": [
+    {
+     "img": "sante",
+     "key": "v35a",
+     "photo": "Tedros Adhanom Ghebreyesus",
+     "legende": "L'alerte du chef de l'OMS",
+     "texte": "Deux chauffeurs qui acheminaient du matériel pour la riposte Ebola ont été tués dans l'est de la RD Congo, a annoncé le directeur général de l'OMS, Tedros Adhanom Ghebreyesus."
+    },
+    {
+     "img": "route",
+     "key": "v35b",
+     "photo": "North Kivu Congo road",
+     "legende": "Entre le Nord-Kivu et l'Ituri",
+     "texte": "Selon Reuters, ils ont été tués à un poste de contrôle dans la zone frontalière entre le Nord-Kivu et l'Ituri, où ils passaient la nuit."
+    },
+    {
+     "img": "sante",
+     "key": "v35c",
+     "photo": "Ebola treatment centre Congo",
+     "legende": "Plus de 6 000 morts",
+     "texte": "L'épidémie du virus Bundibugyo a infecté plus de 12 000 personnes et fait plus de 6 000 morts. Sans fin des violences, la contenir deviendra presque impossible, prévient l'OMS. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
    "id": "gambie-vote",
    "article": "gambie",
    "cat": "Afrique de l'Ouest",
-   "titre": "Gambie : Adama Barrow réélu pour un troisième mandat",
+   "titre": "Gambie : Barrow réélu pour un troisième mandat",
    "plans": [
     {
      "img": "diplomatie",
-     "key": "v19a",
+     "key": "v36a",
      "photo": "Adama Barrow",
-     "legende": "Barrow brigue un troisième mandat",
-     "texte": "Les bureaux de vote ont ouvert ce samedi à 8 h en Gambie. Le sortant Adama Barrow, 61 ans, sollicite un troisième mandat ; la Constitution de 1997 ne limite pas le nombre de mandats. Selon Reuters, il part favori."
-    },
-    {
-     "img": "ville-nuit",
-     "key": "v19b",
-     "photo": "Ousainou Darboe",
-     "legende": "Six adversaires, dont Ousainou Darboe",
-     "texte": "Il affronte six adversaires, dont son ancien mentor Ousainou Darboe, 78 ans, candidat de la coalition menée par l'UDP. Un sondage CepRass donnait 37,9 % à Barrow et 24,2 % à Darboe, sans valeur de prévision."
-    },
-    {
-     "img": "route",
-     "key": "v19c",
-     "photo": "Gambia election marble ballot drum",
-     "legende": "Un vote à la bille, en un seul tour",
-     "texte": "1 146 474 électeurs sont inscrits. Ils votent en glissant une bille dans le bidon de leur candidat. Les résultats sont attendus dimanche soir, selon Reuters."
+     "legende": "Environ 39 % des voix",
+     "texte": "En Gambie, le président sortant Adama Barrow a remporté un troisième mandat avec environ 39 % des voix, selon les résultats provisoires de la Commission électorale indépendante."
     },
     {
      "img": "diplomatie",
-     "key": "v20d",
+     "key": "v36b",
      "photo": "Banjul Gambia",
-     "legende": "Barrow réélu avec 39,3 % des voix",
-     "texte": "Dimanche, la commission électorale a proclamé Adama Barrow vainqueur avec 39,3 % des voix, devant Ousainou Darboe, 34,5 %. La participation a approché 70 %. Barrow promet de faire campagne pour une limite des mandats. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "tchad-radalgala-v",
-   "article": "tchad-radalgala-secheresse",
-   "cat": "Afrique centrale",
-   "titre": "Wadi Fira : la course à l'eau à Radalgala",
-   "plans": [
-    {
-     "img": "secheresse",
-     "key": "v22a",
-     "photo": "Wadi Fira Chad",
-     "legende": "Radalgala, dans le Wadi Fira",
-     "texte": "Dans la province du Wadi Fira, à l'est du Tchad, les puits se tarissent. À Radalgala, les habitants partagent désormais les dernières mares avec le bétail, rapporte Tchadinfos."
-    },
-    {
-     "img": "route",
-     "key": "v22b",
-     "photo": "Chad water well borehole",
-     "legende": "Forages rares ou hors d'usage",
-     "texte": "Les forages sont rares ou hors d'usage. L'accès à l'eau potable est devenu une préoccupation quotidienne pour les familles du village."
-    },
-    {
-     "img": "secheresse",
-     "key": "v22c",
-     "photo": "Chad cattle herders",
-     "legende": "L'eau, une priorité de la province",
-     "texte": "L'eau figure parmi les priorités citées par le délégué général du gouvernement auprès de la province, Brahim Issa Galmaï. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "tchad-mps-udb-v",
-   "article": "tchad-mps-udb-gabon",
-   "cat": "Afrique centrale",
-   "titre": "Le MPS tchadien et l'UDB gabonaise scellent un partenariat",
-   "plans": [
-    {
-     "img": "diplomatie",
-     "key": "v22d",
-     "photo": "Libreville Gabon",
-     "legende": "Signature à Libreville",
-     "texte": "Le Mouvement patriotique du salut, parti au pouvoir au Tchad, a signé à Libreville un accord de partenariat politique, rapporte Tchadinfos."
+     "legende": "Des milliers de partisans à Banjul",
+     "texte": "Des milliers de partisans ont célébré sa victoire à Banjul. Son principal adversaire était Ousainou Darboe."
     },
     {
      "img": "diplomatie",
-     "key": "v22e",
-     "photo": "Brice Clotaire Oligui Nguema",
-     "legende": "L'UDB du président Oligui Nguema",
-     "texte": "Son partenaire : l'Union démocratique des bâtisseurs, le parti du président gabonais Brice Clotaire Oligui Nguema."
-    },
-    {
-     "img": "capitole",
-     "key": "v22f",
-     "photo": "N'Djamena Chad",
-     "legende": "Rapprochement N'Djamena – Libreville",
-     "texte": "L'accord scelle un rapprochement entre les formations au pouvoir à N'Djamena et à Libreville. Ses modalités n'ont pas été détaillées. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "rdc-tshangu-v",
-   "article": "rdc-tshangu-264-jeunes",
-   "cat": "Afrique centrale",
-   "titre": "Kinshasa : 264 jeunes devant la justice militaire",
-   "plans": [
-    {
-     "img": "capitole",
-     "key": "v22g",
-     "photo": "Kinshasa Democratic Republic of the Congo",
-     "legende": "Audience foraine à Kinshasa",
-     "texte": "Depuis samedi, le tribunal militaire de garnison de Kinshasa tient une audience foraine. 264 jeunes y comparaissent, selon Radio Okapi."
-    },
-    {
-     "img": "route",
-     "key": "v22h",
-     "photo": "Tshangu district Kinshasa",
-     "legende": "Violences du 30 novembre",
-     "texte": "Ils sont poursuivis pour les violences commises le 30 novembre contre des agents du Service national dans le district de la Tshangu."
-    },
-    {
-     "img": "diplomatie",
-     "key": "v22i",
-     "photo": "MONUSCO police Kinshasa",
-     "legende": "Dialogue contre les violences faites aux femmes",
-     "texte": "À Lingwala, un dialogue communautaire contre les violences faites aux femmes et aux filles a réuni les policières de la Monusco et la Police nationale congolaise. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "kiev-v",
-   "article": "kiev-centre-commercial",
-   "cat": "Monde",
-   "titre": "Kiev : un centre commercial frappé par un missile",
-   "plans": [
-    {
-     "img": "missile",
-     "key": "v20a",
-     "photo": "Kyiv Ukraine city",
-     "legende": "Un missile frappe un centre commercial",
-     "texte": "Un missile russe a frappé un centre commercial à Kiev ce samedi. Au moins quatre personnes ont été tuées et douze blessées, selon Euronews."
-    },
-    {
-     "img": "diplomatie",
-     "key": "v20b",
-     "photo": "Quai d Orsay Paris",
-     "legende": "Paris convoque le chargé d'affaires russe",
-     "texte": "La France a convoqué le chargé d'affaires russe pour dénoncer un compte rendu qualifié de « faux » d'un échange entre Emmanuel Macron et Andy Burnham sur l'Ukraine."
-    },
-    {
-     "img": "ville-nuit",
-     "key": "v20c",
-     "photo": "Kyiv Maidan Nezalezhnosti",
-     "legende": "La capitale ukrainienne de nouveau visée",
-     "texte": "La capitale ukrainienne est de nouveau visée par une frappe meurtrière. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "f1-abu-v",
-   "article": "f1-abu-dhabi-course",
-   "cat": "Sport",
-   "titre": "F1 : Verstappen gagne la finale d'Abou Dhabi",
-   "plans": [
-    {
-     "img": "formule1",
-     "key": "v21a",
-     "photo": "Yas Marina Circuit",
-     "legende": "Dernier Grand Prix de la saison",
-     "texte": "À Yas Marina, la saison 2026 de Formule 1 s'est achevée ce dimanche avec le Grand Prix d'Abou Dhabi. Isack Hadjar partait en pole position, devant le champion du monde Kimi Antonelli."
-    },
-    {
-     "img": "formule1",
-     "key": "v21b",
-     "photo": "Max Verstappen",
-     "legende": "Verstappen vainqueur devant Piastri",
-     "texte": "Max Verstappen a doublé Oscar Piastri dans l'avant-dernier tour et s'impose avec 1,672 seconde d'avance. C'est sa cinquième victoire de la saison. Le champion Kimi Antonelli complète le podium, Hadjar termine huitième."
-    },
-    {
-     "img": "formule1",
-     "key": "v21c",
-     "photo": "McLaren Formula One car",
-     "legende": "McLaren 3e des constructeurs",
-     "texte": "McLaren conserve la troisième place du championnat des constructeurs pour un point sur la piste, un résultat soumis à une enquête des commissaires. Un reportage DTV Infos."
+     "key": "v36c",
+     "photo": "National Assembly of the Gambia",
+     "legende": "La limite des mandats en débat",
+     "texte": "Adama Barrow s'était engagé à limiter le nombre de mandats présidentiels ; les réformes de la Constitution en ce sens ont échoué au Parlement en 2020 et en 2025. Un reportage DTV Infos."
     }
    ]
   }
  ],
- "journaux": [],
+ "journaux": [
+  {
+   "titre": "African Union Journal, édition du lundi 7 décembre 2026",
+   "chaine": "Africa24",
+   "url": "https://africa24tv.com/african-union-journal-edition-du-lundi-07-decembre-2026/",
+   "img": "studio"
+  },
+  {
+   "titre": "Latest news bulletin, 7 décembre 2026 (matin)",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-morning",
+   "img": "studio"
+  }
+ ],
  "sport": {
   "resultats": [
    {
-    "comp": "Football féminin, match amical",
-    "date": "Décembre 2026 (Antalya)",
-    "src": "Sport News Africa",
-    "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-5-decembre-2026/",
+    "comp": "Coupe du monde U17, quart de finale (Sénégal qualifié 6-5 aux t.a.b.)",
+    "date": "Lundi 7 décembre (Doha)",
+    "src": "Le Soleil / Foot Africa",
+    "url": "https://lesoleil.sn/actualites/sports/mondial-u17-le-senegal-renverse-le-mali-et-file-en-demi-finales/",
     "ao": true,
     "matchs": [
      [
-      "Turquie",
-      0,
-      2,
-      "Cameroun"
-     ]
-    ]
-   },
-   {
-    "comp": "Coupe du monde U17, huitièmes de finale",
-    "date": "3 et 4 décembre",
-    "src": "Foot Africa / Pollar / Wiwsport",
-    "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
-    "matchs": [
-     [
-      "Grèce",
-      0,
-      1,
-      "Sénégal"
-     ],
-     [
       "Mali",
       2,
-      0,
-      "Venezuela"
-     ],
-     [
-      "Brésil",
       2,
-      0,
-      "Maroc"
-     ]
-    ],
-    "ao": true
-   },
-   {
-    "comp": "Liga, 15e journée",
-    "date": "Samedi 5 décembre",
-    "src": "La Grada / LaLiga",
-    "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
-    "matchs": [
-     [
-      "FC Barcelone",
-      4,
-      1,
-      "Celta Vigo"
-     ],
-     [
-      "Villarreal",
-      3,
-      1,
-      "Real Sociedad"
-     ],
-     [
-      "Rayo Vallecano",
-      2,
-      1,
-      "Levante"
-     ],
-     [
-      "Racing Santander",
-      1,
-      2,
-      "Deportivo La Corogne"
+      "Sénégal"
      ]
     ]
    },
    {
     "comp": "Ligue 1, 13e journée",
     "date": "5 et 6 décembre",
-    "src": "Footeo / EuroFootNews / Foot Mercato",
-    "url": "https://news.footeo.com/2026/12/05/classement-ligue-1-le-paris-fc-cale-monaco-grimpe-sur-le-podium-le-havre-gagne-enfin-19493",
+    "src": "EuroFootNews / Footeo",
+    "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
     "matchs": [
+     [
+      "Marseille",
+      1,
+      0,
+      "Nice"
+     ],
+     [
+      "Rennes",
+      4,
+      3,
+      "Brest"
+     ],
      [
       "Troyes",
       1,
@@ -630,30 +672,18 @@
       "Angers"
      ],
      [
-      "Strasbourg",
-      0,
-      2,
-      "Lorient"
-     ],
-     [
       "Lille",
       1,
       1,
       "Auxerre"
-     ],
-     [
-      "Paris FC",
-      0,
-      0,
-      "Le Mans"
      ]
     ]
    },
    {
     "comp": "Premier League",
     "date": "5 et 6 décembre",
-    "src": "Pulse / Tribuna / Premier League / Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html",
+    "src": "EuroFootNews / Premier League",
+    "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
     "matchs": [
      [
       "Tottenham",
@@ -668,42 +698,68 @@
       "Sunderland"
      ],
      [
+      "Everton",
+      2,
+      2,
+      "Fulham"
+     ],
+     [
       "Chelsea",
       3,
       0,
       "Liverpool"
      ],
      [
-      "Aston Villa",
-      3,
-      3,
-      "Crystal Palace"
-     ],
-     [
       "Manchester United",
       3,
       1,
       "Coventry"
-     ],
+     ]
+    ]
+   },
+   {
+    "comp": "Liga, 15e journée",
+    "date": "5 et 6 décembre",
+    "src": "EuroFootNews / La Grada",
+    "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
+    "matchs": [
      [
-      "Leeds",
-      2,
+      "Athletic Club",
       1,
-      "Ipswich"
+      1,
+      "Real Madrid"
      ],
      [
-      "Bournemouth",
+      "Atlético Madrid",
+      5,
+      6,
+      "Real Betis"
+     ],
+     [
+      "Getafe",
       0,
+      3,
+      "Valence"
+     ],
+     [
+      "Osasuna",
       2,
-      "Hull City"
+      0,
+      "Elche"
+     ],
+     [
+      "FC Barcelone",
+      4,
+      1,
+      "Celta Vigo"
      ]
     ]
    },
    {
     "comp": "Serie A",
     "date": "5 et 6 décembre",
-    "src": "ESPN / CBS Sports / beIN Sports / Sky Sports",
-    "url": "https://www.cbssports.com/soccer/serie-a/schedule/",
+    "src": "EuroFootNews / CBS Sports",
+    "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
     "matchs": [
      [
       "Juventus",
@@ -712,10 +768,10 @@
       "Udinese"
      ],
      [
-      "Genoa",
-      2,
-      2,
-      "Torino"
+      "AC Milan",
+      1,
+      0,
+      "Parme"
      ],
      [
       "Lazio",
@@ -724,28 +780,36 @@
       "Atalanta"
      ],
      [
+      "Genoa",
+      2,
+      2,
+      "Torino"
+     ],
+     [
       "Frosinone",
       4,
       4,
       "Inter Milan"
-     ],
+     ]
+    ]
+   },
+   {
+    "comp": "Bundesliga",
+    "date": "Dimanche 6 décembre",
+    "src": "EuroFootNews",
+    "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
+    "matchs": [
      [
-      "Naples",
+      "Schalke 04",
       0,
       1,
-      "Lecce"
+      "Borussia Dortmund"
      ],
      [
-      "Monza",
+      "Elversberg",
+      5,
       2,
-      0,
-      "Côme"
-     ],
-     [
-      "AC Milan",
-      1,
-      0,
-      "Parme"
+      "VfB Stuttgart"
      ]
     ]
    }
@@ -970,15 +1034,21 @@
   ],
   "agenda": [
    {
-    "date": "Lun. 7 déc.",
-    "comp": "Coupe du monde U17, quarts de finale",
-    "affiche": "Mali – Sénégal",
+    "date": "Mar. 8 déc.",
+    "comp": "CAN de handball féminin",
+    "affiche": "RD Congo – Cameroun",
     "ao": true
    },
    {
     "date": "Mar. 8 et mer. 9 déc.",
     "comp": "Ligue des champions UEFA, 6e journée",
     "affiche": "Phase de ligue"
+   },
+   {
+    "date": "Jeu. 10 déc.",
+    "comp": "Coupe du monde U17, demi-finale (Doha)",
+    "affiche": "Sénégal – vainqueur d'Espagne/Argentine",
+    "ao": true
    },
    {
     "date": "Sam. 12 déc.",
@@ -989,128 +1059,146 @@
  },
  "direct": [
   {
-   "t": "2026-12-06T18:29Z",
-   "cat": "Sport",
-   "texte": "Premier League : Tottenham et Arsenal font match nul 1-1 ; Kudus avait ouvert le score, Gabriel a égalisé de la tête en seconde période. Arsenal, leader, compte 31 points, quatre de plus que Manchester City.",
-   "article": "pl-tottenham-arsenal",
-   "src": "Pulse",
-   "url": "https://www.pulse.ng/story/tottenham-vs-arsenal-gabriel-rescues-gunners-but-artetas-men-now-5-games-without-a-win-2026120618294570719"
-  },
-  {
-   "t": "2026-12-06T17:15Z",
-   "cat": "Sport",
-   "texte": "Premier League : à la mi-temps du derby du nord de Londres, Tottenham mène 1-0 face au leader Arsenal grâce à un but de Mohammed Kudus.",
-   "src": "Flashscore",
-   "url": "https://www.flashscore.com/news/soccer-premier-league-tottenham-arsenal-live-updates-tracker-december-6th-2026/S4J0AodT/"
-  },
-  {
-   "t": "2026-12-06T16:58Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : selon une compilation des résultats des 53 circonscriptions arrêtée à 16 h 58 GMT, Adama Barrow obtient 39,3 % contre 34,5 % à Ousainou Darboe ; la proclamation nationale par l'IEC est attendue.",
-   "article": "gambie",
-   "src": "PressAfrik",
-   "url": "https://www.pressafrik.com/Presidentielle-en-Gambie-Adama-Barrow-en-tete-des-resultats-provisoires-avec-393-des-voix_a315631.html"
-  },
-  {
-   "t": "2026-12-06T16:58Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : l'IEC a achevé la proclamation des résultats de la présidentielle dans les 53 circonscriptions ; la compilation nationale est en cours.",
-   "article": "gambie",
-   "src": "Seneweb",
-   "url": "https://www.seneweb.com/fr/news/Afrique/election-en-gambie-la-commission-electorale-boucle-le-decompte-par-circonscription-le-verdict-attendu_n_999005698.html"
-  },
-  {
-   "t": "2026-12-06T16:30Z",
-   "cat": "Sport",
-   "texte": "Premier League : coup d'envoi du derby Tottenham – Arsenal à 16 h 30 GMT ; le leader Arsenal peut prendre six points d'avance sur Manchester City en cas de victoire.",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league"
-  },
-  {
-   "t": "2026-12-06T16:00Z",
-   "cat": "Sport",
-   "texte": "Premier League : Sunderland bat Newcastle 1-0 à St James' Park sur un penalty de Trai Hume ; Newcastle a fini à dix après l'expulsion de Dedic.",
-   "article": "pl-newcastle-sunderland",
-   "src": "TNT Sports",
-   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-sunderland_mtc21883060/live-commentary.shtml"
-  },
-  {
-   "t": "2026-12-06T15:55Z",
-   "cat": "Sport",
-   "texte": "Ligue 1 : Lyon s'impose 2-1 à Troyes (Gomes Rodríguez, Himbert ; Maronnier pour l'Estac) et monte provisoirement à la 3e place avec 23 points.",
-   "article": "ligue1-troyes-lyon",
-   "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/live/4847963003775656502-troyes-vs-lyon"
-  },
-  {
-   "t": "2026-12-06T14:31Z",
-   "cat": "Sport",
-   "texte": "F1 : Max Verstappen remporte le GP d'Abou Dhabi 1,672 s devant Oscar Piastri, doublé dans l'avant-dernier tour ; Kimi Antonelli, champion du monde, 3e, Isack Hadjar 8e.",
-   "article": "f1-abu-dhabi-course",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
-  },
-  {
-   "t": "2026-12-06T13:25Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : à 13 h 25 GMT, l'IEC n'avait toujours pas proclamé de vainqueur ; Adama Barrow reste en tête des résultats partiels, devant Ousainou Darboe et Talib Ahmed Bensouda.",
-   "article": "gambie",
-   "src": "The Rio Times",
-   "url": "https://www.riotimesonline.com/gambia-awaits-results-after-peaceful-vote-barrow-third-term/"
-  },
-  {
-   "t": "2026-12-06T10:00Z",
-   "cat": "Afrique de l'Ouest",
-   "texte": "Gambie : vers 10 h GMT, la commission électorale avait proclamé 34 des 53 circonscriptions ; Adama Barrow totalise 164 794 voix, soit 49,8 % des suffrages valides. Aucun vainqueur déclaré, résultat final attendu dimanche soir selon Reuters.",
-   "article": "gambie",
-   "src": "The Rio Times",
-   "url": "https://www.riotimesonline.com/gambia-barrow-leads-count-third-term-bid"
-  },
-  {
-   "t": "2026-12-06T08:32Z",
-   "cat": "Monde",
-   "texte": "Gaza : dans un communiqué commun, Benjamin Netanyahu et son ministre de la Défense Israël Katz affirment que Nafez Sbeih était impliqué dans des attaques contre des Israéliens et promettent de continuer à viser les dirigeants du Hamas.",
-   "article": "gaza-chef-branche-armee-hamas",
-   "src": "Yahoo News / AFP",
-   "url": "https://www.yahoo.com/news/articles/israeli-military-says-chief-hamas-083251494.html"
-  },
-  {
-   "t": "2026-12-06T08:14Z",
-   "cat": "Monde",
-   "texte": "Gaza : l'armée israélienne affirme avoir tué Nafez Sbeih, chef de la branche armée du Hamas, dans une frappe nocturne à Al-Daraj ; six morts dont deux enfants selon des secouristes.",
-   "article": "gaza-chef-branche-armee-hamas",
-   "src": "Yahoo News / AFP",
-   "url": "https://www.yahoo.com/news/world/articles/hamas-military-chief-killed-overnight-081400004.html"
-  },
-  {
-   "t": "2026-12-06T08:00Z",
-   "cat": "Monde",
-   "texte": "Ukraine : Kiev de nouveau visée par des drones dimanche matin, au lendemain d'attaques qui ont fait au moins 12 morts samedi.",
-   "article": "kiev-centre-commercial",
-   "src": "RFI / Reuters / Ukrinform / Euronews",
-   "url": "https://fr.news.yahoo.com/ukraine-aucun-r%C3%A9pit-civils-ukrainiens-080637506.html"
-  },
-  {
-   "t": "2026-12-06T06:43Z",
+   "t": "2026-12-07T21:00Z",
    "cat": "Économie",
-   "texte": "Bitcoin : autour de 43 728 $ vers 6 h 43 UTC (−1,9 % sur 24 h, −26,6 % sur 7 jours, données CoinGecko), après être passé samedi sous 41 000 $, une première depuis janvier 2024.",
-   "article": "bitcoin-sous-41000",
-   "src": "FinanceFeeds",
-   "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+   "texte": "Clôture de Wall Street : le S&P 500 perd 1,02 % à 7 222,54 points, le Dow Jones 0,7 % à 50 420,61 et le Nasdaq 1,5 % à 23 826,04, plombés par Nvidia et Tesla.",
+   "article": "marches-wall-street-7-dec",
+   "src": "AP (via KRMG)",
+   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
   },
   {
-   "t": "2026-12-06T06:00Z",
+   "t": "2026-12-07T12:00Z",
+   "cat": "Sport",
+   "texte": "Mondial U17 : à dix dès la 10e minute et mené 2-0, le Sénégal arrache le nul 2-2 face au Mali puis s'impose 6-5 aux tirs au but. Première demi-finale de son histoire.",
+   "article": "u17-senegal-mali",
+   "src": "Le Soleil",
+   "url": "https://lesoleil.sn/actualites/sports/mondial-u17-le-senegal-renverse-le-mali-et-file-en-demi-finales/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Procès des « ports africains » : Vincent Bolloré, jugé à Paris pour corruption au Togo, giflé par un homme à son arrivée au tribunal ; l'agresseur a été interpellé.",
+   "article": "bollore-proces-ports-africains",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/07/french-billionaire-vincent-bollore-slapped-on-way-into-corruption-trial"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "RD Congo : 264 jeunes comparaissent devant le tribunal militaire de garnison de Kinshasa pour les violences du 30 novembre contre des agents du Service national dans la Tshangu.",
-   "article": "rdc-tshangu-264-jeunes",
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/06/actualite/justice/264-jeunes-devant-la-justice-militaire-apres-lagression-des-agents-du"
+   "texte": "Tchad : la CEEAC réunit son Comité des Sages à N'Djamena du 8 au 10 décembre (phase technique les 8 et 9, segment politique le 10).",
+   "article": "tchad-ceeac-comite-sages",
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/ndjamena-accueillera-la-deuxieme-reunion-statutaire-annuelle-du-comite-des-sages-de-la-ceeac/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Tchad : le président Mahamat Idriss Déby promulgue par décret la loi de finances pour l'exercice 2027.",
+   "article": "tchad-loi-finances-2027",
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/la-loi-de-finances-2027-est-promulguee/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Tchad : Tedebaye Dangar désigné membre du Conseil constitutionnel pour un mandat de neuf ans.",
+   "article": "tchad-loi-finances-2027",
+   "src": "Alwihda Info",
+   "url": "https://www.alwihdainfo.com/tchad-la-loi-de-finances-2027-promulguee/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Adré : l'ANGE rappelle que la tribune officielle de campagne est ouverte à tous les partis, avant la législative partielle d'Assoungha du 13 décembre.",
+   "article": "tchad-assoungha-ange-adre",
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/adre-lange-rappelle-que-la-tribune-officielle-est-ouverte-a-tous-les-partis-politiques/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "N'Djamena : le 6e arrondissement lance une semaine de consultations citoyennes (7-13 décembre) pour son budget communal 2027.",
+   "article": "tchad-6e-arrondissement-budget",
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/07/tchad-le-6%E1%B5%89-arrondissement-lance-les-consultations-citoyennes-pour-le-budget-communal-2027/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "N'Djamena : ouverture d'un atelier national sur la gouvernance intégrée des frontières, avec l'OIM.",
+   "article": "tchad-atelier-frontieres-oim",
+   "src": "Le Pays",
+   "url": "https://www.lepaystchad.com/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "RD Congo : deux chauffeurs acheminant du matériel pour la riposte Ebola tués dans une attaque armée dans l'est ; l'OMS juge l'épidémie bientôt « presque impossible » à contenir si la violence continue.",
+   "article": "rdc-ebola-travailleurs-tues",
+   "src": "CNews",
+   "url": "https://cnews.fr/monde/2026-12-07/rdc-deux-employes-mobilises-contre-ebola-tues-dans-une-attaque-armee-la-lutte"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Cameroun : le projet de nouveau découpage administratif est sur la table du président, indique le ministre Paul Atanga Nji, qui appelle à la patience.",
+   "article": "cameroun-decoupage-administratif",
+   "src": "Journal du Cameroun",
+   "url": "https://fr.journalducameroun.com/nouveau-decoupage-administratif-au-cameroun-le-minat-rassure-et-invite-a-la-patience/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Gambie : des milliers de partisans célèbrent à Banjul la réélection d'Adama Barrow pour un troisième mandat, avec environ 39 % des voix.",
+   "article": "gambie",
+   "src": "Africanews",
+   "url": "https://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Mali : une directive impose aux agents de santé de choisir entre l'exercice public et privé.",
+   "article": "mali-sante-public-prive",
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Les-actualites-du-7-decembre-2026-en-region-ouest-africaine_a60113.html"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Afrique",
+   "texte": "Maurice : le Premier ministre Navin Ramgoolam ouvre le 18e Sommet des affaires États-Unis–Afrique, plus de 2 000 délégués attendus.",
+   "article": "sommet-usa-afrique-maurice",
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Ile-Maurice-Ouverture-du-Sommet-des-affaires-Etats-Unis-Afrique_a60122.html"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Monde",
+   "texte": "Israël : Gadi Eisenkot annonce avoir formé un gouvernement ; la Knesset doit voter la confiance dans les sept jours.",
+   "article": "israel-eisenkot-gouvernement",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Monde",
+   "texte": "Iran : un F-16 américain écrasé près du détroit d'Ormuz a été abattu par un tir ami, selon une évaluation préliminaire du Centcom.",
+   "article": "iran-blocus-f16",
+   "src": "Anadolu",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+  },
+  {
+   "t": "2026-12-07T12:00Z",
+   "cat": "Monde",
+   "texte": "Malaisie : début du rapatriement de plus de 1 400 ressortissants birmans, malgré les inquiétudes des ONG.",
+   "article": "malaisie-rapatriement-birmans",
+   "src": "Anadolu",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
   }
  ],
- "heure": "2026-12-07T06:00Z",
+ "heure": "2026-12-08T06:00Z",
  "avant": {
-  "edition": "2026-12-06",
-  "maj": "Dimanche 6 décembre 2026, 22 h 00 (UTC)",
+  "edition": "2026-12-07",
+  "maj": "Lundi 7 décembre 2026, 6 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
@@ -1155,7 +1243,7 @@
     "up": false
    }
   ],
-  "marchesNote": "Marchés fermés ce week-end (point au dimanche 6 décembre, 22 h UTC) : derniers cours de la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (22 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
+  "marchesNote": "Point au lundi 7 décembre, 6 h UTC : aucune nouvelle cotation confirmée trouvée depuis la clôture du vendredi 4 décembre. Clôture de Wall Street du vendredi 4 décembre (22 h UTC) : S&P 500 7 297,07 (−1,47 %) et Nasdaq Composite 24 186,78 (−2,37 %) selon CNBC ; Dow Jones −0,78 % à environ 50 761 points (Investing.com). STOXX 600 −0,1 % vers 9 h 53 GMT vendredi (Reuters). Brent autour de 90,6 à 91 $ (≈ −2 %) vendredi. Dollar/yen autour de 161. Bitcoin (cotation continue) : passé samedi sous 41 000 $, une première depuis janvier 2024, puis autour de 43 728 $ dimanche à 6 h 43 UTC (CoinGecko, via FinanceFeeds).",
   "articles": [
    {
     "id": "gambie",
@@ -1169,9 +1257,10 @@
     "texte": [
      "Selon les résultats provisoires proclamés dimanche par le président de l'Independent Electoral Commission (IEC) et rapportés par l'AP, Reuters et France 24, Adama Barrow arrive en tête avec 39,3 % des suffrages, devançant ses six adversaires. Son principal rival, l'ancien vice-président Ousainou Darboe (UDP), recueille 34,5 %. L'AP fait état de 309 774 voix pour le président sortant.",
      "Près de 70 % des 1,1 million d'électeurs inscrits ont voté. Ce troisième mandat est jugé controversé : Barrow avait promis en 2016 d'introduire une limite de deux mandats, mais deux tentatives de réforme constitutionnelle ont échoué au Parlement. Il a déclaré à Reuters qu'en cas de réélection, il ferait « vigoureusement » campagne pour imposer cette limite.",
-     "Selon les médias ayant suivi la proclamation, la participation s'établit à 68,8 % ; Darboe (UDP, coalition Gambia First) totalise 272 222 voix. L'opposition, qui n'avait pas réussi à s'unir derrière un candidat unique, n'avait pas formellement contesté les résultats dans les sources consultées. Une patrouille de police antiémeute a été observée devant la résidence de Darboe à Kololi, et les missions d'observation de la CEDEAO, de l'UA et du Commonwealth ont appelé à s'en tenir aux résultats officiels. Talib Ahmed Bensouda, autre candidat, a félicité Barrow peu après l'annonce. Selon Bloomberg, qui fait état du décompte final de l'IEC, Talib Ahmed Bensouda (UNITE) arrive troisième avec 104 489 voix (13,2 %), devant l'indépendant Almameh Gibba, 89 594 voix (11,4 %)."
+     "Selon les médias ayant suivi la proclamation, la participation s'établit à 68,8 % ; Darboe (UDP, coalition Gambia First) totalise 272 222 voix. L'opposition, qui n'avait pas réussi à s'unir derrière un candidat unique, n'avait pas formellement contesté les résultats dans les sources consultées. Une patrouille de police antiémeute a été observée devant la résidence de Darboe à Kololi, et les missions d'observation de la CEDEAO, de l'UA et du Commonwealth ont appelé à s'en tenir aux résultats officiels. Talib Ahmed Bensouda, autre candidat, a félicité Barrow peu après l'annonce. Selon Bloomberg, qui fait état du décompte final de l'IEC, Talib Ahmed Bensouda (UNITE) arrive troisième avec 104 489 voix (13,2 %), devant l'indépendant Almameh Gibba, 89 594 voix (11,4 %).",
+     "Bloomberg souligne que l'opposition, fragmentée, n'a pas su s'unir derrière un candidat unique, et que les observateurs internationaux ont décrit un climat de scrutin apaisé samedi. Barrow, qui reproche à l'opposition d'avoir bloqué les réformes, assure selon l'AP rester déterminé à les mener à bien."
     ],
-    "src": "AP / Reuters / Bloomberg / France 24",
+    "src": "AP / Reuters / Bloomberg / France 24 / Al Jazeera",
     "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/",
     "photo": "Banjul Arch 22",
     "date": "2026-12-06T16:58Z",
@@ -1325,83 +1414,6 @@
     "url": "https://www.radiookapi.net/2026/12/06/actualite/justice/264-jeunes-devant-la-justice-militaire-apres-lagression-des-agents-du"
    },
    {
-    "id": "rdc-uvira-gci",
-    "cat": "Afrique centrale",
-    "pays": "RD Congo",
-    "lieu": "Uvira, RD Congo",
-    "lat": -3.395,
-    "lon": 29.138,
-    "img": "diplomatie",
-    "photo": "Uvira Lake Tanganyika",
-    "titre": "Est de la RDC : face à la menace sur Uvira, les Occidentaux mettent Kigali et le FRN sous pression",
-    "chapo": "Le Groupe de contact international pour les Grands Lacs exige le retrait des forces rwandaises, l'arrêt de l'offensive du FRN vers Uvira et une pause humanitaire face à Ebola, selon Afrik.com.",
-    "texte": [
-     "Le Groupe de contact international pour la région des Grands Lacs, qui réunit des pays occidentaux, réclame le retrait des forces rwandaises du territoire congolais et l'arrêt de l'offensive du FRN en direction d'Uvira, dans le Sud-Kivu, rapporte Afrik.com.",
-     "Il demande aussi une pause humanitaire pour faire face à l'épidémie d'Ebola et appelle à la reprise des négociations de Doha.",
-     "Dans un communiqué relayé dimanche par Actualite.cd, l'ONG Solidarité Internationale dit craindre que « l'intensification des combats autour d'Uvira » entre les FARDC et leurs alliés et le FRN, soutenu par le Rwanda, ne contraigne de nouvelles familles à fuir dans l'urgence, les efforts diplomatiques de Washington et du processus de Doha n'ayant pas encore produit les résultats attendus.",
-     "Selon Al Jazeera, qui cite Reuters dimanche, les rebelles ont suspendu leur progression vers le sud en direction d'Uvira, mais les combats se poursuivent dans les zones environnantes ; des habitants fuient vers Uvira et vers le Burundi voisin, sans savoir si la ville sera de nouveau touchée. La coalition AFC/M23 avait pris Uvira en décembre 2025 avant de s'en retirer en janvier sous la pression internationale."
-    ],
-    "src": "Afrik.com / Actualite.cd / Al Jazeera",
-    "url": "https://www.afrik.com/est-de-la-rdc-face-a-la-menace-sur-uvira-les-occidentaux-mettent-kigali-et-le-frn-sous-pression",
-    "date": "2026-12-06T00:00Z"
-   },
-   {
-    "id": "sommet-usa-afrique-maurice",
-    "cat": "Afrique",
-    "pays": "Maurice",
-    "date": "2026-12-06T00:00Z",
-    "lieu": "Port-Louis, Maurice",
-    "lat": -20.16,
-    "lon": 57.5,
-    "img": "diplomatie",
-    "photo": "Port Louis Mauritius",
-    "titre": "Maurice accueille à partir de ce dimanche le sommet d'affaires États-Unis–Afrique",
-    "chapo": "La 18e édition du U.S.-Africa Business Summit, organisée par le Corporate Council on Africa et le gouvernement mauricien, est programmée du 6 au 9 décembre au centre de conférences Swami Vivekananda (SVICC).",
-    "texte": [
-     "Initialement prévu du 26 au 29 juillet, le sommet d'affaires États-Unis–Afrique a été reporté aux 6-9 décembre 2026, selon une annonce conjointe du Corporate Council on Africa (CCA) et du gouvernement de Maurice publiée le 30 juin. Il se tient au Swami Vivekananda International Conference Centre (SVICC).",
-     "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains, autour du thème des nouvelles frontières de la prospérité entre les États-Unis et l'Afrique."
-    ],
-    "src": "Corporate Council on Africa / AllAfrica",
-    "url": "https://allafrica.com/stories/202606300543.html"
-   },
-   {
-    "id": "cameroun-orpaillage-illegal",
-    "cat": "Afrique centrale",
-    "pays": "Cameroun",
-    "date": "2026-12-06T00:00Z",
-    "lieu": "Bertoua, Cameroun",
-    "lat": 4.58,
-    "lon": 13.68,
-    "img": "conteneurs",
-    "photo": "artisanal gold mining Cameroon",
-    "titre": "Cameroun : environ 200 sociétés d'orpaillage illégal recensées dans l'Est et l'Adamaoua",
-    "chapo": "Une enquête gouvernementale a recensé quelque 200 sociétés d'orpaillage illégal dans les régions de l'Est et de l'Adamaoua, dont plus de 95 % sont étrangères, rapporte Afriksoir.",
-    "texte": [
-     "Au Cameroun, une enquête gouvernementale a dénombré environ 200 sociétés pratiquant l'orpaillage illégal dans les régions de l'Est et de l'Adamaoua ; plus de 95 % d'entre elles sont étrangères, selon Afriksoir, qui présente l'exploitation illégale de l'or comme un défi environnemental, économique et sécuritaire pour l'Afrique centrale.",
-     "Le même article souligne que le phénomène touche aussi la RD Congo, notamment la province du Sud-Kivu."
-    ],
-    "src": "Afriksoir",
-    "url": "https://afriksoir.net/environnement-lorpaillage-illegal-un-defi-multidimensionnel-pour-lafrique-centrale/"
-   },
-   {
-    "id": "ormuz-cinq-petroliers",
-    "cat": "Monde",
-    "date": "2026-12-06T00:00Z",
-    "lieu": "Détroit d'Ormuz",
-    "lat": 26.57,
-    "lon": 56.25,
-    "img": "petrolier",
-    "photo": "Strait of Hormuz oil tanker",
-    "titre": "Ormuz : explosions et incendies sur cinq pétroliers, selon les Gardiens de la révolution",
-    "chapo": "La marine des Gardiens de la révolution iraniens affirme que cinq pétroliers ont été touchés par des explosions et des incendies dans l'est du détroit d'Ormuz, lors de transbordements vers des superpétroliers. La cause n'est pas précisée et le bilan n'est pas confirmé de source indépendante.",
-    "texte": [
-     "Selon les Gardiens de la révolution, les navires effectuaient des transferts de cargaison de navire à navire, avaient coupé leurs systèmes de positionnement et empruntaient une route sud non autorisée. Ils n'ont ni indiqué la cause des explosions ni identifié les navires.",
-     "Les informations indépendantes restent minces : un média évoque trois navires touchés selon l'agence britannique UKMTO, qui a par ailleurs signalé un projectile ayant frappé un pétrolier à 18 milles nautiques à l'est de Fujaïrah, aux Émirats, sans qu'on sache s'il fait partie des cinq. Les États-Unis maintiennent un blocus naval des ports iraniens."
-    ],
-    "src": "Gulf News / Business Standard / Yahoo News",
-    "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686"
-   },
-   {
     "id": "tchad-wadi-fira-galmai",
     "cat": "Afrique centrale",
     "pays": "Tchad",
@@ -1529,212 +1541,6 @@
     ],
     "src": "Tchadinfos",
     "url": "https://tchadinfos.com/2026/12/06/festival-dary-2026-la-tandjile-mobilisee-pour-la-collecte-dobjets-dart-et-de-ressources/"
-   },
-   {
-    "id": "tchad-oapi-boukar-michel",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Abidjan, Côte d'Ivoire",
-    "lat": 5.35,
-    "lon": -4.01,
-    "img": "diplomatie",
-    "photo": "Abidjan Plateau Ivory Coast",
-    "titre": "OAPI : le Tchadien Boukar Michel élu directeur général",
-    "chapo": "Le candidat du Tchad a été désigné à la tête de l'Organisation africaine de la propriété intellectuelle lors du conseil d'administration réuni à Abidjan.",
-    "texte": [
-     "Le candidat tchadien Boukar Michel a été élu directeur général de l'Organisation africaine de la propriété intellectuelle (OAPI), rapporte Alwihda Info, lors de la 66e session du conseil d'administration de l'organisation, tenue le 3 décembre à Abidjan. Les 17 États membres devaient y désigner le successeur de l'Ivoirien Denis L. Bohoussou, à la tête de l'OAPI depuis 2017, selon Benin Web TV."
-    ],
-    "src": "Alwihda Info / Benin Web TV",
-    "url": "https://www.alwihdainfo.com/le-tchad-prend-les-commandes-de-lorganisation-africaine-de-la-propriete-intellectuelle/"
-   },
-   {
-    "id": "tchad-mongo-vbg",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Mongo, Guéra, Tchad",
-    "lat": 12.18,
-    "lon": 18.69,
-    "img": "sante",
-    "photo": "Mongo Chad Guera",
-    "titre": "Guéra : Mongo lance la campagne des 16 jours d'activisme contre les violences basées sur le genre",
-    "chapo": "La province du Guéra s'associe à la campagne mondiale contre les violences faites aux femmes et aux filles.",
-    "texte": [
-     "La campagne des 16 jours d'activisme contre les violences basées sur le genre a été lancée à Mongo, chef-lieu de la province du Guéra, rapporte Tchadinfos ce 5 décembre. Cette campagne internationale vise à prévenir et à combattre les violences faites aux femmes et aux filles."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/05/mongo-lancement-de-la-campagne-des-16-jours-dactivisme-contre-les-violences-basees-sur-le-genre/"
-   },
-   {
-    "id": "tchad-circaf-maison-presse",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "diplomatie",
-    "photo": "N'Djamena Chad",
-    "titre": "Régulation des médias : la Tchadienne Halimé Assadya Ali prend la présidence du RIARC pour deux ans",
-    "chapo": "La présidente de la HAMA succède à l'Ivoirien Pascal Brou Aka à la tête du Réseau des instances africaines de régulation de la communication, lors des rencontres organisées à N'Djamena.",
-    "texte": [
-     "La passation de pouvoir a eu lieu vendredi 4 décembre à N'Djamena, rapporte Tchadinfos : Halimé Assadya Ali, présidente de la Haute autorité des médias et de l'audiovisuel (HAMA), succède à Pascal Brou Aka à la présidence du Réseau des instances africaines de régulation de la communication (RIARC), pour un mandat de deux ans. Créé en 1998 à Libreville, le RIARC regroupe 37 instances de régulation africaines.",
-     "Cette passation s'est déroulée en marge de la 12e Conférence des instances de régulation de la communication d'Afrique (CIRCAF) et du 2e forum REFRAM/RIARC, organisés par la HAMA dans la capitale tchadienne du 2 au 5 décembre. Ces rencontres se sont achevées samedi par la pose de la première pierre de la future Maison de la presse, à Gassi (lire par ailleurs)."
-    ],
-    "src": "Tchadinfos / Alwihda Info",
-    "url": "https://tchadinfos.com/2026/12/05/regulation-des-medias-halime-assadya-ali-prend-la-presidence-du-riarc-pour-deux-ans/"
-   },
-   {
-    "id": "tchad-azumeina-bilan",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.11,
-    "lon": 15.04,
-    "img": "memoire",
-    "photo": "N'Djamena Chad traditional dance",
-    "titre": "Culture : le festival Azumeina présente le bilan de sa première édition",
-    "chapo": "La coordination du festival des arts et de la culture Azumeina a présenté vendredi à N'Djamena le rapport narratif et financier de sa première édition, rapporte Tchadinfos.",
-    "texte": [
-     "Au cours d'un point de presse tenu le vendredi 4 décembre 2026 à N'Djamena, la coordination du festival des arts et de la culture Azumeina a présenté le rapport narratif et financier de la première édition de l'événement, selon Tchadinfos.",
-     "Cette première édition s'était déroulée du 26 au 30 mai 2026 dans le 9e arrondissement de N'Djamena, autour du thème « Identité culturelle au service de la paix et du développement », avec danses traditionnelles, concerts et expositions."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/05/culture-la-coordination-du-festival-azumeina-presente-le-bilan-de-la-premiere-edition/"
-   },
-   {
-    "id": "tchad-jiv-croix-rouge",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.1348,
-    "lon": 15.0557,
-    "img": "sante",
-    "photo": "Red Cross Chad volunteers",
-    "titre": "Journée des volontaires : la Croix-Rouge du Tchad revendique plus de 75 000 bénévoles",
-    "chapo": "Le Tchad célèbre ce samedi 5 décembre la Journée internationale des volontaires, l'occasion de rendre hommage aux « soldats de l'humanitaire », rapporte l'ATPE.",
-    "texte": [
-     "La Journée internationale des volontaires (JIV) est célébrée ce samedi 5 décembre, rappelle l'Agence tchadienne de presse et d'édition (ATPE), qui y consacre un hommage aux « soldats de l'humanitaire ».",
-     "Selon l'ATPE, la Croix-Rouge du Tchad revendique plus de 75 000 volontaires répartis sur l'ensemble du territoire national."
-    ],
-    "src": "ATPE",
-    "url": "https://www.atpe.td/jiv-2026-hommage-aux-soldats-de-lhumanitaire/"
-   },
-   {
-    "id": "tchad-maison-presse-premiere-pierre",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Gassi, N'Djamena, Tchad",
-    "lat": 12.08,
-    "lon": 15.06,
-    "img": "ville-nuit",
-    "photo": "N'Djamena Chad",
-    "titre": "N'Djamena : la première pierre du siège de la Maison de la presse posée à Gassi",
-    "chapo": "La Haute autorité des médias et de l'audiovisuel (HAMA) a lancé samedi la construction du futur siège de la Maison de la presse, un projet évalué à 1,729 milliard de FCFA.",
-    "texte": [
-     "La cérémonie s'est tenue ce samedi 5 décembre au quartier Gassi, à N'Djamena, en clôture des rencontres internationales sur la régulation des médias organisées par la HAMA, rapportent Tchadinfos et le journal Le Pays.",
-     "Selon Tchadinfos, le bâtiment sera construit sur un terrain de 5 000 m², pour un coût évalué à 1,729 milliard de FCFA et un délai d'exécution de 14 mois."
-    ],
-    "src": "Tchadinfos / Le Pays",
-    "url": "https://tchadinfos.com/2026/12/05/tchad-la-premiere-pierre-du-siege-de-la-maison-de-la-presse-posee/"
-   },
-   {
-    "id": "tchad-moundou-15km",
-    "cat": "Sport",
-    "pays": "Tchad",
-    "zone": "Afrique centrale",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Moundou, Tchad",
-    "lat": 8.57,
-    "lon": 16.08,
-    "img": "route",
-    "photo": "Moundou Chad",
-    "titre": "Moundou : Koulemadji Maxime et Mounoua Dénise remportent les 15 km",
-    "chapo": "La 20e édition de la course s'est tenue place de l'Indépendance ; Koulemadji Maxime établit un nouveau record de l'épreuve.",
-    "texte": [
-     "La 20e édition des 15 km de Moundou s'est déroulée sur la place de l'Indépendance de la ville, rapporte Tchadinfos. Koulemadji Maxime s'est imposé chez les hommes en battant le record de l'épreuve, et Mounoua Dénise a remporté la course féminine."
-    ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/05/moundou-koulemadji-maxime-et-mounoua-denise-sacres-champions-de-la-20e-edition-des-15km/"
-   },
-   {
-    "id": "tchad-amboukna-solaire",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "Amboukna, N'Djamena, Tchad",
-    "lat": 12.13,
-    "lon": 15.1,
-    "img": "secheresse",
-    "photo": "solar power plant Africa",
-    "titre": "Énergie : la centrale solaire d'Amboukna achevée à 97 %, en phase d'essai",
-    "chapo": "Le ministre de l'Eau et de l'Énergie a visité la centrale solaire de 35 MW d'Amboukna, près de N'Djamena, dont les travaux sont exécutés à 97 % selon APA.",
-    "texte": [
-     "Le ministre tchadien de l'Eau et de l'Énergie a supervisé le chantier de la centrale solaire d'Amboukna, d'une capacité de 35 mégawatts, rapporte l'agence APA. Le taux d'exécution des travaux est estimé à 97 % et l'installation est actuellement en phase d'essai, en prélude à sa mise en service."
-    ],
-    "src": "APA news",
-    "url": "https://fr.apanews.net/news/tchad-la-centrale-solaire-de-35-mw-damboukna-affiche-un-taux-dexecution-de-97/"
-   },
-   {
-    "id": "tchad-douanes-kondol",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.11,
-    "lon": 15.04,
-    "img": "conteneurs",
-    "photo": "N'Djamena Chad",
-    "titre": "Douanes : Neldji Ismaël Kondol prend la tête de la Direction générale",
-    "chapo": "Nommé par décret du 2 décembre, l'ancien directeur général adjoint a pris ses fonctions vendredi à N'Djamena et annonce une lutte renforcée contre la fraude.",
-    "texte": [
-     "Neldji Ismaël Kondol a été nommé directeur général des Douanes et des Droits indirects par un décret du 2 décembre 2026, en remplacement du général Ousman Brahim Djouma ; le même décret nomme Ousmane Mahamadine Kessou directeur général adjoint. La passation de service a eu lieu le vendredi 4 décembre au siège de l'institution, à N'Djamena, rapportent Tchadinfos et Alwihda Info.",
-     "Le nouveau directeur général veut faire de la douane un instrument de souveraineté économique et de financement du développement, et appelle les commissionnaires et opérateurs économiques à un partenariat fondé sur la transparence. Selon Tchadinfos, les recettes douanières attendues pour 2027 sont de 388,099 milliards de FCFA, contre 315 milliards prévus pour 2026."
-    ],
-    "src": "Alwihda Info / Tchadinfos",
-    "url": "https://www.alwihdainfo.com/tchad-neldji-ismael-kondol-prend-la-tete-de-la-direction-generale-des-douanes/"
-   },
-   {
-    "id": "tchad-idh-pnud",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.11,
-    "lon": 15.04,
-    "img": "sante",
-    "photo": "Chad village school children",
-    "titre": "Développement humain : le Tchad 189e sur 193 pays selon le PNUD",
-    "chapo": "Avec un indice de 0,435, le Tchad gagne une place mais reste parmi les derniers pays du classement, 50e sur 54 en Afrique.",
-    "texte": [
-     "Le Tchad se classe 189e sur 193 pays à l'indice de développement humain (IDH) du PNUD, avec un score de 0,435 portant sur les données 2025, rapportent Tchadinfos et Alwihda Info. Le pays gagne une place par rapport au précédent classement, où il était 190e, et se situe au 50e rang sur 54 en Afrique.",
-     "Le Burundi le précède au 188e rang (0,443), tandis que moins d'un point d'IDH le sépare de la Centrafrique et 0,025 du Soudan du Sud, dernier du classement, selon Tchadinfos."
-    ],
-    "src": "Alwihda Info / Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/03/indice-de-developpement-humain-2025-le-tchad-est-189e-sur-193-pays/"
-   },
-   {
-    "id": "tchad-loi-transport-routier",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-05T00:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.11,
-    "lon": 15.04,
-    "img": "route",
-    "photo": "National Assembly Chad N'Djamena",
-    "titre": "Assemblée nationale : la nouvelle loi sur le transport routier adoptée par 137 voix",
-    "chapo": "Les députés ont adopté le projet de loi portant régime du transport routier en République du Tchad par 137 voix pour, 4 contre et aucune abstention, selon Tchadinfos repris par Madar. Le texte prévoit des sanctions allant jusqu'au retrait de l'agrément.",
-    "texte": [
-     "La plénière était présidée par le premier vice-président de l'Assemblée, David Houdeingar Ngarimaden. Le ministre des Transports a souligné que la performance du transport routier est essentielle à la compétitivité d'un pays enclavé comme le Tchad.",
-     "En octobre, le Sénat avait déjà dénoncé la dégradation prématurée du réseau routier et la surcharge généralisée des poids lourds, en réclamant des sanctions financières fermes."
-    ],
-    "src": "Madar / Tchadinfos",
-    "url": "https://fr.madar.mr/actualites/sahel/chad-national-assembly-adopts-road-transport-law-137-votes-six-pillars-licence-withdrawal-20261205"
    }
   ],
   "videos": [
@@ -1775,31 +1581,89 @@
     ]
    },
    {
-    "id": "sommet-maurice-v",
-    "article": "sommet-usa-afrique-maurice",
-    "cat": "Afrique",
-    "titre": "Maurice accueille le sommet d'affaires États-Unis–Afrique",
+    "id": "tchad-radalgala-v",
+    "article": "tchad-radalgala-secheresse",
+    "cat": "Afrique centrale",
+    "titre": "Wadi Fira : la course à l'eau à Radalgala",
+    "plans": [
+     {
+      "img": "secheresse",
+      "key": "v22a",
+      "photo": "Wadi Fira Chad",
+      "legende": "Radalgala, dans le Wadi Fira",
+      "texte": "Dans la province du Wadi Fira, à l'est du Tchad, les puits se tarissent. À Radalgala, les habitants partagent désormais les dernières mares avec le bétail, rapporte Tchadinfos."
+     },
+     {
+      "img": "route",
+      "key": "v22b",
+      "photo": "Chad water well borehole",
+      "legende": "Forages rares ou hors d'usage",
+      "texte": "Les forages sont rares ou hors d'usage. L'accès à l'eau potable est devenu une préoccupation quotidienne pour les familles du village."
+     },
+     {
+      "img": "secheresse",
+      "key": "v22c",
+      "photo": "Chad cattle herders",
+      "legende": "L'eau, une priorité de la province",
+      "texte": "L'eau figure parmi les priorités citées par le délégué général du gouvernement auprès de la province, Brahim Issa Galmaï. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "tchad-mps-udb-v",
+    "article": "tchad-mps-udb-gabon",
+    "cat": "Afrique centrale",
+    "titre": "Le MPS tchadien et l'UDB gabonaise scellent un partenariat",
     "plans": [
      {
       "img": "diplomatie",
-      "key": "maurice-sommet-1",
-      "photo": "Port Louis Mauritius",
-      "legende": "Port-Louis : sommet États-Unis–Afrique",
-      "texte": "Maurice accueille du 6 au 9 décembre la 18e édition du sommet d'affaires États-Unis–Afrique, organisée par le Corporate Council on Africa et le gouvernement mauricien."
+      "key": "v22d",
+      "photo": "Libreville Gabon",
+      "legende": "Signature à Libreville",
+      "texte": "Le Mouvement patriotique du salut, parti au pouvoir au Tchad, a signé à Libreville un accord de partenariat politique, rapporte Tchadinfos."
      },
      {
-      "img": "conteneurs",
-      "key": "maurice-sommet-2",
-      "photo": "Mauritius conference centre",
-      "legende": "Reporté de juillet à décembre",
-      "texte": "Initialement prévu fin juillet, le sommet a été reporté à décembre. Il se tient au centre de conférences international Swami Vivekananda."
+      "img": "diplomatie",
+      "key": "v22e",
+      "photo": "Brice Clotaire Oligui Nguema",
+      "legende": "L'UDB du président Oligui Nguema",
+      "texte": "Son partenaire : l'Union démocratique des bâtisseurs, le parti du président gabonais Brice Clotaire Oligui Nguema."
      },
      {
-      "img": "finance",
-      "key": "maurice-sommet-3",
-      "photo": "Mauritius flag",
-      "legende": "Plus de 2 500 participants attendus",
-      "texte": "Les organisateurs annoncent plus de 2 500 participants de haut niveau, dont des chefs d'État africains et de hauts responsables américains. Un reportage DTV Infos."
+      "img": "capitole",
+      "key": "v22f",
+      "photo": "N'Djamena Chad",
+      "legende": "Rapprochement N'Djamena – Libreville",
+      "texte": "L'accord scelle un rapprochement entre les formations au pouvoir à N'Djamena et à Libreville. Ses modalités n'ont pas été détaillées. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "rdc-tshangu-v",
+    "article": "rdc-tshangu-264-jeunes",
+    "cat": "Afrique centrale",
+    "titre": "Kinshasa : 264 jeunes devant la justice militaire",
+    "plans": [
+     {
+      "img": "capitole",
+      "key": "v22g",
+      "photo": "Kinshasa Democratic Republic of the Congo",
+      "legende": "Audience foraine à Kinshasa",
+      "texte": "Depuis samedi, le tribunal militaire de garnison de Kinshasa tient une audience foraine. 264 jeunes y comparaissent, selon Radio Okapi."
+     },
+     {
+      "img": "route",
+      "key": "v22h",
+      "photo": "Tshangu district Kinshasa",
+      "legende": "Violences du 30 novembre",
+      "texte": "Ils sont poursuivis pour les violences commises le 30 novembre contre des agents du Service national dans le district de la Tshangu."
+     },
+     {
+      "img": "diplomatie",
+      "key": "v22i",
+      "photo": "MONUSCO police Kinshasa",
+      "legende": "Dialogue contre les violences faites aux femmes",
+      "texte": "À Lingwala, un dialogue communautaire contre les violences faites aux femmes et aux filles a réuni les policières de la Monusco et la Police nationale congolaise. Un reportage DTV Infos."
      }
     ]
    },
@@ -1833,64 +1697,6 @@
     ]
    },
    {
-    "id": "tchad-oapi-v",
-    "article": "tchad-oapi-boukar-michel",
-    "cat": "Afrique centrale",
-    "titre": "OAPI : un Tchadien à la tête de l'organisation",
-    "plans": [
-     {
-      "img": "diplomatie",
-      "key": "tchad-oapi-1",
-      "photo": "Abidjan Plateau Ivory Coast",
-      "legende": "Abidjan : l'OAPI choisit un Tchadien",
-      "texte": "Le candidat tchadien Boukar Michel a été élu directeur général de l'Organisation africaine de la propriété intellectuelle, lors de la 66e session de son conseil d'administration, le 3 décembre à Abidjan."
-     },
-     {
-      "img": "memoire",
-      "key": "tchad-oapi-2",
-      "photo": "African Intellectual Property Organization",
-      "legende": "17 États membres",
-      "texte": "Les 17 États membres de l'OAPI devaient désigner le successeur de l'Ivoirien Denis L. Bohoussou, à la tête de l'organisation depuis 2017."
-     },
-     {
-      "img": "ville-nuit",
-      "key": "tchad-oapi-3",
-      "photo": "N'Djamena Chad",
-      "legende": "Une victoire pour N'Djamena",
-      "texte": "Le Tchad prend ainsi les commandes de l'organisation, selon Alwihda Info. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
-    "id": "tchad-amboukna-v",
-    "article": "tchad-amboukna-solaire",
-    "cat": "Afrique centrale",
-    "titre": "Tchad : la centrale solaire d'Amboukna presque prête",
-    "plans": [
-     {
-      "img": "secheresse",
-      "key": "tchad-amboukna-1",
-      "photo": "solar power plant Africa",
-      "legende": "Amboukna : 35 mégawatts solaires",
-      "texte": "Près de N'Djamena, le ministre tchadien de l'Eau et de l'Énergie a supervisé le chantier de la centrale solaire d'Amboukna, d'une capacité de 35 mégawatts."
-     },
-     {
-      "img": "route",
-      "key": "tchad-amboukna-2",
-      "photo": "photovoltaic panels field",
-      "legende": "Travaux achevés à 97 %",
-      "texte": "Selon l'agence APA, le taux d'exécution des travaux est estimé à 97 %."
-     },
-     {
-      "img": "ville-nuit",
-      "key": "tchad-amboukna-3",
-      "photo": "N'Djamena Chad",
-      "legende": "En phase d'essai avant la mise en service",
-      "texte": "L'installation est actuellement en phase d'essai, en prélude à sa mise en service. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
     "id": "f1-abu-v",
     "article": "f1-abu-dhabi-course",
     "cat": "Sport",
@@ -1920,108 +1726,42 @@
     ]
    }
   ],
-  "journaux": [
-   {
-    "titre": "Euronews – Bulletin d'information du 6 décembre (soir)",
-    "chaine": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
-    "img": "studio"
-   },
-   {
-    "titre": "Euronews – Bulletin d'information du 6 décembre (midi)",
-    "chaine": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
-    "img": "studio"
-   },
-   {
-    "titre": "Euronews – Bulletin d'information du 6 décembre (matin)",
-    "chaine": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
-    "img": "studio"
-   }
-  ],
+  "journaux": [],
   "sport": {
    "resultats": [
     {
-     "comp": "Football féminin, match amical",
-     "date": "Décembre 2026 (Antalya)",
-     "src": "Sport News Africa",
-     "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-5-decembre-2026/",
+     "comp": "Coupe du monde U17, quart de finale (Sénégal qualifié 6-5 aux t.a.b.)",
+     "date": "Lundi 7 décembre (Doha)",
+     "src": "Le Soleil / Foot Africa",
+     "url": "https://lesoleil.sn/actualites/sports/mondial-u17-le-senegal-renverse-le-mali-et-file-en-demi-finales/",
      "ao": true,
      "matchs": [
       [
-       "Turquie",
-       0,
-       2,
-       "Cameroun"
-      ]
-     ]
-    },
-    {
-     "comp": "Coupe du monde U17, huitièmes de finale",
-     "date": "3 et 4 décembre",
-     "src": "Foot Africa / Pollar / Wiwsport",
-     "url": "https://wiwsport.com/2026/12/04/mondial-u17-le-mali-ecarte-le-venezuela-2-0-et-attend-le-senegal-en-quarts-de-finale/",
-     "matchs": [
-      [
-       "Grèce",
-       0,
-       1,
-       "Sénégal"
-      ],
-      [
        "Mali",
        2,
-       0,
-       "Venezuela"
-      ],
-      [
-       "Brésil",
        2,
-       0,
-       "Maroc"
-      ]
-     ],
-     "ao": true
-    },
-    {
-     "comp": "Liga, 15e journée",
-     "date": "Samedi 5 décembre",
-     "src": "La Grada / LaLiga",
-     "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
-     "matchs": [
-      [
-       "FC Barcelone",
-       4,
-       1,
-       "Celta Vigo"
-      ],
-      [
-       "Villarreal",
-       3,
-       1,
-       "Real Sociedad"
-      ],
-      [
-       "Rayo Vallecano",
-       2,
-       1,
-       "Levante"
-      ],
-      [
-       "Racing Santander",
-       1,
-       2,
-       "Deportivo La Corogne"
+       "Sénégal"
       ]
      ]
     },
     {
      "comp": "Ligue 1, 13e journée",
      "date": "5 et 6 décembre",
-     "src": "Footeo / EuroFootNews / Foot Mercato",
-     "url": "https://news.footeo.com/2026/12/05/classement-ligue-1-le-paris-fc-cale-monaco-grimpe-sur-le-podium-le-havre-gagne-enfin-19493",
+     "src": "EuroFootNews / Footeo",
+     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
      "matchs": [
+      [
+       "Marseille",
+       1,
+       0,
+       "Nice"
+      ],
+      [
+       "Rennes",
+       4,
+       3,
+       "Brest"
+      ],
       [
        "Troyes",
        1,
@@ -2041,30 +1781,18 @@
        "Angers"
       ],
       [
-       "Strasbourg",
-       0,
-       2,
-       "Lorient"
-      ],
-      [
        "Lille",
        1,
        1,
        "Auxerre"
-      ],
-      [
-       "Paris FC",
-       0,
-       0,
-       "Le Mans"
       ]
      ]
     },
     {
      "comp": "Premier League",
      "date": "5 et 6 décembre",
-     "src": "Pulse / Tribuna / Premier League / Yahoo Sports",
-     "url": "https://sports.yahoo.com/soccer/articles/chelsea-rout-10-man-liverpool-143921210.html",
+     "src": "EuroFootNews / Premier League",
+     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
      "matchs": [
       [
        "Tottenham",
@@ -2079,42 +1807,68 @@
        "Sunderland"
       ],
       [
+       "Everton",
+       2,
+       2,
+       "Fulham"
+      ],
+      [
        "Chelsea",
        3,
        0,
        "Liverpool"
       ],
       [
-       "Aston Villa",
-       3,
-       3,
-       "Crystal Palace"
-      ],
-      [
        "Manchester United",
        3,
        1,
        "Coventry"
-      ],
+      ]
+     ]
+    },
+    {
+     "comp": "Liga, 15e journée",
+     "date": "5 et 6 décembre",
+     "src": "EuroFootNews / La Grada",
+     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
+     "matchs": [
       [
-       "Leeds",
-       2,
+       "Athletic Club",
        1,
-       "Ipswich"
+       1,
+       "Real Madrid"
       ],
       [
-       "Bournemouth",
+       "Atlético Madrid",
+       5,
+       6,
+       "Real Betis"
+      ],
+      [
+       "Getafe",
        0,
+       3,
+       "Valence"
+      ],
+      [
+       "Osasuna",
        2,
-       "Hull City"
+       0,
+       "Elche"
+      ],
+      [
+       "FC Barcelone",
+       4,
+       1,
+       "Celta Vigo"
       ]
      ]
     },
     {
      "comp": "Serie A",
      "date": "5 et 6 décembre",
-     "src": "ESPN / CBS Sports / beIN Sports",
-     "url": "https://www.cbssports.com/soccer/serie-a/schedule/",
+     "src": "EuroFootNews / CBS Sports",
+     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
      "matchs": [
       [
        "Juventus",
@@ -2123,10 +1877,10 @@
        "Udinese"
       ],
       [
-       "Genoa",
-       2,
-       2,
-       "Torino"
+       "AC Milan",
+       1,
+       0,
+       "Parme"
       ],
       [
        "Lazio",
@@ -2135,22 +1889,36 @@
        "Atalanta"
       ],
       [
+       "Genoa",
+       2,
+       2,
+       "Torino"
+      ],
+      [
        "Frosinone",
        4,
        4,
        "Inter Milan"
-      ],
+      ]
+     ]
+    },
+    {
+     "comp": "Bundesliga",
+     "date": "Dimanche 6 décembre",
+     "src": "EuroFootNews",
+     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
+     "matchs": [
       [
-       "Naples",
+       "Schalke 04",
        0,
        1,
-       "Lecce"
+       "Borussia Dortmund"
       ],
       [
-       "Monza",
+       "Elversberg",
+       5,
        2,
-       0,
-       "Côme"
+       "VfB Stuttgart"
       ]
      ]
     }
@@ -2375,15 +2143,21 @@
    ],
    "agenda": [
     {
-     "date": "Lun. 7 déc.",
-     "comp": "Coupe du monde U17, quarts de finale",
-     "affiche": "Mali – Sénégal",
+     "date": "Mar. 8 déc.",
+     "comp": "CAN de handball féminin",
+     "affiche": "RD Congo – Cameroun",
      "ao": true
     },
     {
      "date": "Mar. 8 et mer. 9 déc.",
      "comp": "Ligue des champions UEFA, 6e journée",
      "affiche": "Phase de ligue"
+    },
+    {
+     "date": "Jeu. 10 déc.",
+     "comp": "Coupe du monde U17, demi-finale (Doha)",
+     "affiche": "Sénégal – vainqueur d'Espagne/Argentine",
+     "ao": true
     },
     {
      "date": "Sam. 12 déc.",
@@ -2488,6 +2262,14 @@
     "url": "https://www.yahoo.com/news/world/articles/hamas-military-chief-killed-overnight-081400004.html"
    },
    {
+    "t": "2026-12-06T08:00Z",
+    "cat": "Monde",
+    "texte": "Ukraine : Kiev de nouveau visée par des drones dimanche matin, au lendemain d'attaques qui ont fait au moins 12 morts samedi.",
+    "article": "kiev-centre-commercial",
+    "src": "RFI / Reuters / Ukrinform / Euronews",
+    "url": "https://fr.news.yahoo.com/ukraine-aucun-r%C3%A9pit-civils-ukrainiens-080637506.html"
+   },
+   {
     "t": "2026-12-06T06:43Z",
     "cat": "Économie",
     "texte": "Bitcoin : autour de 43 728 $ vers 6 h 43 UTC (−1,9 % sur 24 h, −26,6 % sur 7 jours, données CoinGecko), après être passé samedi sous 41 000 $, une première depuis janvier 2024.",
@@ -2496,20 +2278,12 @@
     "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
    },
    {
-    "t": "2026-12-06T03:00Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Gambie : à 3 h GMT, avec 18,87 % des voix dépouillées, Adama Barrow obtient 49,04 % (35 252 voix) contre 29,81 % à Ousainou Darboe ; Talib Bensouda autour de 15 %. Aucun vainqueur déclaré par l'IEC.",
-    "article": "gambie",
-    "src": "N Globe News",
-    "url": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
-   },
-   {
-    "t": "2026-12-05T22:18Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Gambie : selon des décomptes provisoires dans 36 des 53 circonscriptions, Ousainou Darboe (UDP) totalisait 22 841 voix (45,3 %) vers 22 h GMT ; 17 circonscriptions n'avaient pas transmis leurs résultats.",
-    "article": "gambie",
-    "src": "Sunugal24",
-    "url": "https://www.sunugal24.net/gambie-presidentielle-darboe-tete-resultats-provisoires-barrow/"
+    "t": "2026-12-06T06:00Z",
+    "cat": "Afrique centrale",
+    "texte": "RD Congo : 264 jeunes comparaissent devant le tribunal militaire de garnison de Kinshasa pour les violences du 30 novembre contre des agents du Service national dans la Tshangu.",
+    "article": "rdc-tshangu-264-jeunes",
+    "src": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/06/actualite/justice/264-jeunes-devant-la-justice-militaire-apres-lagression-des-agents-du"
    }
   ]
  }
