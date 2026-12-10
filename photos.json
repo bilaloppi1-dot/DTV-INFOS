@@ -1,39 +1,111 @@
 {
-"wall-street-fed-8-dec": {
-"f": "photos/wall-street-fed-8-dec.jpg",
-"q": "New York Stock Exchange",
-"titre": "File:Wall Street - New York Stock Exchange.jpg",
-"auteur": "Carlos Delgado",
+"fed-hausse-taux-9-dec": {
+"f": "photos/fed-hausse-taux-9-dec.jpg",
+"q": "Marriner S. Eccles Federal Reserve Board Building",
+"titre": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
+"auteur": "AgnosticPreachersKid",
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
 },
-"ldc-barca-city-villa-psg": {
-"f": "photos/ldc-barca-city-villa-psg.jpg",
-"q": "Camp Nou Barcelona",
-"titre": "File:LFP - Barcelona vs Mallorca pre-match - Oct 3rd 2010.jpg",
-"auteur": "Paolo Costa Baldi",
-"licence": "CC BY-SA 3.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg"
+"tchad-forum-mondial-refugies-2027": {
+"f": "photos/tchad-forum-mondial-refugies-2027.jpg",
+"q": "Sudanese refugees Chad camp",
+"titre": "File:Screengrab of refugee camp from Number of Refugees Who Fled Sudan for Chad Double in Week.jpg",
+"auteur": "Henry Wilkins/VOA",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Screengrab_of_refugee_camp_from_Number_of_Refugees_Who_Fled_Sudan_for_Chad_Double_in_Week.jpg"
 },
-"ldc-bayern-slavia": {
-"f": "photos/ldc-bayern-slavia.jpg",
-"q": "Allianz Arena Munich",
-"titre": "File:Allianz arena daylight Richard Bartz.jpg",
-"auteur": "Richard Bartz, Munich aka Makro Freak",
-"licence": "CC BY-SA 2.5",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Allianz_arena_daylight_Richard_Bartz.jpg"
+"tchad-amboukna-centrale-solaire": {
+"f": "photos/tchad-amboukna-centrale-solaire.jpg",
+"q": "Solar power plant Africa",
+"titre": "File:Khi Solar One, 50 megawatt solar power tower.jpg",
+"auteur": "Bernard DUPONT",
+"licence": "CC BY-SA 2.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Khi_Solar_One,_50_megawatt_solar_power_tower.jpg"
 },
-"nigeria-attaques-villages-centre": {
-"f": "photos/nigeria-attaques-villages-centre.jpg",
-"q": "Jos Plateau Nigeria",
-"titre": "File:Sunrise over Jos Plateau 02.jpg",
-"auteur": "Shadygaz",
+"tchad-finances-execution-budget-2026": {
+"f": "photos/tchad-finances-execution-budget-2026.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Police officers in N'Djamena, Chad, 2017.jpg",
+"auteur": "André Kodmadjingar (VOA)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Police_officers_in_N%27Djamena,_Chad,_2017.jpg"
+},
+"tchad-education-autorisations-etudes": {
+"f": "photos/tchad-education-autorisations-etudes.jpg",
+"q": "N'Djamena Chad school",
+"titre": "File:Innondation dans une école de N'Djaména.jpg",
+"auteur": "Fatakaya",
 "licence": "CC BY-SA 4.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Innondation_dans_une_%C3%A9cole_de_N%27Djam%C3%A9na.jpg"
+},
+"tchad-tournons-la-page-societe-civile": {
+"f": "photos/tchad-tournons-la-page-societe-civile.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Marché central de N'djamena.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_de_N%27djamena.jpg"
+},
+"tchad-pnd-connexion-2030-anniversaire": {
+"f": "photos/tchad-pnd-connexion-2030-anniversaire.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Storm clouds over N'Djamena (15386229016).jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg"
+},
+"tchad-abou-dhabi-qualite-eau": {
+"f": "photos/tchad-abou-dhabi-qualite-eau.jpg",
+"q": "Lake Chad water",
+"titre": "File:Lake Chad (MODIS 2017-01-20).jpg",
+"auteur": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_(MODIS_2017-01-20).jpg"
+},
+"tchad-anticorruption-vbg": {
+"f": "photos/tchad-anticorruption-vbg.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:National Museum and National Library of Chad in N'Djamena - 2014-10-01 a.jpg",
+"auteur": "Ken Doerr from Chester, UK",
+"licence": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:National_Museum_and_National_Library_of_Chad_in_N%27Djamena_-_2014-10-01_a.jpg"
+},
+"tchad-psset-coset-ctppsse": {
+"f": "photos/tchad-psset-coset-ctppsse.jpg",
+"q": "N'Djamena Chad school",
+"titre": "File:ShesaidTchad.jpg",
+"auteur": "Korom10",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:ShesaidTchad.jpg"
+},
+"rdc-congo-securite-frontieres": {
+"f": "photos/rdc-congo-securite-frontieres.jpg",
+"q": "Congo River Kinshasa Brazzaville",
+"titre": "File:Overlooking the Brazzaville bridge from Kinshasa.jpg",
+"auteur": "Kimmyfari",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Overlooking_the_Brazzaville_bridge_from_Kinshasa.jpg"
+},
+"congo-conseil-ministres-societe-mines": {
+"f": "photos/congo-conseil-ministres-societe-mines.jpg",
+"q": "Brazzaville Congo",
+"titre": "File:Brazzaville (50637).jpg",
+"auteur": "Detsed1",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Brazzaville_(50637).jpg"
 },
 "cameroun-budget-2027-taxe-especes": {
 "f": "photos/cameroun-budget-2027-taxe-especes.jpg",
@@ -53,23 +125,14 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Dunes,_D%C3%A9sert_du_Thar.jpg"
 },
-"iran-blocus-f16": {
-"f": "photos/iran-blocus-f16.jpg",
-"q": "Strait of Hormuz",
-"titre": "File:Strait of Hormuz (MODIS 2020-12-04).jpg",
-"auteur": "MODIS Land Rapid Response Team, NASA GSFC",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
-},
-"riyad-drone-houthis": {
-"f": "photos/riyad-drone-houthis.jpg",
-"q": "Al Faisaliah Tower Riyadh",
-"titre": "File:Riyadh Skyline.jpg",
-"auteur": "B.alotaby",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+"tchad-6e-arrondissement-budget": {
+"f": "photos/tchad-6e-arrondissement-budget.jpg",
+"q": "N'Djamena street",
+"titre": "File:Avenue Charles de Gaulle 16.jpg",
+"auteur": "Alexrk2",
+"licence": "CC BY-SA 3.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Avenue_Charles_de_Gaulle_16.jpg"
 },
 "israel-eisenkot-gouvernement": {
 "f": "photos/israel-eisenkot-gouvernement.jpg",
@@ -80,6 +143,24 @@
 "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Doron_Amir_and_Gadi_Eisenkot_at_the_Cyber_Negev_competition_2022-04-05.jpg"
 },
+"ldc-bayern-slavia": {
+"f": "photos/ldc-bayern-slavia.jpg",
+"q": "Allianz Arena Munich",
+"titre": "File:Allianz arena daylight Richard Bartz.jpg",
+"auteur": "Richard Bartz, Munich aka Makro Freak",
+"licence": "CC BY-SA 2.5",
+"licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Allianz_arena_daylight_Richard_Bartz.jpg"
+},
+"nigeria-attaques-villages-centre": {
+"f": "photos/nigeria-attaques-villages-centre.jpg",
+"q": "Jos Plateau Nigeria",
+"titre": "File:Sunrise over Jos Plateau 02.jpg",
+"auteur": "Shadygaz",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Jos_Plateau_02.jpg"
+},
 "rdc-ebola-travailleurs-tues": {
 "f": "photos/rdc-ebola-travailleurs-tues.jpg",
 "q": "Ebola treatment centre Congo",
@@ -88,33 +169,6 @@
 "licence": "CC BY-SA 2.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:SECRETARY-GENERAL%E2%80%99S_VISIT_TO_THE_DEMOCRATIC_REPUBLIC_OF_THE_CONGO_(48710353961).jpg"
-},
-"u17-senegal-mali": {
-"f": "photos/u17-senegal-mali.jpg",
-"q": "Senegal national football team",
-"titre": "File:FC Semenivka v Senegal under-21 football team (2016-05-20) 17.jpg",
-"auteur": "У джерелі не вказаний автор",
-"licence": "CC BY 4.0",
-"licUrl": "https://creativecommons.org/licenses/by/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
-},
-"tchad-ceeac-comite-sages": {
-"f": "photos/tchad-ceeac-comite-sages.jpg",
-"q": "N'Djamena Chad",
-"titre": "File:Couché de Soleil (N'Djamena).jpg",
-"auteur": "YACOUB DOUNGOUS",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Couch%C3%A9_de_Soleil_(N%27Djamena).jpg"
-},
-"tchad-loi-finances-2027": {
-"f": "photos/tchad-loi-finances-2027.jpg",
-"q": "Chad National Assembly",
-"titre": "File:Sculpture La halte dans la forêt, Assemblée nationale du Québec, Quebec ville.jpg",
-"auteur": "Wilfredo Rodríguez (Wilfredor)",
-"licence": "Public domain",
-"licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Sculpture_La_halte_dans_la_for%C3%AAt,_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec,_Quebec_ville.jpg"
 },
 "tchad-assoungha-ange-adre": {
 "f": "photos/tchad-assoungha-ange-adre.jpg",
@@ -125,14 +179,50 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg"
 },
-"tchad-6e-arrondissement-budget": {
-"f": "photos/tchad-6e-arrondissement-budget.jpg",
-"q": "N'Djamena street",
-"titre": "File:Avenue Charles de Gaulle 16.jpg",
-"auteur": "Alexrk2",
+"tchad-loi-finances-2027": {
+"f": "photos/tchad-loi-finances-2027.jpg",
+"q": "Chad National Assembly",
+"titre": "File:Sculpture La halte dans la forêt, Assemblée nationale du Québec, Quebec ville.jpg",
+"auteur": "Wilfredo Rodríguez (Wilfredor)",
+"licence": "Public domain",
+"licUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sculpture_La_halte_dans_la_for%C3%AAt,_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec,_Quebec_ville.jpg"
+},
+"tchad-ceeac-comite-sages": {
+"f": "photos/tchad-ceeac-comite-sages.jpg",
+"q": "N'Djamena Chad",
+"titre": "File:Couché de Soleil (N'Djamena).jpg",
+"auteur": "YACOUB DOUNGOUS",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Couch%C3%A9_de_Soleil_(N%27Djamena).jpg"
+},
+"riyad-drone-houthis": {
+"f": "photos/riyad-drone-houthis.jpg",
+"q": "Al Faisaliah Tower Riyadh",
+"titre": "File:Riyadh Skyline.jpg",
+"auteur": "B.alotaby",
+"licence": "CC BY-SA 4.0",
+"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+},
+"wall-street-fed-8-dec": {
+"f": "photos/wall-street-fed-8-dec.jpg",
+"q": "New York Stock Exchange",
+"titre": "File:Wall Street - New York Stock Exchange.jpg",
+"auteur": "Carlos Delgado",
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Avenue_Charles_de_Gaulle_16.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg"
+},
+"u17-senegal-mali": {
+"f": "photos/u17-senegal-mali.jpg",
+"q": "Senegal national football team",
+"titre": "File:FC Semenivka v Senegal under-21 football team (2016-05-20) 17.jpg",
+"auteur": "У джерелі не вказаний автор",
+"licence": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:FC_Semenivka_v_Senegal_under-21_football_team_(2016-05-20)_17.jpg"
 },
 "tchad-atelier-frontieres-oim": {
 "f": "photos/tchad-atelier-frontieres-oim.jpg",
@@ -143,85 +233,22 @@
 "licUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Minister_of_State_for_International_Development_Baroness_Chapman_visits_the_Chad-Sudan_Adr%C3%A9_border_crossing_-_6.jpg"
 },
-"cameroun-decoupage-administratif": {
-"f": "photos/cameroun-decoupage-administratif.jpg",
-"q": "Yaounde Cameroon",
-"titre": "File:Views of Yaounde Cameroon 03.jpg",
-"auteur": "Kateregga1",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Views_of_Yaounde_Cameroon_03.jpg"
-},
-"uemoa-dispositif-bancaire": {
-"f": "photos/uemoa-dispositif-bancaire.jpg",
-"q": "BCEAO headquarters Dakar",
-"titre": "File:Hôpital Principal de Dakar.jpg",
-"auteur": "Benj90",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Principal_de_Dakar.jpg"
-},
-"bollore-proces-ports-africains": {
-"f": "photos/bollore-proces-ports-africains.jpg",
-"q": "Vincent Bolloré",
-"titre": "File:COLLOQUE « IMAGINER, PARTAGER, OSER » LES MULTIPLES FACETTES ET RESPONSABILITÉS SOCIALES DE L’INGÉNIEUR.jpg",
-"auteur": "Jérémy Barande",
-"licence": "CC BY-SA 2.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:COLLOQUE_%C2%AB_IMAGINER,_PARTAGER,_OSER_%C2%BB_LES_MULTIPLES_FACETTES_ET_RESPONSABILIT%C3%89S_SOCIALES_DE_L%E2%80%99ING%C3%89NIEUR.jpg"
-},
-"marches-wall-street-7-dec": {
-"f": "photos/marches-wall-street-7-dec.jpg",
-"q": "New York Stock Exchange",
-"titre": "File:New York Stock Exchange August 2017 02.jpg",
-"auteur": "Arild Vågen",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
-},
-"burkina-recettes-2026": {
-"f": "photos/burkina-recettes-2026.jpg",
-"q": "Ouagadougou Burkina Faso",
-"titre": "File:Echangeur du Nord , Ouagadougou, Burkina Faso.jpg",
-"auteur": "Dakissaga Abdoul Phataho",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Echangeur_du_Nord_,_Ouagadougou,_Burkina_Faso.jpg"
-},
-"gambie": {
-"f": "photos/gambie.jpg",
-"q": "Adama Barrow",
-"titre": "File:52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow President of the Republic of The Gambia Saturday 18th February 2017 1.jpg",
-"auteur": "Chrisroberts-192",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:52nd_Independence_Anniversary_Celebrations_and_Inauguration_of_His_Excellency_Mr._Adama_Barrow_President_of_the_Republic_of_The_Gambia_Saturday_18th_February_2017_1.jpg"
-},
-"rdc-magistrats-cour-constitutionnelle": {
-"f": "photos/rdc-magistrats-cour-constitutionnelle.jpg",
-"q": "Felix Tshisekedi",
-"titre": "File:Félix Tshisekedi & Denis Sassou-Nguesso.jpg",
-"auteur": "VOA / Arsène Séverin",
+"iran-blocus-f16": {
+"f": "photos/iran-blocus-f16.jpg",
+"q": "Strait of Hormuz",
+"titre": "File:Strait of Hormuz (MODIS 2020-12-04).jpg",
+"auteur": "MODIS Land Rapid Response Team, NASA GSFC",
 "licence": "Public domain",
 "licUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Tshisekedi_%26_Denis_Sassou-Nguesso.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
 },
-"sommet-usa-afrique-maurice": {
-"f": "photos/sommet-usa-afrique-maurice.jpg",
-"q": "Port Louis Mauritius",
-"titre": "File:Government House Port Louis.JPG",
-"auteur": "Martin Falbisoner",
-"licence": "CC BY-SA 4.0",
-"licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Government_House_Port_Louis.JPG"
-},
-"mali-sante-public-prive": {
-"f": "photos/mali-sante-public-prive.jpg",
-"q": "Bamako Mali hospital",
-"titre": "File:Bloc operatoire du CHU GT.JPG",
-"auteur": "Aboubakrsidiki",
+"ldc-barca-city-villa-psg": {
+"f": "photos/ldc-barca-city-villa-psg.jpg",
+"q": "Camp Nou Barcelona",
+"titre": "File:LFP - Barcelona vs Mallorca pre-match - Oct 3rd 2010.jpg",
+"auteur": "Paolo Costa Baldi",
 "licence": "CC BY-SA 3.0",
 "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Bloc_operatoire_du_CHU_GT.JPG"
+"page": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg"
 }
 }
