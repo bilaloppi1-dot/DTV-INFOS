@@ -1,23 +1,29 @@
 {
- "edition": "2026-12-10",
- "maj": "Jeudi 10 décembre 2026, 6 h 00 (UTC)",
+ "edition": "2026-12-11",
+ "maj": "Vendredi 11 décembre 2026, 6 h 00 (UTC)",
  "marches": [
   {
    "n": "S&P 500",
-   "v": "7 258,07",
-   "c": "+0,01 % (clôture mercredi 9 déc.)",
-   "up": true
+   "v": "7 046,57",
+   "c": "−2,91 % (clôture jeudi 10 déc.)",
+   "up": false
   },
   {
    "n": "Nasdaq",
-   "v": "24 063,38 (Composite)",
-   "c": "+0,16 % (clôture mercredi)",
-   "up": true
+   "v": "23 334,34 (Composite)",
+   "c": "−3,03 % (clôture jeudi)",
+   "up": false
   },
   {
    "n": "Dow Jones",
-   "v": "50 735,17",
-   "c": "−0,01 % (clôture mercredi)",
+   "v": "49 148,59",
+   "c": "−3,13 % (clôture jeudi)",
+   "up": false
+  },
+  {
+   "n": "Nikkei 225",
+   "v": "≈ 57 950",
+   "c": "≈ −3,1 % (vendredi 11 déc., séance en cours)",
    "up": false
   },
   {
@@ -28,8 +34,8 @@
   },
   {
    "n": "Pétrole Brent",
-   "v": "≈ 89,55 $",
-   "c": "jeudi matin (Reuters) ; ≈ 90,4 $ mercredi (−0,3 %)",
+   "v": "≈ 88 $",
+   "c": "plus de −2 % (vendredi matin, Asie)",
    "up": false
   },
   {
@@ -40,31 +46,466 @@
   },
   {
    "n": "Bitcoin",
-   "v": "≈ 47 580 $",
-   "c": "dernier cours connu (CoinDesk, mardi 8 déc.)",
+   "v": "≈ 46 900 $",
+   "c": "≈ −4 % (vendredi matin)",
    "up": false
   }
  ],
- "marchesNote": "Point au jeudi 10 décembre, 6 h UTC. Clôture de Wall Street du mercredi 9 décembre (21 h UTC), jour de la hausse de 25 points de base des taux de la Fed : Dow Jones 50 735,17 (−0,01 %), S&P 500 7 258,07 (+0,01 %), Nasdaq Composite 24 063,38 (+0,16 %), selon Xinhua. Brent autour de 90,4-90,5 $ mercredi (−0,3 %), WTI vers 82 $ ; le Brent glissait vers 89,55 $ jeudi matin (Reuters). Bitcoin : pas de cours plus récent trouvé que celui de mardi (≈ 47 580 $, CoinDesk). STOXX 600 et dollar/yen : derniers cours connus du vendredi 4 décembre.",
+ "marchesNote": "Point au vendredi 11 décembre, 6 h UTC. Clôture de Wall Street du jeudi 10 décembre (21 h UTC), selon l'AP : S&P 500 7 046,57 (−2,91 %), Dow Jones 49 148,59 (−3,13 %), Nasdaq Composite 23 334,34 (−3,03 %) ; Bloomberg indique −2,6 % pour le S&P 500. Vendredi matin en Asie (investingLive, FXStreet) : Nikkei ≈ −3,1 % vers 57 950, Kospi −4 à −4,5 %, Brent ≈ 88 $ (plus de −2 %), WTI sous 80 $, bitcoin ≈ 46 900 $ (≈ −4 %). STOXX 600 et dollar/yen : derniers cours connus du vendredi 4 décembre.",
  "articles": [
   {
-   "id": "fed-hausse-taux-9-dec",
-   "cat": "Économie",
    "une": true,
-   "date": "2026-12-09T21:00Z",
-   "lieu": "Washington, États-Unis",
-   "lat": 38.89,
-   "lon": -77.05,
-   "img": "finance",
-   "photo": "Marriner S. Eccles Federal Reserve Board Building",
-   "titre": "La Fed relève ses taux d'un quart de point, Wall Street termine à l'équilibre",
-   "chapo": "La Réserve fédérale américaine a relevé mercredi son taux directeur de 25 points de base et signalé d'autres hausses en 2027. Après une séance agitée, les indices new-yorkais ont clôturé quasiment inchangés.",
+   "id": "marches-chute-inflation-fed",
+   "cat": "Économie",
+   "date": "2026-12-11T04:00Z",
+   "lieu": "New York, États-Unis",
+   "lat": 40.71,
+   "lon": -74.01,
+   "img": "bourse",
+   "photo": "New York Stock Exchange",
+   "titre": "Inflation, Fed et doutes sur l'IA : Wall Street chute de près de 3 %, l'Asie plonge à son tour",
+   "chapo": "Le S&P 500 a perdu 2,91 % jeudi, le Dow Jones 3,13 % et le Nasdaq 3,03 %, au lendemain de la hausse des taux de la Fed. Vendredi matin, la Bourse de Tokyo cédait environ 3,1 % et Séoul plus de 4 %.",
    "texte": [
-    "Le président de la Fed, Kevin Warsh, a jugé l'économie américaine solide et proche du plein emploi, mais l'inflation trop élevée. Selon les projections publiées mercredi, la plupart des membres du comité de politique monétaire s'attendent à deux ou trois nouvelles hausses d'un quart de point en 2027. Les rendements des bons du Trésor ont reculé malgré la décision, ce qui a limité le repli des actions.",
-    "À la clôture, selon Xinhua, le Dow Jones a cédé 3,63 points (−0,01 %) à 50 735,17, le S&P 500 a gagné 0,99 point (+0,01 %) à 7 258,07 et le Nasdaq Composite 37,28 points (+0,16 %) à 24 063,38. Les valeurs des semi-conducteurs ont progressé, selon Yahoo Finance. Jeudi matin, le Brent reculait vers 89,55 dollars, pénalisé par un dollar plus fort après la hausse des taux, selon Reuters."
+    "Jeudi 10 décembre, le S&P 500 a clôturé à 7 046,57 points (−2,91 %), le Dow Jones à 49 148,59 points (−3,13 %, soit environ 1 500 à 1 590 points selon les sources) et le Nasdaq Composite à 23 334,34 points (−3,03 %), selon les données de l'AP. Bloomberg fait état d'un recul de 2,6 % pour le S&P 500. L'indice de peur VIX a bondi à 26,23.",
+    "Les investisseurs ont réagi à l'inflation américaine de novembre, restée à 3,7 % sur un an, qui conforte les anticipations de nouvelles hausses de taux après celle de 25 points de base décidée mercredi par la Réserve fédérale, ainsi qu'aux inquiétudes sur le financement des investissements dans l'intelligence artificielle. Donald Trump a accusé la Fed d'avoir fait chuter la Bourse et jugé sa politique « insensée ».",
+    "Vendredi en Asie, le Nikkei 225 reculait d'environ 3,1 %, vers 57 950 points, et le Kospi de 4 à 4,5 %, déclenchant un mécanisme de ralentissement des ordres automatiques à Séoul. Le Brent perdait plus de 2 %, vers 88 dollars, et le bitcoin environ 4 %, vers 46 900 dollars."
    ],
-   "src": "Xinhua / Yahoo Finance / Reuters",
-   "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+   "src": "AP / Bloomberg / FXStreet / investingLive",
+   "url": "https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402"
+  },
+  {
+   "id": "petrole-brent-recul-fed",
+   "cat": "Économie",
+   "date": "2026-12-11T04:00Z",
+   "lieu": "Londres, Royaume-Uni",
+   "lat": 51.51,
+   "lon": -0.09,
+   "img": "petrole",
+   "photo": "Oil pumpjack",
+   "titre": "Pétrole : le Brent recule de plus de 2 %, vers 88 dollars le baril",
+   "chapo": "Le Brent perdait plus de 2 % vendredi matin en Asie, autour de 88 dollars, et le brut américain repassait sous les 80 dollars, dans le sillage de la déroute des marchés.",
+   "texte": [
+    "Deux développements politiques, dont un vote de la Chambre des représentants américaine lié à la guerre avec l'Iran, ont réduit la prime de risque géopolitique, selon investingLive. Le Brent évoluait encore autour de 89,55 dollars jeudi matin, selon Reuters."
+   ],
+   "src": "investingLive / Reuters",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+  },
+  {
+   "id": "nba-heat-ecrasent-cavaliers",
+   "cat": "Sport",
+   "date": "2026-12-11T04:00Z",
+   "lieu": "Miami, États-Unis",
+   "lat": 25.78,
+   "lon": -80.19,
+   "img": "basket",
+   "photo": "Kaseya Center Miami",
+   "titre": "NBA : le Heat écrase Cleveland de 50 points, les Knicks stoppent leur série noire",
+   "chapo": "Miami a battu Cleveland 139-89 jeudi soir, avec 21 points de Giannis Antetokounmpo. New York a mis fin à une série de cinq défaites en s'imposant 114-103 à Charlotte.",
+   "texte": [
+    "Karl-Anthony Towns a compilé 33 points et 10 rebonds pour les Knicks. Brooklyn a battu La Nouvelle-Orléans 121-116 après prolongation (32 points de Julius Randle, 29 pour le rookie Mikel Brown Jr.), Detroit a dominé Philadelphie 110-93, Chicago a battu Orlando 106-101, Dallas a surclassé Portland 129-95 (25 points, 10 passes de Cooper Flagg) et Washington a battu l'Indiana 106-105."
+   ],
+   "src": "ESPN / CBS Sports / NBA.com",
+   "url": "https://www.espn.com/nba/game?gameId=401938680"
+  },
+  {
+   "id": "europa-league-6e-journee-milan-juventus",
+   "cat": "Sport",
+   "date": "2026-12-10T22:00Z",
+   "lieu": "Milan, Italie",
+   "lat": 45.48,
+   "lon": 9.12,
+   "img": "but",
+   "photo": "San Siro stadium Milan",
+   "titre": "Ligue Europa : Milan dompte Sunderland, la Juventus en démonstration, Marseille accroché",
+   "chapo": "L'AC Milan a battu Sunderland 3-0 jeudi et la Juventus s'est imposée 5-1 chez l'Hapoel Beer-Sheva lors de la 6e journée de la Ligue Europa. Marseille a concédé le nul face au Celta Vigo (1-1).",
+   "texte": [
+    "Hoffenheim s'est imposé 4-1 à Anderlecht, le Lech Poznań a battu Ferencváros 2-1 et Celje a tenu Olympiakos en échec (1-1). Les sources divergent sur plusieurs autres scores, dont Leverkusen-Besiktas, Bournemouth-Plzeň et Lyon-Union Saint-Gilloise."
+   ],
+   "src": "ESPN / Sky Sports",
+   "url": "https://www.espn.com/soccer/schedule/_/league/uefa.europa"
+  },
+  {
+   "id": "mondial-u17-senegal-elimine-espagne",
+   "cat": "Sport",
+   "zone": "Afrique de l'Ouest",
+   "date": "2026-12-10T18:00Z",
+   "lieu": "Doha, Qatar",
+   "lat": 25.29,
+   "lon": 51.53,
+   "img": "but",
+   "photo": "Senegal national football team",
+   "titre": "Mondial U17 : le Sénégal éliminé aux tirs au but par l'Espagne, l'Italie écrase la France",
+   "chapo": "Le Sénégal a été éliminé jeudi en demi-finale de la Coupe du monde U17 par l'Espagne, aux tirs au but (0-0, 4-2 tab selon RFI), à Doha. L'Italie a battu la France 3-0.",
+   "texte": [
+    "Une source fait état de 4-3 aux tirs au but, mais la plupart retiennent 4-2. Pour l'Italie, Federico Croci a ouvert le score (24e) avant un doublé de Jacopo Landi (61e, 80e).",
+    "La finale opposera l'Espagne à l'Italie dimanche au stade Khalid Bin Ali de Doha ; le Sénégal et la France se disputeront la troisième place le même jour."
+   ],
+   "src": "Goal / RFI / H24info",
+   "url": "https://goal.com/fr/news/mondial-u17-l-espagne-met-fin-au-reve-du-senegal-et-defiera-l-italie-en-finale/bltb20cc36baf3d390c"
+  },
+  {
+   "id": "tchad-ceeac-comite-des-sages",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "diplomatie",
+   "photo": "N'Djamena Chad",
+   "titre": "N'Djamena : la CEEAC mise sur le dialogue et la médiation pour consolider la paix",
+   "chapo": "Le segment politique de la 2e réunion statutaire annuelle du Comité des sages de la CEEAC s'est ouvert jeudi à N'Djamena, élargi pour la première fois aux ombudsmans et médiateurs des États membres.",
+   "texte": [
+    "La cérémonie, tenue à l'hôtel Radisson Blu, était présidée par le ministre d'État, ministre des Affaires étrangères, Ahmed Kogri, au nom du président Mahamat Idriss Déby Itno. Le Médiateur de la République, Saleh Kebzabo, a salué une initiative « fondatrice ».",
+    "Les participants examinent la création d'une Synergie régionale des ombudsmans et médiateurs, un plan d'action conjoint pour 2027, une note de cadrage et un règlement intérieur, après une phase technique les 8 et 9 décembre."
+   ],
+   "src": "Tchadinfos / Lalé Médias",
+   "url": "https://tchadinfos.com/2026/12/10/afrique-centrale-la-ceeac-mise-sur-le-dialogue-et-la-mediation-pour-consolider-la-paix/"
+  },
+  {
+   "id": "tchad-visa-africains-preparatifs",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.13,
+   "lon": 15.03,
+   "img": "route",
+   "photo": "N'Djamena International Airport",
+   "titre": "Fin des visas pour les Africains au 1er janvier : le gouvernement accélère les préparatifs",
+   "chapo": "À trois semaines de l'entrée en vigueur de l'exemption de visa pour tous les ressortissants africains, la ministre des Transports, Fatima Goukouni Weddeye, a demandé aux services concernés de garantir la fluidité des formalités.",
+   "texte": [
+    "La ministre a notamment visé l'aéroport international Hassan-Djamous de N'Djamena, afin d'assurer un accueil satisfaisant aux voyageurs africains, rapporte Africa24. La mesure, annoncée en juillet par le président Mahamat Idriss Déby Itno, s'inscrit dans le plan « Tchad Connexion 2030 ».",
+    "Le Tchad deviendra ainsi l'un des rares pays du continent à ouvrir ses frontières sans visa à tous les Africains. Jeune Afrique souligne toutefois les défis de mise en œuvre, notamment pour la gestion des frontières et la sécurité."
+   ],
+   "src": "Africa24 / Jeune Afrique",
+   "url": "https://africa24tv.com/tchad-exemption-de-visa-dentree-pour-les-ressortissants-africains-a-compter-du-1er-janvier/"
+  },
+  {
+   "id": "tchad-route-transsaharienne-78e-session",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "route",
+   "photo": "Trans-Sahara Highway",
+   "titre": "Le Tchad accueille la 78e session du Comité de liaison de la Route transsaharienne",
+   "chapo": "Des délégations des six pays membres (Algérie, Tunisie, Mali, Niger, Nigeria et Tchad) sont réunies à N'Djamena pour la 78e session du Comité de liaison de la Route transsaharienne.",
+   "texte": [
+    "La session de N'Djamena avait été décidée à l'issue de la 77e session, tenue à Alger en juin, qui avait mis l'accent sur la transformation de la route en corridor économique et sur le renforcement de la coordination entre États membres.",
+    "Le réseau transsaharien compte un axe principal d'environ 4 500 km entre Alger et Lagos, avec une branche reliant le Niger (Zinder) à N'Djamena."
+   ],
+   "src": "Tchadinfos / Radio Algérie",
+   "url": "https://tchadinfos.com/2026/12/10/infrastructures-le-tchad-accueille-la-78e-session-du-comite-de-liaison-de-la-route-transsaharienne/"
+  },
+  {
+   "id": "tchad-journee-droits-homme",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "memoire",
+   "photo": "Sarh Chad",
+   "titre": "Droits de l'Homme : satisfecit du gouvernement et du RADHT, inquiétude de la LTDH",
+   "chapo": "Pour le 78e anniversaire de la Déclaration universelle des droits de l'Homme, la ministre Ndolenodji Alixe Naïmbaye a affirmé que leur protection demeure « une exigence fondamentale » de l'action du gouvernement.",
+   "texte": [
+    "Le Regroupement des associations des droits de l'Homme du Tchad (RADHT) a salué dans un communiqué les avancées du pays tout en appelant à poursuivre les efforts. À l'inverse, le président de la Ligue tchadienne des droits de l'Homme (LTDH), Me Adoum Mahamat Boukar, a jugé que « l'État viole allègrement les droits de l'Homme ».",
+    "À Sarh, la journée a été célébrée sous le thème « Construire l'humanité ensemble », selon Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/10/journee-internationale-des-droits-de-lhomme-letat-viole-allegrement-les-droits-de-lhomme-me-adoum-mahamat-boukar-president-de-la-ltdh/"
+  },
+  {
+   "id": "tchad-sindalolo-conflit-quatre-morts",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Sindalolo, Logone oriental, Tchad",
+   "lat": 8.66,
+   "lon": 16.85,
+   "img": "secheresse",
+   "photo": "Logone Oriental Chad",
+   "titre": "Logone oriental : un conflit fait quatre morts à Sindalolo",
+   "chapo": "Quatre personnes ont été tuées dans un conflit survenu entre le 5 et le 8 décembre à Sindalolo, dans la province du Logone oriental, rapporte Tchadinfos.",
+   "texte": [
+    "Selon le média, les violences sont parties de la destruction d'un champ par du bétail. Le Logone oriental connaît régulièrement des affrontements meurtriers entre agriculteurs et éleveurs."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/10/logone-oriental-un-conflit-fait-quatre-morts-a-sindalolo/"
+  },
+  {
+   "id": "tchad-entrepreneuriat-jeunes-atelier",
+   "cat": "Afrique centrale",
+   "pays": "Tchad",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "N'Djamena, Tchad",
+   "lat": 12.11,
+   "lon": 15.04,
+   "img": "finance",
+   "photo": "N'Djamena Chad market",
+   "titre": "Tchad : un atelier pour valider le plan d'action de la politique d'entrepreneuriat des jeunes",
+   "chapo": "Le ministère de la Jeunesse et des Sports organise les 10 et 11 décembre à N'Djamena un atelier de validation technique du plan d'action de la politique nationale de l'entrepreneuriat des jeunes.",
+   "texte": [
+    "À N'Djamena toujours, une campagne de sensibilisation à la prévention du VIH/sida a mobilisé mercredi des élèves d'un établissement technique, selon Tchadinfos."
+   ],
+   "src": "Tchadinfos",
+   "url": "https://tchadinfos.com/2026/12/10/tchad-un-atelier-pour-valider-le-plan-daction-de-la-politique-nationale-de-lentrepreneuriat-des-jeunes/"
+  },
+  {
+   "id": "rdc-ebola-treve-six-mois",
+   "cat": "Afrique centrale",
+   "pays": "RD Congo",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Bunia, RD Congo",
+   "lat": 1.56,
+   "lon": 30.25,
+   "img": "sante",
+   "photo": "Ebola treatment centre Congo",
+   "titre": "Ebola en RD Congo : l'OMS réclame une trêve d'au moins six mois dans l'Est",
+   "chapo": "Le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, a demandé au Conseil de sécurité de l'ONU d'exiger une trêve d'au moins six mois dans l'est de la RD Congo pour permettre la riposte contre Ebola.",
+   "texte": [
+    "« Le plus grand obstacle n'est pas le manque de fonds ou de vaccins, même si les deux sont nécessaires. C'est le manque de sécurité », a-t-il déclaré, en citant 119 attaques vérifiées contre des soignants et des structures de santé. Plus de 12 700 cas confirmés et plus de 6 300 décès ont été recensés depuis mai.",
+    "Selon l'OMS, la transmission a été stoppée dans quatre provinces épargnées par la violence, mais se poursuit dans les quatre provinces en conflit. Par ailleurs, Washington a cessé de financer les primes de risque des agents de la riposte, selon une enquête de Reuters."
+   ],
+   "src": "ONU Info / Al Jazeera / Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+  },
+  {
+   "id": "congo-loi-programmation-militaire",
+   "cat": "Afrique centrale",
+   "pays": "Congo",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Brazzaville, Congo",
+   "lat": -4.27,
+   "lon": 15.28,
+   "img": "helico",
+   "photo": "Brazzaville Congo",
+   "titre": "Congo : le Parlement adopte une loi prévoyant le recrutement de 160 000 soldats en quatre ans",
+   "chapo": "Les deux chambres du Parlement congolais ont adopté un projet de loi de programmation militaire prévoyant 160 000 nouvelles recrues au cours des quatre prochaines années.",
+   "texte": [
+    "Le Conseil des ministres du 9 décembre a par ailleurs renouvelé le permis d'exploration de potasse « Loango », dans le Kouilou, au profit d'Origin'S Exploration Congo, et approuvé le principe d'une Société nationale des mines du Congo. Henry Okondza Azouangoli a été nommé directeur général de l'Agence nationale de l'aviation civile."
+   ],
+   "src": "Impact.sn / allAfrica",
+   "url": "https://www.impact.sn/Round-up-de-l-actualite-du-10-decembre-2026-en-Afrique-centrale-et-de-l-Est_a60176.html"
+  },
+  {
+   "id": "gabon-zipline-drones-medicaux",
+   "cat": "Afrique centrale",
+   "pays": "Gabon",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Libreville, Gabon",
+   "lat": 0.39,
+   "lon": 9.45,
+   "img": "sante",
+   "photo": "Zipline drone",
+   "titre": "Gabon : le gouvernement étudie la livraison de produits médicaux par drones avec Zipline",
+   "chapo": "Le gouvernement gabonais examine un partenariat avec l'entreprise américaine Zipline pour déployer la livraison de produits médicaux par drones.",
+   "texte": [
+    "Sur le plan politique, les autorités de Libreville ont interdit une marche prévue contre l'immigration clandestine, tandis que l'opposant Noël Bertrand Boundzanga a appelé à une « alternance citoyenne »."
+   ],
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Round-up-de-l-actualite-du-10-decembre-2026-en-Afrique-centrale-et-de-l-Est_a60176.html"
+  },
+  {
+   "id": "burkina-visite-etat-mahama",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Burkina Faso",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Ouagadougou, Burkina Faso",
+   "lat": 12.37,
+   "lon": -1.52,
+   "img": "diplomatie",
+   "photo": "John Mahama",
+   "titre": "John Mahama reçu avec les honneurs militaires à Ouagadougou par Ibrahim Traoré",
+   "chapo": "Le président ghanéen John Dramani Mahama a entamé jeudi une visite d'État de trois jours au Burkina Faso, accueilli à l'aéroport par le capitaine Ibrahim Traoré avec les honneurs militaires.",
+   "texte": [
+    "Les deux dirigeants ont tenu des entretiens au palais de Koulouba, centrés sur la sécurité et le commerce. Le président ghanéen devait s'adresser à l'Assemblée législative de transition et être l'hôte d'un dîner d'État. Des accords sur la sécurité et un projet ferroviaire entre les deux pays sont attendus.",
+    "Ce vendredi 11 décembre, il doit assister au défilé de la fête de la Proclamation, avenue Pascal-Zagré, avant de visiter samedi deux entreprises et de regagner Accra."
+   ],
+   "src": "Graphic Online / MyJoyOnline",
+   "url": "https://www.graphic.com.gh/news/general-news/president-mahama-arrives-in-ouagadougou-for-bilateral-talks-with-president-traore.html"
+  },
+  {
+   "id": "nigeria-kogi-eleves-enleves",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Nigeria",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Ogga, État de Kogi, Nigeria",
+   "lat": 7.8,
+   "lon": 6.74,
+   "img": "route",
+   "photo": "Lokoja Kogi State",
+   "titre": "Nigeria : 25 élèves enlevés et un enseignant tué dans l'État de Kogi, trois élèves libérés",
+   "chapo": "Des hommes armés ont attaqué mardi l'école secondaire Agunbelewo d'Ogga, dans l'État de Kogi, tuant un enseignant et enlevant 25 élèves, 14 filles et 11 garçons, selon la police. Trois d'entre eux ont été secourus.",
+   "texte": [
+    "La police avait d'abord fait état de 19 élèves disparus avant de réviser ce chiffre après vérification des registres. L'enseignant tué s'appelait Seun Abraham. Les recherches se poursuivent pour retrouver les autres élèves et les ravisseurs ; aucun groupe n'a revendiqué l'attaque."
+   ],
+   "src": "Blueprint / AP",
+   "url": "https://blueprint.ng/kogi-school-abduction-3-out-of-25-kidnapped-students-rescued/"
+  },
+  {
+   "id": "senegal-conseil-ministres-code-impots",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Sénégal",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Dakar, Sénégal",
+   "lat": 14.69,
+   "lon": -17.44,
+   "img": "diplomatie",
+   "photo": "Bassirou Diomaye Faye",
+   "titre": "Sénégal : Conseil des ministres exceptionnel sur fond de crise politique",
+   "chapo": "Le Conseil des ministres, réuni exceptionnellement jeudi, s'est concentré sur la migration irrégulière, l'emploi des jeunes et le sport, et a adopté le projet de Code général des impôts.",
+   "texte": [
+    "Le président Bassirou Diomaye Faye fait face à une crise politique avec son ancien Premier ministre ; deux députés ayant quitté le Pastef ont perdu leur siège à l'Assemblée nationale, selon la revue de presse d'allAfrica. Le FMI a par ailleurs fixé trois conditions pour approuver un programme pour le Sénégal."
+   ],
+   "src": "allAfrica / Le Soleil",
+   "url": "https://fr.allafrica.com/stories/202612100290.html"
+  },
+  {
+   "id": "cote-ivoire-cooperation-securite-sahel",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Côte d'Ivoire",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Abidjan, Côte d'Ivoire",
+   "lat": 5.32,
+   "lon": -4.03,
+   "img": "diplomatie",
+   "photo": "Abidjan Plateau",
+   "titre": "Côte d'Ivoire : Abidjan veut renforcer sa coopération sécuritaire avec le Burkina Faso et le Mali",
+   "chapo": "Le ministre ivoirien de la Défense, Téné Birahima Ouattara, a réaffirmé le 9 décembre la volonté d'Abidjan de renforcer la coopération sécuritaire avec le Burkina Faso et le Mali.",
+   "texte": [
+    "Abidjan accueille par ailleurs la 5e Conférence internationale sur la francophonie économique (CIFÉ). Sur le front social, la Plateforme des syndicats des collectivités territoriales a pris ses distances avec le mouvement de grève annoncé à partir du jeudi 10 décembre."
+   ],
+   "src": "Afreeque / allAfrica",
+   "url": "https://afreeque.com/en/news/ivory-coast-seeks-to-strengthen-security-cooperation-with-the-sahel"
+  },
+  {
+   "id": "guinee-missions-etranger-suspendues",
+   "cat": "Afrique de l'Ouest",
+   "pays": "Guinée",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Conakry, Guinée",
+   "lat": 9.64,
+   "lon": -13.58,
+   "img": "diplomatie",
+   "photo": "Conakry Guinea",
+   "titre": "Guinée : les missions officielles à l'étranger des membres du gouvernement suspendues",
+   "chapo": "Le Premier ministre guinéen a temporairement suspendu les voyages à l'étranger des membres du gouvernement, des secrétaires généraux et des chefs de cabinet.",
+   "texte": [
+    "Le porte-parole adjoint du gouvernement a assuré que la Guinée ne se retire pas des engagements internationaux : les missions seront désormais évaluées selon les budgets disponibles, le nombre de participants et leur utilité réelle pour le pays, selon Guinéenews."
+   ],
+   "src": "Tchadinfos / Guinéenews",
+   "url": "https://tchadinfos.com/2026/12/10/guinee-les-missions-officielles-a-letranger-des-membres-du-gouvernement-temporairement-suspendues/"
+  },
+  {
+   "id": "soudan-rubio-treve-90-jours",
+   "cat": "Afrique",
+   "pays": "Soudan",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Washington, États-Unis",
+   "lat": 38.9,
+   "lon": -77.04,
+   "img": "diplomatie",
+   "photo": "Marco Rubio",
+   "titre": "Soudan : Marco Rubio réclame une trêve humanitaire d'au moins 90 jours",
+   "chapo": "Le secrétaire d'État américain Marco Rubio a appelé à une trêve humanitaire d'au moins 90 jours au Soudan pour permettre l'acheminement de l'aide, après le retrait des Émirats arabes unis du « Quad ».",
+   "texte": [
+    "Les Émirats ont quitté avec effet immédiat ce groupe chargé de mettre fin à la guerre, qui ne compte plus que les États-Unis, l'Arabie saoudite et l'Égypte. Marco Rubio a exhorté Abou Dhabi à contribuer à une trêve, « via le Quad » ou « unilatéralement », en reconnaissant que les belligérants se retirent dès qu'un accord approche. Aucun cessez-le-feu n'a été annoncé."
+   ],
+   "src": "The Defense Post / Al Jazeera / AA",
+   "url": "https://thedefensepost.com/2026/12/10/rubio-calls-for-90-day-humanitarian-ceasefire-in-sudan/"
+  },
+  {
+   "id": "mozambique-deplaces-cabo-delgado",
+   "cat": "Afrique",
+   "pays": "Mozambique",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Pemba, Mozambique",
+   "lat": -12.97,
+   "lon": 40.52,
+   "img": "refugies",
+   "photo": "Cabo Delgado Mozambique",
+   "titre": "Mozambique : plus de 54 000 déplacés par les attaques jihadistes depuis fin novembre",
+   "chapo": "Les attaques de groupes armés dans le nord du Mozambique ont déplacé plus de 54 000 personnes depuis fin novembre, selon le Bureau de la coordination des affaires humanitaires de l'ONU.",
+   "texte": [
+    "Plus de la moitié des personnes contraintes de fuir sont des enfants, a précisé l'agence onusienne."
+   ],
+   "src": "Morning Star / Al Jazeera (ONU)",
+   "url": "https://morningstaronline.co.uk/article/world-brief-77"
+  },
+  {
+   "id": "afrique-du-sud-pret-ndb-rail",
+   "cat": "Afrique",
+   "pays": "Afrique du Sud",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Le Cap, Afrique du Sud",
+   "lat": -33.92,
+   "lon": 18.42,
+   "img": "route",
+   "photo": "Metrorail South Africa train",
+   "titre": "Afrique du Sud : un prêt d'un milliard de dollars de la NDB pour le rail voyageurs",
+   "chapo": "Le gouvernement sud-africain a signé avec la Nouvelle banque de développement (NDB) des BRICS un accord de prêt d'un milliard de dollars pour un projet d'amélioration du transport ferroviaire de voyageurs.",
+   "texte": [
+    "Sur le continent, l'Égypte a relevé ses prix des carburants d'environ 10 %, deuxième hausse de 2026, et Carrefour est devenu la première chaîne mondiale de supermarchés à ouvrir des magasins en Éthiopie, selon des dépêches reprises par la FDD."
+   ],
+   "src": "FDD Overnight Brief (dépêches)",
+   "url": "https://www.fdd.org/overnight-brief/december-10-2026/"
+  },
+  {
+   "id": "poutine-conference-fin-annee",
+   "cat": "Monde",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Moscou, Russie",
+   "lat": 55.75,
+   "lon": 37.62,
+   "img": "diplomatie",
+   "photo": "Vladimir Putin",
+   "titre": "Poutine ne donne aucun calendrier pour la fin de la guerre en Ukraine",
+   "chapo": "Lors de sa conférence de presse annuelle de près de quatre heures, Vladimir Poutine a affirmé que la guerre ne prendrait fin qu'une fois la région de Donetsk entièrement contrôlée par la Russie, sans fixer d'échéance.",
+   "texte": [
+    "Selon lui, les forces ukrainiennes contrôlent encore environ 8 % de la région. « Si les sponsors occidentaux cessent leur soutien financier et militaire, ce conflit se terminera en quelques mois », a-t-il déclaré. Il s'est dit ouvert à une rencontre avec Volodymyr Zelensky, à condition qu'elle ait lieu en Russie, et a promis de renforcer la présence militaire à Kaliningrad."
+   ],
+   "src": "Euronews / CNBC / Washington Post",
+   "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+  },
+  {
+   "id": "handball-can-congo-bat-rdc",
+   "cat": "Sport",
+   "zone": "Afrique centrale",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Tunisie",
+   "lat": 36.8,
+   "lon": 10.18,
+   "img": "football",
+   "photo": "Handball match",
+   "titre": "CAN de handball : le Congo bat la RD Congo, qui jouera pour le bronze",
+   "chapo": "Le Congo-Brazzaville a battu la RD Congo à la Coupe d'Afrique des nations de handball 2026 en Tunisie. Les Léopards disputeront le match pour la troisième place.",
+   "texte": [
+    "Le score n'a pas été précisé dans les comptes rendus consultés."
+   ],
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Round-up-de-l-actualite-du-10-decembre-2026-en-Afrique-centrale-et-de-l-Est_a60176.html"
+  },
+  {
+   "id": "premier-league-15e-journee-programme",
+   "cat": "Sport",
+   "date": "2026-12-10T12:00Z",
+   "lieu": "Manchester, Royaume-Uni",
+   "lat": 53.48,
+   "lon": -2.2,
+   "img": "but",
+   "photo": "Etihad Stadium Manchester",
+   "titre": "Premier League : Manchester City reçoit Chelsea, Arsenal défend quatre points d'avance",
+   "chapo": "La 15e journée de Premier League débute samedi 12 décembre, avec Manchester City – Chelsea à 17 h 30 GMT. Leader avec 31 points, Arsenal compte quatre longueurs d'avance sur City.",
+   "texte": [
+    "Samedi à 15 h GMT : Fulham – Brentford, Ipswich – Newcastle et Liverpool – Leeds. Dimanche : Arsenal – Bournemouth, Brighton – Everton et Sunderland – Nottingham Forest (14 h GMT), Coventry – Aston Villa (16 h 30) et Crystal Palace – Manchester United (19 h)."
+   ],
+   "src": "Sport News Africa",
+   "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/"
   },
   {
    "id": "tchad-forum-mondial-refugies-2027",
@@ -120,490 +561,308 @@
    ],
    "src": "Tchadinfos",
    "url": "https://tchadinfos.com/2026/12/09/tchad-le-ministre-des-finances-fait-le-point-de-lexecution-du-budget-2026-avec-les-responsables-des-regies-financieres/"
-  },
-  {
-   "id": "tchad-education-autorisations-etudes",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.11,
-   "lon": 15.04,
-   "img": "memoire",
-   "photo": "N'Djamena Chad school",
-   "titre": "Tchad : le ministre de l'Éducation rappelle sa compétence exclusive pour les autorisations d'études",
-   "chapo": "Par une circulaire publiée le 9 décembre, le ministre de l'Éducation nationale, Mahamat Ahmad Alhabo, rappelle que la délivrance des autorisations d'études relève exclusivement de son ministère.",
-   "texte": [
-    "Le ministre demande aux agents qui en délivraient de cesser cette pratique, selon Tchadinfos et Alwihda Info."
-   ],
-   "src": "Tchadinfos / Alwihda Info",
-   "url": "https://tchadinfos.com/2026/12/09/le-ministre-de-leducation-rappelle-que-la-delivrance-des-autorisations-detudes-releve-de-sa-competence-exclusive/"
-  },
-  {
-   "id": "tchad-tournons-la-page-societe-civile",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.11,
-   "lon": 15.04,
-   "img": "diplomatie",
-   "photo": "N'Djamena Chad",
-   "titre": "Tchad : Tournons La Page appelle la société civile à parler d'une seule voix",
-   "chapo": "La plateforme Tournons La Page-Tchad a réuni plusieurs organisations de la société civile en plénière à N'Djamena pour coordonner leur action en faveur de la participation citoyenne et de la gouvernance démocratique.",
-   "texte": [
-    "Selon Alwihda Info, la plateforme exhorte la société civile à s'unir pour renforcer la mobilisation en faveur de la démocratie et de la bonne gouvernance."
-   ],
-   "src": "Tchadinfos / Alwihda Info",
-   "url": "https://tchadinfos.com/2026/12/09/tchad-tournons-la-page-appelle-societe-civile-a-parler-dune-seule-voix/"
-  },
-  {
-   "id": "tchad-pnd-connexion-2030-anniversaire",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.11,
-   "lon": 15.04,
-   "img": "ville-nuit",
-   "photo": "N'Djamena Chad",
-   "titre": "PND « Tchad Connexion 2030 » : le secteur privé mobilisé avant le premier anniversaire",
-   "chapo": "Le gouvernement tchadien a réuni partenaires techniques et financiers puis acteurs économiques à N'Djamena, en prélude au premier anniversaire du Plan national de développement « Tchad Connexion 2030 », célébré du 14 au 18 décembre.",
-   "texte": [
-    "Un dîner d'échanges a eu lieu le 8 décembre avec les partenaires, suivi le 9 décembre d'une soirée consacrée à la mobilisation du secteur privé, selon Tchadinfos et Alwihda Info."
-   ],
-   "src": "Alwihda Info / Tchadinfos",
-   "url": "https://www.alwihdainfo.com/tchad-connexion-2030-le-secteur-prive-mobilise-pour-le-premier-anniversaire-du-pnd/"
-  },
-  {
-   "id": "tchad-abou-dhabi-qualite-eau",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Abou Dhabi, Émirats arabes unis",
-   "lat": 24.45,
-   "lon": 54.38,
-   "img": "secheresse",
-   "photo": "Lake Chad water",
-   "titre": "À Abou Dhabi, le Tchad plaide pour une meilleure surveillance de la qualité de l'eau",
-   "chapo": "À la Conférence des Nations unies sur l'eau, qui se tient du 8 au 10 décembre à Abou Dhabi, le directeur du laboratoire national des eaux du Tchad a appelé à davantage de financements pour surveiller la qualité de l'eau.",
-   "texte": [
-    "L'intervention tchadienne a été rapportée par Tchadinfos. La conférence onusienne s'achève ce jeudi 10 décembre."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/a-abou-dhabi-le-tchad-plaide-pour-une-meilleure-surveillance-de-la-qualite-de-leau/"
-  },
-  {
-   "id": "tchad-anticorruption-vbg",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.11,
-   "lon": 15.04,
-   "img": "memoire",
-   "photo": "N'Djamena Chad",
-   "titre": "Tchad : journée anticorruption au lycée féminin, le RIFAV clôt les 16 jours d'activisme",
-   "chapo": "À l'occasion de la Journée internationale de lutte contre la corruption, le 9 décembre, l'OTAC a sensibilisé des élèves du lycée féminin de N'Djamena, tandis que le réseau RIFAV clôturait la campagne des 16 jours d'activisme contre les violences basées sur le genre.",
-   "texte": [
-    "Le RIFAV, réseau de femmes juristes, a réaffirmé lors d'une conférence de presse son engagement dans la lutte contre les violences basées sur le genre, selon Tchadinfos."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/16-jours-dactivisme-le-rifav-reaffirme-son-engagement-dans-la-lutte-contre-les-violences-basees-sur-le-genre/"
-  },
-  {
-   "id": "tchad-psset-coset-ctppsse",
-   "cat": "Afrique centrale",
-   "pays": "Tchad",
-   "date": "2026-12-08T12:00Z",
-   "lieu": "N'Djamena, Tchad",
-   "lat": 12.11,
-   "lon": 15.04,
-   "img": "memoire",
-   "photo": "N'Djamena Chad school",
-   "titre": "Tchad : les syndicats PSSET et COSET réclament le droit de désigner leurs représentants au CTPPSSE",
-   "chapo": "Les syndicats de l'éducation PSSET et COSET ont tenu un point de presse le 8 décembre à N'Djamena au sujet de la composition du CTPPSSE, rapporte Alwihda Info.",
-   "texte": [
-    "Ils rappellent que l'article 8 de l'arrêté n°11926/PR/PM/MFPCS/2025 du 18 décembre 2025 reconnaît aux syndicats indépendants ou autonomes du secteur le droit de désigner leurs propres représentants au sein de cet organe."
-   ],
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/tchad-point-de-presse-du-psset-et-du-coset-sur-la-composition-du-ctppsse-a147305/"
-  },
-  {
-   "id": "rdc-congo-securite-frontieres",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Kinshasa, RD Congo",
-   "lat": -4.32,
-   "lon": 15.31,
-   "img": "diplomatie",
-   "photo": "Congo River Kinshasa Brazzaville",
-   "titre": "Kinshasa et Brazzaville discutent de la sécurité et de la gestion de leurs frontières",
-   "chapo": "La RD Congo et le Congo-Brazzaville ont ouvert le 8 décembre à Kinshasa deux sessions bilatérales consacrées à la sécurité et à la gestion de leurs frontières, en présence du ministre congolais de l'Intérieur, selon Radio Okapi.",
-   "texte": [
-    "Les travaux doivent se poursuivre jusqu'au 11 décembre."
-   ],
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/09/actualite/securite/kinshasa-et-brazzaville-discutent-de-la-securite-et-de-la-gestion-de"
-  },
-  {
-   "id": "congo-conseil-ministres-societe-mines",
-   "cat": "Afrique centrale",
-   "pays": "Congo",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Brazzaville, Congo",
-   "lat": -4.27,
-   "lon": 15.28,
-   "img": "conteneurs",
-   "photo": "Brazzaville Congo",
-   "titre": "Congo : le Conseil des ministres crée une société nationale des mines",
-   "chapo": "Réuni le mercredi 9 décembre, le Conseil des ministres congolais a notamment adopté la création d'une société nationale des mines, conformément à l'article 21 du code minier issu de la loi du 18 avril 2026, selon le compte rendu publié par l'ADIAC.",
-   "texte": [
-    "Le compte rendu, signé par le porte-parole du gouvernement Thierry Lézin Moungalla, fait aussi état de nominations dans les agences des transports et de l'aviation."
-   ],
-   "src": "ADIAC",
-   "url": "https://www.adiac-congo.com/content/compte-rendu-du-conseil-des-ministres-du-mercredi-9-decembre-2026-172736"
-  },
-  {
-   "id": "rdc-bunia-ebola-greve",
-   "cat": "Afrique centrale",
-   "pays": "RD Congo",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Bunia, RD Congo",
-   "lat": 1.56,
-   "lon": 30.25,
-   "img": "sante",
-   "photo": "Bunia Ituri Congo",
-   "titre": "RD Congo : une grève laisse sept corps de victimes d'Ebola sans sépulture à Bunia",
-   "chapo": "À Bunia, dans l'Ituri, des agents chargés d'enterrer les victimes d'Ebola se sont mis en grève pour réclamer des salaires impayés, laissant sept corps sans être inhumés, rapporte Tchadinfos.",
-   "texte": [
-    "Cette grève survient alors que la riposte contre la souche Bundibugyo d'Ebola est déjà fragilisée par l'insécurité dans l'est du pays : deux chauffeurs d'une entreprise sous contrat avec l'OMS avaient été tués en début de semaine entre le Nord-Kivu et l'Ituri."
-   ],
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/rdc-une-greve-laisse-sept-corps-de-victimes-debola-sans-etre-enterres-a-bunia/"
-  },
-  {
-   "id": "burkina-visite-etat-mahama",
-   "cat": "Afrique de l'Ouest",
-   "pays": "Burkina Faso",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Ouagadougou, Burkina Faso",
-   "lat": 12.37,
-   "lon": -1.52,
-   "img": "diplomatie",
-   "photo": "John Mahama",
-   "titre": "Le président ghanéen John Mahama attendu ce jeudi au Burkina Faso pour une visite d'État",
-   "chapo": "Le président du Ghana, John Dramani Mahama, entame ce jeudi 10 décembre une visite d'État de trois jours au Burkina Faso, à l'invitation du capitaine Ibrahim Traoré, selon La Nouvelle Tribune.",
-   "texte": [
-    "Les discussions doivent porter sur la coopération sécuritaire, un projet de chemin de fer reliant les deux pays et des partenariats portuaires. Le président ghanéen doit aussi s'adresser à l'Assemblée nationale burkinabè et être l'invité d'honneur de la fête de la Proclamation, le 11 décembre."
-   ],
-   "src": "La Nouvelle Tribune",
-   "url": "https://lanouvelletribune.info/2026/12/burkina-faso-des-accords-securitaires-et-economiques-en-vue-lors-de-la-visite-detat-de-mahama/"
-  },
-  {
-   "id": "mali-conseil-ministres-9-dec",
-   "cat": "Afrique de l'Ouest",
-   "pays": "Mali",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Bamako, Mali",
-   "lat": 12.64,
-   "lon": -8.0,
-   "img": "diplomatie",
-   "photo": "Koulouba palace Bamako",
-   "titre": "Mali : le Conseil des ministres annonce une Semaine de la Justice du 14 au 19 décembre",
-   "chapo": "Le gouvernement malien s'est réuni en Conseil des ministres le mercredi 9 décembre à Bamako. Le communiqué annonce notamment l'organisation d'une Semaine de la Justice du 14 au 19 décembre, selon Mali 24.",
-   "texte": [
-    "Le compte rendu intégral a été publié mercredi par le site Mali 24."
-   ],
-   "src": "Mali 24",
-   "url": "https://mali24.info/mali-communique-du-conseil-des-ministres-du-mercredi-9-decembre-2026/"
-  },
-  {
-   "id": "soudan-frontiere-ethiopie-onu",
-   "cat": "Afrique",
-   "pays": "Soudan",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Gedaref, Soudan",
-   "lat": 14.03,
-   "lon": 35.38,
-   "img": "helico",
-   "photo": "Gedaref Sudan",
-   "titre": "Soudan : Khartoum alerte l'ONU sur des concentrations de troupes à la frontière éthiopienne",
-   "chapo": "Le ministère soudanais des Affaires étrangères a informé le Haut-Commissariat de l'ONU aux droits de l'homme de concentrations militaires et d'attaques transfrontalières sur sa frontière orientale, selon Sudan Tribune.",
-   "texte": [
-    "L'armée soudanaise affirme avoir détecté d'importants rassemblements de combattants des Forces de soutien rapide (FSR) dans la région éthiopienne d'Amhara, en vue d'une attaque contre l'État de Gedaref. Ces affirmations n'ont pas été vérifiées de manière indépendante ; Addis-Abeba a toujours nié toute implication aux côtés des FSR.",
-    "Selon l'ONU, plus de 19 millions de personnes souffrent d'insécurité alimentaire aiguë au Soudan, dont la guerre pousse des centaines de milliers de réfugiés vers le Tchad voisin."
-   ],
-   "src": "Sudan Tribune",
-   "url": "https://sudantribune.com/article/322188"
-  },
-  {
-   "id": "iran-ormuz-petroliers-mines",
-   "cat": "Monde",
-   "date": "2026-12-09T12:00Z",
-   "lieu": "Détroit d'Ormuz",
-   "lat": 26.57,
-   "lon": 56.25,
-   "img": "petrolier",
-   "photo": "Strait of Hormuz tanker",
-   "titre": "Ormuz : les Gardiens de la révolution affirment que de nouveaux pétroliers ont heurté des mines",
-   "chapo": "La marine des Gardiens de la révolution iraniens a affirmé mercredi que trois pétroliers avaient explosé après avoir heurté des mines dans des chenaux « non autorisés » du détroit d'Ormuz. Les bilans diffèrent selon les médias et ces affirmations ne sont pas vérifiées de manière indépendante.",
-   "texte": [
-    "Selon The Hindu, cité par d'autres médias, l'armée et les Gardiens de la révolution ont évoqué quatre pétroliers. Aucun navire n'a été identifié. Un responsable américain avait qualifié de fausses de précédentes annonces similaires de Téhéran.",
-    "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis le 1er novembre, selon CBS News."
-   ],
-   "src": "gCaptain / Times of Israel / CBS News",
-   "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
-  },
-  {
-   "id": "petrole-brent-recul-fed",
-   "cat": "Économie",
-   "date": "2026-12-09T21:00Z",
-   "lieu": "Londres, Royaume-Uni",
-   "lat": 51.51,
-   "lon": -0.09,
-   "img": "petrole",
-   "photo": "Oil pumpjack",
-   "titre": "Pétrole : le Brent repasse sous les 90 dollars après la hausse des taux de la Fed",
-   "chapo": "Le Brent a reculé d'environ 0,3 % mercredi, vers 90,4-90,5 dollars le baril, la hausse des stocks américains de brut et de carburants alimentant les craintes d'un excédent d'offre. Il glissait vers 89,55 dollars jeudi matin, selon Reuters.",
-   "texte": [
-    "Le WTI évoluait autour de 82 dollars mercredi. Jeudi, le renforcement du dollar après la hausse des taux de la Réserve fédérale pesait sur les cours, selon Reuters. Les risques pour la navigation dans le détroit d'Ormuz restent toutefois élevés."
-   ],
-   "src": "Reuters / HDFC Sky / MarketScreener",
-   "url": "https://marketscreener.com/news/oil-drifts-down-on-supply-outlook-stronger-dollar-ce7850dbdc8efe2c"
-  },
-  {
-   "id": "ldc-real-madrid-gagne-arsenal",
-   "cat": "Sport",
-   "date": "2026-12-09T22:00Z",
-   "lieu": "Londres, Royaume-Uni",
-   "lat": 51.555,
-   "lon": -0.108,
-   "img": "but",
-   "photo": "Emirates Stadium Arsenal",
-   "titre": "Ligue des champions : le Real Madrid s'impose 4-2 à Arsenal et file en huitièmes",
-   "chapo": "Le Real Madrid a remporté mercredi soir un match spectaculaire sur la pelouse d'Arsenal (4-2), lors de la 6e journée de la phase de ligue, et s'est qualifié pour les huitièmes de finale.",
-   "texte": [
-    "La victoire madrilène à Londres a été saluée comme un « thriller » par l'UEFA. Leader de la Premier League, Arsenal concède ainsi une défaite à domicile."
-   ],
-   "src": "UEFA / ESPN / CBS Sports",
-   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
-  },
-  {
-   "id": "ldc-porto-liverpool-dortmund-inter",
-   "cat": "Sport",
-   "date": "2026-12-09T22:00Z",
-   "lieu": "Liverpool, Royaume-Uni",
-   "lat": 53.43,
-   "lon": -2.96,
-   "img": "but",
-   "photo": "Anfield stadium Liverpool",
-   "titre": "Ligue des champions : Porto fait tomber Liverpool, Dortmund renverse l'Inter",
-   "chapo": "Liverpool s'est incliné 2-1 face au FC Porto mercredi, le but de la victoire portugaise étant inscrit à la 89e minute par le remplaçant Borja Sainz. Le Borussia Dortmund a battu l'Inter Milan 2-1 sur un but tardif.",
-   "texte": [
-    "Dans les autres rencontres de la soirée, le PSV Eindhoven et l'Atlético de Madrid se sont neutralisés (1-1), le Real Betis et Côme n'ont pas marqué (0-0), le LASK et Fenerbahçe ont fait match nul 2-2 et le Chakhtar Donetsk s'est imposé 3-0 chez le Slovan Bratislava."
-   ],
-   "src": "UEFA / ESPN / CBS Sports",
-   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
-  },
-  {
-   "id": "ldc-lens-lille-victoires",
-   "cat": "Sport",
-   "date": "2026-12-09T22:00Z",
-   "lieu": "Lens, France",
-   "lat": 50.43,
-   "lon": 2.81,
-   "img": "but",
-   "photo": "Stade Bollaert-Delelis Lens",
-   "titre": "Ligue des champions : soirée parfaite pour Lens et Lille",
-   "chapo": "Les deux clubs nordistes se sont imposés mercredi : Lens a écrasé Bodø/Glimt 4-0 à Bollaert, et Lille est allé gagner 1-0 à Stuttgart.",
-   "texte": [
-    "Ces résultats de la 6e journée de la phase de ligue sont rapportés par ESPN et CBS Sports. La veille, le Paris SG avait été tenu en échec 1-1 par Aston Villa."
-   ],
-   "src": "ESPN / CBS Sports",
-   "url": "https://www.cbssports.com/soccer/champions-league/schedule/"
   }
  ],
  "videos": [
   {
-   "id": "fed-hausse-v",
-   "article": "fed-hausse-taux-9-dec",
+   "id": "marches-chute-v",
+   "article": "marches-chute-inflation-fed",
    "cat": "Économie",
-   "titre": "La Fed relève ses taux",
+   "titre": "Wall Street chute de près de 3 %, l'Asie suit",
    "plans": [
-    {
-     "img": "finance",
-     "key": "w10a",
-     "photo": "Marriner S. Eccles Federal Reserve Board Building",
-     "legende": "Hausse d'un quart de point",
-     "texte": "La Réserve fédérale américaine a relevé mercredi son taux directeur de 25 points de base et signalé d'autres hausses en 2027."
-    },
-    {
-     "img": "capitole",
-     "key": "w10b",
-     "photo": "Kevin Warsh",
-     "legende": "Kevin Warsh : « inflation trop élevée »",
-     "texte": "Son président, Kevin Warsh, juge l'économie solide et proche du plein emploi, mais l'inflation trop élevée."
-    },
     {
      "img": "bourse",
-     "key": "w10c",
+     "key": "x16a",
      "photo": "New York Stock Exchange",
-     "legende": "Wall Street à l'équilibre",
-     "texte": "À la clôture, le Dow Jones cède 0,01 %, le S&P 500 gagne 0,01 % et le Nasdaq 0,16 %. Jeudi matin, le Brent recule vers 89,55 dollars. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "tchad-refugies-v",
-   "article": "tchad-forum-mondial-refugies-2027",
-   "cat": "Afrique centrale",
-   "titre": "Le Tchad co-organisera le Forum mondial sur les réfugiés",
-   "plans": [
-    {
-     "img": "diplomatie",
-     "key": "w11a",
-     "photo": "Palais des Nations Geneva",
-     "legende": "Désigné à Genève",
-     "texte": "À l'issue d'un dialogue du HCR à Genève, le Tchad a été désigné co-organisateur du Forum mondial sur les réfugiés de 2027."
-    },
-    {
-     "img": "refugies",
-     "key": "w11b",
-     "photo": "Sudanese refugees Chad camp",
-     "legende": "Plus de 2,3 millions de déplacés",
-     "texte": "Le pays accueille plus de 2,3 millions de personnes déplacées de force, dont plus de 1,5 million de réfugiés, en majorité soudanais."
-    },
-    {
-     "img": "sante",
-     "key": "w11c",
-     "photo": "N'Djamena Chad",
-     "legende": "4,5 millions de personnes à aider",
-     "texte": "Environ 4,5 millions de personnes ont besoin d'aide humanitaire au Tchad en 2026. Un reportage DTV Infos."
-    }
-   ]
-  },
-  {
-   "id": "tchad-amboukna-v",
-   "article": "tchad-amboukna-centrale-solaire",
-   "cat": "Afrique centrale",
-   "titre": "Amboukna : la centrale solaire bloquée",
-   "plans": [
-    {
-     "img": "route",
-     "key": "w12a",
-     "photo": "Solar power plant Africa",
-     "legende": "Accès bloqué à Amboukna",
-     "texte": "Dans le 7e arrondissement de N'Djamena, des propriétaires fonciers bloquent l'accès à la centrale solaire d'Amboukna."
+     "legende": "Wall Street en net recul",
+     "texte": "Jeudi, le S&P 500 a perdu 2,91 %, le Dow Jones 3,13 % et le Nasdaq 3,03 %, au lendemain de la hausse des taux de la Réserve fédérale."
     },
     {
      "img": "finance",
-     "key": "w12b",
-     "photo": "CFA franc banknotes",
-     "legende": "Indemnisations contestées",
-     "texte": "Ils exigent le paiement complet de leurs indemnisations et contestent un procès-verbal d'avril 2025 attestant le paiement intégral."
+     "key": "x16b",
+     "photo": "Marriner S. Eccles Federal Reserve Board Building",
+     "legende": "Inflation à 3,7 % sur un an",
+     "texte": "L'inflation américaine de novembre, restée à 3,7 % sur un an, conforte les anticipations de nouvelles hausses de taux. Les doutes sur le financement de l'intelligence artificielle pèsent aussi."
     },
     {
      "img": "ville-nuit",
-     "key": "w12c",
-     "photo": "N'Djamena Chad",
-     "legende": "Un dossier à suivre",
-     "texte": "Les propriétaires affirment que ce document ne reflète pas les sommes perçues. Un reportage DTV Infos."
+     "key": "x16c",
+     "photo": "Tokyo Stock Exchange",
+     "legende": "Tokyo et Séoul plongent",
+     "texte": "Vendredi, le Nikkei reculait d'environ 3,1 % et le Kospi de plus de 4 %. Le Brent perdait plus de 2 %, vers 88 dollars. Un reportage DTV Infos."
     }
    ]
   },
   {
-   "id": "rdc-congo-frontieres-v",
-   "article": "rdc-congo-securite-frontieres",
+   "id": "tchad-ceeac-sages-v",
+   "article": "tchad-ceeac-comite-des-sages",
    "cat": "Afrique centrale",
-   "titre": "Kinshasa et Brazzaville parlent sécurité",
+   "titre": "La CEEAC mise sur la médiation à N'Djamena",
    "plans": [
     {
      "img": "diplomatie",
-     "key": "w13a",
-     "photo": "Congo River Kinshasa Brazzaville",
-     "legende": "Deux capitales face à face",
-     "texte": "La RD Congo et le Congo-Brazzaville ont ouvert à Kinshasa deux sessions bilatérales sur la sécurité et la gestion des frontières."
+     "key": "x17a",
+     "photo": "N'Djamena Chad",
+     "legende": "Le Comité des sages à N'Djamena",
+     "texte": "Le segment politique de la réunion annuelle du Comité des sages de la CEEAC s'est ouvert jeudi à N'Djamena, élargi aux ombudsmans et médiateurs."
     },
     {
-     "img": "pirogue",
-     "key": "w13b",
-     "photo": "Congo River boats",
-     "legende": "Jusqu'au 11 décembre",
-     "texte": "Les travaux, lancés le 8 décembre en présence du ministre congolais de l'Intérieur, se poursuivent jusqu'au 11 décembre. Un reportage DTV Infos."
+     "img": "diplomatie",
+     "key": "x17b",
+     "photo": "Saleh Kebzabo",
+     "legende": "Une initiative « fondatrice »",
+     "texte": "Le Médiateur de la République, Saleh Kebzabo, a salué une initiative fondatrice. La cérémonie était présidée par le ministre des Affaires étrangères, Ahmed Kogri."
+    },
+    {
+     "img": "memoire",
+     "key": "x17c",
+     "photo": "ECCAS Economic Community of Central African States",
+     "legende": "Un plan d'action pour 2027",
+     "texte": "Les participants examinent la création d'une synergie régionale des médiateurs et un plan d'action conjoint pour 2027. Un reportage DTV Infos."
     }
    ]
   },
   {
-   "id": "burkina-mahama-v",
+   "id": "tchad-visa-v",
+   "article": "tchad-visa-africains-preparatifs",
+   "cat": "Afrique centrale",
+   "titre": "Sans visa pour les Africains dès le 1er janvier",
+   "plans": [
+    {
+     "img": "route",
+     "key": "x18a",
+     "photo": "N'Djamena International Airport",
+     "legende": "Préparatifs à l'aéroport",
+     "texte": "La ministre des Transports, Fatima Goukouni Weddeye, demande des formalités fluides, notamment à l'aéroport Hassan-Djamous de N'Djamena."
+    },
+    {
+     "img": "diplomatie",
+     "key": "x18b",
+     "photo": "Mahamat Idriss Deby",
+     "legende": "Une mesure annoncée en juillet",
+     "texte": "L'exemption de visa pour tous les Africains, annoncée par le président Mahamat Idriss Déby Itno, s'inscrit dans le plan Tchad Connexion 2030."
+    },
+    {
+     "img": "route",
+     "key": "x18c",
+     "photo": "Chad border post",
+     "legende": "Des défis aux frontières",
+     "texte": "Jeune Afrique souligne les défis de mise en œuvre, notamment pour la gestion des frontières et la sécurité. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "rdc-ebola-treve-v",
+   "article": "rdc-ebola-treve-six-mois",
+   "cat": "Afrique centrale",
+   "titre": "Ebola : l'OMS demande une trêve de six mois",
+   "plans": [
+    {
+     "img": "sante",
+     "key": "x19a",
+     "photo": "Tedros Adhanom Ghebreyesus",
+     "legende": "L'appel de l'OMS",
+     "texte": "Le directeur général de l'OMS demande au Conseil de sécurité d'exiger une trêve d'au moins six mois dans l'est de la RD Congo."
+    },
+    {
+     "img": "sante",
+     "key": "x19b",
+     "photo": "Ebola treatment centre Congo",
+     "legende": "Plus de 6 300 morts depuis mai",
+     "texte": "Plus de 12 700 cas confirmés et plus de 6 300 décès ont été recensés. L'OMS a vérifié 119 attaques contre des soignants."
+    },
+    {
+     "img": "refugies",
+     "key": "x19c",
+     "photo": "Bunia Ituri Congo",
+     "legende": "L'insécurité, premier obstacle",
+     "texte": "La transmission a été stoppée dans quatre provinces épargnées par la violence, mais continue dans les quatre provinces en conflit. Un reportage DTV Infos."
+    }
+   ]
+  },
+  {
+   "id": "burkina-mahama-v2",
    "article": "burkina-visite-etat-mahama",
    "cat": "Afrique de l'Ouest",
    "titre": "Mahama en visite d'État au Burkina Faso",
    "plans": [
     {
      "img": "diplomatie",
-     "key": "w14a",
+     "key": "x20a",
      "photo": "John Mahama",
-     "legende": "Trois jours à Ouagadougou",
-     "texte": "Le président ghanéen John Dramani Mahama entame ce jeudi une visite d'État de trois jours au Burkina Faso."
+     "legende": "Accueil avec les honneurs",
+     "texte": "Le président ghanéen John Mahama a été accueilli jeudi à Ouagadougou par le capitaine Ibrahim Traoré, avec les honneurs militaires."
     },
     {
      "img": "route",
-     "key": "w14b",
+     "key": "x20b",
      "photo": "Ouagadougou Burkina Faso",
-     "legende": "Sécurité, rail et ports",
-     "texte": "Au menu : coopération sécuritaire, un projet de chemin de fer entre les deux pays et des partenariats portuaires."
+     "legende": "Sécurité et chemin de fer",
+     "texte": "Les entretiens portent sur la sécurité et le commerce ; des accords sur un projet ferroviaire entre les deux pays sont attendus."
     },
     {
-     "img": "memoire",
-     "key": "w14c",
-     "photo": "Ibrahim Traore",
-     "legende": "Invité de la fête de la Proclamation",
-     "texte": "Invité par le capitaine Ibrahim Traoré, il sera l'hôte d'honneur de la fête de la Proclamation, le 11 décembre. Un reportage DTV Infos."
+     "img": "diplomatie",
+     "key": "x20c",
+     "photo": "Ibrahim Traoré",
+     "legende": "Invité de la Proclamation",
+     "texte": "Ce vendredi, John Mahama assiste au défilé de la fête de la Proclamation à Ouagadougou. Un reportage DTV Infos."
     }
    ]
   },
   {
-   "id": "ldc-real-arsenal-v",
-   "article": "ldc-real-madrid-gagne-arsenal",
+   "id": "mondial-u17-v",
+   "article": "mondial-u17-senegal-elimine-espagne",
    "cat": "Sport",
-   "titre": "Le Real s'impose à Arsenal",
+   "titre": "Mondial U17 : fin de parcours pour le Sénégal",
    "plans": [
     {
      "img": "but",
-     "key": "w15a",
-     "photo": "Emirates Stadium Arsenal",
-     "legende": "Arsenal 2-4 Real Madrid",
-     "texte": "Le Real Madrid a battu Arsenal 4-2 à Londres mercredi et se qualifie pour les huitièmes de finale de la Ligue des champions."
+     "key": "x21a",
+     "photo": "Senegal national football team",
+     "legende": "Éliminé aux tirs au but",
+     "texte": "Le Sénégal a été éliminé jeudi en demi-finale du Mondial U17 par l'Espagne, aux tirs au but après un match nul 0-0, à Doha."
     },
     {
      "img": "but",
-     "key": "w15b",
-     "photo": "Anfield stadium Liverpool",
-     "legende": "Porto surprend Liverpool",
-     "texte": "Liverpool a chuté 2-1 face à Porto, sur un but de Borja Sainz à la 89e minute. Dortmund a battu l'Inter 2-1."
+     "key": "x21b",
+     "photo": "Italy national football team",
+     "legende": "L'Italie bat la France 3-0",
+     "texte": "L'Italie a battu la France 3-0, avec un but de Federico Croci et un doublé de Jacopo Landi."
     },
     {
      "img": "football",
-     "key": "w15c",
-     "photo": "Stade Bollaert-Delelis Lens",
-     "legende": "Lens et Lille gagnent",
-     "texte": "Côté français, Lens a écrasé Bodø/Glimt 4-0 et Lille s'est imposé 1-0 à Stuttgart. Un reportage DTV Infos."
+     "key": "x21c",
+     "photo": "Khalifa International Stadium Doha",
+     "legende": "Finale dimanche à Doha",
+     "texte": "La finale opposera l'Espagne à l'Italie dimanche ; le Sénégal jouera la troisième place face à la France. Un reportage DTV Infos."
     }
    ]
   }
  ],
  "journaux": [
   {
-   "titre": "Le Journal de l'Afrique centrale du mercredi 9 décembre 2026",
-   "chaine": "Africa24",
-   "url": "https://africa24tv.com/le-journal-de-lafrique-centrale-du-mercredi-09-decembre-2026/",
+   "titre": "Euronews, bulletin d'informations du jeudi 10 décembre 2026 (soir)",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening",
+   "img": "studio"
+  },
+  {
+   "titre": "Euronews, bulletin d'informations du jeudi 10 décembre 2026 (matin)",
+   "chaine": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-morning",
    "img": "studio"
   }
  ],
  "sport": {
   "resultats": [
+   {
+    "comp": "Coupe du monde U17, demi-finales",
+    "date": "Jeudi 10 décembre (Doha)",
+    "src": "Goal / RFI",
+    "url": "https://goal.com/fr/news/mondial-u17-l-espagne-met-fin-au-reve-du-senegal-et-defiera-l-italie-en-finale/bltb20cc36baf3d390c",
+    "matchs": [
+     [
+      "Espagne",
+      0,
+      0,
+      "Sénégal"
+     ],
+     [
+      "France",
+      0,
+      3,
+      "Italie"
+     ]
+    ]
+   },
+   {
+    "comp": "Ligue Europa, 6e journée",
+    "date": "Jeudi 10 décembre",
+    "src": "ESPN / Sky Sports",
+    "url": "https://www.espn.com/soccer/schedule/_/league/uefa.europa",
+    "matchs": [
+     [
+      "AC Milan",
+      3,
+      0,
+      "Sunderland"
+     ],
+     [
+      "Hapoel Beer-Sheva",
+      1,
+      5,
+      "Juventus"
+     ],
+     [
+      "Anderlecht",
+      1,
+      4,
+      "Hoffenheim"
+     ],
+     [
+      "Marseille",
+      1,
+      1,
+      "Celta Vigo"
+     ],
+     [
+      "Lech Poznań",
+      2,
+      1,
+      "Ferencváros"
+     ],
+     [
+      "Celje",
+      1,
+      1,
+      "Olympiakos"
+     ]
+    ]
+   },
+   {
+    "comp": "NBA",
+    "date": "Jeudi 10 décembre",
+    "src": "ESPN / CBS Sports",
+    "url": "https://www.espn.com/nba/game?gameId=401938680",
+    "matchs": [
+     [
+      "Miami Heat",
+      139,
+      89,
+      "Cleveland Cavaliers"
+     ],
+     [
+      "Charlotte Hornets",
+      103,
+      114,
+      "New York Knicks"
+     ],
+     [
+      "Brooklyn Nets",
+      121,
+      116,
+      "New Orleans Pelicans"
+     ],
+     [
+      "Philadelphia 76ers",
+      93,
+      110,
+      "Detroit Pistons"
+     ],
+     [
+      "Orlando Magic",
+      101,
+      106,
+      "Chicago Bulls"
+     ],
+     [
+      "Washington Wizards",
+      106,
+      105,
+      "Indiana Pacers"
+     ]
+    ]
+   },
    {
     "comp": "Ligue des champions UEFA, 6e journée",
     "date": "Mercredi 9 décembre",
@@ -663,52 +922,6 @@
       0,
       3,
       "Chakhtar Donetsk"
-     ]
-    ]
-   },
-   {
-    "comp": "Ligue des champions UEFA, 6e journée",
-    "date": "Mardi 8 décembre",
-    "src": "ESPN / Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/live/barcelona-vs-manchester-city-champions-league-scores-live-updates-results-highlights-man-united-leipzig-190000335.html",
-    "matchs": [
-     [
-      "FC Barcelone",
-      2,
-      1,
-      "Manchester City"
-     ],
-     [
-      "Aston Villa",
-      1,
-      1,
-      "Paris SG"
-     ],
-     [
-      "Bayern Munich",
-      3,
-      5,
-      "Slavia Prague"
-     ],
-     [
-      "Manchester United",
-      1,
-      1,
-      "RB Leipzig"
-     ]
-    ]
-   },
-   {
-    "comp": "NBA Cup, demi-finale",
-    "date": "Mardi 8 décembre (Atlanta)",
-    "src": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
-    "matchs": [
-     [
-      "Atlanta Hawks",
-      97,
-      111,
-      "Boston Celtics"
      ]
     ]
    }
@@ -933,204 +1146,229 @@
   ],
   "agenda": [
    {
-    "date": "Jeu. 10 déc., 13 h 30 (heure de Doha)",
-    "comp": "Coupe du monde U17, demi-finale",
-    "affiche": "Espagne – Sénégal",
-    "ao": true
-   },
-   {
-    "date": "Jeu. 10 déc., 16 h GMT",
-    "comp": "Coupe du monde U17, demi-finale (Doha)",
-    "affiche": "France – Italie"
-   },
-   {
     "date": "Ven. 11 déc. (Indianapolis)",
     "comp": "NBA Cup, finale",
     "affiche": "Boston Celtics – vainqueur de Spurs/Grizzlies"
    },
    {
-    "date": "Sam. 12 déc.",
+    "date": "Sam. 12 déc., 15 h GMT",
     "comp": "Premier League",
-    "affiche": "Chelsea – Manchester City"
+    "affiche": "Liverpool – Leeds"
+   },
+   {
+    "date": "Sam. 12 déc., 17 h 30 GMT",
+    "comp": "Premier League",
+    "affiche": "Manchester City – Chelsea"
+   },
+   {
+    "date": "Dim. 13 déc. (Doha)",
+    "comp": "Coupe du monde U17, match pour la 3e place",
+    "affiche": "Sénégal – France"
+   },
+   {
+    "date": "Dim. 13 déc. (Doha)",
+    "comp": "Coupe du monde U17, finale",
+    "affiche": "Espagne – Italie"
+   },
+   {
+    "date": "Dim. 13 déc., 19 h GMT",
+    "comp": "Premier League",
+    "affiche": "Crystal Palace – Manchester United"
    }
   ]
  },
  "direct": [
   {
-   "t": "2026-12-09T22:00Z",
-   "cat": "Sport",
-   "texte": "Ligue des champions : Arsenal 2-4 Real Madrid. Les Madrilènes se qualifient pour les huitièmes de finale.",
-   "article": "ldc-real-madrid-gagne-arsenal",
-   "src": "UEFA",
-   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
-  },
-  {
-   "t": "2026-12-09T22:00Z",
-   "cat": "Sport",
-   "texte": "Ligue des champions : Liverpool 1-2 Porto, but décisif de Borja Sainz (89e). Dortmund bat l'Inter 2-1.",
-   "article": "ldc-porto-liverpool-dortmund-inter",
-   "src": "UEFA",
-   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
-  },
-  {
-   "t": "2026-12-09T22:00Z",
-   "cat": "Sport",
-   "texte": "Ligue des champions : Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille, PSV 1-1 Atlético Madrid.",
-   "article": "ldc-lens-lille-victoires",
-   "src": "CBS Sports",
-   "url": "https://www.cbssports.com/soccer/champions-league/schedule/"
-  },
-  {
-   "t": "2026-12-09T21:00Z",
+   "t": "2026-12-11T04:02Z",
    "cat": "Économie",
-   "texte": "Clôture de Wall Street : Dow Jones −0,01 % à 50 735,17, S&P 500 +0,01 % à 7 258,07, Nasdaq +0,16 % à 24 063,38.",
-   "article": "fed-hausse-taux-9-dec",
-   "src": "Xinhua",
-   "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+   "texte": "Asie : le Nikkei recule d'environ 3,1 % et le Kospi de plus de 4 % vendredi matin, après la déroute de Wall Street.",
+   "article": "marches-chute-inflation-fed",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402"
   },
   {
-   "t": "2026-12-09T21:00Z",
-   "cat": "Économie",
-   "texte": "Pétrole : le Brent recule d'environ 0,3 %, vers 90,4-90,5 dollars, sur fond de hausse des stocks américains.",
-   "article": "petrole-brent-recul-fed",
-   "src": "HDFC Sky",
-   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+   "t": "2026-12-11T03:00Z",
+   "cat": "Sport",
+   "texte": "NBA : Miami écrase Cleveland 139-89. Les Knicks s'imposent 114-103 à Charlotte et mettent fin à cinq défaites de suite.",
+   "article": "nba-heat-ecrasent-cavaliers",
+   "src": "ESPN",
+   "url": "https://www.espn.com/nba/game?gameId=401938680"
   },
   {
-   "t": "2026-12-09T19:00Z",
+   "t": "2026-12-10T22:12Z",
    "cat": "Économie",
-   "texte": "La Fed relève son taux directeur de 25 points de base et prévoit d'autres hausses en 2027. Kevin Warsh juge l'inflation « trop élevée ».",
-   "article": "fed-hausse-taux-9-dec",
+   "texte": "Donald Trump accuse la Fed d'avoir fait chuter la Bourse et qualifie sa politique de taux d'« insensée ».",
+   "article": "marches-chute-inflation-fed",
    "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T22:00Z",
+   "cat": "Sport",
+   "texte": "Ligue Europa : Milan bat Sunderland 3-0, la Juventus s'impose 5-1 à Beer-Sheva, Marseille et le Celta font 1-1.",
+   "article": "europa-league-6e-journee-milan-juventus",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/schedule/_/league/uefa.europa"
+  },
+  {
+   "t": "2026-12-10T21:46Z",
+   "cat": "Économie",
+   "texte": "Clôture de Wall Street : S&P 500 −2,91 % (7 046,57), Dow Jones −3,13 % (49 148,59), Nasdaq −3,03 % (23 334,34).",
+   "article": "marches-chute-inflation-fed",
+   "src": "AP / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+  },
+  {
+   "t": "2026-12-10T18:00Z",
+   "cat": "Sport",
+   "texte": "Mondial U17 : l'Italie bat la France 3-0 (Croci, Landi x2) et retrouvera l'Espagne en finale dimanche.",
+   "article": "mondial-u17-senegal-elimine-espagne",
+   "src": "Goal",
+   "url": "https://goal.com/fr/news/mondial-u17-l-espagne-met-fin-au-reve-du-senegal-et-defiera-l-italie-en-finale/bltb20cc36baf3d390c"
+  },
+  {
+   "t": "2026-12-10T12:30Z",
+   "cat": "Sport",
+   "texte": "Mondial U17 : le Sénégal éliminé en demi-finale par l'Espagne aux tirs au but (0-0, 4-2 tab selon RFI).",
+   "article": "mondial-u17-senegal-elimine-espagne",
+   "src": "RFI / Goal",
+   "url": "https://goal.com/fr/news/mondial-u17-l-espagne-met-fin-au-reve-du-senegal-et-defiera-l-italie-en-finale/bltb20cc36baf3d390c"
+  },
+  {
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "Tchad : le pays est désigné co-organisateur du Forum mondial sur les réfugiés de 2027, à l'issue d'un dialogue du HCR à Genève.",
-   "article": "tchad-forum-mondial-refugies-2027",
+   "texte": "Tchad : ouverture à N'Djamena du segment politique du Comité des sages de la CEEAC, présidée par le ministre des Affaires étrangères Ahmed Kogri.",
+   "article": "tchad-ceeac-comite-des-sages",
    "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/le-tchad-designe-co-organisateur-du-forum-mondial-sur-les-refugies-en-2027/"
+   "url": "https://tchadinfos.com/2026/12/10/afrique-centrale-la-ceeac-mise-sur-le-dialogue-et-la-mediation-pour-consolider-la-paix/"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "N'Djamena : des propriétaires fonciers bloquent la centrale solaire d'Amboukna et exigent le paiement complet de leurs indemnisations.",
-   "article": "tchad-amboukna-centrale-solaire",
+   "texte": "Tchad : la ministre des Transports demande des formalités fluides avant l'exemption de visa pour les Africains au 1er janvier.",
+   "article": "tchad-visa-africains-preparatifs",
+   "src": "Africa24",
+   "url": "https://africa24tv.com/tchad-exemption-de-visa-dentree-pour-les-ressortissants-africains-a-compter-du-1er-janvier/"
+  },
+  {
+   "t": "2026-12-10T12:00Z",
+   "cat": "Afrique centrale",
+   "texte": "Tchad : N'Djamena accueille la 78e session du Comité de liaison de la Route transsaharienne, avec six pays membres.",
+   "article": "tchad-route-transsaharienne-78e-session",
    "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/ndjamena-les-proprietaires-fonciers-damboukna-bloquent-la-centrale-solaire-et-exigent-leur-indemnisation-complete/"
+   "url": "https://tchadinfos.com/2026/12/10/infrastructures-le-tchad-accueille-la-78e-session-du-comite-de-liaison-de-la-route-transsaharienne/"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "Tchad : le ministre des Finances Tahir Hamid Nguilin fait le tour des régies financières pour évaluer l'exécution du budget 2026.",
-   "article": "tchad-finances-execution-budget-2026",
+   "texte": "Tchad : un conflit né de la destruction d'un champ par du bétail fait quatre morts à Sindalolo (Logone oriental).",
+   "article": "tchad-sindalolo-conflit-quatre-morts",
    "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/tchad-le-ministre-des-finances-fait-le-point-de-lexecution-du-budget-2026-avec-les-responsables-des-regies-financieres/"
+   "url": "https://tchadinfos.com/2026/12/10/logone-oriental-un-conflit-fait-quatre-morts-a-sindalolo/"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "Tchad : une circulaire du ministre de l'Éducation rappelle que seul son ministère peut délivrer les autorisations d'études.",
-   "article": "tchad-education-autorisations-etudes",
+   "texte": "Tchad : pour la Journée des droits de l'Homme, la LTDH dénonce des violations, le RADHT salue des avancées.",
+   "article": "tchad-journee-droits-homme",
    "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/le-ministre-de-leducation-rappelle-que-la-delivrance-des-autorisations-detudes-releve-de-sa-competence-exclusive/"
+   "url": "https://tchadinfos.com/2026/12/10/journee-internationale-des-droits-de-lhomme-letat-viole-allegrement-les-droits-de-lhomme-me-adoum-mahamat-boukar-president-de-la-ltdh/"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "Tchad : la plateforme Tournons La Page appelle la société civile à parler d'une seule voix pour la démocratie.",
-   "article": "tchad-tournons-la-page-societe-civile",
+   "texte": "Tchad : atelier de validation du plan d'action de la politique nationale de l'entrepreneuriat des jeunes, les 10 et 11 décembre.",
+   "article": "tchad-entrepreneuriat-jeunes-atelier",
    "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/tchad-tournons-la-page-appelle-societe-civile-a-parler-dune-seule-voix/"
+   "url": "https://tchadinfos.com/2026/12/10/tchad-un-atelier-pour-valider-le-plan-daction-de-la-politique-nationale-de-lentrepreneuriat-des-jeunes/"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "PND « Tchad Connexion 2030 » : le secteur privé mobilisé à N'Djamena avant le premier anniversaire du plan, du 14 au 18 décembre.",
-   "article": "tchad-pnd-connexion-2030-anniversaire",
-   "src": "Alwihda Info",
-   "url": "https://www.alwihdainfo.com/tchad-connexion-2030-le-secteur-prive-mobilise-pour-le-premier-anniversaire-du-pnd/"
+   "texte": "RD Congo : l'OMS réclame une trêve d'au moins six mois pour lutter contre Ebola, qui a fait plus de 6 300 morts depuis mai.",
+   "article": "rdc-ebola-treve-six-mois",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "À la Conférence de l'ONU sur l'eau d'Abou Dhabi, le Tchad plaide pour plus de moyens pour surveiller la qualité de l'eau.",
-   "article": "tchad-abou-dhabi-qualite-eau",
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/a-abou-dhabi-le-tchad-plaide-pour-une-meilleure-surveillance-de-la-qualite-de-leau/"
+   "texte": "Congo : le Parlement adopte une loi de programmation militaire prévoyant 160 000 recrutements en quatre ans.",
+   "article": "congo-loi-programmation-militaire",
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Round-up-de-l-actualite-du-10-decembre-2026-en-Afrique-centrale-et-de-l-Est_a60176.html"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique centrale",
-   "texte": "Congo : le Conseil des ministres du 9 décembre crée une société nationale des mines.",
-   "article": "congo-conseil-ministres-societe-mines",
-   "src": "ADIAC",
-   "url": "https://www.adiac-congo.com/content/compte-rendu-du-conseil-des-ministres-du-mercredi-9-decembre-2026-172736"
+   "texte": "Gabon : le gouvernement étudie un partenariat avec Zipline pour livrer des produits médicaux par drones.",
+   "article": "gabon-zipline-drones-medicaux",
+   "src": "Impact.sn",
+   "url": "https://www.impact.sn/Round-up-de-l-actualite-du-10-decembre-2026-en-Afrique-centrale-et-de-l-Est_a60176.html"
   },
   {
-   "t": "2026-12-09T12:00Z",
-   "cat": "Afrique centrale",
-   "texte": "Kinshasa et Brazzaville tiennent jusqu'au 11 décembre des sessions bilatérales sur la sécurité et leurs frontières.",
-   "article": "rdc-congo-securite-frontieres",
-   "src": "Radio Okapi",
-   "url": "https://www.radiookapi.net/2026/12/09/actualite/securite/kinshasa-et-brazzaville-discutent-de-la-securite-et-de-la-gestion-de"
-  },
-  {
-   "t": "2026-12-09T12:00Z",
-   "cat": "Afrique centrale",
-   "texte": "RD Congo : à Bunia, une grève laisse sept corps de victimes d'Ebola sans sépulture.",
-   "article": "rdc-bunia-ebola-greve",
-   "src": "Tchadinfos",
-   "url": "https://tchadinfos.com/2026/12/09/rdc-une-greve-laisse-sept-corps-de-victimes-debola-sans-etre-enterres-a-bunia/"
-  },
-  {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique de l'Ouest",
-   "texte": "Mali : le Conseil des ministres du 9 décembre annonce une Semaine de la Justice du 14 au 19 décembre.",
-   "article": "mali-conseil-ministres-9-dec",
-   "src": "Mali 24",
-   "url": "https://mali24.info/mali-communique-du-conseil-des-ministres-du-mercredi-9-decembre-2026/"
+   "texte": "Burkina Faso : John Mahama accueilli à Ouagadougou par Ibrahim Traoré avec les honneurs militaires pour une visite d'État de trois jours.",
+   "article": "burkina-visite-etat-mahama",
+   "src": "Graphic Online",
+   "url": "https://www.graphic.com.gh/news/general-news/president-mahama-arrives-in-ouagadougou-for-bilateral-talks-with-president-traore.html"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Nigeria : trois des 25 élèves enlevés mardi dans une école de l'État de Kogi ont été secourus, selon la police.",
+   "article": "nigeria-kogi-eleves-enleves",
+   "src": "Blueprint",
+   "url": "https://blueprint.ng/kogi-school-abduction-3-out-of-25-kidnapped-students-rescued/"
+  },
+  {
+   "t": "2026-12-10T12:00Z",
+   "cat": "Afrique de l'Ouest",
+   "texte": "Sénégal : Conseil des ministres exceptionnel consacré à la migration irrégulière et à l'emploi des jeunes ; adoption du projet de Code général des impôts.",
+   "article": "senegal-conseil-ministres-code-impots",
+   "src": "allAfrica",
+   "url": "https://fr.allafrica.com/stories/202612100290.html"
+  },
+  {
+   "t": "2026-12-10T12:00Z",
    "cat": "Afrique",
-   "texte": "Soudan : Khartoum alerte l'ONU sur des concentrations de troupes FSR en Éthiopie, près de l'État de Gedaref. Affirmations non vérifiées.",
-   "article": "soudan-frontiere-ethiopie-onu",
-   "src": "Sudan Tribune",
-   "url": "https://sudantribune.com/article/322188"
+   "texte": "Soudan : Marco Rubio appelle à une trêve humanitaire d'au moins 90 jours après le retrait des Émirats du Quad.",
+   "article": "soudan-rubio-treve-90-jours",
+   "src": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/10/rubio-calls-for-90-day-humanitarian-ceasefire-in-sudan/"
   },
   {
-   "t": "2026-12-09T12:00Z",
+   "t": "2026-12-10T12:00Z",
    "cat": "Monde",
-   "texte": "Ormuz : les Gardiens de la révolution affirment que trois pétroliers ont heurté des mines ; bilans divergents, aucune confirmation indépendante.",
-   "article": "iran-ormuz-petroliers-mines",
-   "src": "gCaptain",
-   "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+   "texte": "Russie : Vladimir Poutine ne donne aucun calendrier pour la fin de la guerre en Ukraine lors de sa conférence de presse annuelle.",
+   "article": "poutine-conference-fin-annee",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
   }
  ],
- "heure": "2026-12-10T06:00Z",
+ "heure": "2026-12-11T06:00Z",
  "avant": {
-  "edition": "2026-12-09",
-  "maj": "Mercredi 9 décembre 2026, 6 h 00 (UTC)",
+  "edition": "2026-12-10",
+  "maj": "Jeudi 10 décembre 2026, 6 h 00 (UTC)",
   "marches": [
    {
     "n": "S&P 500",
-    "v": "7 257,08",
-    "c": "+0,48 % (clôture mardi 8 déc.)",
+    "v": "7 258,07",
+    "c": "+0,01 % (clôture mercredi 9 déc.)",
     "up": true
    },
    {
     "n": "Nasdaq",
-    "v": "24 026,10 (Composite)",
-    "c": "+0,84 % (clôture mardi)",
+    "v": "24 063,38 (Composite)",
+    "c": "+0,16 % (clôture mercredi)",
     "up": true
    },
    {
     "n": "Dow Jones",
-    "v": "50 738,80",
-    "c": "+0,63 % (clôture mardi)",
-    "up": true
+    "v": "50 735,17",
+    "c": "−0,01 % (clôture mercredi)",
+    "up": false
    },
    {
     "n": "STOXX 600",
@@ -1140,9 +1378,9 @@
    },
    {
     "n": "Pétrole Brent",
-    "v": "90,75 $",
-    "c": "+0,86 $ (clôture mardi, contrat février)",
-    "up": true
+    "v": "≈ 89,55 $",
+    "c": "jeudi matin (Reuters) ; ≈ 90,4 $ mercredi (−0,3 %)",
+    "up": false
    },
    {
     "n": "Dollar / Yen",
@@ -1153,263 +1391,175 @@
    {
     "n": "Bitcoin",
     "v": "≈ 47 580 $",
-    "c": "−0,2 % sur 24 h (CoinDesk, mardi)",
+    "c": "dernier cours connu (CoinDesk, mardi 8 déc.)",
     "up": false
    }
   ],
-  "marchesNote": "Point au mercredi 9 décembre, 6 h UTC. Clôture de Wall Street du mardi 8 décembre (21 h UTC) : Dow Jones 50 738,80 (+0,63 %), S&P 500 7 257,08 (+0,48 %, 7 256,97 selon une autre source), Nasdaq Composite 24 026,10 (+0,84 %), au premier jour de la réunion de la Fed, dont la décision est attendue mercredi. Brent (février) 90,75 $ et WTI (janvier) 82,29 $ à la clôture mardi. Bitcoin autour de 47 580 $ (CoinDesk). Pour lundi 7 décembre, les sources divergent (S&P 500 −1,02 % selon l'AP, −1,20 % selon Anadolu). STOXX 600 et dollar/yen : derniers cours connus du vendredi 4 décembre.",
+  "marchesNote": "Point au jeudi 10 décembre, 6 h UTC. Clôture de Wall Street du mercredi 9 décembre (21 h UTC), jour de la hausse de 25 points de base des taux de la Fed : Dow Jones 50 735,17 (−0,01 %), S&P 500 7 258,07 (+0,01 %), Nasdaq Composite 24 063,38 (+0,16 %), selon Xinhua. Brent autour de 90,4-90,5 $ mercredi (−0,3 %), WTI vers 82 $ ; le Brent glissait vers 89,55 $ jeudi matin (Reuters). Bitcoin : pas de cours plus récent trouvé que celui de mardi (≈ 47 580 $, CoinDesk). STOXX 600 et dollar/yen : derniers cours connus du vendredi 4 décembre.",
   "articles": [
    {
-    "id": "wall-street-fed-8-dec",
+    "id": "fed-hausse-taux-9-dec",
     "cat": "Économie",
     "une": true,
-    "date": "2026-12-08T21:00Z",
-    "lieu": "New York, États-Unis",
-    "lat": 40.71,
-    "lon": -74.01,
-    "img": "bourse",
-    "photo": "New York Stock Exchange",
-    "titre": "Wall Street rebondit avant la décision de la Fed attendue ce mercredi",
-    "chapo": "Les trois grands indices new-yorkais ont terminé en hausse mardi, portés par la tech et le logiciel, au premier jour de la réunion de politique monétaire de la Réserve fédérale américaine, dont la décision est attendue ce mercredi 9 décembre.",
-    "texte": [
-     "Le Dow Jones a clôturé à 50 738,80 points (+0,63 %), le S&P 500 à 7 257,08 (+0,48 %) et le Nasdaq Composite à 24 026,10 (+0,84 %), selon les chiffres de clôture rapportés mardi. Microsoft a gagné près de 4 %, et les valeurs des semi-conducteurs ont rebondi après la séance difficile de lundi. Le pétrole a progressé : le Brent (livraison février) a clôturé à 90,75 dollars (+86 cents), le WTI à 82,29 dollars. Le bitcoin restait stable autour de 47 580 dollars, selon CoinDesk.",
-     "Lundi, Wall Street avait reculé, pénalisé par la fin des discussions de fusion entre Tesla et SpaceX et par le report du rapport trimestriel (10-Q) de Nvidia, qui a signalé des « faiblesses significatives » de son contrôle interne liées à l'enquête de son conseil d'administration visant son patron Jensen Huang. Le délai supplémentaire accordé à Nvidia pour déposer ce document expire ce mercredi, jour de la décision de la Fed."
-    ],
-    "src": "Yahoo Finance / Anadolu / The Next Web",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-   },
-   {
-    "id": "ldc-barca-city-villa-psg",
-    "cat": "Sport",
-    "date": "2026-12-08T22:00Z",
-    "lieu": "Barcelone, Espagne",
-    "lat": 41.38,
-    "lon": 2.12,
-    "img": "but",
-    "photo": "Camp Nou Barcelona",
-    "titre": "Ligue des champions : le Barça fait tomber Manchester City, le PSG accroché à Aston Villa",
-    "chapo": "Lors de la 6e journée de la phase de ligue, mardi soir, le FC Barcelone a battu Manchester City 2-1 au Camp Nou, tandis que le Paris Saint-Germain, tenant du titre, a arraché le nul 1-1 à Villa Park.",
-    "texte": [
-     "À Barcelone, Raphinha a inscrit le but décisif, son 100e sous le maillot catalan, selon ESPN. C'est la 37e victoire de Hansi Flick en 50 matchs de Ligue des champions à la tête du Barça. Les sources divergent sur l'auteur du but de City.",
-     "À Birmingham, Leon Goretzka a ouvert le score pour Aston Villa à la 35e minute ; Willian Pacho a égalisé de la tête une minute avant la fin du temps réglementaire, sur un centre de Vitinha, lors de l'unique tir cadré parisien, selon ESPN. La soirée a aussi été marquée par la défaite du Bayern Munich à domicile face au Slavia Prague (3-5) et le nul de Manchester United face au RB Leipzig (1-1)."
-    ],
-    "src": "ESPN / France 24 / Yahoo Sports",
-    "url": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city"
-   },
-   {
-    "id": "ldc-bayern-slavia",
-    "cat": "Sport",
-    "date": "2026-12-08T22:00Z",
-    "lieu": "Munich, Allemagne",
-    "lat": 48.22,
-    "lon": 11.62,
-    "img": "but",
-    "photo": "Allianz Arena Munich",
-    "titre": "Coup de tonnerre à Munich : le Slavia Prague bat le Bayern 5-3",
-    "chapo": "Le Bayern Munich a subi une défaite surprise à domicile face au Slavia Prague (3-5), mardi soir à l'Allianz Arena, lors de la 6e journée de la phase de ligue de la Ligue des champions.",
-    "texte": [
-     "Yahoo Sports parle d'un « thriller à huit buts » et Leadership d'une « défaite choc » du club bavarois devant son public. Le même soir, Manchester United a été tenu en échec par le RB Leipzig (1-1). La 6e journée de la phase de ligue se poursuit ce mercredi."
-    ],
-    "src": "Yahoo Sports / Leadership",
-    "url": "https://sports.yahoo.com/soccer/live/barcelona-vs-manchester-city-champions-league-scores-live-updates-results-highlights-man-united-leipzig-190000335.html"
-   },
-   {
-    "id": "nigeria-attaques-villages-centre",
-    "cat": "Afrique de l'Ouest",
-    "pays": "Nigeria",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Plateau, Nigeria",
-    "lat": 9.22,
-    "lon": 9.52,
-    "img": "refugies",
-    "photo": "Jos Plateau Nigeria",
-    "titre": "Nigeria : des attaques coordonnées contre des villages du centre font des dizaines de morts",
-    "chapo": "Des hommes armés ont tué des dizaines de personnes dans des attaques coordonnées contre des villages du centre du Nigeria, selon Al Jazeera, qui fait état d'un bilan porté à 98 morts, d'autres corps ayant été retrouvés.",
-    "texte": [
-     "Selon Reuters, le président Bola Tinubu a ordonné une enquête sur la mort d'au moins 80 personnes dans l'État du Plateau. Les bilans diffèrent selon les sources et les heures de publication."
-    ],
-    "src": "Al Jazeera / Reuters",
-    "url": "https://www.aljazeera.com/africa/"
-   },
-   {
-    "id": "cameroun-budget-2027-taxe-especes",
-    "cat": "Afrique centrale",
-    "pays": "Cameroun",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Yaoundé, Cameroun",
-    "lat": 3.87,
-    "lon": 11.52,
-    "img": "finance",
-    "photo": "Yaounde Cameroon National Assembly",
-    "titre": "Cameroun : un budget 2027 de 9 732,2 milliards FCFA, une taxe de 1 % sur les paiements en espèces envisagée",
-    "chapo": "Le projet de loi de finances 2027 du Cameroun s'élève à 9 732,2 milliards de francs CFA, selon le Journal du Cameroun ; une taxe de 1 % sur les paiements en espèces de 100 000 FCFA et plus est proposée, rapporte CameroonOnline.",
-    "texte": [
-     "Le projet de budget a été présenté par le ministre des Finances le 5 décembre. La proposition de taxe sur les paiements en liquide de montant élevé figure parmi les mesures relayées lundi et mardi par la presse camerounaise."
-    ],
-    "src": "Journal du Cameroun / CameroonOnline",
-    "url": "https://en.journalducameroun.com/"
-   },
-   {
-    "id": "cameroun-nkoulou-pam",
-    "cat": "Afrique centrale",
-    "pays": "Cameroun",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Yaoundé, Cameroun",
-    "lat": 3.87,
-    "lon": 11.52,
-    "img": "football",
-    "photo": "Nicolas Nkoulou",
-    "titre": "Cameroun : l'ancien capitaine des Lions Nicolas Nkoulou s'engage avec le PAM pour les cantines scolaires",
-    "chapo": "L'ancien capitaine de l'équipe nationale de football du Cameroun, Nicolas Nkoulou, rejoint le Programme alimentaire mondial (PAM) pour promouvoir les repas scolaires, selon CameroonOnline.",
-    "texte": [
-     "L'ex-défenseur des Lions indomptables mettra sa notoriété au service de la promotion des cantines scolaires soutenues par l'agence des Nations unies au Cameroun."
-    ],
-    "src": "CameroonOnline",
-    "url": "https://www.cameroononline.org/"
-   },
-   {
-    "id": "science-dunes-vents",
-    "cat": "Tech & Science",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Stanford, États-Unis",
-    "lat": 37.43,
-    "lon": -122.17,
-    "img": "secheresse",
-    "photo": "sand dunes desert",
-    "titre": "Les dunes de sable, « anémomètres » naturels du climat passé",
-    "chapo": "Des chercheurs de Stanford ont montré que la taille des grains d'une dune reflète la vitesse des vents qui l'ont formée, selon ScienceDaily.",
-    "texte": [
-     "Cette découverte pourrait permettre de reconstituer des milliards d'années d'histoire climatique cachée, sur Terre comme sur Mars, d'après les chercheurs."
-    ],
-    "src": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/"
-   },
-   {
-    "id": "iran-blocus-f16",
-    "cat": "Monde",
-    "date": "2026-12-08T12:00Z",
+    "date": "2026-12-09T21:00Z",
     "lieu": "Washington, États-Unis",
-    "lat": 38.9,
-    "lon": -77.04,
-    "img": "petrolier",
-    "photo": "Strait of Hormuz",
-    "titre": "Iran : Washington impose de nouvelles sanctions, Guterres plaide pour un accord sur Ormuz",
-    "chapo": "Les États-Unis ont imposé de nouvelles sanctions visant des dizaines de personnes, d'entités et de navires liés à l'Iran, selon Al Jazeera, alors que le blocus naval américain des ports iraniens se poursuit.",
+    "lat": 38.89,
+    "lon": -77.05,
+    "img": "finance",
+    "photo": "Marriner S. Eccles Federal Reserve Board Building",
+    "titre": "La Fed relève ses taux d'un quart de point, Wall Street termine à l'équilibre",
+    "chapo": "La Réserve fédérale américaine a relevé mercredi son taux directeur de 25 points de base et signalé d'autres hausses en 2027. Après une séance agitée, les indices new-yorkais ont clôturé quasiment inchangés.",
     "texte": [
-     "Au Forum de Doha, le secrétaire général de l'ONU, António Guterres, a estimé que la guerre pourrait prendre fin si Téhéran rouvrait le détroit d'Ormuz en échange d'une acceptation par Washington de l'enrichissement d'uranium iranien, selon EA WorldView. Le même site affirme que l'administration Trump est divisée sur la suite et rejette une proposition de Benjamin Netanyahu visant les infrastructures énergétiques et civiles iraniennes.",
-     "Ces derniers jours, le Commandement central américain avait indiqué qu'un F-16 de l'US Air Force écrasé près du détroit d'Ormuz avait été abattu par un tir ami, selon une évaluation préliminaire."
+     "Le président de la Fed, Kevin Warsh, a jugé l'économie américaine solide et proche du plein emploi, mais l'inflation trop élevée. Selon les projections publiées mercredi, la plupart des membres du comité de politique monétaire s'attendent à deux ou trois nouvelles hausses d'un quart de point en 2027. Les rendements des bons du Trésor ont reculé malgré la décision, ce qui a limité le repli des actions.",
+     "À la clôture, selon Xinhua, le Dow Jones a cédé 3,63 points (−0,01 %) à 50 735,17, le S&P 500 a gagné 0,99 point (+0,01 %) à 7 258,07 et le Nasdaq Composite 37,28 points (+0,16 %) à 24 063,38. Les valeurs des semi-conducteurs ont progressé, selon Yahoo Finance. Jeudi matin, le Brent reculait vers 89,55 dollars, pénalisé par un dollar plus fort après la hausse des taux, selon Reuters."
     ],
-    "src": "Al Jazeera / EA WorldView",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    "src": "Xinhua / Yahoo Finance / Reuters",
+    "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
    },
    {
-    "id": "riyad-drone-houthis",
-    "cat": "Monde",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Riyad, Arabie saoudite",
-    "lat": 24.69,
-    "lon": 46.69,
-    "img": "missile",
-    "photo": "Al Faisaliah Tower Riyadh",
-    "titre": "Arabie saoudite : nouvelle attaque houthie contre Riyad, 13 blessés",
-    "chapo": "Une attaque au missile des rebelles houthis contre Riyad a fait 13 blessés, selon le fil en direct d'Al Jazeera de mardi. Un missile a été abattu au-dessus de la capitale saoudienne.",
-    "texte": [
-     "Selon le Times of Israel, la défense aérienne saoudienne a intercepté un missile de croisière houthi visant Riyad ; le bilan de 13 blessés est attribué à Al-Masirah, média des Houthis. Le 3 décembre, des débris d'un missile intercepté avaient déjà touché une tour de bureaux de la capitale, faisant quatre blessés, selon Al Jazeera."
-    ],
-    "src": "Al Jazeera / Times of Israel",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   },
-   {
-    "id": "israel-eisenkot-gouvernement",
-    "cat": "Monde",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Jérusalem, Israël",
-    "lat": 31.78,
-    "lon": 35.21,
-    "img": "diplomatie",
-    "photo": "Gadi Eisenkot",
-    "titre": "Israël : le parti d'Eisenkot dément s'opposer à la poursuite de la guerre contre l'Iran",
-    "chapo": "Le parti Yashar du Premier ministre désigné Gadi Eisenkot a démenti les accusations selon lesquelles son chef s'opposerait à la poursuite de la guerre contre l'Iran, alors que la Knesset doit se prononcer sur son gouvernement minoritaire.",
-    "texte": [
-     "Gadi Eisenkot a annoncé avoir formé un gouvernement appelé à remplacer celui de Benjamin Netanyahu ; la Knesset doit voter la confiance dans les sept jours. Le ministre de la Défense Israel Katz l'avait accusé de vouloir empêcher une attaque israélo-américaine contre l'Iran, ce que dément Yashar, selon Al Jazeera et France 24."
-    ],
-    "src": "Al Jazeera / France 24",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   },
-   {
-    "id": "rdc-ebola-travailleurs-tues",
+    "id": "tchad-forum-mondial-refugies-2027",
     "cat": "Afrique centrale",
-    "pays": "RD Congo",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Nord-Kivu, RD Congo",
-    "lat": 0.5,
-    "lon": 29.3,
-    "img": "sante",
-    "photo": "Ebola treatment centre Congo",
-    "titre": "RD Congo : l'Unicef lance un appel d'offres d'urgence pour des vaccins contre Ebola Bundibugyo",
-    "chapo": "L'Unicef a lancé un appel d'offres d'urgence pour se procurer d'éventuels vaccins contre la souche Bundibugyo d'Ebola, selon Reuters, au lendemain de la mort de deux transporteurs de la riposte dans l'est de la RD Congo.",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "refugies",
+    "photo": "Sudanese refugees Chad camp",
+    "titre": "Le Tchad désigné co-organisateur du Forum mondial sur les réfugiés de 2027",
+    "chapo": "À l'issue d'un dialogue du HCR à Genève les 7 et 8 décembre, le Tchad a été officiellement désigné co-organisateur du Forum mondial sur les réfugiés de 2027, rapportent Tchadinfos et Alwihda Info.",
     "texte": [
-     "Selon les chiffres de l'Unicef cités par Reuters, plus de 12 750 cas et 6 300 décès ont été confirmés en RD Congo. Reuters rapporte aussi que le département d'État américain a cessé de financer les primes de risque versées aux intervenants de la riposte.",
-     "Deux chauffeurs d'une entreprise sous contrat avec l'OMS ont été tués à un poste de contrôle entre le Nord-Kivu et l'Ituri. « Si cette violence ne cesse pas maintenant, contenir le virus Ebola Bundibugyo deviendra presque impossible », a averti le directeur général de l'OMS, Tedros Adhanom Ghebreyesus. Aucun vaccin ni traitement n'est homologué contre cette souche."
+     "Le pays accueille plus de 2,3 millions de personnes en situation de déplacement forcé, dont plus de 1,5 million de réfugiés, en majorité soudanais, selon Tchadinfos.",
+     "Cette désignation intervient alors qu'un atelier national sur la protection sociale et la sécurité alimentaire, ouvert à N'Djamena, rappelle qu'environ 4,5 millions de personnes ont besoin d'aide humanitaire au Tchad en 2026."
     ],
-    "src": "Reuters / Rio Times / CNews",
-    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    "src": "Tchadinfos / Alwihda Info",
+    "url": "https://tchadinfos.com/2026/12/09/le-tchad-designe-co-organisateur-du-forum-mondial-sur-les-refugies-en-2027/"
    },
    {
-    "id": "somalie-baidoa-combats",
-    "cat": "Afrique",
-    "pays": "Somalie",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Baidoa, Somalie",
-    "lat": 3.11,
-    "lon": 43.65,
-    "img": "helico",
-    "photo": "Baidoa Somalia",
-    "titre": "Somalie : bilans divergents après les combats de Baidoa",
-    "chapo": "Les combats entre forces fédérales et partisans de l'ancien président de l'État du Sud-Ouest, Abdiaziz Hassan Mohamed Laftagareen, ont fait au moins 40 morts selon Reuters et le Jerusalem Post, tandis qu'Al Jazeera évoquait dimanche un mort et 28 blessés.",
+    "id": "tchad-amboukna-centrale-solaire",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Amboukna, N'Djamena, Tchad",
+    "lat": 12.07,
+    "lon": 15.12,
+    "img": "route",
+    "photo": "Solar power plant Africa",
+    "titre": "N'Djamena : les propriétaires fonciers d'Amboukna bloquent la centrale solaire",
+    "chapo": "Des propriétaires de terrains cédés pour la centrale solaire d'Amboukna, dans le 7e arrondissement de N'Djamena, ont bloqué l'accès au site et exigent le paiement complet de leurs indemnisations, rapporte Tchadinfos.",
     "texte": [
-     "Selon Reuters, les forces fidèles à Laftagareen contrôlaient lundi l'essentiel de Baidoa, principale ville de la région. Un porte-parole de l'État du Sud-Ouest affirmait au contraire, selon Africanews, que les forces fédérales avaient repoussé les assaillants et les poursuivaient. Le bilan exact reste incertain.",
-     "Le conflit remonte à mars, quand l'armée fédérale a pris le contrôle de Baidoa et que Laftagareen a démissionné. Ses partisans avaient déjà tenté de reprendre la ville en mai, en août et en septembre."
+     "Ils contestent un procès-verbal daté du 12 avril 2025 qui atteste le paiement intégral des indemnisations aux personnes affectées par le projet. Selon eux, ce document ne reflète pas la réalité des sommes perçues."
     ],
-    "src": "Reuters / Africanews / Al Jazeera",
-    "url": "https://www.africanews.com/2026/12/07/somalia-death-toll-unclear-as-fighting-flares-again-in-baidoa/"
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/ndjamena-les-proprietaires-fonciers-damboukna-bloquent-la-centrale-solaire-et-exigent-leur-indemnisation-complete/"
    },
    {
-    "id": "afrique-du-sud-johannesburg-transnet",
-    "cat": "Afrique",
-    "pays": "Afrique du Sud",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Johannesburg, Afrique du Sud",
-    "lat": -26.2,
-    "lon": 28.05,
-    "img": "conteneurs",
-    "photo": "Durban container terminal",
-    "titre": "Afrique du Sud : Johannesburg n'a que huit jours de trésorerie, les terminaux de Transnet relancés",
-    "chapo": "Le nouveau maire de Johannesburg, Herman Mashaba, a affirmé que la ville ne disposait que de quoi couvrir huit jours de dépenses de fonctionnement, selon Reuters.",
+    "id": "tchad-finances-execution-budget-2026",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "finance",
+    "photo": "N'Djamena Chad",
+    "titre": "Tchad : le ministre des Finances fait le point de l'exécution du budget 2026",
+    "chapo": "À quelques semaines de la fin de l'exercice, le ministre des Finances, Tahir Hamid Nguilin, a fait le tour des régies financières pour évaluer l'exécution du budget 2026, en recettes comme en dépenses.",
     "texte": [
-     "Par ailleurs, l'opérateur public Transnet a indiqué que tous ses terminaux à conteneurs avaient repris leurs activités après une attaque par logiciel malveillant détectée vendredi, qui avait conduit à isoler par précaution le système d'exploitation Navis. Transnet n'a pas précisé s'il s'agissait d'un rançongiciel."
+     "Le ministre a également exhorté la nouvelle équipe de la Douane à la performance et à la rigueur, selon Tchadinfos. Cette tournée intervient après la promulgation, le 7 décembre, de la loi de finances 2027 par le président Mahamat Idriss Déby Itno."
     ],
-    "src": "Reuters / TechCentral / EWN",
-    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/tchad-le-ministre-des-finances-fait-le-point-de-lexecution-du-budget-2026-avec-les-responsables-des-regies-financieres/"
    },
    {
-    "id": "u17-senegal-mali",
-    "cat": "Sport",
-    "zone": "Afrique de l'Ouest",
-    "date": "2026-12-08T12:00Z",
-    "lieu": "Doha, Qatar",
-    "lat": 25.29,
-    "lon": 51.53,
-    "img": "but",
-    "photo": "Senegal national football team",
-    "titre": "Mondial U17 : après l'exploit face au Mali, le Sénégal défiera l'Espagne jeudi",
-    "chapo": "Qualifiés pour la première demi-finale de leur histoire après leur victoire aux tirs au but contre le Mali (2-2, 6-5 t.a.b.), les Lionceaux de la Teranga affronteront l'Espagne jeudi 10 décembre à Doha.",
+    "id": "tchad-education-autorisations-etudes",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "memoire",
+    "photo": "N'Djamena Chad school",
+    "titre": "Tchad : le ministre de l'Éducation rappelle sa compétence exclusive pour les autorisations d'études",
+    "chapo": "Par une circulaire publiée le 9 décembre, le ministre de l'Éducation nationale, Mahamat Ahmad Alhabo, rappelle que la délivrance des autorisations d'études relève exclusivement de son ministère.",
     "texte": [
-     "Réduits à dix dès la 10e minute après l'expulsion de Cheikh Dieng et menés 2-0, les Sénégalais ont égalisé grâce à un doublé de Sega Fall Mbodji, dont un penalty dans le temps additionnel, avant de s'imposer 6-5 aux tirs au but lundi.",
-     "Les sources divergent sur l'horaire de la demi-finale contre l'Espagne (13 h 30 selon Senego, 10 h selon Foot Africa, sans précision de fuseau). L'autre demi-finale opposera la France à l'Italie jeudi à 16 h GMT."
+     "Le ministre demande aux agents qui en délivraient de cesser cette pratique, selon Tchadinfos et Alwihda Info."
     ],
-    "src": "Senego / Foot Africa / Le Soleil",
-    "url": "https://senego.com/mondial-u17-le-senegal-defiera-lespagne-jeudi-en-demi-finale-a-doha_2032480.html"
+    "src": "Tchadinfos / Alwihda Info",
+    "url": "https://tchadinfos.com/2026/12/09/le-ministre-de-leducation-rappelle-que-la-delivrance-des-autorisations-detudes-releve-de-sa-competence-exclusive/"
+   },
+   {
+    "id": "tchad-tournons-la-page-societe-civile",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "diplomatie",
+    "photo": "N'Djamena Chad",
+    "titre": "Tchad : Tournons La Page appelle la société civile à parler d'une seule voix",
+    "chapo": "La plateforme Tournons La Page-Tchad a réuni plusieurs organisations de la société civile en plénière à N'Djamena pour coordonner leur action en faveur de la participation citoyenne et de la gouvernance démocratique.",
+    "texte": [
+     "Selon Alwihda Info, la plateforme exhorte la société civile à s'unir pour renforcer la mobilisation en faveur de la démocratie et de la bonne gouvernance."
+    ],
+    "src": "Tchadinfos / Alwihda Info",
+    "url": "https://tchadinfos.com/2026/12/09/tchad-tournons-la-page-appelle-societe-civile-a-parler-dune-seule-voix/"
+   },
+   {
+    "id": "tchad-pnd-connexion-2030-anniversaire",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "ville-nuit",
+    "photo": "N'Djamena Chad",
+    "titre": "PND « Tchad Connexion 2030 » : le secteur privé mobilisé avant le premier anniversaire",
+    "chapo": "Le gouvernement tchadien a réuni partenaires techniques et financiers puis acteurs économiques à N'Djamena, en prélude au premier anniversaire du Plan national de développement « Tchad Connexion 2030 », célébré du 14 au 18 décembre.",
+    "texte": [
+     "Un dîner d'échanges a eu lieu le 8 décembre avec les partenaires, suivi le 9 décembre d'une soirée consacrée à la mobilisation du secteur privé, selon Tchadinfos et Alwihda Info."
+    ],
+    "src": "Alwihda Info / Tchadinfos",
+    "url": "https://www.alwihdainfo.com/tchad-connexion-2030-le-secteur-prive-mobilise-pour-le-premier-anniversaire-du-pnd/"
+   },
+   {
+    "id": "tchad-abou-dhabi-qualite-eau",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Abou Dhabi, Émirats arabes unis",
+    "lat": 24.45,
+    "lon": 54.38,
+    "img": "secheresse",
+    "photo": "Lake Chad water",
+    "titre": "À Abou Dhabi, le Tchad plaide pour une meilleure surveillance de la qualité de l'eau",
+    "chapo": "À la Conférence des Nations unies sur l'eau, qui se tient du 8 au 10 décembre à Abou Dhabi, le directeur du laboratoire national des eaux du Tchad a appelé à davantage de financements pour surveiller la qualité de l'eau.",
+    "texte": [
+     "L'intervention tchadienne a été rapportée par Tchadinfos. La conférence onusienne s'achève ce jeudi 10 décembre."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/a-abou-dhabi-le-tchad-plaide-pour-une-meilleure-surveillance-de-la-qualite-de-leau/"
+   },
+   {
+    "id": "tchad-anticorruption-vbg",
+    "cat": "Afrique centrale",
+    "pays": "Tchad",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "N'Djamena, Tchad",
+    "lat": 12.11,
+    "lon": 15.04,
+    "img": "memoire",
+    "photo": "N'Djamena Chad",
+    "titre": "Tchad : journée anticorruption au lycée féminin, le RIFAV clôt les 16 jours d'activisme",
+    "chapo": "À l'occasion de la Journée internationale de lutte contre la corruption, le 9 décembre, l'OTAC a sensibilisé des élèves du lycée féminin de N'Djamena, tandis que le réseau RIFAV clôturait la campagne des 16 jours d'activisme contre les violences basées sur le genre.",
+    "texte": [
+     "Le RIFAV, réseau de femmes juristes, a réaffirmé lors d'une conférence de presse son engagement dans la lutte contre les violences basées sur le genre, selon Tchadinfos."
+    ],
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/16-jours-dactivisme-le-rifav-reaffirme-son-engagement-dans-la-lutte-contre-les-violences-basees-sur-le-genre/"
    },
    {
     "id": "tchad-psset-coset-ctppsse",
@@ -1430,278 +1580,442 @@
     "url": "https://www.alwihdainfo.com/tchad-point-de-presse-du-psset-et-du-coset-sur-la-composition-du-ctppsse-a147305/"
    },
    {
-    "id": "tchad-ceeac-comite-sages",
+    "id": "rdc-congo-securite-frontieres",
     "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-07T12:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.11,
-    "lon": 15.04,
+    "pays": "RD Congo",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Kinshasa, RD Congo",
+    "lat": -4.32,
+    "lon": 15.31,
     "img": "diplomatie",
-    "photo": "N'Djamena Chad",
-    "titre": "N'Djamena accueille le Comité des Sages de la CEEAC jusqu'à jeudi",
-    "chapo": "La deuxième réunion statutaire annuelle du Comité des Sages de la Communauté économique des États de l'Afrique centrale (CEEAC), élargie aux médiateurs et ombudsmans des États membres, se tient à N'Djamena du 8 au 10 décembre : segment des experts mardi et mercredi, segment politique jeudi.",
+    "photo": "Congo River Kinshasa Brazzaville",
+    "titre": "Kinshasa et Brazzaville discutent de la sécurité et de la gestion de leurs frontières",
+    "chapo": "La RD Congo et le Congo-Brazzaville ont ouvert le 8 décembre à Kinshasa deux sessions bilatérales consacrées à la sécurité et à la gestion de leurs frontières, en présence du ministre congolais de l'Intérieur, selon Radio Okapi.",
     "texte": [
-     "La rencontre s'ouvre par une phase technique les 8 et 9 décembre, suivie d'un segment politique le 10 décembre. Selon Tchadinfos, elle réunit une dizaine de participants : cinq membres du Comité, quatre médiateurs et ombudsmans de la région et le président de la Commission de la CEEAC.",
-     "Les travaux doivent arrêter les activités prioritaires communes pour 2027 et examiner la création d'une synergie régionale des médiateurs et ombudsmans de la CEEAC, avec son plan d'action 2027, sa note de cadrage et son règlement intérieur. La réunion intervient quelques jours après le sommet de Malabo, à l'issue duquel le président tchadien a pris la présidence en exercice de l'organisation régionale."
+     "Les travaux doivent se poursuivre jusqu'au 11 décembre."
+    ],
+    "src": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/09/actualite/securite/kinshasa-et-brazzaville-discutent-de-la-securite-et-de-la-gestion-de"
+   },
+   {
+    "id": "congo-conseil-ministres-societe-mines",
+    "cat": "Afrique centrale",
+    "pays": "Congo",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Brazzaville, Congo",
+    "lat": -4.27,
+    "lon": 15.28,
+    "img": "conteneurs",
+    "photo": "Brazzaville Congo",
+    "titre": "Congo : le Conseil des ministres crée une société nationale des mines",
+    "chapo": "Réuni le mercredi 9 décembre, le Conseil des ministres congolais a notamment adopté la création d'une société nationale des mines, conformément à l'article 21 du code minier issu de la loi du 18 avril 2026, selon le compte rendu publié par l'ADIAC.",
+    "texte": [
+     "Le compte rendu, signé par le porte-parole du gouvernement Thierry Lézin Moungalla, fait aussi état de nominations dans les agences des transports et de l'aviation."
+    ],
+    "src": "ADIAC",
+    "url": "https://www.adiac-congo.com/content/compte-rendu-du-conseil-des-ministres-du-mercredi-9-decembre-2026-172736"
+   },
+   {
+    "id": "rdc-bunia-ebola-greve",
+    "cat": "Afrique centrale",
+    "pays": "RD Congo",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Bunia, RD Congo",
+    "lat": 1.56,
+    "lon": 30.25,
+    "img": "sante",
+    "photo": "Bunia Ituri Congo",
+    "titre": "RD Congo : une grève laisse sept corps de victimes d'Ebola sans sépulture à Bunia",
+    "chapo": "À Bunia, dans l'Ituri, des agents chargés d'enterrer les victimes d'Ebola se sont mis en grève pour réclamer des salaires impayés, laissant sept corps sans être inhumés, rapporte Tchadinfos.",
+    "texte": [
+     "Cette grève survient alors que la riposte contre la souche Bundibugyo d'Ebola est déjà fragilisée par l'insécurité dans l'est du pays : deux chauffeurs d'une entreprise sous contrat avec l'OMS avaient été tués en début de semaine entre le Nord-Kivu et l'Ituri."
     ],
     "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/07/ndjamena-accueillera-la-deuxieme-reunion-statutaire-annuelle-du-comite-des-sages-de-la-ceeac/"
+    "url": "https://tchadinfos.com/2026/12/09/rdc-une-greve-laisse-sept-corps-de-victimes-debola-sans-etre-enterres-a-bunia/"
    },
    {
-    "id": "tchad-loi-finances-2027",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-07T12:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.13,
-    "lon": 15.06,
-    "img": "finance",
-    "photo": "Chad National Assembly",
-    "titre": "Tchad : la loi de finances 2027 promulguée par le président Mahamat Idriss Déby",
-    "chapo": "Par un décret daté du lundi 7 décembre, le chef de l'État a promulgué la loi n° 016/AN-SENAT/2026 du 3 décembre 2026 portant loi de finances pour l'exercice 2027.",
-    "texte": [
-     "Le texte avait été adopté par le Parlement (Assemblée nationale et Sénat). Le Pays précise qu'il s'agit du décret n° 3563.",
-     "Par un autre décret du même jour, Tedebaye Dangar a été désigné membre du Conseil constitutionnel pour un mandat de neuf ans, rapporte Alwihda Info."
-    ],
-    "src": "Tchadinfos / Alwihda Info",
-    "url": "https://tchadinfos.com/2026/12/07/la-loi-de-finances-2027-est-promulguee/"
-   },
-   {
-    "id": "tchad-assoungha-ange-adre",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-07T12:00Z",
-    "lieu": "Adré, Tchad",
-    "lat": 13.47,
-    "lon": 22.2,
+    "id": "burkina-visite-etat-mahama",
+    "cat": "Afrique de l'Ouest",
+    "pays": "Burkina Faso",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Ouagadougou, Burkina Faso",
+    "lat": 12.37,
+    "lon": -1.52,
     "img": "diplomatie",
-    "photo": "Adre Chad",
-    "titre": "Législative partielle d'Assoungha : l'ANGE rappelle que la tribune officielle d'Adré est ouverte à tous les partis",
-    "chapo": "À l'approche du scrutin du 13 décembre, l'Agence nationale de gestion des élections (ANGE) est intervenue sur l'accès à la tribune officielle de campagne à Adré : l'autorisation accordée à un parti sera revue et ne pourra avoir aucun caractère exclusif.",
+    "photo": "John Mahama",
+    "titre": "Le président ghanéen John Mahama attendu ce jeudi au Burkina Faso pour une visite d'État",
+    "chapo": "Le président du Ghana, John Dramani Mahama, entame ce jeudi 10 décembre une visite d'État de trois jours au Burkina Faso, à l'invitation du capitaine Ibrahim Traoré, selon La Nouvelle Tribune.",
     "texte": [
-     "La législative partielle d'Assoungha, dans la province du Ouaddaï, a été convoquée après le décès du député Hassan Moussa Yakhoub (RNDT-Le Réveil). Cinq candidats ont été définitivement retenus sur six dossiers déposés.",
-     "La campagne électorale, ouverte le 21 novembre, s'achève le 11 décembre, 24 heures avant l'ouverture des bureaux de vote."
+     "Les discussions doivent porter sur la coopération sécuritaire, un projet de chemin de fer reliant les deux pays et des partenariats portuaires. Le président ghanéen doit aussi s'adresser à l'Assemblée nationale burkinabè et être l'invité d'honneur de la fête de la Proclamation, le 11 décembre."
     ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/07/adre-lange-rappelle-que-la-tribune-officielle-est-ouverte-a-tous-les-partis-politiques/"
+    "src": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/burkina-faso-des-accords-securitaires-et-economiques-en-vue-lors-de-la-visite-detat-de-mahama/"
    },
    {
-    "id": "tchad-6e-arrondissement-budget",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-07T12:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.08,
-    "lon": 15.07,
-    "img": "route",
-    "photo": "N'Djamena street",
-    "titre": "N'Djamena : le 6e arrondissement consulte ses habitants pour le budget communal 2027",
-    "chapo": "Une semaine de consultations citoyennes s'est ouverte lundi dans le 6e arrondissement de la capitale, du 7 au 13 décembre, pour recueillir les préoccupations et propositions des habitants sur les priorités du budget communal 2027.",
+    "id": "mali-conseil-ministres-9-dec",
+    "cat": "Afrique de l'Ouest",
+    "pays": "Mali",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Bamako, Mali",
+    "lat": 12.64,
+    "lon": -8.0,
+    "img": "diplomatie",
+    "photo": "Koulouba palace Bamako",
+    "titre": "Mali : le Conseil des ministres annonce une Semaine de la Justice du 14 au 19 décembre",
+    "chapo": "Le gouvernement malien s'est réuni en Conseil des ministres le mercredi 9 décembre à Bamako. Le communiqué annonce notamment l'organisation d'une Semaine de la Justice du 14 au 19 décembre, selon Mali 24.",
     "texte": [
-     "L'administratrice déléguée de l'arrondissement, Djedangdé Virginie, a officiellement lancé la semaine lundi 7 décembre, selon Tchadinfos."
+     "Le compte rendu intégral a été publié mercredi par le site Mali 24."
     ],
-    "src": "Tchadinfos",
-    "url": "https://tchadinfos.com/2026/12/07/tchad-le-6%E1%B5%89-arrondissement-lance-les-consultations-citoyennes-pour-le-budget-communal-2027/"
+    "src": "Mali 24",
+    "url": "https://mali24.info/mali-communique-du-conseil-des-ministres-du-mercredi-9-decembre-2026/"
    },
    {
-    "id": "tchad-atelier-frontieres-oim",
-    "cat": "Afrique centrale",
-    "pays": "Tchad",
-    "date": "2026-12-07T12:00Z",
-    "lieu": "N'Djamena, Tchad",
-    "lat": 12.12,
-    "lon": 15.05,
-    "img": "route",
-    "photo": "Chad border post",
-    "titre": "Tchad : un atelier national sur la gouvernance intégrée des frontières avec l'OIM",
-    "chapo": "Un atelier national consacré à la gouvernance intégrée des frontières s'est ouvert lundi 7 décembre à N'Djamena, avec l'appui de l'Organisation internationale pour les migrations (OIM), rapporte le journal Le Pays.",
+    "id": "soudan-frontiere-ethiopie-onu",
+    "cat": "Afrique",
+    "pays": "Soudan",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Gedaref, Soudan",
+    "lat": 14.03,
+    "lon": 35.38,
+    "img": "helico",
+    "photo": "Gedaref Sudan",
+    "titre": "Soudan : Khartoum alerte l'ONU sur des concentrations de troupes à la frontière éthiopienne",
+    "chapo": "Le ministère soudanais des Affaires étrangères a informé le Haut-Commissariat de l'ONU aux droits de l'homme de concentrations militaires et d'attaques transfrontalières sur sa frontière orientale, selon Sudan Tribune.",
     "texte": [
-     "L'atelier est organisé avec l'appui de l'OIM ; le Comité des Sages de la CEEAC se réunit lui aussi à N'Djamena à partir du 8 décembre, selon le même journal."
+     "L'armée soudanaise affirme avoir détecté d'importants rassemblements de combattants des Forces de soutien rapide (FSR) dans la région éthiopienne d'Amhara, en vue d'une attaque contre l'État de Gedaref. Ces affirmations n'ont pas été vérifiées de manière indépendante ; Addis-Abeba a toujours nié toute implication aux côtés des FSR.",
+     "Selon l'ONU, plus de 19 millions de personnes souffrent d'insécurité alimentaire aiguë au Soudan, dont la guerre pousse des centaines de milliers de réfugiés vers le Tchad voisin."
     ],
-    "src": "Le Pays",
-    "url": "https://www.lepaystchad.com/"
+    "src": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322188"
+   },
+   {
+    "id": "iran-ormuz-petroliers-mines",
+    "cat": "Monde",
+    "date": "2026-12-09T12:00Z",
+    "lieu": "Détroit d'Ormuz",
+    "lat": 26.57,
+    "lon": 56.25,
+    "img": "petrolier",
+    "photo": "Strait of Hormuz tanker",
+    "titre": "Ormuz : les Gardiens de la révolution affirment que de nouveaux pétroliers ont heurté des mines",
+    "chapo": "La marine des Gardiens de la révolution iraniens a affirmé mercredi que trois pétroliers avaient explosé après avoir heurté des mines dans des chenaux « non autorisés » du détroit d'Ormuz. Les bilans diffèrent selon les médias et ces affirmations ne sont pas vérifiées de manière indépendante.",
+    "texte": [
+     "Selon The Hindu, cité par d'autres médias, l'armée et les Gardiens de la révolution ont évoqué quatre pétroliers. Aucun navire n'a été identifié. Un responsable américain avait qualifié de fausses de précédentes annonces similaires de Téhéran.",
+     "Le centre britannique UKMTO a recensé 17 pétroliers touchés dans le détroit depuis le 1er novembre, selon CBS News."
+    ],
+    "src": "gCaptain / Times of Israel / CBS News",
+    "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+   },
+   {
+    "id": "petrole-brent-recul-fed",
+    "cat": "Économie",
+    "date": "2026-12-09T21:00Z",
+    "lieu": "Londres, Royaume-Uni",
+    "lat": 51.51,
+    "lon": -0.09,
+    "img": "petrole",
+    "photo": "Oil pumpjack",
+    "titre": "Pétrole : le Brent repasse sous les 90 dollars après la hausse des taux de la Fed",
+    "chapo": "Le Brent a reculé d'environ 0,3 % mercredi, vers 90,4-90,5 dollars le baril, la hausse des stocks américains de brut et de carburants alimentant les craintes d'un excédent d'offre. Il glissait vers 89,55 dollars jeudi matin, selon Reuters.",
+    "texte": [
+     "Le WTI évoluait autour de 82 dollars mercredi. Jeudi, le renforcement du dollar après la hausse des taux de la Réserve fédérale pesait sur les cours, selon Reuters. Les risques pour la navigation dans le détroit d'Ormuz restent toutefois élevés."
+    ],
+    "src": "Reuters / HDFC Sky / MarketScreener",
+    "url": "https://marketscreener.com/news/oil-drifts-down-on-supply-outlook-stronger-dollar-ce7850dbdc8efe2c"
+   },
+   {
+    "id": "ldc-real-madrid-gagne-arsenal",
+    "cat": "Sport",
+    "date": "2026-12-09T22:00Z",
+    "lieu": "Londres, Royaume-Uni",
+    "lat": 51.555,
+    "lon": -0.108,
+    "img": "but",
+    "photo": "Emirates Stadium Arsenal",
+    "titre": "Ligue des champions : le Real Madrid s'impose 4-2 à Arsenal et file en huitièmes",
+    "chapo": "Le Real Madrid a remporté mercredi soir un match spectaculaire sur la pelouse d'Arsenal (4-2), lors de la 6e journée de la phase de ligue, et s'est qualifié pour les huitièmes de finale.",
+    "texte": [
+     "La victoire madrilène à Londres a été saluée comme un « thriller » par l'UEFA. Leader de la Premier League, Arsenal concède ainsi une défaite à domicile."
+    ],
+    "src": "UEFA / ESPN / CBS Sports",
+    "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
+   },
+   {
+    "id": "ldc-porto-liverpool-dortmund-inter",
+    "cat": "Sport",
+    "date": "2026-12-09T22:00Z",
+    "lieu": "Liverpool, Royaume-Uni",
+    "lat": 53.43,
+    "lon": -2.96,
+    "img": "but",
+    "photo": "Anfield stadium Liverpool",
+    "titre": "Ligue des champions : Porto fait tomber Liverpool, Dortmund renverse l'Inter",
+    "chapo": "Liverpool s'est incliné 2-1 face au FC Porto mercredi, le but de la victoire portugaise étant inscrit à la 89e minute par le remplaçant Borja Sainz. Le Borussia Dortmund a battu l'Inter Milan 2-1 sur un but tardif.",
+    "texte": [
+     "Dans les autres rencontres de la soirée, le PSV Eindhoven et l'Atlético de Madrid se sont neutralisés (1-1), le Real Betis et Côme n'ont pas marqué (0-0), le LASK et Fenerbahçe ont fait match nul 2-2 et le Chakhtar Donetsk s'est imposé 3-0 chez le Slovan Bratislava."
+    ],
+    "src": "UEFA / ESPN / CBS Sports",
+    "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
+   },
+   {
+    "id": "ldc-lens-lille-victoires",
+    "cat": "Sport",
+    "date": "2026-12-09T22:00Z",
+    "lieu": "Lens, France",
+    "lat": 50.43,
+    "lon": 2.81,
+    "img": "but",
+    "photo": "Stade Bollaert-Delelis Lens",
+    "titre": "Ligue des champions : soirée parfaite pour Lens et Lille",
+    "chapo": "Les deux clubs nordistes se sont imposés mercredi : Lens a écrasé Bodø/Glimt 4-0 à Bollaert, et Lille est allé gagner 1-0 à Stuttgart.",
+    "texte": [
+     "Ces résultats de la 6e journée de la phase de ligue sont rapportés par ESPN et CBS Sports. La veille, le Paris SG avait été tenu en échec 1-1 par Aston Villa."
+    ],
+    "src": "ESPN / CBS Sports",
+    "url": "https://www.cbssports.com/soccer/champions-league/schedule/"
    }
   ],
   "videos": [
    {
-    "id": "wall-street-fed-v",
-    "article": "wall-street-fed-8-dec",
+    "id": "fed-hausse-v",
+    "article": "fed-hausse-taux-9-dec",
     "cat": "Économie",
-    "titre": "Wall Street rebondit avant la Fed",
+    "titre": "La Fed relève ses taux",
     "plans": [
+     {
+      "img": "finance",
+      "key": "w10a",
+      "photo": "Marriner S. Eccles Federal Reserve Board Building",
+      "legende": "Hausse d'un quart de point",
+      "texte": "La Réserve fédérale américaine a relevé mercredi son taux directeur de 25 points de base et signalé d'autres hausses en 2027."
+     },
+     {
+      "img": "capitole",
+      "key": "w10b",
+      "photo": "Kevin Warsh",
+      "legende": "Kevin Warsh : « inflation trop élevée »",
+      "texte": "Son président, Kevin Warsh, juge l'économie solide et proche du plein emploi, mais l'inflation trop élevée."
+     },
      {
       "img": "bourse",
-      "key": "v40a",
+      "key": "w10c",
       "photo": "New York Stock Exchange",
-      "legende": "Rebond à Wall Street mardi",
-      "texte": "Wall Street a terminé en hausse mardi : le Dow Jones gagne 0,63 %, le S&P 500 0,48 % et le Nasdaq 0,84 %, portés par la tech et le logiciel."
-     },
-     {
-      "img": "finance",
-      "key": "v40b",
-      "photo": "Marriner S. Eccles Federal Reserve Board Building",
-      "legende": "La Fed décide ce mercredi",
-      "texte": "La Réserve fédérale américaine a ouvert mardi sa réunion de politique monétaire de deux jours. Sa décision est attendue ce mercredi 9 décembre."
-     },
-     {
-      "img": "ia",
-      "key": "v40c",
-      "photo": "Nvidia headquarters Santa Clara",
-      "legende": "Nvidia sous pression",
-      "texte": "Lundi, la séance avait été plombée par le report du rapport trimestriel de Nvidia, qui a signalé des faiblesses de son contrôle interne. Son délai expire ce mercredi. Un reportage DTV Infos."
+      "legende": "Wall Street à l'équilibre",
+      "texte": "À la clôture, le Dow Jones cède 0,01 %, le S&P 500 gagne 0,01 % et le Nasdaq 0,16 %. Jeudi matin, le Brent recule vers 89,55 dollars. Un reportage DTV Infos."
      }
     ]
    },
    {
-    "id": "tchad-ceeac-sages-v",
-    "article": "tchad-ceeac-comite-sages",
+    "id": "tchad-refugies-v",
+    "article": "tchad-forum-mondial-refugies-2027",
     "cat": "Afrique centrale",
-    "titre": "N'Djamena accueille les Sages de la CEEAC",
+    "titre": "Le Tchad co-organisera le Forum mondial sur les réfugiés",
     "plans": [
      {
       "img": "diplomatie",
-      "key": "v31a",
-      "photo": "N'Djamena Chad",
-      "legende": "N'Djamena, du 8 au 10 décembre",
-      "texte": "N'Djamena accueille à partir de ce mardi la deuxième réunion statutaire annuelle du Comité des Sages de la CEEAC, la Communauté économique des États de l'Afrique centrale."
+      "key": "w11a",
+      "photo": "Palais des Nations Geneva",
+      "legende": "Désigné à Genève",
+      "texte": "À l'issue d'un dialogue du HCR à Genève, le Tchad a été désigné co-organisateur du Forum mondial sur les réfugiés de 2027."
      },
      {
-      "img": "diplomatie",
-      "key": "v31b",
-      "photo": "ECCAS Economic Community of Central African States",
-      "legende": "Une dizaine de participants",
-      "texte": "Cinq membres du Comité, quatre médiateurs et ombudsmans de la région et le président de la Commission de la CEEAC prennent part aux travaux : phase technique les 8 et 9 décembre, segment politique le 10."
+      "img": "refugies",
+      "key": "w11b",
+      "photo": "Sudanese refugees Chad camp",
+      "legende": "Plus de 2,3 millions de déplacés",
+      "texte": "Le pays accueille plus de 2,3 millions de personnes déplacées de force, dont plus de 1,5 million de réfugiés, en majorité soudanais."
      },
-     {
-      "img": "diplomatie",
-      "key": "v31c",
-      "photo": "Mahamat Idriss Deby",
-      "legende": "Les priorités 2027 au menu",
-      "texte": "Ils doivent arrêter les priorités communes pour 2027 et examiner la création d'une synergie régionale des médiateurs. Le président tchadien assure depuis Malabo la présidence en exercice de la CEEAC. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
-    "id": "tchad-loi-finances-v",
-    "article": "tchad-loi-finances-2027",
-    "cat": "Afrique centrale",
-    "titre": "Tchad : la loi de finances 2027 promulguée",
-    "plans": [
-     {
-      "img": "finance",
-      "key": "v32a",
-      "photo": "Chad National Assembly",
-      "legende": "Décret du 7 décembre",
-      "texte": "Au Tchad, le président Mahamat Idriss Déby Itno a promulgué lundi, par décret, la loi de finances pour l'exercice 2027, adoptée par le Parlement le 3 décembre."
-     },
-     {
-      "img": "diplomatie",
-      "key": "v32b",
-      "photo": "Chad Constitutional Council",
-      "legende": "Nomination au Conseil constitutionnel",
-      "texte": "Le même jour, un autre décret a désigné Tedebaye Dangar membre du Conseil constitutionnel, pour un mandat de neuf ans."
-     },
-     {
-      "img": "finance",
-      "key": "v32c",
-      "photo": "N'Djamena Chad city",
-      "legende": "Le budget 2027 désormais exécutoire",
-      "texte": "La loi n° 016/AN-SENAT/2026 du 3 décembre 2026 fixe le cadre budgétaire de l'État tchadien pour l'exercice 2027. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
-    "id": "rdc-ebola-v",
-    "article": "rdc-ebola-travailleurs-tues",
-    "cat": "Afrique centrale",
-    "titre": "RD Congo : la riposte Ebola sous le feu",
-    "plans": [
      {
       "img": "sante",
-      "key": "v35a",
-      "photo": "Tedros Adhanom Ghebreyesus",
-      "legende": "L'alerte du chef de l'OMS",
-      "texte": "Deux chauffeurs qui acheminaient du matériel pour la riposte Ebola ont été tués dans l'est de la RD Congo, a annoncé le directeur général de l'OMS, Tedros Adhanom Ghebreyesus."
+      "key": "w11c",
+      "photo": "N'Djamena Chad",
+      "legende": "4,5 millions de personnes à aider",
+      "texte": "Environ 4,5 millions de personnes ont besoin d'aide humanitaire au Tchad en 2026. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "tchad-amboukna-v",
+    "article": "tchad-amboukna-centrale-solaire",
+    "cat": "Afrique centrale",
+    "titre": "Amboukna : la centrale solaire bloquée",
+    "plans": [
+     {
+      "img": "route",
+      "key": "w12a",
+      "photo": "Solar power plant Africa",
+      "legende": "Accès bloqué à Amboukna",
+      "texte": "Dans le 7e arrondissement de N'Djamena, des propriétaires fonciers bloquent l'accès à la centrale solaire d'Amboukna."
+     },
+     {
+      "img": "finance",
+      "key": "w12b",
+      "photo": "CFA franc banknotes",
+      "legende": "Indemnisations contestées",
+      "texte": "Ils exigent le paiement complet de leurs indemnisations et contestent un procès-verbal d'avril 2025 attestant le paiement intégral."
+     },
+     {
+      "img": "ville-nuit",
+      "key": "w12c",
+      "photo": "N'Djamena Chad",
+      "legende": "Un dossier à suivre",
+      "texte": "Les propriétaires affirment que ce document ne reflète pas les sommes perçues. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "rdc-congo-frontieres-v",
+    "article": "rdc-congo-securite-frontieres",
+    "cat": "Afrique centrale",
+    "titre": "Kinshasa et Brazzaville parlent sécurité",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "w13a",
+      "photo": "Congo River Kinshasa Brazzaville",
+      "legende": "Deux capitales face à face",
+      "texte": "La RD Congo et le Congo-Brazzaville ont ouvert à Kinshasa deux sessions bilatérales sur la sécurité et la gestion des frontières."
+     },
+     {
+      "img": "pirogue",
+      "key": "w13b",
+      "photo": "Congo River boats",
+      "legende": "Jusqu'au 11 décembre",
+      "texte": "Les travaux, lancés le 8 décembre en présence du ministre congolais de l'Intérieur, se poursuivent jusqu'au 11 décembre. Un reportage DTV Infos."
+     }
+    ]
+   },
+   {
+    "id": "burkina-mahama-v",
+    "article": "burkina-visite-etat-mahama",
+    "cat": "Afrique de l'Ouest",
+    "titre": "Mahama en visite d'État au Burkina Faso",
+    "plans": [
+     {
+      "img": "diplomatie",
+      "key": "w14a",
+      "photo": "John Mahama",
+      "legende": "Trois jours à Ouagadougou",
+      "texte": "Le président ghanéen John Dramani Mahama entame ce jeudi une visite d'État de trois jours au Burkina Faso."
      },
      {
       "img": "route",
-      "key": "v35b",
-      "photo": "North Kivu Congo road",
-      "legende": "Entre le Nord-Kivu et l'Ituri",
-      "texte": "Selon Reuters, ils ont été tués à un poste de contrôle dans la zone frontalière entre le Nord-Kivu et l'Ituri, où ils passaient la nuit."
+      "key": "w14b",
+      "photo": "Ouagadougou Burkina Faso",
+      "legende": "Sécurité, rail et ports",
+      "texte": "Au menu : coopération sécuritaire, un projet de chemin de fer entre les deux pays et des partenariats portuaires."
      },
      {
-      "img": "sante",
-      "key": "v35c",
-      "photo": "Ebola treatment centre Congo",
-      "legende": "Plus de 6 000 morts",
-      "texte": "L'épidémie du virus Bundibugyo a infecté plus de 12 000 personnes et fait plus de 6 000 morts. Sans fin des violences, la contenir deviendra presque impossible, prévient l'OMS. Un reportage DTV Infos."
+      "img": "memoire",
+      "key": "w14c",
+      "photo": "Ibrahim Traore",
+      "legende": "Invité de la fête de la Proclamation",
+      "texte": "Invité par le capitaine Ibrahim Traoré, il sera l'hôte d'honneur de la fête de la Proclamation, le 11 décembre. Un reportage DTV Infos."
      }
     ]
    },
    {
-    "id": "ldc-barca-city-v",
-    "article": "ldc-barca-city-villa-psg",
+    "id": "ldc-real-arsenal-v",
+    "article": "ldc-real-madrid-gagne-arsenal",
     "cat": "Sport",
-    "titre": "Ligue des champions : le Barça s'offre City",
+    "titre": "Le Real s'impose à Arsenal",
     "plans": [
      {
       "img": "but",
-      "key": "v41a",
-      "photo": "Camp Nou Barcelona",
-      "legende": "Barcelone 2-1 Manchester City",
-      "texte": "Au Camp Nou, le FC Barcelone a battu Manchester City 2-1 mardi soir. Raphinha a inscrit le but décisif, son 100e pour le club catalan."
+      "key": "w15a",
+      "photo": "Emirates Stadium Arsenal",
+      "legende": "Arsenal 2-4 Real Madrid",
+      "texte": "Le Real Madrid a battu Arsenal 4-2 à Londres mercredi et se qualifie pour les huitièmes de finale de la Ligue des champions."
      },
      {
       "img": "but",
-      "key": "v41b",
-      "photo": "Villa Park Birmingham",
-      "legende": "Aston Villa 1-1 PSG",
-      "texte": "À Villa Park, Leon Goretzka avait ouvert le score pour Aston Villa ; Willian Pacho a égalisé de la tête pour le PSG une minute avant la fin."
+      "key": "w15b",
+      "photo": "Anfield stadium Liverpool",
+      "legende": "Porto surprend Liverpool",
+      "texte": "Liverpool a chuté 2-1 face à Porto, sur un but de Borja Sainz à la 89e minute. Dortmund a battu l'Inter 2-1."
      },
      {
       "img": "football",
-      "key": "v41c",
-      "photo": "Allianz Arena Munich",
-      "legende": "Le Bayern battu 3-5 par le Slavia",
-      "texte": "La surprise de la soirée vient de Munich, où le Bayern s'est incliné 3-5 face au Slavia Prague. Un reportage DTV Infos."
-     }
-    ]
-   },
-   {
-    "id": "u17-senegal-v",
-    "article": "u17-senegal-mali",
-    "cat": "Sport",
-    "titre": "Mondial U17 : l'exploit des Lionceaux face au Mali",
-    "plans": [
-     {
-      "img": "but",
-      "key": "v34a",
-      "photo": "Senegal national football team",
-      "legende": "Sénégal – Mali à Doha",
-      "texte": "Au Mondial U17 à Doha, le Sénégal a été réduit à dix dès la 10e minute après l'expulsion de Cheikh Dieng, et menait 0-2 à la pause face au Mali."
-     },
-     {
-      "img": "but",
-      "key": "v34b",
-      "photo": "football penalty kick",
-      "legende": "Sega Fall Mbodji, double buteur",
-      "texte": "Sega Fall Mbodji a réduit l'écart à la reprise, puis égalisé sur penalty dans le temps additionnel, après consultation de la VAR."
-     },
-     {
-      "img": "football",
-      "key": "v34c",
-      "photo": "Mali national football team",
-      "legende": "6-5 aux tirs au but",
-      "texte": "Les Lionceaux se sont imposés 6-5 aux tirs au but et disputeront la première demi-finale de leur histoire. Un reportage DTV Infos."
+      "key": "w15c",
+      "photo": "Stade Bollaert-Delelis Lens",
+      "legende": "Lens et Lille gagnent",
+      "texte": "Côté français, Lens a écrasé Bodø/Glimt 4-0 et Lille s'est imposé 1-0 à Stuttgart. Un reportage DTV Infos."
      }
     ]
    }
   ],
-  "journaux": [],
+  "journaux": [
+   {
+    "titre": "Le Journal de l'Afrique centrale du mercredi 9 décembre 2026",
+    "chaine": "Africa24",
+    "url": "https://africa24tv.com/le-journal-de-lafrique-centrale-du-mercredi-09-decembre-2026/",
+    "img": "studio"
+   }
+  ],
   "sport": {
    "resultats": [
+    {
+     "comp": "Ligue des champions UEFA, 6e journée",
+     "date": "Mercredi 9 décembre",
+     "src": "ESPN / CBS Sports / UEFA",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/",
+     "matchs": [
+      [
+       "Arsenal",
+       2,
+       4,
+       "Real Madrid"
+      ],
+      [
+       "Liverpool",
+       1,
+       2,
+       "FC Porto"
+      ],
+      [
+       "Borussia Dortmund",
+       2,
+       1,
+       "Inter Milan"
+      ],
+      [
+       "PSV Eindhoven",
+       1,
+       1,
+       "Atlético Madrid"
+      ],
+      [
+       "Lens",
+       4,
+       0,
+       "Bodø/Glimt"
+      ],
+      [
+       "Stuttgart",
+       0,
+       1,
+       "Lille"
+      ],
+      [
+       "LASK",
+       2,
+       2,
+       "Fenerbahçe"
+      ],
+      [
+       "Real Betis",
+       0,
+       0,
+       "Côme"
+      ],
+      [
+       "Slovan Bratislava",
+       0,
+       3,
+       "Chakhtar Donetsk"
+      ]
+     ]
+    },
     {
      "comp": "Ligue des champions UEFA, 6e journée",
      "date": "Mardi 8 décembre",
@@ -1735,131 +2049,16 @@
      ]
     },
     {
-     "comp": "Coupe du monde U17, quart de finale (Sénégal qualifié 6-5 aux t.a.b.)",
-     "date": "Lundi 7 décembre (Doha)",
-     "src": "Le Soleil / Foot Africa",
-     "url": "https://lesoleil.sn/actualites/sports/mondial-u17-le-senegal-renverse-le-mali-et-file-en-demi-finales/",
-     "ao": true,
+     "comp": "NBA Cup, demi-finale",
+     "date": "Mardi 8 décembre (Atlanta)",
+     "src": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
      "matchs": [
       [
-       "Mali",
-       2,
-       2,
-       "Sénégal"
-      ]
-     ]
-    },
-    {
-     "comp": "Premier League",
-     "date": "5 et 6 décembre",
-     "src": "EuroFootNews / Premier League",
-     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
-     "matchs": [
-      [
-       "Tottenham",
-       1,
-       1,
-       "Arsenal"
-      ],
-      [
-       "Newcastle",
-       0,
-       1,
-       "Sunderland"
-      ],
-      [
-       "Everton",
-       2,
-       2,
-       "Fulham"
-      ],
-      [
-       "Chelsea",
-       3,
-       0,
-       "Liverpool"
-      ],
-      [
-       "Manchester United",
-       3,
-       1,
-       "Coventry"
-      ]
-     ]
-    },
-    {
-     "comp": "Liga, 15e journée",
-     "date": "5 et 6 décembre",
-     "src": "EuroFootNews / La Grada",
-     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
-     "matchs": [
-      [
-       "Athletic Club",
-       1,
-       1,
-       "Real Madrid"
-      ],
-      [
-       "Atlético Madrid",
-       5,
-       6,
-       "Real Betis"
-      ],
-      [
-       "Getafe",
-       0,
-       3,
-       "Valence"
-      ],
-      [
-       "Osasuna",
-       2,
-       0,
-       "Elche"
-      ],
-      [
-       "FC Barcelone",
-       4,
-       1,
-       "Celta Vigo"
-      ]
-     ]
-    },
-    {
-     "comp": "Serie A",
-     "date": "5 et 6 décembre",
-     "src": "EuroFootNews / CBS Sports",
-     "url": "https://www.eurofootnews.net/ligue-1-premier-league-serie-a-bundesliga-et-liga-resultats-et-analyse-des-4-5-et-6-decembre-2026/06/12/2026/",
-     "matchs": [
-      [
-       "Juventus",
-       4,
-       0,
-       "Udinese"
-      ],
-      [
-       "AC Milan",
-       1,
-       0,
-       "Parme"
-      ],
-      [
-       "Lazio",
-       2,
-       2,
-       "Atalanta"
-      ],
-      [
-       "Genoa",
-       2,
-       2,
-       "Torino"
-      ],
-      [
-       "Frosinone",
-       4,
-       4,
-       "Inter Milan"
+       "Atlanta Hawks",
+       97,
+       111,
+       "Boston Celtics"
       ]
      ]
     }
@@ -2084,20 +2283,20 @@
    ],
    "agenda": [
     {
-     "date": "Mer. 9 déc.",
-     "comp": "Ligue des champions UEFA, 6e journée",
-     "affiche": "Suite de la phase de ligue"
-    },
-    {
-     "date": "Jeu. 10 déc.",
-     "comp": "Coupe du monde U17, demi-finale (Doha)",
-     "affiche": "Sénégal – Espagne",
+     "date": "Jeu. 10 déc., 13 h 30 (heure de Doha)",
+     "comp": "Coupe du monde U17, demi-finale",
+     "affiche": "Espagne – Sénégal",
      "ao": true
     },
     {
      "date": "Jeu. 10 déc., 16 h GMT",
      "comp": "Coupe du monde U17, demi-finale (Doha)",
      "affiche": "France – Italie"
+    },
+    {
+     "date": "Ven. 11 déc. (Indianapolis)",
+     "comp": "NBA Cup, finale",
+     "affiche": "Boston Celtics – vainqueur de Spurs/Grizzlies"
     },
     {
      "date": "Sam. 12 déc.",
@@ -2108,140 +2307,156 @@
   },
   "direct": [
    {
-    "t": "2026-12-08T22:00Z",
+    "t": "2026-12-09T22:00Z",
     "cat": "Sport",
-    "texte": "Ligue des champions : le FC Barcelone bat Manchester City 2-1 au Camp Nou, Raphinha inscrit son 100e but pour le club.",
-    "article": "ldc-barca-city-villa-psg",
-    "src": "ESPN",
-    "url": "https://www.espn.com/soccer/story/_/id/50723148/aston-villa-psg-champions-league-updates-score-result-commentary"
+    "texte": "Ligue des champions : Arsenal 2-4 Real Madrid. Les Madrilènes se qualifient pour les huitièmes de finale.",
+    "article": "ldc-real-madrid-gagne-arsenal",
+    "src": "UEFA",
+    "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
    },
    {
-    "t": "2026-12-08T22:00Z",
+    "t": "2026-12-09T22:00Z",
     "cat": "Sport",
-    "texte": "Ligue des champions : Aston Villa 1-1 PSG. Goretzka ouvre le score (35e), Pacho égalise de la tête à une minute de la fin.",
-    "article": "ldc-barca-city-villa-psg",
-    "src": "ESPN",
-    "url": "https://www.espn.com/soccer/story/_/id/50723148/aston-villa-psg-champions-league-updates-score-result-commentary"
+    "texte": "Ligue des champions : Liverpool 1-2 Porto, but décisif de Borja Sainz (89e). Dortmund bat l'Inter 2-1.",
+    "article": "ldc-porto-liverpool-dortmund-inter",
+    "src": "UEFA",
+    "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
    },
    {
-    "t": "2026-12-08T22:00Z",
+    "t": "2026-12-09T22:00Z",
     "cat": "Sport",
-    "texte": "Ligue des champions : énorme surprise à Munich, le Slavia Prague bat le Bayern 5-3. Manchester United et Leipzig se quittent sur un 1-1.",
-    "article": "ldc-bayern-slavia",
-    "src": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/live/barcelona-vs-manchester-city-champions-league-scores-live-updates-results-highlights-man-united-leipzig-190000335.html"
+    "texte": "Ligue des champions : Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille, PSV 1-1 Atlético Madrid.",
+    "article": "ldc-lens-lille-victoires",
+    "src": "CBS Sports",
+    "url": "https://www.cbssports.com/soccer/champions-league/schedule/"
    },
    {
-    "t": "2026-12-08T21:00Z",
+    "t": "2026-12-09T21:00Z",
     "cat": "Économie",
-    "texte": "Clôture de Wall Street : Dow Jones +0,63 % à 50 738,80, S&P 500 +0,48 % à 7 257,08, Nasdaq +0,84 % à 24 026,10. Microsoft gagne près de 4 %.",
-    "article": "wall-street-fed-8-dec",
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    "texte": "Clôture de Wall Street : Dow Jones −0,01 % à 50 735,17, S&P 500 +0,01 % à 7 258,07, Nasdaq +0,16 % à 24 063,38.",
+    "article": "fed-hausse-taux-9-dec",
+    "src": "Xinhua",
+    "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
    },
    {
-    "t": "2026-12-08T21:00Z",
+    "t": "2026-12-09T21:00Z",
     "cat": "Économie",
-    "texte": "Pétrole : le Brent (février) clôture à 90,75 $ (+86 cents), le WTI (janvier) à 82,29 $ (+70 cents).",
-    "article": "wall-street-fed-8-dec",
+    "texte": "Pétrole : le Brent recule d'environ 0,3 %, vers 90,4-90,5 dollars, sur fond de hausse des stocks américains.",
+    "article": "petrole-brent-recul-fed",
+    "src": "HDFC Sky",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+   },
+   {
+    "t": "2026-12-09T19:00Z",
+    "cat": "Économie",
+    "texte": "La Fed relève son taux directeur de 25 points de base et prévoit d'autres hausses en 2027. Kevin Warsh juge l'inflation « trop élevée ».",
+    "article": "fed-hausse-taux-9-dec",
     "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
    },
    {
-    "t": "2026-12-08T12:00Z",
-    "cat": "Afrique de l'Ouest",
-    "texte": "Nigeria : le bilan des attaques coordonnées contre des villages du centre du pays est porté à 98 morts, selon Al Jazeera.",
-    "article": "nigeria-attaques-villages-centre",
-    "src": "Al Jazeera",
-    "url": "https://www.aljazeera.com/africa/"
-   },
-   {
-    "t": "2026-12-08T12:00Z",
+    "t": "2026-12-09T12:00Z",
     "cat": "Afrique centrale",
-    "texte": "Cameroun : une taxe de 1 % sur les paiements en espèces de 100 000 FCFA et plus est proposée, dans le cadre d'un budget 2027 de 9 732,2 milliards FCFA.",
-    "article": "cameroun-budget-2027-taxe-especes",
-    "src": "CameroonOnline",
-    "url": "https://www.cameroononline.org/"
+    "texte": "Tchad : le pays est désigné co-organisateur du Forum mondial sur les réfugiés de 2027, à l'issue d'un dialogue du HCR à Genève.",
+    "article": "tchad-forum-mondial-refugies-2027",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/le-tchad-designe-co-organisateur-du-forum-mondial-sur-les-refugies-en-2027/"
    },
    {
-    "t": "2026-12-08T12:00Z",
+    "t": "2026-12-09T12:00Z",
     "cat": "Afrique centrale",
-    "texte": "Tchad : à N'Djamena, les syndicats de l'éducation PSSET et COSET réclament le droit de désigner leurs représentants au CTPPSSE, en vertu de l'arrêté du 18 décembre 2025.",
-    "article": "tchad-psset-coset-ctppsse",
+    "texte": "N'Djamena : des propriétaires fonciers bloquent la centrale solaire d'Amboukna et exigent le paiement complet de leurs indemnisations.",
+    "article": "tchad-amboukna-centrale-solaire",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/ndjamena-les-proprietaires-fonciers-damboukna-bloquent-la-centrale-solaire-et-exigent-leur-indemnisation-complete/"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique centrale",
+    "texte": "Tchad : le ministre des Finances Tahir Hamid Nguilin fait le tour des régies financières pour évaluer l'exécution du budget 2026.",
+    "article": "tchad-finances-execution-budget-2026",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/tchad-le-ministre-des-finances-fait-le-point-de-lexecution-du-budget-2026-avec-les-responsables-des-regies-financieres/"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique centrale",
+    "texte": "Tchad : une circulaire du ministre de l'Éducation rappelle que seul son ministère peut délivrer les autorisations d'études.",
+    "article": "tchad-education-autorisations-etudes",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/le-ministre-de-leducation-rappelle-que-la-delivrance-des-autorisations-detudes-releve-de-sa-competence-exclusive/"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique centrale",
+    "texte": "Tchad : la plateforme Tournons La Page appelle la société civile à parler d'une seule voix pour la démocratie.",
+    "article": "tchad-tournons-la-page-societe-civile",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/tchad-tournons-la-page-appelle-societe-civile-a-parler-dune-seule-voix/"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique centrale",
+    "texte": "PND « Tchad Connexion 2030 » : le secteur privé mobilisé à N'Djamena avant le premier anniversaire du plan, du 14 au 18 décembre.",
+    "article": "tchad-pnd-connexion-2030-anniversaire",
     "src": "Alwihda Info",
-    "url": "https://www.alwihdainfo.com/tchad-point-de-presse-du-psset-et-du-coset-sur-la-composition-du-ctppsse-a147305/"
+    "url": "https://www.alwihdainfo.com/tchad-connexion-2030-le-secteur-prive-mobilise-pour-le-premier-anniversaire-du-pnd/"
    },
    {
-    "t": "2026-12-08T12:00Z",
+    "t": "2026-12-09T12:00Z",
     "cat": "Afrique centrale",
-    "texte": "RD Congo : l'Unicef lance un appel d'offres d'urgence pour des vaccins contre Ebola Bundibugyo ; plus de 12 750 cas et 6 300 décès confirmés.",
-    "article": "rdc-ebola-travailleurs-tues",
-    "src": "Reuters (via Rio Times)",
-    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    "texte": "À la Conférence de l'ONU sur l'eau d'Abou Dhabi, le Tchad plaide pour plus de moyens pour surveiller la qualité de l'eau.",
+    "article": "tchad-abou-dhabi-qualite-eau",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/a-abou-dhabi-le-tchad-plaide-pour-une-meilleure-surveillance-de-la-qualite-de-leau/"
    },
    {
-    "t": "2026-12-08T12:00Z",
+    "t": "2026-12-09T12:00Z",
     "cat": "Afrique centrale",
-    "texte": "RD Congo : le département d'État américain cesse de financer les primes de risque des intervenants de la riposte Ebola, selon Reuters.",
-    "article": "rdc-ebola-travailleurs-tues",
-    "src": "Reuters (via Rio Times)",
-    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    "texte": "Congo : le Conseil des ministres du 9 décembre crée une société nationale des mines.",
+    "article": "congo-conseil-ministres-societe-mines",
+    "src": "ADIAC",
+    "url": "https://www.adiac-congo.com/content/compte-rendu-du-conseil-des-ministres-du-mercredi-9-decembre-2026-172736"
    },
    {
-    "t": "2026-12-08T12:00Z",
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique centrale",
+    "texte": "Kinshasa et Brazzaville tiennent jusqu'au 11 décembre des sessions bilatérales sur la sécurité et leurs frontières.",
+    "article": "rdc-congo-securite-frontieres",
+    "src": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/09/actualite/securite/kinshasa-et-brazzaville-discutent-de-la-securite-et-de-la-gestion-de"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique centrale",
+    "texte": "RD Congo : à Bunia, une grève laisse sept corps de victimes d'Ebola sans sépulture.",
+    "article": "rdc-bunia-ebola-greve",
+    "src": "Tchadinfos",
+    "url": "https://tchadinfos.com/2026/12/09/rdc-une-greve-laisse-sept-corps-de-victimes-debola-sans-etre-enterres-a-bunia/"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
+    "cat": "Afrique de l'Ouest",
+    "texte": "Mali : le Conseil des ministres du 9 décembre annonce une Semaine de la Justice du 14 au 19 décembre.",
+    "article": "mali-conseil-ministres-9-dec",
+    "src": "Mali 24",
+    "url": "https://mali24.info/mali-communique-du-conseil-des-ministres-du-mercredi-9-decembre-2026/"
+   },
+   {
+    "t": "2026-12-09T12:00Z",
     "cat": "Afrique",
-    "texte": "Somalie : les partisans de l'ex-président du Sud-Ouest contrôlaient lundi l'essentiel de Baidoa après des combats ayant fait au moins 40 morts, selon Reuters.",
-    "article": "somalie-baidoa-combats",
-    "src": "Reuters (via Rio Times)",
-    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    "texte": "Soudan : Khartoum alerte l'ONU sur des concentrations de troupes FSR en Éthiopie, près de l'État de Gedaref. Affirmations non vérifiées.",
+    "article": "soudan-frontiere-ethiopie-onu",
+    "src": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322188"
    },
    {
-    "t": "2026-12-08T12:00Z",
-    "cat": "Afrique",
-    "texte": "Afrique du Sud : Johannesburg n'a de trésorerie que pour huit jours de fonctionnement, selon son maire Herman Mashaba ; les terminaux de Transnet ont tous repris.",
-    "article": "afrique-du-sud-johannesburg-transnet",
-    "src": "Reuters (via Rio Times)",
-    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
-   },
-   {
-    "t": "2026-12-08T12:00Z",
+    "t": "2026-12-09T12:00Z",
     "cat": "Monde",
-    "texte": "Iran : les États-Unis imposent de nouvelles sanctions à des dizaines de personnes, entités et navires liés à Téhéran.",
-    "article": "iran-blocus-f16",
-    "src": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   },
-   {
-    "t": "2026-12-08T12:00Z",
-    "cat": "Monde",
-    "texte": "Arabie saoudite : 13 blessés dans une attaque au missile des Houthis contre Riyad, selon Al Jazeera.",
-    "article": "riyad-drone-houthis",
-    "src": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   },
-   {
-    "t": "2026-12-08T12:00Z",
-    "cat": "Monde",
-    "texte": "Israël : le parti Yashar dément que Gadi Eisenkot s'opposerait à la poursuite de la guerre contre l'Iran.",
-    "article": "israel-eisenkot-gouvernement",
-    "src": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   },
-   {
-    "t": "2026-12-08T12:00Z",
-    "cat": "Sport",
-    "texte": "Mondial U17 : le Sénégal affrontera l'Espagne jeudi en demi-finale à Doha ; l'autre demie opposera la France à l'Italie.",
-    "article": "u17-senegal-mali",
-    "src": "Senego",
-    "url": "https://senego.com/mondial-u17-le-senegal-defiera-lespagne-jeudi-en-demi-finale-a-doha_2032480.html"
-   },
-   {
-    "t": "2026-12-08T12:00Z",
-    "cat": "Tech & Science",
-    "texte": "Nvidia : le délai supplémentaire pour déposer son rapport trimestriel 10-Q, retardé par des faiblesses de contrôle interne, expire ce mercredi 9 décembre.",
-    "article": "wall-street-fed-8-dec",
-    "src": "The Next Web",
-    "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+    "texte": "Ormuz : les Gardiens de la révolution affirment que trois pétroliers ont heurté des mines ; bilans divergents, aucune confirmation indépendante.",
+    "article": "iran-ormuz-petroliers-mines",
+    "src": "gCaptain",
+    "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
    }
   ]
  }
